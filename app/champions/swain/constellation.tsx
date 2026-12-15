@@ -1,44 +1,8 @@
 "use client";
+import { GuideText } from "./guide-text";
 import Image from "next/image";
 import { useState } from "react";
-import { powers } from "./data";
-
-// 위키 원본의 왼쪽 아래가 좌표 원점이다. 별이 모여 있는 영역만 보여 준다.
-const positions = [
-  [1189, 295],
-  [1287, 356],
-  [1336, 425],
-  [1259, 552],
-  [1126, 750],
-  [1545, 873],
-  [1427, 491],
-  [1605, 439],
-  [1362, 870],
-  [1348, 653],
-  [1110, 460],
-  [1623, 724],
-  [1689, 604],
-  [1194, 905],
-  [1025, 632],
-];
-const bonus = [
-  ["넥서스와 골드", "넥서스 체력이 10, 시작 골드가 100 증가합니다."],
-  [
-    "지원 챔피언",
-    "지원 챔피언이 집중의 수정을 얻습니다. 주문을 사용할 때마다 +1|+1을 얻습니다.",
-  ],
-  ["성난 화염불꽃", "유목민의 메달로 비용이 2 감소합니다."],
-  ["모험 중 얻은 주문", "불점술의 반향이 붙어 적 넥서스에 피해를 3 입힙니다."],
-  ["발끝 회전", "요들 차원문으로 내 덱과 지역이 같은 카드 하나를 시현합니다."],
-  ["지원 카드", "지원 카드가 아이템을 하나 더 얻습니다."],
-  [
-    "보상 확률",
-    "서사급 아이템과 능력의 등장 확률이 5%, 전설급 능력의 등장 확률이 1% 증가합니다.",
-  ],
-  ["녹서스 시작 골드", "녹서스 챔피언의 시작 골드가 50 증가합니다."],
-  ["녹서스 경험치", "녹서스 챔피언이 경험치를 100% 더 얻습니다."],
-];
-const stars = [...powers.map(([, name, effect]) => [name, effect]), ...bonus];
+import { powers, positions, stars } from "@/content/guides/swain/game-data";
 
 export function Constellation() {
   const [selected, select] = useState(0);
@@ -108,9 +72,11 @@ export function Constellation() {
                 : "천체 보너스"}
           </p>
           <h3 className="mt-1 text-xl font-bold text-[#ffe2aa]">
-            {stars[selected][0]}
+            <GuideText text={stars[selected][0]} />
           </h3>
-          <p className="mt-3">{stars[selected][1]}</p>
+          <p className="mt-3">
+            <GuideText text={stars[selected][1]} />
+          </p>
         </div>
       </div>
     </div>

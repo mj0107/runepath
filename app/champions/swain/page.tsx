@@ -1,8 +1,36 @@
+import { GuideText } from "./guide-text";
 import Link from "next/link";
 import Image from "next/image";
 import { Brand } from "../../_components/brand";
 import { SiteFooter } from "../../_components/site-footer";
-import { currentPatch } from "../../catalog";
+import {
+  revision,
+  references,
+  builds,
+  overview,
+  tactics,
+  growth,
+  acquisition,
+} from "@/content/guides/swain/guide";
+import { sources, type SourceId } from "@/content/sources";
+
+function References({ ids }: { ids: readonly SourceId[] }) {
+  return (
+    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#c3bdb8]">
+      {ids.map((id) => (
+        <a
+          key={id}
+          className="underline underline-offset-4"
+          href={sources[id].url}
+          target="_blank"
+          rel="noreferrer"
+        >
+          {sources[id].title} ↗
+        </a>
+      ))}
+    </div>
+  );
+}
 import { Contents } from "./navigation";
 import { CardPreview } from "./card-preview";
 import { Constellation } from "./constellation";
@@ -131,66 +159,64 @@ export default function SwainGuide() {
               </div>
               <div className="mt-5 border-t border-[#d6ad66] bg-linear-to-b from-[#1c1d2aee] to-transparent p-4 sm:p-6">
                 <h3 className="text-lg font-bold text-[#ffe3ab]">
-                  적 넥서스를 먼저 노리세요
+                  {overview.headline}
                 </h3>
                 <p className="mt-2">
-                  스웨인은 적 넥서스의 체력을 깎을수록 주문과 스킬이 강해집니다.
-                  1성에서는 적 넥서스가 체력을 10 잃었다면 매 라운드 첫 주문이나
-                  스킬이 피해를 2 더 줍니다.
+                  <GuideText text={overview.intro} />
                 </p>
                 <p className="mt-3">
-                  비전투 피해를 14 누적해 스웨인을 레벨 업시키세요. 이후 적
-                  넥서스에 비전투 피해를 주면 뒷줄의 가장 강한 적이 기절해
-                  공격할 길이 열립니다.
+                  <GuideText text={overview.win} />
                 </p>
               </div>
             </div>
             <CardPreview />
           </section>
           <div className="grid gap-6 border-y border-[#e6be7c33] py-6 sm:grid-cols-2">
-            <div>
-              <h3 className="mb-2 font-bold text-[#efc578]">첫 손패</h3>
-              <p>
-                군단 파괴 공작원과 죽음의 손길을 우선 남기세요. 먼저 수비해야
-                한다면 거미 보초로 공격을 늦추거나 집거미로 방어할 유닛을
-                늘리세요.
-              </p>
-            </div>
-            <div>
-              <h3 className="mb-2 font-bold text-[#efc578]">공격 순서</h3>
-              <p>
-                스웨인이 레벨 업했다면 공격 전에 죽음의 손길로 기절을
-                유도하세요. 스웨인이 넥서스를 타격하면 모든 적 유닛과 적
-                넥서스에 피해를 3 입힙니다.
-              </p>
+            {tactics.map(([label, text]) => (
+              <div key={label}>
+                <h3 className="mb-2 font-bold text-[#efc578]">{label}</h3>
+                <p>
+                  <GuideText text={text} />
+                </p>
+              </div>
+            ))}
+            <div className="sm:col-span-2">
+              <References ids={references.overview} />
             </div>
           </div>
           <section id="constellation">
             <Heading>별자리</Heading>
             <Constellation />
+            <h3 className="mt-7 font-bold text-[#efc578]">투자 목표별 추천</h3>
+            <dl className="mt-3 space-y-4">
+              {growth.map(([label, text]) => (
+                <div key={label}>
+                  <dt className="font-bold text-[#ffe3ab]">{label}</dt>
+                  <dd>
+                    <GuideText text={text} />
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <References ids={references.growth} />
           </section>
           <section id="relics">
             <Heading>유물</Heading>
-            <RelicBuilds />
+            <RelicBuilds
+              links={builds.map((build) => (
+                <References key={build.id} ids={build.sources} />
+              ))}
+            />
+            <h3 className="mt-6 font-bold text-[#efc578]">유물 획득 방법</h3>
+            <p>
+              <GuideText text={acquisition} />
+            </p>
+            <References ids={references.acquisition} />
           </section>
           <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-[#b9995c55] pt-5 text-sm text-[#c3bdb8]">
-            <span>기준 패치 {currentPatch}</span>
-            <a
-              className="underline underline-offset-4"
-              href="https://wiki.leagueoflegends.com/en-us/LoR:Swain/PoC#Constellation"
-              target="_blank"
-              rel="noreferrer"
-            >
-              스웨인 별자리 위키 ↗
-            </a>
-            <a
-              className="underline underline-offset-4"
-              href="https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=680508"
-              target="_blank"
-              rel="noreferrer"
-            >
-              녹서스 공략 원문 ↗
-            </a>
+            <span>runepath 편집본 v{revision.version}</span>
+            <span>기준 패치 {revision.patch}</span>
+            <span>검토일 {revision.reviewedAt}</span>
           </div>
         </article>
       </main>

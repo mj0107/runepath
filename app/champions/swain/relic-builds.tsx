@@ -1,17 +1,20 @@
 "use client";
+import { GuideText } from "./guide-text";
 import Image from "next/image";
 import { useState } from "react";
-import { builds, relics } from "./data";
+import type { ReactNode } from "react";
+import { builds } from "@/content/guides/swain/guide";
+import { relics } from "@/content/glossary/relics";
 
-export function RelicBuilds() {
+export function RelicBuilds({ links }: { links: ReactNode[] }) {
   const [index, setIndex] = useState(0);
   const build = builds[index];
   return (
     <>
       <div className="flex flex-wrap gap-2">
-        {builds.map(({ title }, i) => (
+        {builds.map(({ title, id }, i) => (
           <button
-            key={title}
+            key={id}
             className="game-button min-h-11 flex-auto px-3 py-2 text-sm aria-pressed:border-[#fcd57e] aria-pressed:text-[#ffdc90] aria-pressed:inset-ring aria-pressed:inset-ring-[#fcd57e]"
             aria-pressed={i === index}
             onClick={() => setIndex(i)}
@@ -31,11 +34,10 @@ export function RelicBuilds() {
             className="hidden w-[31%] md:block"
           />
           <ul className="relative flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
-            {build.slots.map((slot) => {
-              const [id, name, effect] = relics[slot];
-              const epic = slot < 2;
+            {build.slots.map((id, slot) => {
+              const { name, effect, epic } = relics[id];
               return (
-                <li className="flex items-center gap-3 py-4" key={id}>
+                <li className="flex items-center gap-3 py-4" key={slot}>
                   <Image
                     width={88}
                     height={88}
@@ -54,7 +56,7 @@ export function RelicBuilds() {
                       </span>
                     </h3>
                     <p className="mt-1 text-sm leading-relaxed text-[#ccc9ca]">
-                      {effect}
+                      <GuideText text={effect} />
                     </p>
                   </div>
                 </li>
@@ -63,8 +65,12 @@ export function RelicBuilds() {
           </ul>
         </div>
         <p className="mt-5 border-s-2 border-[#c49a56] bg-[#d6ad6610] px-5 py-4">
-          {build.tip}
+          <strong className="block text-[#ffe3ab]">
+            <GuideText text={build.condition} />
+          </strong>
+          <GuideText text={build.tip} />
         </p>
+        {links[index]}
       </div>
     </>
   );
