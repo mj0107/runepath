@@ -1,0 +1,150 @@
+# runepath 데이터 출처
+
+2026-12-16 확인 / LoR 7.12 기준 / Riot Games 원화와 아이콘
+
+## 명단과 가이드
+
+[챔피언의 길 플레이 가능 명단](https://wiki.leagueoflegends.com/en-us/LoR:The_Path_of_Champions)의 90개 카드 코드를 app/champions.json의 id와 대조했습니다. 변형은 별도 항목입니다. icons는 명단의 지역을, region은 한국어 공략 분류를 표시합니다. focus는 카드별 가로 초점 위치(%)입니다. 가나다순으로 저장했습니다.
+
+[한국어 공략 통합본](https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=652167)의 86개 항목은 post에 지역 글 번호를 기록했습니다. 나머지 아지르, 제라스, 리산드라, 블라디미르는 wiki에 영문 위키 문서명을 기록했습니다.
+
+[라이엇 7.12 패치 노트](https://playruneterra.com/en-us/news/game-updates/7-12-patch-notes)에 따라 12월 2일(미국 태평양 시간) 추가된 리산드라와 블라디미르에 releasePatch를 기록했습니다. 이 값이 app/catalog.ts의 currentPatch와 일치할 때만 NEW를 표시합니다. 과거 전체 출시일은 수집하지 않았습니다. 패치 갱신 시 명단과 두 필드를 수동 검토합니다.
+
+## 챔피언 원화 90장
+
+[Riot LoR Data Dragon](https://developer.riotgames.com/docs/lor) 7_12_0 한국어 세트의 fullAbsolutePath 79장과 위키에 보존된 LoR 전용 원화 11장을 폭 1280px WebP로 변환했습니다. 배경은 그웬 원화를 재사용합니다.
+
+| 이름 | 프로젝트 파일 | 원본 PNG |
+| --- | --- | --- |
+| 가렌 | [01DE012.webp](champions/01DE012.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01DE012-full.png) |
+| 그웬 | [06SI012.webp](champions/06SI012.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06SI012-full.png) |
+| 나르 | [05BC161.webp](champions/05BC161.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05BC161-full.png) |
+| 나미 | [05BW005.webp](champions/05BW005.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05BW005-full.png) |
+| 나서스 | [04SH047.webp](champions/04SH047.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SH047-full.png) |
+| 노라 | [06BC015.webp](champions/06BC015.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06BC015-full.png) |
+| 노틸러스 | [02BW053.webp](champions/02BW053.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW053-full.png) |
+| 누누와 윌럼프 | [98FR021.webp](champions/98FR021.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98FR021-full.png) |
+| 니달리 | [07SH013.webp](champions/07SH013.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7b/ko_kr/img/cards/07SH013-full.png) |
+| 니코 | [07RU012.webp](champions/07RU012.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7b/ko_kr/img/cards/07RU012-full.png) |
+| 닐라 | [08BW008.webp](champions/08BW008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08BW008-full.png) |
+| 다리우스 | [01NX038.webp](champions/01NX038.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX038-full.png) |
+| 다이애나 | [03MT056.webp](champions/03MT056.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT056-full.png) |
+| 럭스 | [01DE042.webp](champions/01DE042.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01DE042-full.png) |
+| 럭스: 광명 | [09DE034.webp](champions/09DE034.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set9/ko_kr/img/cards/09DE034-full.png) |
+| 레오나 | [03MT054.webp](champions/03MT054.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT054-full.png) |
+| 르블랑 | [04NX004.webp](champions/04NX004.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04NX004-full.png) |
+| 리 신 | [02IO006.webp](champions/02IO006.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02IO006-full.png) |
+| 리산드라 | [04FR005.webp](champions/04FR005.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04FR005-full.png) |
+| 릴리아 | [09IO052.webp](champions/09IO052.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set9/ko_kr/img/cards/09IO052-full.png) |
+| 마스터 이 | [06IO008.webp](champions/06IO008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06IO008-full.png) |
+| 멜 | [98PZ006.webp](champions/98PZ006.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98PZ006-full.png) |
+| 모데카이저 | [08SI042.webp](champions/08SI042.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08SI042-full.png) |
+| 모르가나 | [08MT003.webp](champions/08MT003.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08MT003-full.png) |
+| 미스 포츈 | [02BW022.webp](champions/02BW022.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW022-full.png) |
+| 바드 | [06RU001.webp](champions/06RU001.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06RU001-full.png) |
+| 바루스 | [06RU009.webp](champions/06RU009.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06RU009-full.png) |
+| 바이 | [02PZ008.webp](champions/02PZ008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02PZ008-full.png) |
+| 베이가 | [05BC093.webp](champions/05BC093.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05BC093-full.png) |
+| 베인 | [06DE021.webp](champions/06DE021.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06DE021-full.png) |
+| 벡스 | [09BC001.webp](champions/09BC001.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set9/ko_kr/img/cards/09BC001-full.png) |
+| 볼리베어 | [08FR001.webp](champions/08FR001.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08FR001-full.png) |
+| 블라디미르 | [01NX006.webp](champions/01NX006.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX006-full.png) |
+| 비에고 | [04SI055.webp](champions/04SI055.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SI055-full.png) |
+| 빅토르 | [03PZ003.webp](champions/03PZ003.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03PZ003-full.png) |
+| 사미라 | [07NX007.webp](champions/07NX007.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07NX007-full.png) |
+| 세트 | [07IO011.webp](champions/07IO011.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07IO011-full.png) |
+| 소라카 | [03MT055.webp](champions/03MT055.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT055-full.png) |
+| 쉔 | [01IO032.webp](champions/01IO032.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO032-full.png) |
+| 쉬바나 | [03DE011.webp](champions/03DE011.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03DE011-full.png) |
+| 스웨인 | [02NX007.webp](champions/02NX007.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007-full.png) |
+| 쓰레쉬 | [01SI052.webp](champions/01SI052.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01SI052-full.png) |
+| 아리 | [05IO004.webp](champions/05IO004.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05IO004-full.png) |
+| 아우렐리온 솔 | [03MT087.webp](champions/03MT087.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT087-full.png) |
+| 아지르 | [04SH003.webp](champions/04SH003.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SH003-full.png) |
+| 아크샨 | [04SH130.webp](champions/04SH130.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SH130-full.png) |
+| 아트록스 | [06RU026.webp](champions/06RU026.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06RU026-full.png) |
+| 암베사 | [98NX003.webp](champions/98NX003.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98NX003-full.png) |
+| 애니 | [06NX012.webp](champions/06NX012.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06NX012-full.png) |
+| 애니비아 | [01FR024.webp](champions/01FR024.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01FR024-full.png) |
+| 애쉬 | [01FR038.webp](champions/01FR038.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01FR038-full.png) |
+| 야스오 | [01IO015.webp](champions/01IO015.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO015-full.png) |
+| 에코 | [04PZ001.webp](champions/04PZ001.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04PZ001-full.png) |
+| 엘리스 | [01SI053.webp](champions/01SI053.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01SI053-full.png) |
+| 영혼의 꽃 마스터 이 | [98SB030.webp](champions/98SB030.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98SB030-full.png) |
+| 영혼의 꽃 아리 | [98SB020.webp](champions/98SB020.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98SB020-full.png) |
+| 영혼의 꽃 야스오 | [98SB037.webp](champions/98SB037.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98SB037-full.png) |
+| 영혼의 꽃 이블린 | [98SB013.webp](champions/98SB013.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98SB013-full.png) |
+| 영혼의 꽃 킨드레드 | [98SB044.webp](champions/98SB044.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98SB044-full.png) |
+| 영혼의 꽃 티모 | [98SB031.webp](champions/98SB031.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98SB031-full.png) |
+| 오른 | [06FR011.webp](champions/06FR011.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06FR011-full.png) |
+| 우디르 | [05FR013.webp](champions/05FR013.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05FR013-full.png) |
+| 워윅 | [98PZ001.webp](champions/98PZ001.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98PZ001-full.png) |
+| 유미 | [05BC029.webp](champions/05BC029.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05BC029-full.png) |
+| 이블린 | [06RU025.webp](champions/06RU025.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06RU025-full.png) |
+| 일라오이 | [06BW006.webp](champions/06BW006.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06BW006-full.png) |
+| 잔나 | [08PZ001.webp](champions/08PZ001.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08PZ001-full.png) |
+| 장로 드래곤 | [08RU014.webp](champions/08RU014.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08RU014-full.png) |
+| 잭 | [07BW002.webp](champions/07BW002.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07BW002-full.png) |
+| 잭스 | [06RU008.webp](champions/06RU008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06RU008-full.png) |
+| 제라스 | [05SH014.webp](champions/05SH014.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05SH014-full.png) |
+| 제이스 | [05PZ022.webp](champions/05PZ022.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05PZ022-full.png) |
+| 조이 | [03MT009.webp](champions/03MT009.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT009-full.png) |
+| 진 | [06RU002.webp](champions/06RU002.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06RU002-full.png) |
+| 징크스 | [01PZ040.webp](champions/01PZ040.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01PZ040-full.png) |
+| 카이사 | [06SH009.webp](champions/06SH009.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06SH009-full.png) |
+| 케이틀린 | [05PZ006.webp](champions/05PZ006.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05PZ006-full.png) |
+| 케인 | [06RU005.webp](champions/06RU005.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06RU005-full.png) |
+| 케일 | [06MT008.webp](champions/06MT008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6cde/ko_kr/img/cards/06MT008-full.png) |
+| 킨드레드 | [04SI005.webp](champions/04SI005.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SI005-full.png) |
+| 탈리야 | [04SH073.webp](champions/04SH073.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SH073-full.png) |
+| 탐 켄치 | [03BW004.webp](champions/03BW004.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03BW004-full.png) |
+| 트린다미어 | [01FR039.webp](champions/01FR039.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01FR039-full.png) |
+| 트위스티드 페이트 | [02BW026.webp](champions/02BW026.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW026-full.png) |
+| 티모 | [01PZ008.webp](champions/01PZ008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01PZ008-full.png) |
+| 파이크 | [04BW005.webp](champions/04BW005.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04BW005-full.png) |
+| 포로 왕 | [07RU015.webp](champions/07RU015.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7b/ko_kr/img/cards/07RU015-full.png) |
+| 피들스틱 | [98RU004.webp](champions/98RU004.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/98RU004-full.png) |
+| 하이머딩거 | [01PZ056.webp](champions/01PZ056.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01PZ056-full.png) |
+| 헤카림 | [01SI042.webp](champions/01SI042.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01SI042-full.png) |
+
+## 지역 로고 12개
+
+Riot Core 한국어판의 iconAbsolutePath 원본입니다.
+
+| 지역 | 프로젝트 파일 | 원본 PNG |
+| --- | --- | --- |
+| 데마시아 | [Demacia.png](regions/Demacia.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-demacia.png) |
+| 녹서스 | [Noxus.png](regions/Noxus.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-noxus.png) |
+| 아이오니아 | [Ionia.png](regions/Ionia.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-ionia.png) |
+| 프렐요드 | [Freljord.png](regions/Freljord.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-freljord.png) |
+| 필트오버 & 자운 | [PiltoverZaun.png](regions/PiltoverZaun.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-piltoverzaun.png) |
+| 빌지워터 | [Bilgewater.png](regions/Bilgewater.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-bilgewater.png) |
+| 그림자 군도 | [ShadowIsles.png](regions/ShadowIsles.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-shadowisles.png) |
+| 타곤 | [Targon.png](regions/Targon.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-targon.png) |
+| 슈리마 | [Shurima.png](regions/Shurima.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-shurima.png) |
+| 밴들 시티 | [BandleCity.png](regions/BandleCity.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-bandlecity.png) |
+| 룬테라 | [Runeterra.png](regions/Runeterra.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-runeterra.png) |
+| 영혼의 꽃 | [SpiritBlossom.png](regions/SpiritBlossom.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-spiritblossom.png) |
+
+## 스웨인 상세 공략
+
+[별자리 이미지와 노드 좌표](https://wiki.leagueoflegends.com/en-us/LoR:Swain/PoC#Constellation) / [녹서스 유물 조합 및 운영 참고](https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=680508)
+
+라이엇 7_12_0 한국어판 Set 2와 Adventure 데이터를 사용했습니다. 별자리 보너스 설명은 위키와 [아이템 데이터](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/data/items-ko_kr.json)를 대조했습니다.
+
+| 항목 | 프로젝트 파일 | 원본 PNG |
+| --- | --- | --- |
+| 스웨인 | [02NX007.png](cards/02NX007.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007.png) |
+| 스웨인 레벨 업 | [02NX007T2.png](cards/02NX007T2.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007T2.png) |
+| 마나순환 | [P0067.png](powers/P0067.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0067.png) |
+| 습격대 | [P0085.png](powers/P0085.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0085.png) |
+| 약자를 짓밟아라 II | [P0410.png](powers/P0410.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0410.png) |
+| 무고한 희생자 | [P0411.png](powers/P0411.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0411.png) |
+| 약자를 짓밟아라 | [P0412.png](powers/P0412.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0412.png) |
+| 악의 승천 | [P0471.png](powers/P0471.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0471.png) |
+| 천벌자리의 보물 | [R0012.png](relics/R0012.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0012.png) |
+| 역조 포대 | [R0034.png](relics/R0034.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0034.png) |
+| 관리자의 관문 부수기 | [R0038.png](relics/R0038.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0038.png) |
+| 장전된 화약 | [R0065.png](relics/R0065.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0065.png) |
+| 스웨인의 까마귀 군대 | [R0104.png](relics/R0104.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0104.png) |
+| 스웨인 별자리 | [swain.png](constellations/swain.png) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/Swain_TPoC_Constellation.png) |
