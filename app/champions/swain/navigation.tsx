@@ -1,0 +1,54 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+const sections = [
+  ["overview", "개요"],
+  ["constellation", "별자리"],
+  ["relics", "유물"],
+] as const;
+
+export function Contents() {
+  const [active, setActive] = useState<string>("overview");
+  useEffect(() => {
+    const targets = sections.map(([id]) => document.getElementById(id));
+    function update() {
+      const last =
+        window.scrollY + window.innerHeight >=
+        document.documentElement.scrollHeight - 2;
+      const visible = targets.filter(
+        (el) =>
+          el && el.getBoundingClientRect().top <= window.innerHeight * 0.3,
+      );
+      setActive(last ? "relics" : (visible.at(-1)?.id ?? "overview"));
+    }
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+  return (
+    <nav
+      aria-label="스웨인 공략 목차"
+      className="flex border-b border-[#d8b37644] bg-[#14151ff5] lg:flex-col lg:gap-1 lg:border-0 lg:bg-transparent"
+    >
+      {sections.map(([id, label]) => (
+        <a
+          key={id}
+          href={"#" + id}
+          aria-current={active === id ? "location" : undefined}
+          className="group flex flex-1 items-center justify-center gap-3 py-4 text-sm text-[#bcb2a4] hover:text-white aria-[current=location]:text-[#ffdb90] lg:justify-start lg:ps-5 lg:text-base"
+        >
+          <span
+            className="size-2 rotate-45 border border-current group-aria-[current=location]:bg-[#fabe54] group-aria-[current=location]:outline group-aria-[current=location]:outline-offset-2 group-aria-[current=location]:outline-[#d1a65d]"
+            aria-hidden
+          />
+          {label}
+        </a>
+      ))}
+    </nav>
+  );
+}
