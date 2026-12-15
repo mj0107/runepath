@@ -1,0 +1,75 @@
+import { Brand } from "./brand";
+import { RegionFilter } from "./region-filter";
+
+type SearchProps = { query: string; onSearch: (value: string) => void };
+function ChampionSearch({ query, onSearch }: SearchProps) {
+  return (
+    <label className="relative flex min-w-0 flex-1 items-center desktop:max-w-sm">
+      <input
+        type="search"
+        placeholder="검색"
+        aria-label="챔피언 검색"
+        value={query}
+        onChange={(event) => onSearch(event.target.value)}
+        className="size-full min-w-0 appearance-none rounded-[2px] border border-[#e6ac5b] bg-[#16191b30] px-3 shadow-[inset_0_2px_5px_#e89b404a,0_-1px_4px_#ea9b4555] placeholder:text-inherit"
+      />
+      {!query && (
+        <svg
+          className="pointer-events-none absolute end-3 w-4"
+          viewBox="0 0 24 24"
+        >
+          <circle cx="10" cy="10" r="7" />
+          <path d="m15 15 6 7" />
+        </svg>
+      )}
+    </label>
+  );
+}
+
+type Props = SearchProps & {
+  count: number;
+  onReset: () => void;
+  region: string;
+  onRegionChange: (region: string) => void;
+};
+export function CatalogHeader({
+  count,
+  onReset,
+  query,
+  onSearch,
+  region,
+  onRegionChange,
+}: Props) {
+  return (
+    <header className="relative z-10 flex-none border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003]">
+      <div className="catalog-width flex flex-col gap-3 py-4 desktop:flex-row desktop:items-center desktop:justify-between desktop:gap-5 desktop:py-5">
+        <div className="flex shrink-0 items-center gap-3 desktop:gap-5">
+          <button
+            type="button"
+            aria-label="runepath 전체 목록 보기"
+            onClick={onReset}
+            className="inline-flex text-[24px] desktop:text-[30px]"
+          >
+            <Brand />
+          </button>
+          <div className="flex items-center gap-2 border-s border-[#b9995c70] ps-3 desktop:ps-5">
+            <h1 className="text-[15px] font-bold text-[#efe4cd] desktop:text-lg">
+              챔피언 목록
+            </h1>
+            <span role="status" className="text-sm text-[#edbc64] tabular-nums">
+              {count}
+              <span className="sr-only">명</span>
+            </span>
+          </div>
+        </div>
+        <div className="flex h-11 min-w-0 items-stretch gap-3 desktop:h-10 desktop:w-full desktop:max-w-[34rem] desktop:flex-1 desktop:justify-end">
+          <ChampionSearch query={query} onSearch={onSearch} />
+          <span className="flex items-center whitespace-nowrap text-[13px] text-[#cfc7b8] desktop:mx-1 desktop:text-sm">
+            이름(가나다순)
+          </span>
+          <RegionFilter region={region} onChange={onRegionChange} />
+        </div>
+      </div>
+    </header>
+  );
+}
