@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --breakpoint-desktop: 781px;
+  --font-sans: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  body {
+    @apply m-0 bg-[#171f2c] font-sans text-base leading-[1.2] font-semibold text-[#ded7c9] scheme-dark;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  button,
+  a {
+    @apply cursor-pointer hover:brightness-[1.22] active:brightness-[.82];
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :is(button, a, input):focus-visible {
+    @apply outline-3 outline-offset-3 outline-[#fff1be];
+  }
+
+  svg {
+    @apply w-[1em] fill-none stroke-current stroke-[2.5];
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility catalog-width {
+  @apply mx-auto w-full max-w-[78rem] px-4 sm:px-6;
+}
+
+@utility game-button {
+  @apply rounded-[2px] border border-[#ab9873] bg-linear-to-b from-[#293f6d] to-[#161b1a] text-center shadow-[inset_0_0_0_2px_#15203988,0_2px_4px_#0006];
+}
+
+@utility card-frame {
+  clip-path: polygon(
+    2% 0,
+    98% 0,
+    98.5% 1.6%,
+    100% 2%,
+    100% 98%,
+    98.5% 98.4%,
+    98% 100%,
+    2% 100%,
+    1.5% 98.4%,
+    0 98%,
+    0 2%,
+    1.5% 1.6%
+  );
 }
