@@ -1,0 +1,919 @@
+[
+  {
+    "name": "가렌",
+    "id": "01DE012",
+    "region": "데마시아",
+    "icons": [
+      "Demacia"
+    ],
+    "post": 652160,
+    "focus": 78
+  },
+  {
+    "name": "그웬",
+    "id": "06SI012",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles"
+    ],
+    "post": 652162,
+    "focus": 82
+  },
+  {
+    "name": "나르",
+    "id": "05BC161",
+    "region": "밴들 시티",
+    "icons": [
+      "BandleCity",
+      "Freljord"
+    ],
+    "post": 652163,
+    "focus": 100
+  },
+  {
+    "name": "나미",
+    "id": "05BW005",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 92
+  },
+  {
+    "name": "나서스",
+    "id": "04SH047",
+    "region": "슈리마",
+    "icons": [
+      "Shurima"
+    ],
+    "post": 680513,
+    "focus": 65
+  },
+  {
+    "name": "노라",
+    "id": "06BC015",
+    "region": "밴들 시티",
+    "icons": [
+      "BandleCity"
+    ],
+    "post": 652163,
+    "focus": 19
+  },
+  {
+    "name": "노틸러스",
+    "id": "02BW053",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 65
+  },
+  {
+    "name": "누누와 윌럼프",
+    "id": "98FR021",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 46
+  },
+  {
+    "name": "니달리",
+    "id": "07SH013",
+    "region": "슈리마",
+    "icons": [
+      "Shurima"
+    ],
+    "post": 680513,
+    "focus": 39
+  },
+  {
+    "name": "니코",
+    "id": "07RU012",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 75
+  },
+  {
+    "name": "닐라",
+    "id": "08BW008",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 53
+  },
+  {
+    "name": "다리우스",
+    "id": "01NX038",
+    "region": "녹서스",
+    "icons": [
+      "Noxus"
+    ],
+    "post": 680508,
+    "focus": 34
+  },
+  {
+    "name": "다이애나",
+    "id": "03MT056",
+    "region": "타곤",
+    "icons": [
+      "Targon"
+    ],
+    "post": 680512,
+    "focus": 36
+  },
+  {
+    "name": "럭스",
+    "id": "01DE042",
+    "region": "데마시아",
+    "icons": [
+      "Demacia"
+    ],
+    "post": 652160,
+    "focus": 35
+  },
+  {
+    "name": "럭스: 광명",
+    "id": "09DE034",
+    "region": "데마시아",
+    "icons": [
+      "Demacia"
+    ],
+    "post": 652160,
+    "focus": 49
+  },
+  {
+    "name": "레오나",
+    "id": "03MT054",
+    "region": "타곤",
+    "icons": [
+      "Targon"
+    ],
+    "post": 680512,
+    "focus": 54
+  },
+  {
+    "name": "르블랑",
+    "id": "04NX004",
+    "region": "녹서스",
+    "icons": [
+      "Noxus"
+    ],
+    "post": 680508,
+    "focus": 50
+  },
+  {
+    "name": "리 신",
+    "id": "02IO006",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 73
+  },
+  {
+    "id": "04FR005",
+    "name": "리산드라",
+    "region": "프렐요드",
+    "wiki": "Lissandra",
+    "releasePatch": "7.12",
+    "icons": [
+      "Freljord"
+    ],
+    "focus": 68
+  },
+  {
+    "name": "릴리아",
+    "id": "09IO052",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 62
+  },
+  {
+    "name": "마스터 이",
+    "id": "06IO008",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 35
+  },
+  {
+    "name": "멜",
+    "id": "98PZ006",
+    "region": "녹서스",
+    "icons": [
+      "Noxus",
+      "PiltoverZaun"
+    ],
+    "post": 680508,
+    "focus": 44
+  },
+  {
+    "name": "모데카이저",
+    "id": "08SI042",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles",
+      "Noxus"
+    ],
+    "post": 652162,
+    "focus": 76
+  },
+  {
+    "name": "모르가나",
+    "id": "08MT003",
+    "region": "타곤",
+    "icons": [
+      "Targon",
+      "Demacia"
+    ],
+    "post": 680512,
+    "focus": 78
+  },
+  {
+    "name": "미스 포츈",
+    "id": "02BW022",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 91
+  },
+  {
+    "name": "바드",
+    "id": "06RU001",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 35
+  },
+  {
+    "name": "바루스",
+    "id": "06RU009",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 56
+  },
+  {
+    "name": "바이",
+    "id": "02PZ008",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 54
+  },
+  {
+    "name": "베이가",
+    "id": "05BC093",
+    "region": "밴들 시티",
+    "icons": [
+      "BandleCity",
+      "ShadowIsles"
+    ],
+    "post": 652163,
+    "focus": 62
+  },
+  {
+    "name": "베인",
+    "id": "06DE021",
+    "region": "데마시아",
+    "icons": [
+      "Demacia"
+    ],
+    "post": 652160,
+    "focus": 49
+  },
+  {
+    "name": "벡스",
+    "id": "09BC001",
+    "region": "밴들 시티",
+    "icons": [
+      "BandleCity",
+      "ShadowIsles"
+    ],
+    "post": 652163,
+    "focus": 63
+  },
+  {
+    "name": "볼리베어",
+    "id": "08FR001",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 57
+  },
+  {
+    "id": "01NX006",
+    "name": "블라디미르",
+    "region": "녹서스",
+    "wiki": "Vladimir",
+    "releasePatch": "7.12",
+    "icons": [
+      "Noxus"
+    ],
+    "focus": 65
+  },
+  {
+    "name": "비에고",
+    "id": "04SI055",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles"
+    ],
+    "post": 652162,
+    "focus": 60
+  },
+  {
+    "name": "빅토르",
+    "id": "03PZ003",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 54
+  },
+  {
+    "name": "사미라",
+    "id": "07NX007",
+    "region": "녹서스",
+    "icons": [
+      "Noxus"
+    ],
+    "post": 680508,
+    "focus": 70
+  },
+  {
+    "name": "세트",
+    "id": "07IO011",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 57
+  },
+  {
+    "name": "소라카",
+    "id": "03MT055",
+    "region": "타곤",
+    "icons": [
+      "Targon"
+    ],
+    "post": 680512,
+    "focus": 65
+  },
+  {
+    "name": "쉔",
+    "id": "01IO032",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 24
+  },
+  {
+    "name": "쉬바나",
+    "id": "03DE011",
+    "region": "데마시아",
+    "icons": [
+      "Demacia"
+    ],
+    "post": 652160,
+    "focus": 51
+  },
+  {
+    "name": "스웨인",
+    "id": "02NX007",
+    "region": "녹서스",
+    "icons": [
+      "Noxus"
+    ],
+    "post": 680508,
+    "focus": 83
+  },
+  {
+    "name": "쓰레쉬",
+    "id": "01SI052",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles"
+    ],
+    "post": 652162,
+    "focus": 29
+  },
+  {
+    "name": "아리",
+    "id": "05IO004",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 60
+  },
+  {
+    "name": "아우렐리온 솔",
+    "id": "03MT087",
+    "region": "타곤",
+    "icons": [
+      "Targon"
+    ],
+    "post": 680512,
+    "focus": 58
+  },
+  {
+    "id": "04SH003",
+    "name": "아지르",
+    "region": "슈리마",
+    "wiki": "Azir",
+    "icons": [
+      "Shurima"
+    ],
+    "focus": 15
+  },
+  {
+    "name": "아크샨",
+    "id": "04SH130",
+    "region": "슈리마",
+    "icons": [
+      "Shurima"
+    ],
+    "post": 680513,
+    "focus": 11
+  },
+  {
+    "name": "아트록스",
+    "id": "06RU026",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 54
+  },
+  {
+    "name": "암베사",
+    "id": "98NX003",
+    "region": "녹서스",
+    "icons": [
+      "Noxus"
+    ],
+    "post": 680508,
+    "focus": 38
+  },
+  {
+    "name": "애니",
+    "id": "06NX012",
+    "region": "녹서스",
+    "icons": [
+      "Noxus"
+    ],
+    "post": 680508,
+    "focus": 83
+  },
+  {
+    "name": "애니비아",
+    "id": "01FR024",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 33
+  },
+  {
+    "name": "애쉬",
+    "id": "01FR038",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 5
+  },
+  {
+    "name": "야스오",
+    "id": "01IO015",
+    "region": "아이오니아",
+    "icons": [
+      "Ionia"
+    ],
+    "post": 680509,
+    "focus": 68
+  },
+  {
+    "name": "에코",
+    "id": "04PZ001",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 24
+  },
+  {
+    "name": "엘리스",
+    "id": "01SI053",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles"
+    ],
+    "post": 652162,
+    "focus": 20
+  },
+  {
+    "name": "영혼의 꽃 마스터 이",
+    "id": "98SB030",
+    "region": "영혼의 꽃",
+    "icons": [
+      "SpiritBlossom",
+      "Ionia"
+    ],
+    "post": 680516,
+    "focus": 29
+  },
+  {
+    "name": "영혼의 꽃 아리",
+    "id": "98SB020",
+    "region": "영혼의 꽃",
+    "icons": [
+      "SpiritBlossom",
+      "Ionia"
+    ],
+    "post": 680516,
+    "focus": 37
+  },
+  {
+    "name": "영혼의 꽃 야스오",
+    "id": "98SB037",
+    "region": "영혼의 꽃",
+    "icons": [
+      "SpiritBlossom",
+      "Ionia"
+    ],
+    "post": 680516,
+    "focus": 28
+  },
+  {
+    "name": "영혼의 꽃 이블린",
+    "id": "98SB013",
+    "region": "영혼의 꽃",
+    "icons": [
+      "SpiritBlossom",
+      "Runeterra"
+    ],
+    "post": 680516,
+    "focus": 41
+  },
+  {
+    "name": "영혼의 꽃 킨드레드",
+    "id": "98SB044",
+    "region": "영혼의 꽃",
+    "icons": [
+      "SpiritBlossom",
+      "ShadowIsles"
+    ],
+    "post": 680516,
+    "focus": 16
+  },
+  {
+    "name": "영혼의 꽃 티모",
+    "id": "98SB031",
+    "region": "영혼의 꽃",
+    "icons": [
+      "SpiritBlossom",
+      "BandleCity"
+    ],
+    "post": 680516,
+    "focus": 57
+  },
+  {
+    "name": "오른",
+    "id": "06FR011",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 54
+  },
+  {
+    "name": "우디르",
+    "id": "05FR013",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 51
+  },
+  {
+    "name": "워윅",
+    "id": "98PZ001",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 44
+  },
+  {
+    "name": "유미",
+    "id": "05BC029",
+    "region": "밴들 시티",
+    "icons": [
+      "BandleCity",
+      "Targon"
+    ],
+    "post": 652163,
+    "focus": 56
+  },
+  {
+    "name": "이블린",
+    "id": "06RU025",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 55
+  },
+  {
+    "name": "일라오이",
+    "id": "06BW006",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 28
+  },
+  {
+    "name": "잔나",
+    "id": "08PZ001",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 91
+  },
+  {
+    "name": "장로 드래곤",
+    "id": "08RU014",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 41
+  },
+  {
+    "name": "잭",
+    "id": "07BW002",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 59
+  },
+  {
+    "name": "잭스",
+    "id": "06RU008",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 54
+  },
+  {
+    "id": "05SH014",
+    "name": "제라스",
+    "region": "슈리마",
+    "wiki": "Xerath",
+    "icons": [
+      "Shurima"
+    ],
+    "focus": 61
+  },
+  {
+    "name": "제이스",
+    "id": "05PZ022",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 50
+  },
+  {
+    "name": "조이",
+    "id": "03MT009",
+    "region": "타곤",
+    "icons": [
+      "Targon"
+    ],
+    "post": 680512,
+    "focus": 47
+  },
+  {
+    "name": "진",
+    "id": "06RU002",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 48
+  },
+  {
+    "name": "징크스",
+    "id": "01PZ040",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 51
+  },
+  {
+    "name": "카이사",
+    "id": "06SH009",
+    "region": "슈리마",
+    "icons": [
+      "Shurima"
+    ],
+    "post": 680513,
+    "focus": 20
+  },
+  {
+    "name": "케이틀린",
+    "id": "05PZ006",
+    "region": "필트오버 & 자운",
+    "icons": [
+      "PiltoverZaun"
+    ],
+    "post": 680510,
+    "focus": 29
+  },
+  {
+    "name": "케인",
+    "id": "06RU005",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 39
+  },
+  {
+    "name": "케일",
+    "id": "06MT008",
+    "region": "타곤",
+    "icons": [
+      "Targon"
+    ],
+    "post": 680512,
+    "focus": 62
+  },
+  {
+    "name": "킨드레드",
+    "id": "04SI005",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles"
+    ],
+    "post": 652162,
+    "focus": 95
+  },
+  {
+    "name": "탈리야",
+    "id": "04SH073",
+    "region": "슈리마",
+    "icons": [
+      "Shurima"
+    ],
+    "post": 680513,
+    "focus": 77
+  },
+  {
+    "name": "탐 켄치",
+    "id": "03BW004",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 41
+  },
+  {
+    "name": "트린다미어",
+    "id": "01FR039",
+    "region": "프렐요드",
+    "icons": [
+      "Freljord"
+    ],
+    "post": 652161,
+    "focus": 65
+  },
+  {
+    "name": "트위스티드 페이트",
+    "id": "02BW026",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 43
+  },
+  {
+    "name": "티모",
+    "id": "01PZ008",
+    "region": "밴들 시티",
+    "icons": [
+      "PiltoverZaun",
+      "BandleCity"
+    ],
+    "post": 652163,
+    "focus": 53
+  },
+  {
+    "name": "파이크",
+    "id": "04BW005",
+    "region": "빌지워터",
+    "icons": [
+      "Bilgewater"
+    ],
+    "post": 680511,
+    "focus": 80
+  },
+  {
+    "name": "포로 왕",
+    "id": "07RU015",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 53
+  },
+  {
+    "name": "피들스틱",
+    "id": "98RU004",
+    "region": "룬테라",
+    "icons": [
+      "Runeterra"
+    ],
+    "post": 680514,
+    "focus": 75
+  },
+  {
+    "name": "하이머딩거",
+    "id": "01PZ056",
+    "region": "밴들 시티",
+    "icons": [
+      "BandleCity",
+      "PiltoverZaun"
+    ],
+    "post": 652163,
+    "focus": 73
+  },
+  {
+    "name": "헤카림",
+    "id": "01SI042",
+    "region": "그림자 군도",
+    "icons": [
+      "ShadowIsles"
+    ],
+    "post": 652162,
+    "focus": 56
+  }
+]
