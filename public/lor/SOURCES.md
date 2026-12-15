@@ -148,3 +148,18 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 | 장전된 화약 | [R0065.png](relics/R0065.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0065.png) |
 | 스웨인의 까마귀 군대 | [R0104.png](relics/R0104.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0104.png) |
 | 스웨인 별자리 | [swain.png](constellations/swain.png) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/Swain_TPoC_Constellation.png) |
+| 발끝 회전 | [07NX014.png](cards/07NX014.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07NX014.png) |
+| 야스오 | [01IO015.png](cards/01IO015.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO015.png) |
+| 거미 보초 | [01NX046.png](cards/01NX046.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX046.png) |
+| 군단 파괴 공작원 | [01NX040.png](cards/01NX040.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX040.png) |
+| 집거미 | [01NX055.png](cards/01NX055.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX055.png) |
+| 포탄 세례 | [02BW028T1.png](cards/02BW028T1.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW028T1.png) |
+| 죽음의 손길 | [02NX008.png](cards/02NX008.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX008.png) |
+| 리 신 | [02IO006.png](cards/02IO006.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02IO006.png) |
+| 성난 화염불꽃 | [08NX003.png](cards/08NX003.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08NX003.png) |
+| 유목민의 메달 | [I0079.png](items/I0079.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0079.png) |
+| 불점술의 반향 | [I0116.png](items/I0116.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0116.png) |
+| 집중의 수정 | [I0067.png](items/I0067.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0067.png) |
+| 요들 차원문 | [I0063.png](items/I0063.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0063.png) |
+
+공략 자동 수집 이미지의 버전과 원본 주소는 [Data Dragon 출처 목록](dragon-sources.json)에서 관리합니다.

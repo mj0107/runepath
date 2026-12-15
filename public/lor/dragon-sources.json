@@ -1,0 +1,30 @@
+{
+  "version": "7_12_0",
+  "sources": {
+    "public/lor/cards/01IO015.png": "https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO015.png",
+    "public/lor/cards/01NX040.png": "https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX040.png",
+    "public/lor/cards/01NX046.png": "https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX046.png",
+    "public/lor/cards/01NX055.png": "https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX055.png",
+    "public/lor/cards/02BW028T1.png": "https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW028T1.png",
+    "public/lor/cards/02IO006.png": "https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02IO006.png",
+    "public/lor/cards/02NX007.png": "https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007.png",
+    "public/lor/cards/02NX008.png": "https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX008.png",
+    "public/lor/cards/07NX014.png": "https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07NX014.png",
+    "public/lor/cards/08NX003.png": "https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08NX003.png",
+    "public/lor/items/I0063.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0063.png",
+    "public/lor/items/I0067.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0067.png",
+    "public/lor/items/I0079.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0079.png",
+    "public/lor/items/I0116.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0116.png",
+    "public/lor/powers/P0067.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0067.png",
+    "public/lor/powers/P0085.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0085.png",
+    "public/lor/powers/P0410.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0410.png",
+    "public/lor/powers/P0411.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0411.png",
+    "public/lor/powers/P0412.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0412.png",
+    "public/lor/powers/P0471.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0471.png",
+    "public/lor/relics/R0012.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0012.png",
+    "public/lor/relics/R0034.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0034.png",
+    "public/lor/relics/R0038.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0038.png",
+    "public/lor/relics/R0065.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0065.png",
+    "public/lor/relics/R0104.png": "https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0104.png"
+  }
+}
