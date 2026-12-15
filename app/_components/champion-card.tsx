@@ -1,0 +1,86 @@
+import Link from "next/link";
+import Image from "next/image";
+import { artwork, currentPatch, regionLogo, type Champion } from "../catalog";
+
+const crops: Record<string, string> = {
+  "01PZ040": "[transform:scale(1.23)_translateY(-8%)]",
+  "06BC015": "scale-[1.18] origin-[50%_20%]",
+  "07SH013": "scale-[1.18] origin-[50%_20%]",
+  "01FR038": "scale-[1.14] origin-[50%_10%]",
+};
+
+function RegionIcons({ icons }: { icons: string[] }) {
+  return (
+    <span className="absolute end-[3%] bottom-1.5 grid gap-0.5">
+      {icons.map((icon) => (
+        <Image
+          key={icon}
+          unoptimized
+          src={regionLogo(icon)}
+          width={72}
+          height={72}
+          alt=""
+          className="h-auto w-[clamp(18px,12cqw,24px)] drop-shadow-[0_2px_2px_#0009]"
+        />
+      ))}
+    </span>
+  );
+}
+
+type Props = {
+  champion: Champion;
+  eager: boolean;
+  onSelect: (champion: Champion) => void;
+};
+
+export function ChampionCard({ champion, eager, onSelect }: Props) {
+  const { id, name, focus, region, icons, releasePatch } = champion;
+  const className =
+    "group card-frame relative isolate block aspect-[5/4] w-full min-w-0 overflow-clip border border-transparent bg-linear-to-b from-[#ffe2a7] via-[#815d20] via-70% to-[#503500] @container";
+  const label =
+    name + " 공략, " + region + (releasePatch === currentPatch ? ", 신규" : "");
+  const content = (
+    <>
+      <Image
+        alt=""
+        src={artwork(id)}
+        unoptimized
+        fill
+        loading={eager ? "eager" : "lazy"}
+        className={`-z-10 object-cover brightness-[1.09] saturate-[.93] outline outline-offset-[-1px] outline-white/10 [clip-path:inset(.6%_round_2%)] ${crops[id] ?? ""}`}
+        style={{ objectPosition: focus + "% center" }}
+      />
+      <span className="absolute inset-x-[1%] bottom-[1%] flex min-h-[40%] flex-col items-start justify-center gap-0.5 bg-[#100c08d9] py-1.5 ps-[5%] pe-[17%] text-start text-shadow-[0_1px_3px_#140a02]">
+        <strong
+          className={`break-keep text-[#f4bf51] ${name.length > 8 ? "text-[clamp(12px,7.4cqw,15px)]" : "text-[clamp(14px,8.4cqw,17px)]"}`}
+        >
+          {name}
+        </strong>
+        <span className="text-xs leading-tight">{region}</span>
+        <RegionIcons icons={icons} />
+      </span>
+      {releasePatch === currentPatch && (
+        <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-[10px] tracking-[.12em] text-[#ffdc88]">
+          NEW
+        </span>
+      )}
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-[.55%] rounded-[2%] border border-[#191326c9] shadow-[inset_0_0_18px_#280f1355] group-hover:border-[#ffdd8b] group-hover:shadow-[inset_0_0_12px_#ffac39] group-focus-visible:border-[3px] group-focus-visible:border-white"
+      />
+    </>
+  );
+  return id === "02NX007" ? (
+    <Link href="/champions/swain" className={className} aria-label={label}>
+      {content}
+    </Link>
+  ) : (
+    <button
+      className={className}
+      aria-label={label}
+      onClick={() => onSelect(champion)}
+    >
+      {content}
+    </button>
+  );
+}
