@@ -17,4 +17,5 @@ export const publishedGuides: Record<string, string> = {
   "01DE042": "lux",
   "09DE034": "lux-illuminated",
   "03MT054": "leona",
+  "04NX004": "leblanc",
 };
