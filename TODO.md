@@ -13,3 +13,4 @@
 - [ ] [누누와 윌럼프](https://wiki.leagueoflegends.com/en-us/LoR:Nunu_%26_Willump/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [리산드라](https://wiki.leagueoflegends.com/en-us/LoR:Lissandra/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [베이가](https://wiki.leagueoflegends.com/en-us/LoR:Veigar/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [블라디미르](https://wiki.leagueoflegends.com/en-us/LoR:Vladimir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인

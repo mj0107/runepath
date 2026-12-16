@@ -1,0 +1,59 @@
+import { edition } from "../edition";
+import wiki from "@/content/sources/wiki/vladimir.json";
+import relicGuide from "@/content/sources/runeterra-relics/vladimir.json";
+
+export default edition(
+  {
+    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    overview: {
+      headline: "피해를 견딜 아군을 남기세요",
+      intro:
+        "피해를 받고도 살아남는 아군을 늘리고 블라디미르 오른쪽에 놓아 넥서스를 압박하세요.",
+      win: "레벨 업 조건 / 아군 유닛 다섯 이상이 피해를 버티고 생존해야 합니다. ",
+    },
+    tactics: [
+      [
+        "첫 손패",
+        "초반 후보는 소중한 새끼거미 / 진홍회 귀족 / 피에는 피입니다. 선공이면 먼저 낼 유닛을, 후공이면 첫 공격을 막을 수단을 남기세요.",
+      ],
+      [
+        "모험 중 선택",
+        "체력이 낮은 유닛은 사용 직후 흡수까지 감안해 고르세요.",
+      ],
+    ],
+    growth: [
+      [
+        "첫 목표 / 2성 혈마법",
+        "시작 마나가 늘면 소중한 새끼거미 등 초반 카드를 더 일찍 쓸 수 있습니다.",
+      ],
+      [
+        "3성 / 핏빛 격노 II",
+        "강화되는 효과 / 아군을 사용하면 해당 아군의 체력을 1 흡수합니다.\r\n아군이 내가 입힌 피해를 버티고 생존하면, 이 라운드에 그 아군에게 +2|+0을 일시 부여합니다.",
+      ],
+    ],
+    builds: [
+      {
+        title: "감시자의 판금 / 주시자의 우상",
+        condition: "유물 슬롯 3개",
+        slots: ["R0159", "R0190", "R0109"],
+        tip: "회복할 시간을 벌면서 여러 유닛이 동시에 피해를 견디게 하세요.",
+      },
+      {
+        title: "광전사의 죔쇠 / 타락한 별 조각",
+        condition: "3성 / 유물 슬롯 3개",
+        slots: ["R0019", "R0045", "R0025"],
+        tip: "피해를 받아 커진 아군과 공격해 압도로 초과 피해를 주세요.",
+      },
+    ],
+    acquisition:
+      "조합은 RuneterraRelics에서 골랐습니다. 운영과 육성 순서는 룬길잡이의 편집 판단입니다.",
+  },
+  {
+    wiki,
+    relicGuide,
+    cardSet: {
+      title: "Data Dragon 카드",
+      url: "https://dd.b.pvp.net/7_12_0/set1/ko_kr/data/set1-ko_kr.json",
+    },
+  },
+);

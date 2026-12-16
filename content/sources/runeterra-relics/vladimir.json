@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 블라디미르",
+  "url": "https://runeterrarelics.com/champions/vladimir/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "double-trouble": [
+      "R0159",
+      "R0190",
+      "R0109"
+    ],
+    "c3-rare-relics": [
+      "R0019",
+      "R0045",
+      "R0025"
+    ]
+  }
+}
