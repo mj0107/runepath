@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 영혼의 꽃 이블린",
+  "url": "https://runeterrarelics.com/champions/spirit-blossom-evelynn/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "standard-scaling": [
+      "R0138",
+      "R0091",
+      "R0113"
+    ],
+    "aggressive-scaling": [
+      "R0085",
+      "R0061",
+      "R0080"
+    ]
+  }
+}
