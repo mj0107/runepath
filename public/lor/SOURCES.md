@@ -14,6 +14,8 @@
 
 [Riot LoR Data Dragon](https://developer.riotgames.com/docs/lor) 7_12_0 한국어 일반 세트 79장과 tpoc 11장의 fullAbsolutePath 원화를 폭 1280px WebP로 변환했습니다. 배경은 그웬 원화를 재사용합니다.
 
+목록 카드는 원화의 구도와 초점을 유지한 채 화면 배율에 따라 폭 384px 또는 640px인 WebP를 사용합니다. 명단이나 원화가 바뀌면 프로젝트 루트에서 `pnpm sync:thumbnails`를 실행해 `champions/384/`와 `champions/640/`을 다시 생성합니다. 원화는 덮어쓰지 않습니다.
+
 | 이름 | 프로젝트 파일 | 원본 PNG |
 | --- | --- | --- |
 | 가렌 | [01DE012.webp](champions/01DE012.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01DE012-full.png) |

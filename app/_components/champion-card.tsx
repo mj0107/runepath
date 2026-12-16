@@ -1,6 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
-import { artwork, currentPatch, regionLogo, type Champion } from "../catalog";
+import {
+  championThumbnail,
+  currentPatch,
+  regionLogo,
+  type Champion,
+} from "../catalog";
 
 import { publishedGuides } from "../published-guides";
 
@@ -43,15 +48,21 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
     name + " 공략, " + region + (releasePatch === currentPatch ? ", 신규" : "");
   const content = (
     <>
-      <Image
-        alt=""
-        src={artwork(id)}
-        unoptimized
-        fill
-        loading={eager ? "eager" : "lazy"}
-        className={`-z-10 object-cover brightness-[1.09] saturate-[.93] outline outline-offset-[-1px] outline-white/10 [clip-path:inset(.6%_round_2%)] ${crops[id] ?? ""}`}
-        style={{ objectPosition: focus + "% center" }}
-      />
+      <picture className="absolute inset-0 -z-10">
+        <source
+          media="(min-resolution: 1.5dppx)"
+          srcSet={championThumbnail(id, 640)}
+        />
+        <Image
+          alt=""
+          src={championThumbnail(id, 384)}
+          unoptimized
+          fill
+          loading={eager ? "eager" : "lazy"}
+          className={`object-cover brightness-[1.09] saturate-[.93] outline outline-offset-[-1px] outline-white/10 [clip-path:inset(.6%_round_2%)] ${crops[id] ?? ""}`}
+          style={{ objectPosition: focus + "% center" }}
+        />
+      </picture>
       <span className="absolute inset-x-[1%] bottom-[1%] flex min-h-[40%] flex-col items-start justify-center gap-0.5 bg-[#100c08d9] py-1.5 ps-[5%] pe-[17%] text-start text-shadow-[0_1px_3px_#140a02]">
         <strong
           className={`break-keep text-[#f4bf51] ${name.length > 8 ? "text-[clamp(12px,7.4cqw,15px)]" : "text-[clamp(14px,8.4cqw,17px)]"}`}

@@ -6,7 +6,8 @@ export const roster = champions;
 export type Champion = (typeof champions)[number];
 export const regionIcons: Record<string, string> = regions;
 
-export const artwork = (id: string) => `/lor/champions/${id}.webp`;
+export const championThumbnail = (id: string, width: 384 | 640) =>
+  `/lor/champions/${width}/${id}.webp`;
 export const regionLogo = (icon: string) => `/lor/regions/${icon}.png`;
 
 const normalize = (value: string) => value.replace(/[\s:：]/g, "");
