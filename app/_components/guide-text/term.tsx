@@ -103,7 +103,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
           {entry.kind !== "card" && (
             <>
               <strong className="block text-[#efc578]">{entry.name}</strong>
-              {entry.description}
+              <span className="whitespace-pre-line">{entry.description}</span>
             </>
           )}
         </span>

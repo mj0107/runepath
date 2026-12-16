@@ -74,9 +74,14 @@ export function Constellation() {
           <h3 className="mt-1 text-xl font-bold text-[#ffe2aa]">
             <GuideText text={stars[selected][0]} />
           </h3>
-          <p className="mt-3">
+          <p className="mt-3 whitespace-pre-line">
             <GuideText text={stars[selected][1]} />
           </p>
+          {selected >= powers.length && (
+            <span className="mt-2 block text-xs text-[#c3bdb8]">
+              보조 노드 정보 / LoR 위키
+            </span>
+          )}
         </div>
       </div>
     </div>

@@ -55,7 +55,7 @@ export function RelicBuilds({ links }: { links: ReactNode[] }) {
                         {epic ? "서사급" : "희귀급"}
                       </span>
                     </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-[#ccc9ca]">
+                    <p className="mt-1 text-sm leading-relaxed whitespace-pre-line text-[#ccc9ca]">
                       <GuideText text={effect} />
                     </p>
                   </div>

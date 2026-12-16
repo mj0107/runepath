@@ -1,20 +1,21 @@
 "use client";
 import Image from "next/image";
 import { useState } from "react";
-import { cardText } from "@/content/guides/swain/game-data";
+import preview from "@/content/guides/swain/preview.generated.json";
 
 export function CardPreview() {
   const [upgraded, setUpgraded] = useState(false);
+  const card = preview[Number(upgraded)];
   return (
     <figure className="mx-auto w-full max-w-[272px]">
       <Image
-        src={upgraded ? "/lor/cards/02NX007T2.png" : "/lor/cards/02NX007.png"}
+        src={"/lor/cards/" + card.id + ".png"}
         width={680}
         height={1024}
         unoptimized
         loading="eager"
         className="mx-auto w-[calc(100%-1.25rem)] drop-shadow-[0_14px_24px_#0009]"
-        alt={cardText[Number(upgraded)]}
+        alt={card.alt}
       />
       <figcaption className="mt-3 flex justify-center gap-1.5 text-sm">
         {["기본 카드", "레벨 업"].map((label, i) => (
