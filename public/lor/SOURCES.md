@@ -303,3 +303,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/kaisa.png](https://wiki.leagueoflegends.com/en-us/images/KaiSa_TPoC_Constellation.png) / LoR 위키
 - [constellations/caitlyn.png](https://wiki.leagueoflegends.com/en-us/images/Caitlyn_TPoC_Constellation.png) / LoR 위키
 - [constellations/kayn.png](https://wiki.leagueoflegends.com/en-us/images/Kayn_TPoC_Constellation.png) / LoR 위키
+- [constellations/kayle.png](https://wiki.leagueoflegends.com/en-us/images/Kayle_TPoC_Constellation.png) / LoR 위키

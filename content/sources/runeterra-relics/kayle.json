@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 케일",
+  "url": "https://runeterrarelics.com/champions/kayle/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-board-wipe-c6": [
+      "R0085",
+      "R0108",
+      "R0080"
+    ],
+    "spell-amplification": [
+      "R0085",
+      "R0037",
+      "R0048"
+    ]
+  }
+}
