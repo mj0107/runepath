@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 트위스티드 페이트",
+  "url": "https://runeterrarelics.com/champions/twisted-fate/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "deck-yourself-out": [
+      "R0134",
+      "R0123",
+      "R0061"
+    ],
+    "turn-1-plunder": [
+      "R0104",
+      "R0065",
+      "R0061"
+    ]
+  }
+}
