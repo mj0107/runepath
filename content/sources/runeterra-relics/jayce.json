@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 제이스",
+  "url": "https://runeterrarelics.com/champions/jayce/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "hextech-artillery": [
+      "R0105",
+      "R0048",
+      "R0161"
+    ],
+    "standard-spellcaster": [
+      "R0048",
+      "R0013",
+      "R0020"
+    ]
+  }
+}
