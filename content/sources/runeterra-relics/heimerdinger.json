@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 하이머딩거",
+  "url": "https://runeterrarelics.com/champions/heimerdinger/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "tech-army-overdrive-optimal-c6": [
+      "R0118",
+      "R0060",
+      "R0046"
+    ],
+    "spell-slinging-scaling-rare-relics": [
+      "R0048",
+      "R0046",
+      "R0045"
+    ]
+  }
+}
