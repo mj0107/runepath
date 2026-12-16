@@ -256,3 +256,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/leblanc.png](https://wiki.leagueoflegends.com/en-us/images/LeBlanc_TPoC_Constellation.png) / LoR 위키
 - [constellations/lee-sin.png](https://wiki.leagueoflegends.com/en-us/images/LeeSin_TPoC_Constellation.png) / LoR 위키
 - [constellations/lillia.png](https://wiki.leagueoflegends.com/en-us/images/Lillia_TPoC_Constellation.png) / LoR 위키
+- [constellations/master-yi.png](https://wiki.leagueoflegends.com/en-us/images/MasterYi_TPoC_Constellation.png) / LoR 위키
