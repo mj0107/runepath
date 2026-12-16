@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 유미",
+  "url": "https://runeterrarelics.com/champions/yuumi/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-attached-aggression": [
+      "R0151",
+      "R0050",
+      "R0125"
+    ],
+    "c6-husk-scaling": [
+      "R0060",
+      "R0053",
+      "R0079"
+    ]
+  }
+}
