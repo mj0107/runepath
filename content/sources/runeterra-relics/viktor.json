@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 빅토르",
+  "url": "https://runeterrarelics.com/champions/viktor/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-duplication-c6": [
+      "R0061",
+      "R0125",
+      "R0037"
+    ],
+    "c4-chemtech-burn": [
+      "R0125",
+      "R0048",
+      "R0065"
+    ]
+  }
+}
