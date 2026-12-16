@@ -308,3 +308,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/tahm-kench.png](https://wiki.leagueoflegends.com/en-us/images/TahmKench_TPoC_Constellation.png) / LoR 위키
 - [constellations/tryndamere.png](https://wiki.leagueoflegends.com/en-us/images/Tryndamere_TPoC_Constellation.png) / LoR 위키
 - [constellations/twisted-fate.png](https://wiki.leagueoflegends.com/en-us/images/TwistedFate_TPoC_Constellation.png) / LoR 위키
+- [constellations/teemo.png](https://wiki.leagueoflegends.com/en-us/images/Teemo_TPoC_Constellation.png) / LoR 위키

@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 티모",
+  "url": "https://runeterrarelics.com/champions/teemo/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-trap-generation": [
+      "R0121",
+      "R0061",
+      "R0050"
+    ],
+    "oath-support": [
+      "R0064",
+      "R0043",
+      "R0043"
+    ]
+  }
+}
