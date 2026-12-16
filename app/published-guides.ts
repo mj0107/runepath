@@ -86,4 +86,5 @@ export const publishedGuides: Record<string, string> = {
   "02BW026": "twisted-fate",
   "01PZ008": "teemo",
   "04BW005": "pyke",
+  "07RU015": "the-poro-king",
 };

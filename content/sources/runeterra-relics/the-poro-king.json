@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 포로 왕",
+  "url": "https://runeterrarelics.com/champions/the-poro-king/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "heart-of-the-flufft-c6": [
+      "R0079",
+      "R0114",
+      "R0123"
+    ],
+    "royal-scaling": [
+      "R0151",
+      "R0079",
+      "R0048"
+    ]
+  }
+}
