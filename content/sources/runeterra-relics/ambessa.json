@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 암베사",
+  "url": "https://runeterrarelics.com/champions/ambessa/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "turn-1-decimation": [
+      "R0104",
+      "R0065",
+      "R0062"
+    ],
+    "phalanx-commander": [
+      "R0062",
+      "R0125",
+      "R0114"
+    ]
+  }
+}
