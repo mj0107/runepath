@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 사미라",
+  "url": "https://runeterrarelics.com/champions/samira/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "augmented-card-spam": [
+      "R0058",
+      "R0125",
+      "R0123"
+    ],
+    "plunder-aggro": [
+      "R0104",
+      "R0065",
+      "R0062"
+    ]
+  }
+}

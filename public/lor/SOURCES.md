@@ -269,3 +269,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/volibear.png](https://wiki.leagueoflegends.com/en-us/images/Volibear_TPoC_Constellation.png) / LoR 위키
 - [constellations/viego.png](https://wiki.leagueoflegends.com/en-us/images/Viego_TPoC_Constellation.png) / LoR 위키
 - [constellations/viktor.png](https://wiki.leagueoflegends.com/en-us/images/Viktor_TPoC_Constellation.png) / LoR 위키
+- [constellations/samira.png](https://wiki.leagueoflegends.com/en-us/images/Samira_TPoC_Constellation.png) / LoR 위키
