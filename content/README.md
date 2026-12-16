@@ -27,9 +27,21 @@
 
 ## 한국어 Data Dragon 동기화
 
-- `pnpm sync:lor`로 scripts/dragon.mjs에 지정한 패치의 11개 카드 세트, Core, Adventure의 유물 / 아이템 / 능력 JSON을 .cache/lor에 저장한다. 원본은 Git과 배포 파일에서 제외한다.
+- `pnpm sync:lor`로 scripts/dragon.mjs에 지정한 패치의 일반 카드 세트 11개, PvE 전용 tpoc, Core, Adventure의 유물 / 아이템 / 능력 JSON을 .cache/lor에 저장한다. 원본은 Git과 배포 파일에서 제외한다.
 - `loadDragon()`으로 원본을 읽고 `indexDragon(data)`의 byId와 byName으로 찾는다. 이름 검색은 동명 카드와 변형을 모두 반환한다. 능력은 이름이 겹치는 경우가 많아 P 코드로 연결한다.
 - content/guides 아래 챔피언 폴더에 공략 TS를 추가하거나 고친 뒤 동기화한다. 본문 이름과 R / P 코드를 찾아 cards.json, 공통 *.generated.json, 이미지, public/lor/dragon-sources.json을 생성한다. 생성 결과를 검토하고 공략과 함께 버전 관리한다. 빌드 시에는 다운로드하지 않는다.
 - 이름이 겹치면 아이템과 유물, 수집 가능한 기본 카드를 우선한다. 한 글자나 일반어로 자주 쓰이는 단어는 일부 제외한다. 예외는 해당 폴더의 dragon.json에 {"include":["02NX007T2"],"exclude":["보석"]}처럼 지정한다. 같은 이름은 한 공략에서 한 종류만 표시한다.
 - 유물, 아이템, 키워드, 별 능력 효과는 한국어 Data Dragon의 description에서 서식 태그만 제거하고 줄바꿈을 유지한다. 스웨인의 보조 노드 대상과 수치는 위키를 사용한다. 별자리 좌표, 추천 조합과 운영 판단, 챔피언의 길 등장 여부는 자동으로 추론하지 않는다.
 - `pnpm sync:lor --offline`은 기존 캐시와 이미지만 사용한다. 패치 변경 시 version과 제공 세트 목록을 확인하고 `pnpm sync:lor --refresh`로 갱신한 뒤 편집 문구와 패치 표기를 재검토한다. Node.js와 curl이 필요하다.
+
+## 챔피언 상세 페이지 추가
+
+- content/guides의 챔피언별 디렉터리에 profile.ts, game-data.ts, guide.ts를 둔다. 공통 타입은 types.ts에 있다. 별자리 좌표는 위키의 왼쪽 아래 원점을 기준으로 하고 viewport에는 왼쪽 x, 위쪽 y, 너비, 높이를 넣는다. 주요 능력 다음에 보조 노드를 지도 순서대로 연결한다.
+- 한국어 세트에 카드가 없으면 위키에서 확인한 카드 이미지를 profile.ts에 지정하고 언어와 출처를 표시한다. 동기화 대상과 별도로 public/lor/SOURCES.md에 기록한다.
+- app/champions 아래 경로에서 공통 ChampionGuide에 해당 데이터를 전달한다. 검토한 가이드만 champion-card.tsx의 publishedGuides에 등록한다.
+
+## 피들스틱 변경 기록
+
+- 1.0.0 / 패치 7.12 / 2026-12-16
+  - 룬테라 지역 글의 기본형과 덱 파괴형에 RuneterraRelics의 서사급 없는 조합을 추가했다. 보유 유물에 따른 교체와 투자 목표는 편집자 판단이다.
+- 1.0.1 / 패치 7.12 / [한국어 tpoc](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/data/tpoc-ko_kr.json)의 카드와 효과로 교체했다. 별자리 배치와 보조 노드 연결은 위키를 참고한다.

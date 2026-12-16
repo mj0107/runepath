@@ -94,17 +94,14 @@ const previous = existsSync(manifest) ? json(manifest).sources : {};
 for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
   const { kind, id, name, src, description, rarity } = row;
   if (kind === "keyword") {
-    if (description) generated.keywords[name] = description;
+    if (description && !generated.keywords[name])
+      generated.keywords[name] = description;
     continue;
   }
   if (!/^[A-Za-z0-9]+$/.test(id) || !src) throw Error("Invalid asset " + id);
   const path = "public/lor/" + kind + "s/" + id + ".png";
   sources[path] = src;
-  if (
-    !existsSync(path) ||
-    refresh ||
-    (previous[path] && previous[path] !== src)
-  ) {
+  if (!existsSync(path) || refresh || previous[path] !== src) {
     if (offline) throw Error("Missing " + path);
     const image = download(src);
     if (image.toString("hex", 0, 8) !== "89504e470d0a1a0a") throw Error(src);
@@ -115,7 +112,7 @@ for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
       name,
       effect: description,
     };
-    if (kind === "relic") entry.epic = rarity === "Epic";
+    if (kind === "relic") entry.rarity = rarity;
     generated[kind + "s"][id] = entry;
   }
 }

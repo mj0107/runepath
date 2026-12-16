@@ -10,11 +10,14 @@ import { dirname } from "node:path";
 
 export const version = "7_12_0";
 const base = "https://dd.b.pvp.net/" + version + "/";
-const sets = "1 2 3 4 5 6 6cde 7 7b 8 9".split(" ").map((n) => "set" + n);
+const sets = [
+  ..."1 2 3 4 5 6 6cde 7 7b 8 9".split(" ").map((n) => "set" + n),
+  "tpoc",
+];
 const files = Object.fromEntries(
   [...sets, "globals", "items", "powers", "relics"].map((key) => {
     const bundle =
-      key === "globals" ? "core" : key.startsWith("set") ? key : "adventure";
+      key === "globals" ? "core" : sets.includes(key) ? key : "adventure";
     return [key, bundle + "/ko_kr/data/" + key + "-ko_kr.json"];
   }),
 );
