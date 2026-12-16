@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 트린다미어",
+  "url": "https://runeterrarelics.com/champions/tryndamere/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-summoning-engine-c6": [
+      "R0061",
+      "R0066",
+      "R0050"
+    ],
+    "c3-rare-relics-only": [
+      "R0048",
+      "R0028",
+      "R0037"
+    ]
+  }
+}
