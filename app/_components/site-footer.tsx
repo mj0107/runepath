@@ -15,7 +15,7 @@ export function SiteFooter() {
               챔피언의 길 비공식 팬 가이드
             </span>
           </div>
-          <p className="mt-2 text-xs leading-relaxed text-pretty break-keep text-[#acb2bb]">
+          <p className="mt-2 text-[0.8125rem] leading-relaxed text-pretty break-keep text-[#acb2bb]">
             runepath는 Riot Games의 공식 서비스가 아닙니다. 게임 원화와 지역
             로고의 저작권은 Riot Games에 있습니다.
           </p>

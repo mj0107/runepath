@@ -54,7 +54,7 @@ export function RegionFilter({ region, onChange }: Props) {
             }}
             onFocus={() => setPreview("전체 지역")}
             onBlur={() => setPreview("")}
-            className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-xs font-semibold tracking-tight text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9 desktop:px-2.5 desktop:text-[0.8125rem]"
+            className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold tracking-tight text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9 desktop:px-2.5"
           >
             전체
           </button>
@@ -129,7 +129,7 @@ export function RegionFilter({ region, onChange }: Props) {
 
       <span
         aria-hidden="true"
-        className={`hidden shrink-0 text-xs font-medium tracking-tight transition-colors duration-150 ease-out desktop:inline ${
+        className={`hidden shrink-0 text-[0.8125rem] font-medium tracking-tight transition-colors duration-150 ease-out desktop:inline ${
           preview || region ? "text-[#f0ca80]" : "text-[#9d9689]"
         }`}
       >

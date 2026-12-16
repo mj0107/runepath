@@ -62,7 +62,7 @@ export function CatalogHeader({
             <Brand />
           </button>
           <div className="flex items-center gap-2 border-s border-[#b9995c70] ps-3 desktop:ps-5">
-            <h1 className="text-[0.9375rem] leading-tight font-bold text-[#efe4cd] desktop:text-lg">
+            <h1 className="text-base leading-tight font-bold text-[#efe4cd] desktop:text-lg">
               챔피언 목록
             </h1>
             <span role="status" className="text-sm text-[#edbc64] tabular-nums">
@@ -72,7 +72,7 @@ export function CatalogHeader({
           </div>
           <Link
             href="/relics"
-            className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] text-[#efc578] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] desktop:min-h-9 desktop:text-sm"
+            className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-sm text-[#efc578] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] desktop:min-h-9"
           >
             유물 도감
           </Link>
