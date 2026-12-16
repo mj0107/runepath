@@ -243,3 +243,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/gnar.png](https://wiki.leagueoflegends.com/en-us/images/Gnar_TPoC_Constellation.png) / LoR 위키
 - [constellations/nami.png](https://wiki.leagueoflegends.com/en-us/images/Nami_TPoC_Constellation.png) / LoR 위키
 - [constellations/nasus.png](https://wiki.leagueoflegends.com/en-us/images/Nasus_TPoC_Constellation.png) / LoR 위키
+- [constellations/norra.png](https://wiki.leagueoflegends.com/en-us/images/Norra_TPoC_Constellation.png) / LoR 위키
