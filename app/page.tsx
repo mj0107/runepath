@@ -42,7 +42,7 @@ function CatalogContent({
   }
 
   return (
-    <div className="flex h-dvh flex-col bg-[linear-gradient(#101821ed,#212c3de8_65%,#192335f5),url('/lor/champions/06SI012.webp')] bg-cover bg-center">
+    <div className="catalog-shell">
       <a
         href="#main"
         className="sr-only game-button px-4 py-2 text-sm text-[#fff1be] focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
@@ -57,10 +57,7 @@ function CatalogContent({
         onSearch={(value) => handleFilterChange(value, region)}
         onRegionChange={(value) => handleFilterChange(query, value)}
       />
-      <div
-        ref={list}
-        className="flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain [scrollbar-color:#b59c7a_#17151c99] [scrollbar-width:thin]"
-      >
+      <div ref={list} className="catalog-scroll">
         <main id="main" className="shrink-0">
           <ChampionGrid
             results={results}
