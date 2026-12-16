@@ -14,8 +14,11 @@ const normalize = (value: string) => value.replace(/[\s:：]/g, "");
 
 export function filterChampions(query: string, region: string) {
   const term = normalize(query);
+  const icon = region ? regionIcons[region] : undefined;
   return roster.filter(
-    (c) => (!region || c.region === region) && normalize(c.name).includes(term),
+    (c) =>
+      (!region || (icon ? c.icons.includes(icon) : c.region === region)) &&
+      normalize(c.name).includes(term),
   );
 }
 
