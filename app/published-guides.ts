@@ -29,4 +29,5 @@ export const publishedGuides: Record<string, string> = {
   "06RU001": "bard",
   "06RU009": "varus",
   "02PZ008": "vi",
+  "05BC093": "veigar",
 };
