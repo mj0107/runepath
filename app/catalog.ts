@@ -19,6 +19,34 @@ export function filterChampions(query: string, region: string) {
   );
 }
 
+export function parseCatalogParams(params: Pick<URLSearchParams, "get">) {
+  const rawRegion = params.get("region") ?? "";
+  const region = rawRegion in regionIcons ? rawRegion : "";
+  const query = params.get("q") ?? "";
+  return { query, region };
+}
+
+export function buildCatalogUrl(
+  query: string,
+  region: string,
+  currentSearch = "",
+) {
+  const params = new URLSearchParams(currentSearch);
+  if (region && region in regionIcons) {
+    params.set("region", region);
+  } else {
+    params.delete("region");
+  }
+  const trimmed = query.trim();
+  if (trimmed) {
+    params.set("q", trimmed);
+  } else {
+    params.delete("q");
+  }
+  const qs = params.toString();
+  return qs ? `/?${qs}` : "/";
+}
+
 export function guideUrl(champion: Champion) {
   return champion.post
     ? `https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=${champion.post}`
