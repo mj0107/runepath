@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 영혼의 꽃 마스터 이",
+  "url": "https://runeterrarelics.com/champions/spirit-blossom-master-yi/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-scaling": [
+      "R0085",
+      "R0080",
+      "R0098"
+    ],
+    "plunder-yi": [
+      "R0012",
+      "R0065",
+      "R0012"
+    ]
+  }
+}

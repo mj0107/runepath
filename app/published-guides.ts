@@ -54,4 +54,5 @@ export const publishedGuides: Record<string, string> = {
   "01IO015": "yasuo",
   "04PZ001": "ekko",
   "01SI053": "elise",
+  "98SB030": "spirit-blossom-master-yi",
 };
