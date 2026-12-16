@@ -1,0 +1,17 @@
+{
+  "include": [
+    "vocabTerms:Terrify",
+    "keywords:Gloom",
+    "keywords:Spirit",
+    "keywords:Impact",
+    "R0096",
+    "98RU004",
+    "98SH001",
+    "98SH001T1",
+    "98DE001",
+    "98RU004T3",
+    "keywords:LastBreath"
+  ],
+  "exclude": ["장악", "노라"],
+  "preview": ["98RU004", "98RU004T1"]
+}
