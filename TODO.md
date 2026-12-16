@@ -22,3 +22,4 @@
 - [ ] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [조이](https://wiki.leagueoflegends.com/en-us/LoR:Zoe/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
