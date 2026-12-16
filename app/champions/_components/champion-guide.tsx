@@ -47,7 +47,7 @@ export function guideMetadata(name: string) {
 function Profile({ profile }: { profile: ChampionProfile }) {
   return (
     <div className="flex items-center gap-4 py-5 lg:flex-col lg:pb-8 lg:text-center">
-      <div className="relative size-20 overflow-hidden rounded-full border-[3px] border-[#dfb866] bg-[#141219] shadow-[0_0_0_4px_#16131a,0_0_0_5px_#947347] lg:size-28">
+      <div className="relative size-20 shrink-0 overflow-hidden rounded-full border-[3px] border-[#dfb866] bg-[#141219] shadow-[0_0_0_4px_#16131a,0_0_0_5px_#947347] lg:size-28">
         <Image
           src={`/lor/champions/${profile.preview[0].id}.webp`}
           fill
@@ -61,15 +61,18 @@ function Profile({ profile }: { profile: ChampionProfile }) {
           className={profile.crop + " object-cover"}
         />
       </div>
-      <div>
-        <h1 className="text-3xl font-bold text-[#f3c365]">{profile.name}</h1>
-        <p className="mt-1.5 flex items-center gap-1 text-sm text-[#dfd6ca]">
+      <div className="min-w-0">
+        <h1 className="text-3xl font-bold tracking-[-0.015em] text-balance text-[#f3c365]">
+          {profile.name}
+        </h1>
+        <p className="mt-1.5 flex items-center gap-1 text-sm text-[#dfd6ca] lg:justify-center">
           <Image
             src={`/lor/regions/${profile.region}.png`}
             width={22}
             height={22}
             alt=""
             unoptimized
+            className="shrink-0"
           />
           {profile.title}
         </p>
@@ -86,7 +89,7 @@ function Traits({ profile }: { profile: ChampionProfile }) {
           className="relative bg-linear-to-b from-[#22202c] to-[#17172244] pt-7 pb-4 before:absolute before:inset-0 before:border before:border-b-0 before:border-[#dcad60] before:mask-b-from-10% before:mask-b-to-100%"
           key={label}
         >
-          <dt className="flex flex-col items-center gap-1 text-[13px] text-[#e1dbd5]">
+          <dt className="flex flex-col items-center gap-1 text-[0.8125rem] text-[#e1dbd5]">
             <span
               aria-hidden
               className="absolute -top-3 grid h-6 w-16 place-items-center bg-[#1c1a25]"
@@ -128,7 +131,7 @@ function Traits({ profile }: { profile: ChampionProfile }) {
 
 function Heading({ children }: { children: string }) {
   return (
-    <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold text-[#efc578] after:h-px after:flex-1 after:bg-linear-to-r after:from-[#d5ae6a99] after:to-transparent">
+    <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold tracking-[-0.015em] text-balance text-[#efc578] after:h-px after:flex-1 after:bg-linear-to-r after:from-[#d5ae6a99] after:to-transparent">
       {children}
     </h2>
   );
@@ -156,6 +159,12 @@ export function ChampionGuide({
   return (
     <GuideProvider cards={profile.cards} aliases={profile.aliases}>
       <div className="min-h-dvh bg-[#12131d] text-[#ddd9d6]">
+        <a
+          href="#main"
+          className="sr-only game-button px-4 py-2 text-sm text-[#fff1be] focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
+        >
+          본문으로 건너뛰기
+        </a>
         <div
           aria-hidden
           style={{
@@ -165,10 +174,16 @@ export function ChampionGuide({
         />
         <header className="relative border-b border-[#b9995c55] bg-[#0b1420e6]">
           <div className="catalog-width flex items-center justify-between py-4">
-            <Link href="/" className="inline-flex text-2xl desktop:text-[30px]">
+            <Link
+              href="/"
+              className="inline-flex text-2xl desktop:text-[1.875rem]"
+            >
               <Brand />
             </Link>
-            <Link href="/" className="py-2 text-sm text-[#efc578]">
+            <Link
+              href="/"
+              className="inline-flex min-h-11 items-center py-2 text-sm text-[#efc578]"
+            >
               챔피언 목록
             </Link>
           </div>
@@ -180,10 +195,13 @@ export function ChampionGuide({
               <Contents />
             </div>
           </aside>
-          <article className="min-w-0 space-y-14 pt-7 pb-16 text-[15px] leading-[1.75] font-normal break-keep lg:pt-3 [&_section]:scroll-mt-16 lg:[&_section]:scroll-mt-6">
+          <article
+            id="main"
+            className="min-w-0 space-y-14 pt-7 pb-16 text-[0.9375rem] leading-[1.75] font-normal text-pretty break-keep lg:pt-3"
+          >
             <section
               id="overview"
-              className="grid items-center gap-8 md:grid-cols-[1fr_260px] xl:grid-cols-[1fr_300px] xl:gap-14"
+              className="grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_260px] xl:grid-cols-[minmax(0,1fr)_300px] xl:gap-14"
             >
               <div>
                 <Heading>개요</Heading>
@@ -191,7 +209,7 @@ export function ChampionGuide({
                   <Traits profile={profile} />
                 </div>
                 <div className="mt-5 border-t border-[#d6ad66] bg-linear-to-b from-[#1c1d2aee] to-transparent p-4 sm:p-6">
-                  <h3 className="text-lg font-bold text-[#ffe3ab]">
+                  <h3 className="text-lg font-bold text-balance text-[#ffe3ab]">
                     {overview.headline}
                   </h3>
                   <p className="mt-2">
@@ -227,7 +245,7 @@ export function ChampionGuide({
               <h3 className="mt-7 font-bold text-[#efc578]">
                 투자 목표별 추천
               </h3>
-              <dl className="mt-3 space-y-4">
+              <dl className="mt-3 max-w-[70ch] space-y-4">
                 {growth.map(([label, text]) => (
                   <div key={label}>
                     <dt className="font-bold text-[#ffe3ab]">{label}</dt>
@@ -251,7 +269,7 @@ export function ChampionGuide({
               <h3 className="mt-6 font-bold text-[#efc578]">
                 {guide.acquisitionTitle ?? "유물 획득 방법"}
               </h3>
-              <p>
+              <p className="max-w-[70ch]">
                 <GuideText text={acquisition} />
               </p>
               <References ids={references.acquisition} />

@@ -41,7 +41,7 @@ export function RelicBuilds({
             unoptimized
             className="hidden w-[31%] md:block"
           />
-          <ul className="relative flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
+          <ul className="relative min-w-0 flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
             {build.slots.map((id, slot) => {
               const { name, effect, rarity } = relics[id];
               return (
@@ -54,7 +54,7 @@ export function RelicBuilds({
                     alt=""
                     className="w-16 shrink-0 md:w-20"
                   />
-                  <div>
+                  <div className="min-w-0">
                     <h3 className="font-bold text-[#fff0d6]">
                       {name}{" "}
                       <span

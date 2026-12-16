@@ -86,7 +86,7 @@ export function Constellation({
               별자리 지도 준비 중
             </p>
             <p className="mt-2 text-sm text-[#cec7bc]">
-              아래에서 별 능력과 해금 비용을 확인하세요.
+              목록에서 별 능력과 해금 비용을 확인하세요.
             </p>
           </div>
         )}
@@ -150,7 +150,7 @@ export function Constellation({
               key={id}
               onClick={() => select(i)}
               aria-pressed={selected === i}
-              aria-label={name + " 효과"}
+              aria-label={`${i + 1}성 ${name} 효과`}
               className="border-b-2 border-transparent pb-2 text-xs text-[#c3b9af] aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
             >
               <Image
@@ -166,10 +166,10 @@ export function Constellation({
           ))}
         </div>
         {nodes.length > powers.length && (
-          <label className="mt-3 block text-sm text-[#e6c78c]">
+          <label className="mt-3 flex flex-wrap items-center gap-2 text-sm text-[#e6c78c]">
             보조 노드
             <select
-              className="ml-2 max-w-[68%] rounded border border-[#b9995c55] bg-[#181822] px-2 py-1.5 text-[#eee4d4]"
+              className="min-w-0 max-w-full flex-1 rounded border border-[#ab9873] bg-[#181822] px-2 py-1.5 text-base text-[#eee4d4] sm:text-sm"
               value={selected < powers.length ? "" : selected}
               onChange={(e) => select(Number(e.target.value))}
             >
@@ -206,7 +206,7 @@ export function Constellation({
                     ? "추가 별"
                     : "천체 보너스"}
           </p>
-          <h3 className="mt-1 text-xl font-bold text-[#ffe2aa]">
+          <h3 className="mt-1 text-xl font-bold text-balance text-[#ffe2aa]">
             <GuideText text={node.name} />
           </h3>
           {/* 같은 칸에 겹쳐 현재 화면에서 가장 긴 설명만큼 공간을 확보한다. */}
