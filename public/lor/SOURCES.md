@@ -169,3 +169,73 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [기본 카드](cards/98RU004.png) / [Riot Data Dragon TPoC](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98RU004.png)
 - [레벨 업 카드](cards/98RU004T1.png) / [Riot Data Dragon TPoC](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98RU004T1.png)
 - [별자리](constellations/fiddlesticks.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Fiddlesticks_TPoC_Constellation.png)
+
+### 챔피언의 길 재화와 보상 아이콘
+
+#### 파편
+
+- [챔피언 파편](currencies/fragments/Champion_Fragment.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Champion_Fragment_icon.png)
+- [만능 파편](currencies/fragments/Wild_Fragment.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Wild_Fragment_icon.png)
+
+#### 별자리
+
+- [보석](currencies/constellation/Gemstone.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gemstone_icon.png)
+- [노바 수정](currencies/constellation/Nova_Crystal.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Crystal_icon.png)
+- [노바 파편](currencies/constellation/Nova_Shard.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Shard_icon.png)
+- [별 수정](currencies/constellation/Star_Crystal.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Star_Crystal_icon.png)
+
+#### 상점
+
+- [코인](currencies/shop/Coin.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Coin_icon.png)
+- [영광](currencies/shop/Glory.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Glory_icon.png)
+- [녹색 파편](currencies/shop/Shard.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Shard_icon.png)
+- [별가루](currencies/shop/Stardust.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Stardust_icon.png)
+
+#### 모험
+
+- [골드](currencies/adventure/Gold_Coin.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Coin_icon.png)
+- [다시 받기](currencies/adventure/Reroll.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Reroll_icon.png)
+- [부활](currencies/adventure/Revive.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Revive_icon.png)
+
+#### 룬
+
+- [Rune](currencies/runes/Rune.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_icon.png)
+- [Rune Common](currencies/runes/Rune_Common.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Common_icon.png)
+- [Rune Legendary](currencies/runes/Rune_Legendary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Legendary_icon.png)
+- [Rune Rare](currencies/runes/Rune_Rare.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Rare_icon.png)
+- [Rune Shard](currencies/runes/Rune_Shard.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Shard_icon.png)
+- [Rune Star](currencies/runes/Rune_Star.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Star_icon.png)
+
+#### 성장
+
+- [Challenge XP](currencies/progression/Challenge_XP.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Challenge_XP_icon.png)
+- [Legend Level](currencies/progression/Legend_Level.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Legend_Level_icon.png)
+- [Legend Points](currencies/progression/Legend_Points.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Legend_Points_icon.png)
+
+#### 금고
+
+- [Bronze Vault](rewards/vaults/Bronze_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Bronze_Vault_icon.png)
+- [Diamond Vault](rewards/vaults/Diamond_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Diamond_Vault_icon.png)
+- [Gold Vault](rewards/vaults/Gold_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Vault_icon.png)
+- [Platinum Vault](rewards/vaults/Platinum_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Platinum_Vault_icon.png)
+- [Silver Vault](rewards/vaults/Silver_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Vault_icon.png)
+
+#### 성물함
+
+- [Bronze Reliquary](rewards/reliquaries/Bronze_Reliquary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Bronze_Reliquary_icon.png)
+- [Gold Reliquary](rewards/reliquaries/Gold_Reliquary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Reliquary_icon.png)
+- [Silver Reliquary](rewards/reliquaries/Silver_Reliquary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Reliquary_icon.png)
+
+#### 보상 용기
+
+- [Gold Star Vessel](rewards/vessels/Gold_Star_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Star_Vessel_icon.png)
+- [Major Gemstone Vessel](rewards/vessels/Major_Gemstone_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Major_Gemstone_Vessel_icon.png)
+- [Minor Gemstone Vessel](rewards/vessels/Minor_Gemstone_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Minor_Gemstone_Vessel_icon.png)
+- [Nova Crystal Vessel](rewards/vessels/Nova_Crystal_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Crystal_Vessel_icon.png)
+- [Silver Star Vessel](rewards/vessels/Silver_Star_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Star_Vessel_icon.png)
+- [Spirit Blossom Runic Vessel](rewards/vessels/Spirit_Blossom_Runic_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Runic_Vessel_icon.png)
+
+#### 상자
+
+- [Spirit Blossom Chest](rewards/chests/Spirit_Blossom_Chest.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Chest_icon.png)
+- [Superior Spirit Blossom Chest](rewards/chests/Superior_Spirit_Blossom_Chest.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Superior_Spirit_Blossom_Chest_icon.png)
