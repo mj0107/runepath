@@ -251,3 +251,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/darius.png](https://wiki.leagueoflegends.com/en-us/images/Darius_TPoC_Constellation.png) / LoR 위키
 - [constellations/diana.png](https://wiki.leagueoflegends.com/en-us/images/Diana_TPoC_Constellation.png) / LoR 위키
 - [constellations/lux.png](https://wiki.leagueoflegends.com/en-us/images/Lux_TPoC_Constellation.png) / LoR 위키
+- [constellations/lux-illuminated.png](https://wiki.leagueoflegends.com/en-us/images/LuxIlluminated_TPoC_Constellation.png) / LoR 위키
