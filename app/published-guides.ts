@@ -7,4 +7,5 @@ export const publishedGuides: Record<string, string> = {
   "05BW005": "nami",
   "04SH047": "nasus",
   "06BC015": "norra",
+  "02BW053": "nautilus",
 };
