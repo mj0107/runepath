@@ -248,3 +248,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/nidalee.png](https://wiki.leagueoflegends.com/en-us/images/Nidalee_TPoC_Constellation.png) / LoR 위키
 - [constellations/neeko.png](https://wiki.leagueoflegends.com/en-us/images/Neeko_TPoC_Constellation.png) / LoR 위키
 - [constellations/nilah.png](https://wiki.leagueoflegends.com/en-us/images/Nilah_TPoC_Constellation.png) / LoR 위키
+- [constellations/darius.png](https://wiki.leagueoflegends.com/en-us/images/Darius_TPoC_Constellation.png) / LoR 위키
