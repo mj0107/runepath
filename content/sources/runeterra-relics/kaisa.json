@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 카이사",
+  "url": "https://runeterrarelics.com/champions/kaisa/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-c6-keyword-distribution": [
+      "R0125",
+      "R0089",
+      "R0150"
+    ],
+    "pre-c6-skill-damage-amplifier": [
+      "R0017",
+      "R0017",
+      "R0089"
+    ]
+  }
+}
