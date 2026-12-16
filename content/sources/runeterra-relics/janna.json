@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 잔나",
+  "url": "https://runeterrarelics.com/champions/janna/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "infinite-cost-reduction": [
+      "R0061",
+      "R0123",
+      "R0182"
+    ],
+    "oath-gems": [
+      "R0064",
+      "R0043",
+      "R0043"
+    ]
+  }
+}

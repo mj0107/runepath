@@ -20,3 +20,4 @@
 - [ ] [영혼의 꽃 티모](https://wiki.leagueoflegends.com/en-us/LoR:Spirit_Blossom_Teemo/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / Horrific Visage.
 - [ ] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
