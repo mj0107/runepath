@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 진",
+  "url": "https://runeterrarelics.com/champions/jhin/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "cease-and-desist-otk": [
+      "R0134",
+      "R0034",
+      "R0108"
+    ],
+    "jhinfinite-control": [
+      "R0048",
+      "R0109",
+      "R0007"
+    ]
+  }
+}

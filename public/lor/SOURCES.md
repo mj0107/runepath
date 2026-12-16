@@ -298,3 +298,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/jack.png](https://wiki.leagueoflegends.com/en-us/images/Jack_TPoC_Constellation.png) / LoR 위키
 - [constellations/jax.png](https://wiki.leagueoflegends.com/en-us/images/Jax_TPoC_Constellation.png) / LoR 위키
 - [constellations/jayce.png](https://wiki.leagueoflegends.com/en-us/images/Jayce_TPoC_Constellation.png) / LoR 위키
+- [constellations/jhin.png](https://wiki.leagueoflegends.com/en-us/images/Jhin_TPoC_Constellation.png) / LoR 위키
