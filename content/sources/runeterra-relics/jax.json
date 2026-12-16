@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 잭스",
+  "url": "https://runeterrarelics.com/champions/jax/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "aggressive-weaponmaster": [
+      "R0080",
+      "R0001",
+      "R0112"
+    ],
+    "accessible-challenger": [
+      "R0001",
+      "R0023",
+      "R0025"
+    ]
+  }
+}

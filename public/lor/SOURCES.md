@@ -296,3 +296,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/evelynn.png](https://wiki.leagueoflegends.com/en-us/images/Evelynn_TPoC_Constellation.png) / LoR 위키
 - [constellations/elder-dragon.png](https://wiki.leagueoflegends.com/en-us/images/ElderDragon_TPoC_Constellation.png) / LoR 위키
 - [constellations/jack.png](https://wiki.leagueoflegends.com/en-us/images/Jack_TPoC_Constellation.png) / LoR 위키
+- [constellations/jax.png](https://wiki.leagueoflegends.com/en-us/images/Jax_TPoC_Constellation.png) / LoR 위키
