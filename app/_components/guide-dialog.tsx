@@ -1,4 +1,3 @@
-import { preview } from "@/content/guides/fiddlesticks";
 import type { Ref } from "react";
 import { guideUrl, type Champion } from "../catalog";
 import { Dialog } from "./dialog";
@@ -9,7 +8,6 @@ export function GuideDialog({ ref, champion }: Props) {
     <Dialog ref={ref} title={champion?.name ?? "공략 안내"}>
       {champion && (
         <div className="space-y-4 leading-relaxed break-keep">
-          {champion.id === "98RU004" && <p>{preview}</p>}
           {champion.releasePatch && (
             <p>패치 {champion.releasePatch}에서 챔피언의 길에 합류했습니다.</p>
           )}

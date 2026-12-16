@@ -2,31 +2,59 @@
 import { GuideText } from "./guide-text";
 import Image from "next/image";
 import { useState } from "react";
-import { powers, positions, stars } from "@/content/guides/swain/game-data";
+import type { Profile, Sky } from "@/content/guides/types";
 
-export function Constellation() {
+export function Constellation({
+  sky,
+  slug,
+  viewport,
+}: {
+  sky: Sky;
+  slug: string;
+  viewport: Profile["viewport"];
+}) {
+  const { powers, positions, bonus } = sky;
+  const stars = [...powers.map(([, name, effect]) => [name, effect]), ...bonus];
+  const [left, top, width, height] = viewport;
+  const wide = width > height * 1.5;
   const [selected, select] = useState(0);
   return (
-    <div className="grid items-center gap-5 md:grid-cols-[1.2fr_1fr]">
-      <div className="relative aspect-square overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]">
+    <div
+      className={
+        wide ? "grid gap-5" : "grid items-center gap-5 md:grid-cols-[1.2fr_1fr]"
+      }
+    >
+      <div
+        style={{ aspectRatio: width + "/" + height }}
+        className="relative overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
+      >
         <Image
-          src="/lor/constellations/swain.png"
+          src={`/lor/constellations/${slug}.png`}
           alt=""
           unoptimized
           width={2048}
           height={1024}
-          className="absolute top-[-6.75%] left-[-120%] w-[256%] max-w-none opacity-80"
+          className="absolute max-w-none opacity-80"
+          style={{
+            left: (-100 * left) / width + "%",
+            top: (100 * (top - 1024)) / height + "%",
+            width: 204800 / width + "%",
+          }}
         />
         {positions.map(([x, y], i) => (
           <button
             key={i}
-            style={{ left: (x - 960) / 8 + "%", top: (970 - y) / 8 + "%" }}
-            aria-label={(i < 6 ? i + 1 + "성 " : "") + stars[i][0]}
+            style={{
+              left: (100 * (x - left)) / width + "%",
+              top: (100 * (top - y)) / height + "%",
+              width: wide ? "clamp(22px,5%,44px)" : "9%",
+            }}
+            aria-label={(i < powers.length ? i + 1 + "성 " : "") + stars[i][0]}
             aria-pressed={i === selected}
             onClick={() => select(i)}
-            className="group absolute grid size-[9%] min-h-6 min-w-6 -translate-1/2 place-items-center rounded-full"
+            className="group absolute grid aspect-square min-h-6 min-w-6 -translate-1/2 place-items-center rounded-full"
           >
-            {i < 6 ? (
+            {i < powers.length ? (
               <span className="grid size-full place-items-center rounded-full border border-[#ffdc86] bg-[#251621] text-sm font-bold text-[#ffdf94] shadow-[0_0_12px_#ffc456] group-aria-pressed:bg-[#ffda86] group-aria-pressed:text-black group-aria-pressed:ring-2 group-aria-pressed:ring-white">
                 {i + 1}
               </span>
@@ -38,7 +66,7 @@ export function Constellation() {
           </button>
         ))}
       </div>
-      <div>
+      <div className={wide ? "md:grid md:grid-cols-2 md:gap-x-8" : ""}>
         <p className="mb-4 text-sm text-[#c7bdaf]">
           별을 선택하면 해당 능력을 확인할 수 있습니다.
         </p>
@@ -63,9 +91,16 @@ export function Constellation() {
             </button>
           ))}
         </div>
-        <div aria-live="polite" className="mt-5 min-h-36">
+        <div
+          aria-live="polite"
+          className={
+            wide
+              ? "mt-5 min-h-36 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0"
+              : "mt-5 min-h-36"
+          }
+        >
           <p className="text-sm text-[#d6ad66]">
-            {selected < 6
+            {selected < powers.length
               ? selected + 1 + "성 능력"
               : selected < 11
                 ? "추가 별"

@@ -32,7 +32,7 @@ export function Contents() {
   }, []);
   return (
     <nav
-      aria-label="스웨인 공략 목차"
+      aria-label="챔피언 공략 목차"
       className="flex border-b border-[#d8b37644] bg-[#14151ff5] lg:flex-col lg:gap-1 lg:border-0 lg:bg-transparent"
     >
       {sections.map(([id, label]) => (

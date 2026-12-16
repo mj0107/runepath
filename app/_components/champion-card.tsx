@@ -2,6 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 import { artwork, currentPatch, regionLogo, type Champion } from "../catalog";
 
+const publishedGuides: Record<string, string> = {
+  "02NX007": "swain",
+  "98RU004": "fiddlesticks",
+};
 const crops: Record<string, string> = {
   "01PZ040": "[transform:scale(1.23)_translateY(-8%)]",
   "06BC015": "scale-[1.18] origin-[50%_20%]",
@@ -70,8 +74,9 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
       />
     </>
   );
-  return id === "02NX007" ? (
-    <Link href="/champions/swain" className={className} aria-label={label}>
+  const slug = publishedGuides[id];
+  return slug ? (
+    <Link href={`/champions/${slug}`} className={className} aria-label={label}>
       {content}
     </Link>
   ) : (

@@ -1,9 +1,15 @@
 "use client";
 import Image from "next/image";
 import { useState } from "react";
-import preview from "@/content/guides/swain/preview.generated.json";
+import type { Profile } from "@/content/guides/types";
 
-export function CardPreview() {
+export function CardPreview({
+  preview,
+  note,
+}: {
+  preview: Profile["preview"];
+  note?: string;
+}) {
   const [upgraded, setUpgraded] = useState(false);
   const card = preview[Number(upgraded)];
   return (
@@ -29,6 +35,9 @@ export function CardPreview() {
           </button>
         ))}
       </figcaption>
+      {note && (
+        <p className="mt-2 text-center text-xs text-[#c3bdb8]">{note}</p>
+      )}
     </figure>
   );
 }

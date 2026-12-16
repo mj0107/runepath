@@ -3,10 +3,18 @@ import { GuideText } from "./guide-text";
 import Image from "next/image";
 import { useState } from "react";
 import type { ReactNode } from "react";
-import { builds } from "@/content/guides/swain/guide";
+import type { Build } from "@/content/guides/types";
 import { relics } from "@/content/glossary/relics";
 
-export function RelicBuilds({ links }: { links: ReactNode[] }) {
+export function RelicBuilds({
+  links,
+  builds,
+  cardId,
+}: {
+  links: ReactNode[];
+  builds: readonly Build[];
+  cardId: string;
+}) {
   const [index, setIndex] = useState(0);
   const build = builds[index];
   return (
@@ -26,7 +34,7 @@ export function RelicBuilds({ links }: { links: ReactNode[] }) {
       <div aria-live="polite">
         <div className="mt-6 flex items-center bg-[radial-gradient(ellipse_at_left,#19394f88,transparent_72%)]">
           <Image
-            src="/lor/cards/02NX007.png"
+            src={`/lor/cards/${cardId}.png`}
             width={680}
             height={1024}
             alt=""
@@ -35,7 +43,7 @@ export function RelicBuilds({ links }: { links: ReactNode[] }) {
           />
           <ul className="relative flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
             {build.slots.map((id, slot) => {
-              const { name, effect, epic } = relics[id];
+              const { name, effect, rarity } = relics[id];
               return (
                 <li className="flex items-center gap-3 py-4" key={slot}>
                   <Image
@@ -50,9 +58,13 @@ export function RelicBuilds({ links }: { links: ReactNode[] }) {
                     <h3 className="font-bold text-[#fff0d6]">
                       {name}{" "}
                       <span
-                        className={`ms-1 text-xs ${epic ? "text-fuchsia-300" : "text-sky-300"}`}
+                        className={`ms-1 text-xs ${rarity === "Epic" ? "text-fuchsia-300" : rarity === "Rare" ? "text-sky-300" : "text-emerald-300"}`}
                       >
-                        {epic ? "서사급" : "희귀급"}
+                        {rarity === "Epic"
+                          ? "서사급"
+                          : rarity === "Rare"
+                            ? "희귀급"
+                            : "일반급"}
                       </span>
                     </h3>
                     <p className="mt-1 text-sm leading-relaxed whitespace-pre-line text-[#ccc9ca]">
