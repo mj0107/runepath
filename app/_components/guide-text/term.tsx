@@ -39,7 +39,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
       if (e.key === "Escape") close();
     };
     const outside = (e: PointerEvent) => {
-      if (e.target !== document.getElementById(id)) close();
+      if (!document.getElementById(id)?.contains(e.target as Node)) close();
     };
     window.addEventListener("keydown", escape);
     window.addEventListener("pointerdown", outside);
@@ -81,7 +81,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
           className={
             "pointer-events-none fixed z-50 block text-center text-sm leading-relaxed font-normal drop-shadow-xl " +
             (entry.kind !== "card"
-              ? "overflow-hidden rounded-md border border-[#b49259] bg-[#101925] p-3 text-[#eee4d4]"
+              ? "overflow-y-auto overscroll-contain rounded-md border border-[#b49259] bg-[#101925] p-3 text-[#eee4d4]"
               : "")
           }
         >
