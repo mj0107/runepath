@@ -291,3 +291,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/spirit-blossom-kindred.png](https://wiki.leagueoflegends.com/en-us/images/SpiritBlossomKindred_TPoC_Constellation.png) / LoR 위키
 - [constellations/spirit-blossom-teemo.png](https://wiki.leagueoflegends.com/en-us/images/SpiritBlossomTeemo_TPoC_Constellation.png) / LoR 위키
 - [constellations/ornn.png](https://wiki.leagueoflegends.com/en-us/images/Ornn_TPoC_Constellation.png) / LoR 위키
+- [constellations/warwick.png](https://wiki.leagueoflegends.com/en-us/images/Warwick_TPoC_Constellation.png) / LoR 위키
