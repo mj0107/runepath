@@ -271,3 +271,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/viktor.png](https://wiki.leagueoflegends.com/en-us/images/Viktor_TPoC_Constellation.png) / LoR 위키
 - [constellations/samira.png](https://wiki.leagueoflegends.com/en-us/images/Samira_TPoC_Constellation.png) / LoR 위키
 - [constellations/sett.png](https://wiki.leagueoflegends.com/en-us/images/Sett_TPoC_Constellation.png) / LoR 위키
+- [constellations/shyvana.png](https://wiki.leagueoflegends.com/en-us/images/Shyvana_TPoC_Constellation.png) / LoR 위키

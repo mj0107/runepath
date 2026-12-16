@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 쉬바나",
+  "url": "https://runeterrarelics.com/champions/shyvana/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "epic-item-stacker-c6": [
+      "R0061",
+      "R0052",
+      "R0052"
+    ],
+    "tactical-striker-c3-rare-relics": [
+      "R0020",
+      "R0040",
+      "R0001"
+    ]
+  }
+}
