@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 야스오",
+  "url": "https://runeterrarelics.com/champions/yasuo/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "basic-stun-stall": [
+      "R0103",
+      "R0061",
+      "R0031"
+    ],
+    "accessible-control-3-star": [
+      "R0018",
+      "R0007",
+      "R0031"
+    ]
+  }
+}
