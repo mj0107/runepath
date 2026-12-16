@@ -36,7 +36,7 @@ export function CardPreview({
         ))}
       </figcaption>
       {note && (
-        <p className="mt-2 text-center text-xs text-[#c3bdb8]">{note}</p>
+        <p className="mt-2 text-center text-[0.8125rem] text-[#c3bdb8]">{note}</p>
       )}
     </figure>
   );

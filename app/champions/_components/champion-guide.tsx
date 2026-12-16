@@ -18,7 +18,7 @@ import { sources } from "@/content/sources";
 
 function References({ ids }: { ids: readonly Reference[] }) {
   return (
-    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#c3bdb8]">
+    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[0.8125rem] text-[#c3bdb8]">
       {ids
         .map((id) => (typeof id === "string" ? sources[id] : id))
         .map(({ url, title }) => (
@@ -205,7 +205,7 @@ export function ChampionGuide({
           </aside>
           <article
             id="main"
-            className="min-w-0 space-y-14 pt-7 pb-16 text-[0.9375rem] leading-[1.75] font-normal text-pretty break-keep lg:pt-3"
+            className="min-w-0 space-y-14 pt-7 pb-16 text-base leading-[1.75] font-normal text-pretty break-keep lg:pt-3"
           >
             <section
               id="overview"

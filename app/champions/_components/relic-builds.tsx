@@ -63,7 +63,7 @@ export function RelicBuilds({
               onClick={() => setIndex(i)}
             >
               <span className="leading-snug">{title}</span>
-              <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 text-xs font-medium tabular-nums">
+              <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 text-[0.8125rem] font-medium tabular-nums">
                 {summary.map(([rarity, count], j) => (
                   <span
                     key={rarity}
@@ -118,7 +118,7 @@ export function RelicBuilds({
                         {name}
                       </Link>{" "}
                       <span
-                        className={`ms-1 text-xs ${rarityTextColors[rarityKey]}`}
+                        className={`ms-1 text-[0.8125rem] ${rarityTextColors[rarityKey]}`}
                       >
                         {rarityLabels[rarityKey]}
                       </span>

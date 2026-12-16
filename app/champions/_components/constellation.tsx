@@ -151,7 +151,7 @@ export function Constellation({
               onClick={() => select(i)}
               aria-pressed={selected === i}
               aria-label={`${i + 1}성 ${name} 효과`}
-              className="border-b-2 border-transparent pb-2 text-xs text-[#c3b9af] aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
+              className="border-b-2 border-transparent pb-2 text-[0.8125rem] text-[#c3b9af] aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
             >
               <Image
                 src={"/lor/powers/" + id + ".png"}
@@ -230,7 +230,7 @@ export function Constellation({
             href={sky.source}
             target="_blank"
             rel="noreferrer"
-            className="mt-2 inline-block text-xs text-[#c3bdb8] underline underline-offset-4"
+            className="mt-2 inline-block text-[0.8125rem] text-[#c3bdb8] underline underline-offset-4"
           >
             LoR 위키 별자리 비용표 ↗
           </a>
