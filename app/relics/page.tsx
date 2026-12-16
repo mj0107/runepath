@@ -1,0 +1,26 @@
+import { Suspense } from "react";
+import { getRelicDirectory } from "./data";
+import {
+  RelicDirectory,
+  RelicDirectoryFallback,
+} from "./_components/relic-directory";
+
+export const metadata = {
+  title: "유물 도감 | runepath",
+  description:
+    "챔피언의 길 유물별 추천 챔피언과 추천 유물 조합을 찾아보세요.",
+};
+
+export default async function RelicsPage() {
+  const { items, relicNames } = await getRelicDirectory();
+
+  return (
+    <Suspense
+      fallback={
+        <RelicDirectoryFallback items={items} relicNames={relicNames} />
+      }
+    >
+      <RelicDirectory items={items} relicNames={relicNames} />
+    </Suspense>
+  );
+}
