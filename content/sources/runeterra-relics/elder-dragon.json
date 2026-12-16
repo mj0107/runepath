@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 장로 드래곤",
+  "url": "https://runeterrarelics.com/champions/elder-dragon/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-unstoppable-behemoth": [
+      "R0082",
+      "R0108",
+      "R0066"
+    ],
+    "titanic-spellweaver": [
+      "R0015",
+      "R0037",
+      "R0048"
+    ]
+  }
+}
