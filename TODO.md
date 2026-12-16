@@ -16,3 +16,4 @@
 - [ ] [블라디미르](https://wiki.leagueoflegends.com/en-us/LoR:Vladimir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [소라카](https://wiki.leagueoflegends.com/en-us/LoR:Soraka/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [쉔](https://wiki.leagueoflegends.com/en-us/LoR:Shen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [아지르](https://wiki.leagueoflegends.com/en-us/LoR:Azir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인

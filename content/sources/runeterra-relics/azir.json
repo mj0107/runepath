@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 아지르",
+  "url": "https://runeterrarelics.com/champions/azir/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-ascendant-swarm": [
+      "R0064",
+      "R0043",
+      "R0043"
+    ],
+    "shuriman-sacrifice-c6-alternative": [
+      "R0060",
+      "R0053",
+      "R0001"
+    ]
+  }
+}
