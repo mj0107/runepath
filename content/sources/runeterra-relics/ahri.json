@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 아리",
+  "url": "https://runeterrarelics.com/champions/ahri/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "infinite-fortune-c6-optimal": [
+      "R0061",
+      "R0062",
+      "R0065"
+    ],
+    "fated-overwhelm": [
+      "R0058",
+      "R0037",
+      "R0113"
+    ]
+  }
+}

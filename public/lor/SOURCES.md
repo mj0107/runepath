@@ -273,3 +273,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/sett.png](https://wiki.leagueoflegends.com/en-us/images/Sett_TPoC_Constellation.png) / LoR 위키
 - [constellations/shyvana.png](https://wiki.leagueoflegends.com/en-us/images/Shyvana_TPoC_Constellation.png) / LoR 위키
 - [constellations/thresh.png](https://wiki.leagueoflegends.com/en-us/images/Thresh_TPoC_Constellation.png) / LoR 위키
+- [constellations/ahri.png](https://wiki.leagueoflegends.com/en-us/images/Ahri_TPoC_Constellation.png) / LoR 위키

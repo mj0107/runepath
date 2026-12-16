@@ -42,4 +42,5 @@ export const publishedGuides: Record<string, string> = {
   "01IO032": "shen",
   "03DE011": "shyvana",
   "01SI052": "thresh",
+  "05IO004": "ahri",
 };
