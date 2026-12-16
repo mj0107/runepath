@@ -11,6 +11,7 @@ from urllib.parse import quote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 WIKI = "https://wiki.leagueoflegends.com/en-us/"
 CURRENCY = {
+    "Champion_Fragment": "championFragments",
     "Wild_Fragment": "fragments",
     "Star_Crystal": "starCrystals",
     "Nova_Crystal": "novaCrystals",
@@ -40,12 +41,15 @@ class WikiPage(HTMLParser):
         if tag == "tr":
             self.row = []
         elif self.row is not None and tag in ("td", "th"):
-            self.cell = {"text": "", "icons": []}
+            self.cell = {"text": "", "icons": [], "cards": []}
             self.row.append(self.cell)
         elif self.cell is not None and tag == "img":
-            match = re.search(r"/(PoC_\w+_icon|P\d+)\.png\b", attrs.get("src", ""))
+            match = re.search(r"/(PoC_\w+_icon|[PIR]\d+)\.png\b", attrs.get("src", ""))
             if match:
                 self.cell["icons"].append(match[1])
+
+        if self.cell is not None and "data-param" in attrs:
+            self.cell["cards"].extend(re.findall(r"\b\d{2}[A-Z]{2}\d{3}(?:T\d+)?\b", attrs["data-param"]))
 
     def handle_data(self, data):
         if self.cell is not None:
@@ -59,64 +63,96 @@ class WikiPage(HTMLParser):
             self.row = None
 
 
-def costs_by_key(rows):
-    costs = {}
+def table_nodes(rows):
+    result = []
     for row in rows:
-        if len(row) not in (3, 4):
+        if len(row) not in (3, 4) or not row[1]["icons"]:
             continue
         cell = row[1]
-        if not any(icon.startswith("PoC_") for icon in cell["icons"]):
-            continue
-        key = (next(icon for icon in row[2]["icons"] if re.fullmatch(r"P\d+", icon))
-               if len(row) == 4 else " ".join(row[0]["text"].split()))
-        amounts = [int(n.strip()) for n in cell["text"].split("+")]
         currencies = [CURRENCY[icon[4:-5]] for icon in cell["icons"]]
+        amounts = [int(n.strip()) for n in cell["text"].split("+")]
         if (len(amounts) != len(currencies) or len(set(currencies)) != len(currencies)
-                or key in costs or any(n <= 0 for n in amounts)):
-            raise ValueError(f"Invalid cost for {key}: {cell}")
-        costs[key] = dict(zip(currencies, amounts))
-    return costs
+                or any(n <= 0 for n in amounts)):
+            raise ValueError(f"Invalid cost: {cell}")
+        title = " ".join(row[0]["text"].split())
+        if len(row) == 4:
+            icon = row[2]["icons"][0]
+            title = "Rune Star" if icon == "PoC_Rune_Star_icon" else icon
+            if title != "Rune Star" and not re.fullmatch(r"P\d+", title):
+                raise ValueError(title)
+        result.append(dict(title=title, cost=dict(zip(currencies, amounts)),
+                           text=" ".join(row[-1]["text"].split()), icons=row[-1]["icons"],
+                           cards=row[-1]["cards"]))
+    return result
 
 
-def parse_constellation(html):
+def parse_constellation(html, details=False):
     page = WikiPage()
     page.feed(html)
     page.close()
-    chart, = [m for m in page.maps if "Constellation" in m["mapImage"]]
-    if chart["coordinateOrder"] != "xy" or chart["mapBounds"][0] != [0, 0]:
-        raise ValueError("Unsupported map coordinates")
-    height, width = chart["mapBounds"][1]
-    costs = costs_by_key(page.rows)
-    icons = {item["id"]: item.get("icon") for item in chart["categories"]}
-    powers, bonuses = {}, {}
-    for marker in chart["markers"]:
+    chart = next((m for m in page.maps if "Constellation" in m["mapImage"]), None)
+    rows = table_nodes(page.rows)
+    powers = [r["title"] for r in rows if re.fullmatch(r"P\d+", r["title"])]
+    if not powers or len(set(powers)) != len(powers):
+        raise ValueError("Invalid star powers")
+    image = None
+    width, height = 2048, 1024
+    if chart and len(chart["markers"]) == len(rows):
+        if chart["coordinateOrder"] != "xy" or chart["mapBounds"][0] != [0, 0]:
+            raise ValueError("Unsupported map coordinates")
+        height, width = chart["mapBounds"][1]
+        name = chart["mapImage"].split("?")[0].replace(" ", "_")
+        if "/" in name or not name.endswith(".png"):
+            raise ValueError(name)
+        image = WIKI+"images/"+quote(name)
+        icons = {item["id"]: item.get("icon") for item in chart["categories"]}
+        markers = chart["markers"]
+    else:
+        # A three-star map may remain after a six-star update. Keep the verified table.
+        markers = [dict(categoryId="Power"+str(powers.index(r["title"])+1)
+                        if r["title"] in powers else
+                        "Celestial" if r["title"].startswith("Celestial") else "Bonus",
+                        popup=dict(title=r["title"]), position=None) for r in rows]
+    nodes, bonuses, extra = {}, {}, {}
+    for marker in markers:
         category = marker["categoryId"]
-        x, y = marker["position"]
-        if not (0 <= x <= width and 0 <= y <= height):
-            raise ValueError(f"Invalid marker {x}, {y}")
-        if re.fullmatch(r"Power\d+", category):
-            rank = int(category[5:])
-            key = Path(icons[category]).stem
-            if rank in powers or not re.fullmatch(r"P\d+", key):
-                raise ValueError(f"Invalid power {category}")
-            powers[rank] = key
-        elif category in ("Bonus", "Celestial"):
-            key = marker["popup"]["title"]
+        pos = marker["position"]
+        if pos and not (0 <= pos[0] <= width and 0 <= pos[1] <= height):
+            raise ValueError(pos)
+        title = marker["popup"]["title"]
+        if category.startswith("Power"):
+            title = powers[int(category[5:])-1]
+            if image and Path(icons[category]).stem != title:
+                raise ValueError((category, title, icons[category]))
+        candidates = [r for r in rows if r["title"] == title]
+        if not candidates:
+            raise ValueError(title)
+        if len(candidates) > 1 and image:
+            # Identically named bonus stars may grant different items or cost different amounts.
+            desc = marker["popup"]["description"]
+            def score(row):
+                return (sum(i in desc for i in row["icons"]),
+                        len(set(re.findall(r"\w+",desc.lower())) &
+                            set(re.findall(r"\w+",row["text"].lower()))))
+            candidates.sort(key=score, reverse=True)
+            if score(candidates[0]) == score(candidates[1]):
+                raise ValueError("Ambiguous star: "+title)
+        row = candidates[0]
+        rows.remove(row)
+        key = title
+        suffix = 1
+        while key in nodes:
+            suffix += 1
+            key = f"{title} #{suffix}"
+        if title not in powers:
             bonuses[key] = category
-        else:
-            raise ValueError(category)
-        marker["key"] = key
-    if sorted(powers) != list(range(1, len(powers)+1)) or not powers:
-        raise ValueError("Missing power rank")
-    nodes = {m["key"]: {"position": m["position"], "cost": costs[m["key"]]}
-             for m in chart["markers"]}
-    if len(nodes) != len(chart["markers"]) or set(nodes) != set(costs):
-        raise ValueError("Map and cost table do not match")
-    name = chart["mapImage"].replace(" ", "_")
-    if "/" in name or not name.endswith(".png"):
-        raise ValueError(name)
-    return dict(image=WIKI+"images/"+quote(name), width=width, height=height,
-                powerIds=[powers[i] for i in sorted(powers)], bonuses=bonuses, nodes=nodes)
+            extra[key] = row
+        nodes[key] = dict(position=pos, cost=row["cost"])
+    if rows:
+        raise ValueError("Unmatched costs")
+    result = dict(image=image, width=width, height=height, powerIds=powers,
+                  bonuses=bonuses, nodes=nodes)
+    return (result, extra) if details else result
 
 
 def fetch(url):
@@ -131,16 +167,18 @@ def prepare(slug):
     if not url.startswith(WIKI+"LoR:") or not urlsplit(url).path.endswith("/PoC"):
         raise ValueError(url)
     chart = parse_constellation(fetch(url).decode())
-    image = fetch(chart["image"])
-    if (not image.startswith(b"\x89PNG\r\n\x1a\n") or
+    image = fetch(chart["image"]) if chart["image"] else None
+    if image and (not image.startswith(b"\x89PNG\r\n\x1a\n") or
             struct.unpack(">II", image[16:24]) != (chart["width"], chart["height"])):
         raise ValueError(f"Unexpected image for {slug}")
     folder = ROOT / "content/guides" / slug
     result = "// Generated by scripts/constellations.py\nexport default " + json.dumps(
         {"source": url+"#Stars_List", **chart}, indent=2, ensure_ascii=False) + " as const;\n"
     print(slug, len(chart["nodes"]), "nodes", chart["image"])
-    return {folder / "constellation.generated.ts": result.encode(),
-            ROOT / "public/lor/constellations" / (slug+".png"): image}
+    files = {folder / "constellation.generated.ts": result.encode()}
+    if image:
+        files[ROOT / "public/lor/constellations" / (slug+".png")] = image
+    return files
 
 
 if __name__ == "__main__":

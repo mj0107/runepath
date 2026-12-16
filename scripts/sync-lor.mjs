@@ -8,8 +8,10 @@ const data = loadDragon({ offline, refresh });
 const { byId, byName } = indexDragon(data);
 const read = (file) => readFileSync(file, "utf8");
 const json = (file) => JSON.parse(read(file));
-const output = (path, value) =>
-  save(path, JSON.stringify(value, null, 2) + "\n");
+const output = (path, value) => {
+  const body = JSON.stringify(value, null, 2) + "\n";
+  if (!existsSync(path) || read(path) !== body) save(path, body);
+};
 const root = "content/glossary";
 const used = new Map();
 const guides = [];
@@ -46,7 +48,9 @@ function collect(folder) {
       config.exclude?.includes(name)
     )
       continue;
-    const candidates = rows.filter((r) => r.kind !== "power");
+    const candidates = rows.filter(
+      (r) => r.kind !== "power" && !(config.explicitCards && r.kind === "card"),
+    );
     const entry =
       candidates.find((r) => r.kind === "item" || r.kind === "relic") ??
       candidates.find((r) => r.collectible) ??
@@ -79,7 +83,7 @@ function collect(folder) {
     const card = byId.get(id);
     if (card?.kind !== "card") throw Error("Unknown card " + id);
     used.set(id, card);
-    return { id, alt: card.alt };
+    return { id, alt: card.alt, label: config.labels?.[id] };
   });
   guides.push({ folder, cards, preview });
 }
@@ -102,8 +106,10 @@ for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
   const path = "public/lor/" + kind + "s/" + id + ".png";
   sources[path] = src;
   if (!existsSync(path) || refresh || previous[path] !== src) {
-    if (offline) throw Error("Missing " + path);
-    const image = download(src);
+    const cached = ".cache/lor/" + src.split("dd.b.pvp.net/")[1];
+    const available = existsSync(cached) && !refresh;
+    if (offline && !available) throw Error("Missing " + path);
+    const image = available ? readFileSync(cached) : download(src);
     if (image.toString("hex", 0, 8) !== "89504e470d0a1a0a") throw Error(src);
     save(path, image);
   }

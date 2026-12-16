@@ -2,10 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { artwork, currentPatch, regionLogo, type Champion } from "../catalog";
 
-const publishedGuides: Record<string, string> = {
-  "02NX007": "swain",
-  "98RU004": "fiddlesticks",
-};
+import { publishedGuides } from "../published-guides";
+
 const crops: Record<string, string> = {
   "01PZ040": "[transform:scale(1.23)_translateY(-8%)]",
   "06BC015": "scale-[1.18] origin-[50%_20%]",

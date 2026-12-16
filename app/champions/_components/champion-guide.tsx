@@ -13,22 +13,25 @@ import type {
   Guide,
   Sky,
 } from "@/content/guides/types";
-import { sources, type SourceId } from "@/content/sources";
+import type { Reference } from "@/content/guides/types";
+import { sources } from "@/content/sources";
 
-function References({ ids }: { ids: readonly SourceId[] }) {
+function References({ ids }: { ids: readonly Reference[] }) {
   return (
     <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#c3bdb8]">
-      {ids.map((id) => (
-        <a
-          key={id}
-          className="underline underline-offset-4"
-          href={sources[id].url}
-          target="_blank"
-          rel="noreferrer"
-        >
-          {sources[id].title} ↗
-        </a>
-      ))}
+      {ids
+        .map((id) => (typeof id === "string" ? sources[id] : id))
+        .map(({ url, title }) => (
+          <a
+            key={url}
+            className="underline underline-offset-4"
+            href={url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {title} ↗
+          </a>
+        ))}
     </div>
   );
 }
@@ -50,6 +53,11 @@ function Profile({ profile }: { profile: ChampionProfile }) {
           fill
           alt=""
           unoptimized
+          style={
+            profile.focus
+              ? { objectPosition: profile.focus + "% center" }
+              : undefined
+          }
           className={profile.crop + " object-cover"}
         />
       </div>
@@ -249,6 +257,7 @@ export function ChampionGuide({
               <References ids={references.acquisition} />
             </section>
             <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-[#b9995c55] pt-5 text-sm text-[#c3bdb8]">
+              <span>운영과 투자 추천은 runepath 편집 의견입니다.</span>
               <span>runepath 편집본 v{revision.version}</span>
               <span>기준 패치 {revision.patch}</span>
               <span>검토일 {revision.reviewedAt}</span>

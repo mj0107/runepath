@@ -2,6 +2,7 @@ import type { SourceId } from "@/content/sources";
 import type { relics } from "@/content/glossary/relics";
 import type { constellation } from "./stars";
 
+export type Reference = SourceId | { url: string; title: string };
 type RelicId = keyof typeof relics;
 export type Build = {
   id: string;
@@ -9,7 +10,7 @@ export type Build = {
   condition: string;
   tip: string;
   slots: readonly [RelicId, RelicId, RelicId];
-  sources: readonly SourceId[];
+  sources: readonly Reference[];
 };
 export type Profile = {
   slug: string;
@@ -19,8 +20,9 @@ export type Profile = {
   style: string;
   difficulty: 1 | 2 | 3 | 4;
   crop: string;
+  focus?: number;
   viewport: readonly [number, number, number, number];
-  preview: readonly { id: string; alt: string }[];
+  preview: readonly { id: string; alt: string; label?: string }[];
   cardNote?: string;
   cards: Record<string, { id: string; description: string }>;
   aliases?: Record<string, string>;
@@ -29,7 +31,7 @@ export type Guide = {
   revision: { version: string; patch: string; reviewedAt: string };
   references: Record<
     "overview" | "growth" | "acquisition",
-    readonly SourceId[]
+    readonly Reference[]
   >;
   overview: { headline: string; intro: string; win: string };
   tactics: readonly (readonly string[])[];

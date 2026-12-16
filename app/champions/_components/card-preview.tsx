@@ -10,8 +10,8 @@ export function CardPreview({
   preview: Profile["preview"];
   note?: string;
 }) {
-  const [upgraded, setUpgraded] = useState(false);
-  const card = preview[Number(upgraded)];
+  const [index, setIndex] = useState(0);
+  const card = preview[index];
   return (
     <figure className="mx-auto w-full max-w-[272px]">
       <Image
@@ -24,14 +24,14 @@ export function CardPreview({
         alt={card.alt}
       />
       <figcaption className="mt-3 flex justify-center gap-1.5 text-sm">
-        {["기본 카드", "레벨 업"].map((label, i) => (
+        {preview.map(({ label, id }, i) => (
           <button
-            key={label}
-            aria-pressed={upgraded === Boolean(i)}
-            onClick={() => setUpgraded(Boolean(i))}
+            key={id}
+            aria-pressed={index === i}
+            onClick={() => setIndex(i)}
             className="min-h-10 flex-1 border-b border-[#83745566] text-[#bdb7af] aria-pressed:border-[#ffd483] aria-pressed:bg-linear-to-t aria-pressed:from-[#dba55122] aria-pressed:text-[#ffda91]"
           >
-            {label}
+            {label ?? ["기본 카드", "레벨 업", "초월"][i]}
           </button>
         ))}
       </figcaption>

@@ -12,15 +12,25 @@ export function itemBonus(target: string, id: keyof typeof items) {
 }
 
 type Cost = Partial<
-  Record<"fragments" | "starCrystals" | "novaCrystals" | "gemstones", number>
+  Record<
+    | "championFragments"
+    | "fragments"
+    | "starCrystals"
+    | "novaCrystals"
+    | "gemstones",
+    number
+  >
 >;
 type Chart = {
   width: number;
   height: number;
   source: string;
   powerIds: readonly (keyof typeof abilityData)[];
-  bonuses: Record<string, "Bonus" | "Celestial">;
-  nodes: Record<string, { position: readonly [number, number]; cost: Cost }>;
+  bonuses: Record<string, "Bonus" | "Celestial" | "Rune" | "Gifts">;
+  nodes: Record<
+    string,
+    { position: readonly [number, number] | null; cost: Cost }
+  >;
 };
 export function constellation<T extends Chart>(
   map: T,
