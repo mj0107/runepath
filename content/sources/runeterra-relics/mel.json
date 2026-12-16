@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 멜",
+  "url": "https://runeterrarelics.com/champions/mel/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "chase-gun-spam": [
+      "R0061",
+      "R0021",
+      "R0021"
+    ],
+    "rare-relics-only-control": [
+      "R0048",
+      "R0015",
+      "R0020"
+    ]
+  }
+}
