@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 소라카",
+  "url": "https://runeterrarelics.com/champions/soraka/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "rapid-rally-engine": [
+      "R0153",
+      "R0122",
+      "R0159"
+    ],
+    "starforged-scaling": [
+      "R0122",
+      "R0091",
+      "R0082"
+    ]
+  }
+}
