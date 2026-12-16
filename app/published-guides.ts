@@ -56,4 +56,5 @@ export const publishedGuides: Record<string, string> = {
   "01SI053": "elise",
   "98SB030": "spirit-blossom-master-yi",
   "98SB020": "spirit-blossom-ahri",
+  "98SB037": "spirit-blossom-yasuo",
 };

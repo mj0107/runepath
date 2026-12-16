@@ -286,3 +286,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/elise.png](https://wiki.leagueoflegends.com/en-us/images/Elise_TPoC_Constellation.png) / LoR 위키
 - [constellations/spirit-blossom-master-yi.png](https://wiki.leagueoflegends.com/en-us/images/SpiritBlossomMasterYi_TPoC_Constellation.png) / LoR 위키
 - [constellations/spirit-blossom-ahri.png](https://wiki.leagueoflegends.com/en-us/images/SpiritBlossomAhri_TPoC_Constellation.png) / LoR 위키
+- [constellations/spirit-blossom-yasuo.png](https://wiki.leagueoflegends.com/en-us/images/SpiritBlossomYasuo_TPoC_Constellation.png) / LoR 위키
