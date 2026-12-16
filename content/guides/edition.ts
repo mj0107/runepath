@@ -24,7 +24,11 @@ export function edition(
   content: Editorial,
   refs: {
     wiki: Reference;
-    relicGuide: Reference;
+    relicGuide: {
+      title: string;
+      url: string;
+      builds: Record<string, string[]>;
+    };
     regional?: Reference;
     cardSet: Reference;
   },
@@ -32,6 +36,7 @@ export function edition(
   const strategy = refs.regional
     ? [refs.regional, refs.relicGuide]
     : [refs.relicGuide];
+  const anchors = Object.keys(refs.relicGuide.builds);
   return {
     ...content,
     references: {
@@ -42,9 +47,29 @@ export function edition(
     builds: content.builds.map((build, index) => ({
       ...build,
       id: "build-" + index,
-      sources: [refs.relicGuide],
+      condition: [
+        build.condition.replace("유물 슬롯 3개", "").replace(/ ?\/ $/, "") ||
+          (/(?:^|-)3-star(?:-|$)/.test(anchors[index]) ? "3성" : ""),
+        ...(["Epic", "Rare", "Common"] as const).map((rarity) => {
+          const count = build.slots.filter(
+            (slot) => relics[slot].rarity === rarity,
+          ).length;
+          const label = { Epic: "서사급", Rare: "희귀급", Common: "일반급" }[
+            rarity
+          ];
+          return count ? label + " " + count + "개" : "";
+        }),
+      ]
+        .filter(Boolean)
+        .join(" / "),
+      sources: [
+        {
+          title: refs.relicGuide.title,
+          url: refs.relicGuide.url + "#build-" + anchors[index],
+        },
+      ],
     })),
-    acquisitionTitle: "유물 교체와 운영",
+    acquisitionTitle: "추천 조합의 출처와 편집 기준",
   };
 }
 

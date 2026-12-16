@@ -8,25 +8,32 @@
 - [ ] 비용은 개별 노드 기준이다. 선행 노드 연결 정보와 경로별 누적 비용은 검증된 링크 데이터가 확보되면 추가한다.
 - [ ] 유물 조합은 커뮤니티 자료 기반이며 모든 조합의 모험별 실전 테스트를 진행하지 않았다. 패치 변경 시 원문과 게임에서 검토한다.
 
+- [ ] 새 공략 88편은 초반 운영과 2성 / 3성 중심으로 작성했다. 4성 이후 투자 효율, 대체 유물별 운영 차이, 별 등급이 명시되지 않은 조합의 최소 조건은 추가 검토한다.
+- [ ] 블라디미르와 킨드레드의 선택형 유물 조합은 세 슬롯이 모두 고정되지 않아 제외했다. 대체 선택지와 중복 장착 가능 여부를 어떻게 표시할지 검토한다.
+- [ ] 영혼의 꽃 선물과 천체 보너스 등 위키에만 있는 보조 노드의 한국어 요약과 적용 지역을 게임에서 대조한다.
+
 ## 챔피언별
-- [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+
+지도 미제공 10명과 3성 지도만 있는 6명을 아래에 구분했다. 후자의 경우 6성 비용표와 별 능력을 표시하고 지도를 보류했다.
+
+- [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [누누와 윌럼프](https://wiki.leagueoflegends.com/en-us/LoR:Nunu_%26_Willump/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [리산드라](https://wiki.leagueoflegends.com/en-us/LoR:Lissandra/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
-- [ ] [베이가](https://wiki.leagueoflegends.com/en-us/LoR:Veigar/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [베이가](https://wiki.leagueoflegends.com/en-us/LoR:Veigar/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [블라디미르](https://wiki.leagueoflegends.com/en-us/LoR:Vladimir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [소라카](https://wiki.leagueoflegends.com/en-us/LoR:Soraka/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [쉔](https://wiki.leagueoflegends.com/en-us/LoR:Shen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [아지르](https://wiki.leagueoflegends.com/en-us/LoR:Azir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [영혼의 꽃 티모](https://wiki.leagueoflegends.com/en-us/LoR:Spirit_Blossom_Teemo/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / Horrific Visage.
 - [ ] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
-- [ ] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
-- [ ] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
+- [ ] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [조이](https://wiki.leagueoflegends.com/en-us/LoR:Zoe/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [징크스](https://wiki.leagueoflegends.com/en-us/LoR:Jinx/PoC#Constellation) / 한국어 카드 미수록 / Pow-Pow
 - [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / The Sheriff of Piltover.
 - [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 한국어 카드 미수록 / House Whump
-- [ ] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
-- [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
+- [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 한국어 카드 미수록 / Poro Nip
 - [ ] [헤카림](https://wiki.leagueoflegends.com/en-us/LoR:Hecarim/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
