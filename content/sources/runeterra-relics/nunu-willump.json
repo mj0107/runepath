@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 누누와 윌럼프",
+  "url": "https://runeterrarelics.com/champions/nunu-willump/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-scaling": [
+      "R0059",
+      "R0092",
+      "R0045"
+    ],
+    "accessible-value": [
+      "R0045",
+      "R0052",
+      "R0013"
+    ]
+  }
+}

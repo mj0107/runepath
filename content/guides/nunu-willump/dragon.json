@@ -1,0 +1,14 @@
+{
+  "preview": [
+    "98FR021",
+    "98FR021T1"
+  ],
+  "explicitCards": true,
+  "include": [
+    "98FR021",
+    "98FR023",
+    "98FR019",
+    "98FR020",
+    "98FR024"
+  ]
+}
