@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 탈리야",
+  "url": "https://runeterrarelics.com/champions/taliyah/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-stoneweaver-printer": [
+      "R0109",
+      "R0017",
+      "R0017"
+    ],
+    "turn-1-plunder": [
+      "R0109",
+      "R0065",
+      "R0104"
+    ]
+  }
+}
