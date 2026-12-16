@@ -1,0 +1,14 @@
+{
+  "preview": [
+    "06SI012",
+    "06SI012T1"
+  ],
+  "explicitCards": true,
+  "include": [
+    "06SI012",
+    "06SI016",
+    "06SI028",
+    "02SI009",
+    "06SI009"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 그웬",
+  "url": "https://runeterrarelics.com/champions/gwen/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "first-turn-execution-c6": [
+      "R0060",
+      "R0050",
+      "R0017"
+    ],
+    "3-star-board-control": [
+      "R0040",
+      "R0017",
+      "R0001"
+    ]
+  }
+}
