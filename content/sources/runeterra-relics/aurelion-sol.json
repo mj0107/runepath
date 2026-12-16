@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 아우렐리온 솔",
+  "url": "https://runeterrarelics.com/champions/aurelion-sol/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "cosmic-symphony": [
+      "R0082",
+      "R0125",
+      "R0086"
+    ],
+    "defenders-of-the-cosmos": [
+      "R0082",
+      "R0125",
+      "R0130"
+    ]
+  }
+}

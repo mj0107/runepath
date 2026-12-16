@@ -43,4 +43,5 @@ export const publishedGuides: Record<string, string> = {
   "03DE011": "shyvana",
   "01SI052": "thresh",
   "05IO004": "ahri",
+  "03MT087": "aurelion-sol",
 };
