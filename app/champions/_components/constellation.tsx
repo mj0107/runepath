@@ -24,7 +24,7 @@ const currencies = {
 
 function UnlockCost({ cost }: { cost: Sky["nodes"][number]["cost"] }) {
   return (
-    <div className="@container mt-4 flex items-center gap-3 border-t border-[#d6ad6633] pt-3 text-sm">
+    <div className="@container mt-4 flex flex-wrap items-center gap-3 border-t border-[#d6ad6633] pt-3 text-sm">
       <span className="text-[#c3bdb8]">해금 비용</span>
       {(Object.keys(currencies) as (keyof typeof currencies)[]).map(
         (key) =>
@@ -71,7 +71,9 @@ export function Constellation({
   return (
     <div
       className={
-        wide ? "grid gap-5" : "grid items-center gap-5 md:grid-cols-[1.2fr_1fr]"
+        wide
+          ? "grid grid-cols-1 gap-5"
+          : "grid grid-cols-1 items-center gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]"
       }
     >
       <div
@@ -131,7 +133,9 @@ export function Constellation({
             ),
         )}
       </div>
-      <div className={wide ? "md:grid md:grid-cols-2 md:gap-x-8" : ""}>
+      <div
+        className={wide ? "min-w-0 md:grid md:grid-cols-2 md:gap-x-8" : "min-w-0"}
+      >
         <p className="mb-4 text-sm text-[#c7bdaf]">
           별을 선택하면 효과와 해금 비용을 확인할 수 있습니다.
         </p>
@@ -206,7 +210,7 @@ export function Constellation({
             <GuideText text={node.name} />
           </h3>
           {/* 같은 칸에 겹쳐 현재 화면에서 가장 긴 설명만큼 공간을 확보한다. */}
-          <div className="mt-3 grid whitespace-pre-line">
+          <div className="mt-3 grid grid-cols-1 whitespace-pre-line [overflow-wrap:anywhere]">
             {nodes.map(({ effect }, i) => (
               <p
                 key={i}
