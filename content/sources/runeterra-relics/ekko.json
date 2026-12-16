@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 에코",
+  "url": "https://runeterrarelics.com/champions/ekko/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "searing-brilliance-combo": [
+      "R0123",
+      "R0061",
+      "R0058"
+    ],
+    "infinite-convergence": [
+      "R0058",
+      "R0113",
+      "R0061"
+    ]
+  }
+}
