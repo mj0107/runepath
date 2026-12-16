@@ -262,3 +262,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/morgana.png](https://wiki.leagueoflegends.com/en-us/images/Morgana_TPoC_Constellation.png) / LoR 위키
 - [constellations/miss-fortune.png](https://wiki.leagueoflegends.com/en-us/images/MissFortune_TPoC_Constellation.png) / LoR 위키
 - [constellations/bard.png](https://wiki.leagueoflegends.com/en-us/images/Bard_TPoC_Constellation.png) / LoR 위키
+- [constellations/varus.png](https://wiki.leagueoflegends.com/en-us/images/Varus_TPoC_Constellation.png) / LoR 위키
