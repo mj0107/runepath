@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 다이애나",
+  "url": "https://runeterrarelics.com/champions/diana/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-turn-one-nuclear-missile": [
+      "R0061",
+      "R0058",
+      "R0113"
+    ],
+    "budget-cascade": [
+      "R0020",
+      "R0013",
+      "R0025"
+    ]
+  }
+}
