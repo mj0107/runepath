@@ -1,4 +1,3 @@
-import keywords from "./keywords.json";
 import items from "./items.generated.json";
 import generatedKeywords from "./keywords.generated.json";
 import { relics } from "./relics";
@@ -14,10 +13,7 @@ export function createGlossary(
   aliases: Record<string, string> = {},
 ) {
   const entries = new Map<string, Entry>();
-  for (const [name, description] of Object.entries({
-    ...generatedKeywords,
-    ...keywords,
-  })) {
+  for (const [name, description] of Object.entries(generatedKeywords)) {
     entries.set(name, { kind: "keyword", name, description });
   }
   for (const [id, { name, effect }] of Object.entries(items)) {
