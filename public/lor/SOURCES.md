@@ -259,3 +259,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/master-yi.png](https://wiki.leagueoflegends.com/en-us/images/MasterYi_TPoC_Constellation.png) / LoR 위키
 - [constellations/mel.png](https://wiki.leagueoflegends.com/en-us/images/Mel_TPoC_Constellation.png) / LoR 위키
 - [constellations/mordekaiser.png](https://wiki.leagueoflegends.com/en-us/images/Mordekaiser_TPoC_Constellation.png) / LoR 위키
+- [constellations/morgana.png](https://wiki.leagueoflegends.com/en-us/images/Morgana_TPoC_Constellation.png) / LoR 위키
