@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 영혼의 꽃 킨드레드",
+  "url": "https://runeterrarelics.com/champions/spirit-blossom-kindred/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-spell-control": [
+      "R0061",
+      "R0020",
+      "R0080"
+    ],
+    "chemtech-duplicator-combo": [
+      "R0048",
+      "R0109",
+      "R0080"
+    ]
+  }
+}
