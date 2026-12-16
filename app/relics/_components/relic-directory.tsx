@@ -48,7 +48,7 @@ function RelicDetailContent({
               {relic.name}
             </h2>
           )}
-          <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs">
+          <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.8125rem]">
             <span className={`font-semibold ${rarityTextColors[relic.rarity]}`}>
               {rarityLabels[relic.rarity]}
             </span>
@@ -58,14 +58,14 @@ function RelicDetailContent({
                 : "추천 조합 없음"}
             </span>
           </div>
-          <p className="mt-2.5 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ddd9d6]">
+          <p className="mt-2.5 text-[0.9375rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ddd9d6]">
             {relic.effect}
           </p>
         </div>
       </div>
 
       <div className="border-t border-[#d6ad6633] pt-4">
-        <h3 className="mb-3 text-sm font-bold text-[#efc578]">
+        <h3 className="mb-3 text-base font-bold text-[#efc578]">
           이 유물을 쓰는 챔피언
         </h3>
         {relic.champions.length === 0 ? (
@@ -96,7 +96,7 @@ function RelicDetailContent({
                         <span className="font-bold text-[#f4bf51]">
                           {champ.name}
                         </span>
-                        <span className="text-xs text-[#cfc7b8]">
+                        <span className="text-[0.8125rem] text-[#cfc7b8]">
                           {champ.region}
                         </span>
                       </div>
@@ -106,7 +106,7 @@ function RelicDetailContent({
                             key={`${build.title}-${idx}`}
                             className="border-t border-[#b9995c26] pt-1.5 first:border-0 first:pt-0"
                           >
-                            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs">
+                            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-sm">
                               <span className="font-semibold text-[#eee4d4]">
                                 {build.title}
                               </span>
@@ -116,7 +116,7 @@ function RelicDetailContent({
                                 </span>
                               )}
                             </div>
-                            <p className="mt-0.5 text-[0.75rem] text-[#bdb7af]">
+                            <p className="mt-0.5 text-[0.8125rem] text-[#bdb7af]">
                               {build.condition}
                             </p>
                             <div className="mt-1.5 flex items-center gap-1.5">
@@ -266,7 +266,7 @@ function RelicDirectoryView({
               <Brand />
             </Link>
             <div className="flex items-center gap-2 border-s border-[#b9995c70] ps-3 desktop:ps-5">
-              <h1 className="text-[0.9375rem] leading-tight font-bold text-[#efe4cd] desktop:text-lg">
+              <h1 className="text-base leading-tight font-bold text-[#efe4cd] desktop:text-lg">
                 유물 도감
               </h1>
               <span
@@ -279,7 +279,7 @@ function RelicDirectoryView({
             </div>
             <Link
               href="/"
-              className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] text-[#efc578] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] desktop:min-h-9 desktop:text-sm"
+              className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-sm text-[#efc578] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] desktop:min-h-9"
             >
               챔피언 목록
             </Link>
@@ -325,7 +325,7 @@ function RelicDirectoryView({
                   type="button"
                   aria-pressed={sort === value}
                   onClick={() => changeFilters(query, rarity, value)}
-                  className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-xs font-semibold text-[#cfc7b8] transition-[background-color,border-color,color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] desktop:min-h-10 desktop:text-[0.8125rem]"
+                  className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold text-[#cfc7b8] transition-[background-color,border-color,color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] desktop:min-h-10"
                 >
                   {label}
                 </button>
@@ -344,11 +344,11 @@ function RelicDirectoryView({
                 type="button"
                 aria-pressed={!rarity}
                 onClick={() => changeFilters(query, "", sort)}
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-xs font-semibold text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9 desktop:text-[0.8125rem]"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9"
               >
                 <span>전체</span>
                 <span
-                  className={`text-xs tabular-nums ${
+                  className={`text-[0.8125rem] tabular-nums ${
                     !rarity ? "text-[#ffdd8b]" : "text-[#b8b0a0]"
                   }`}
                 >
@@ -365,13 +365,13 @@ function RelicDirectoryView({
                     onClick={() =>
                       changeFilters(query, selected ? "" : key, sort)
                     }
-                    className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-xs font-semibold text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9 desktop:text-[0.8125rem]"
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9"
                   >
                     <span className={selected ? "" : rarityTextColors[key]}>
                       {rarityLabels[key]}
                     </span>
                     <span
-                      className={`text-xs tabular-nums ${
+                      className={`text-[0.8125rem] tabular-nums ${
                         selected ? "text-[#ffdd8b]" : "text-[#b8b0a0]"
                       }`}
                     >
@@ -436,7 +436,7 @@ function RelicDirectoryView({
                             {item.name}
                           </strong>
                           <span
-                            className={`shrink-0 text-xs font-semibold tabular-nums ${
+                            className={`shrink-0 text-[0.8125rem] font-semibold tabular-nums ${
                               item.champions.length > 0
                                 ? "text-[#edbc64]"
                                 : "text-[#b8b0a0]"
@@ -448,11 +448,11 @@ function RelicDirectoryView({
                           </span>
                         </span>
                         <span
-                          className={`mt-0.5 block text-xs font-semibold ${rarityTextColors[item.rarity]}`}
+                          className={`mt-0.5 block text-[0.8125rem] font-semibold ${rarityTextColors[item.rarity]}`}
                         >
                           {rarityLabels[item.rarity]}
                         </span>
-                        <span className="mt-1.5 line-clamp-2 block text-xs leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ccc9ca]">
+                        <span className="mt-1.5 line-clamp-2 block text-[0.8125rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ccc9ca]">
                           {item.effect}
                         </span>
                       </span>
