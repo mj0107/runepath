@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 럭스",
+  "url": "https://runeterrarelics.com/champions/lux/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-spellslinger": [
+      "R0098",
+      "R0048",
+      "R0113"
+    ],
+    "rare-spellslinger": [
+      "R0048",
+      "R0013",
+      "R0046"
+    ]
+  }
+}
