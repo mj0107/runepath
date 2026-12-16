@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 엘리스",
+  "url": "https://runeterrarelics.com/champions/elise/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "queen-s-vanguard": [
+      "R0150",
+      "R0050",
+      "R0061"
+    ],
+    "orb-swarm": [
+      "R0050",
+      "R0052",
+      "R0025"
+    ]
+  }
+}
