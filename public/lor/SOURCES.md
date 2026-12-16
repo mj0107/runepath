@@ -293,3 +293,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/ornn.png](https://wiki.leagueoflegends.com/en-us/images/Ornn_TPoC_Constellation.png) / LoR 위키
 - [constellations/warwick.png](https://wiki.leagueoflegends.com/en-us/images/Warwick_TPoC_Constellation.png) / LoR 위키
 - [constellations/yuumi.png](https://wiki.leagueoflegends.com/en-us/images/Yuumi_TPoC_Constellation.png) / LoR 위키
+- [constellations/evelynn.png](https://wiki.leagueoflegends.com/en-us/images/Evelynn_TPoC_Constellation.png) / LoR 위키

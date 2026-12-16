@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 이블린",
+  "url": "https://runeterrarelics.com/champions/evelynn/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-consistency": [
+      "R0117",
+      "R0031",
+      "R0001"
+    ],
+    "early-aggression": [
+      "R0104",
+      "R0065",
+      "R0031"
+    ]
+  }
+}
