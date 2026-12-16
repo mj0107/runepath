@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 릴리아",
+  "url": "https://runeterrarelics.com/champions/lillia/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-infinite-engine": [
+      "R0061",
+      "R0040",
+      "R0040"
+    ],
+    "zoe-specialized-scaling": [
+      "R0061",
+      "R0052",
+      "R0052"
+    ]
+  }
+}
