@@ -1,0 +1,14 @@
+{
+  "preview": [
+    "09BC001",
+    "09BC001T3"
+  ],
+  "explicitCards": true,
+  "include": [
+    "09BC001",
+    "09BC011",
+    "09BC003",
+    "07BC009",
+    "09BC012"
+  ]
+}
