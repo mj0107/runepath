@@ -29,3 +29,4 @@
 - [ ] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 한국어 카드 미수록 / Poro Nip
+- [ ] [헤카림](https://wiki.leagueoflegends.com/en-us/LoR:Hecarim/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인

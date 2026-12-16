@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 헤카림",
+  "url": "https://runeterrarelics.com/champions/hecarim/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "c6-ghost-attack": [
+      "R0059",
+      "R0183",
+      "R0080"
+    ],
+    "low-budget-c3": [
+      "R0031",
+      "R0001",
+      "R0045"
+    ]
+  }
+}
