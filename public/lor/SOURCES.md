@@ -275,3 +275,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/thresh.png](https://wiki.leagueoflegends.com/en-us/images/Thresh_TPoC_Constellation.png) / LoR 위키
 - [constellations/ahri.png](https://wiki.leagueoflegends.com/en-us/images/Ahri_TPoC_Constellation.png) / LoR 위키
 - [constellations/aurelion-sol.png](https://wiki.leagueoflegends.com/en-us/images/AurelionSol_TPoC_Constellation.png) / LoR 위키
+- [constellations/akshan.png](https://wiki.leagueoflegends.com/en-us/images/Akshan_TPoC_Constellation.png) / LoR 위키

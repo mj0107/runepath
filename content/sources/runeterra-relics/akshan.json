@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 아크샨",
+  "url": "https://runeterrarelics.com/champions/akshan/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-scaling": [
+      "R0125",
+      "R0058",
+      "R0061"
+    ],
+    "accessible-control-rare-relics-only": [
+      "R0040",
+      "R0001",
+      "R0013"
+    ]
+  }
+}
