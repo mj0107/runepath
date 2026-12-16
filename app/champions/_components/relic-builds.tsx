@@ -6,6 +6,33 @@ import { useState } from "react";
 import type { ReactNode } from "react";
 import type { Build } from "@/content/guides/types";
 import { relics } from "@/content/glossary/relics";
+import {
+  rarityLabels,
+  rarityOrder,
+  rarityTextColors,
+  type RelicRarity,
+} from "@/app/relics/helpers";
+
+const shortRarityLabels: Record<RelicRarity, string> = {
+  Epic: "서사",
+  Rare: "희귀",
+  Common: "일반",
+};
+
+function summarizeBuildRarities(slots: Build["slots"]) {
+  const counts: Record<RelicRarity, number> = {
+    Epic: 0,
+    Rare: 0,
+    Common: 0,
+  };
+  for (const id of slots) {
+    const rarity = relics[id].rarity as RelicRarity;
+    counts[rarity] += 1;
+  }
+  return rarityOrder
+    .filter((rarity) => counts[rarity] > 0)
+    .map((rarity) => [rarity, counts[rarity]] as const);
+}
 
 export function RelicBuilds({
   links,
@@ -20,17 +47,42 @@ export function RelicBuilds({
   const build = builds[index];
   return (
     <>
-      <div className="flex flex-wrap gap-2">
-        {builds.map(({ title, id }, i) => (
-          <button
-            key={id}
-            className="game-button min-h-11 flex-auto px-3 py-2 text-sm aria-pressed:border-[#fcd57e] aria-pressed:text-[#ffdc90] aria-pressed:inset-ring aria-pressed:inset-ring-[#fcd57e]"
-            aria-pressed={i === index}
-            onClick={() => setIndex(i)}
-          >
-            {title}
-          </button>
-        ))}
+      <div
+        role="group"
+        aria-label="추천 유물 조합"
+        className="flex flex-wrap gap-2"
+      >
+        {builds.map(({ title, id, slots }, i) => {
+          const summary = summarizeBuildRarities(slots);
+          return (
+            <button
+              key={id}
+              type="button"
+              className="game-button flex min-h-11 flex-auto flex-col items-center justify-center gap-0.5 px-3 py-2 text-sm aria-pressed:border-[#fcd57e] aria-pressed:text-[#ffdc90] aria-pressed:inset-ring aria-pressed:inset-ring-[#fcd57e]"
+              aria-pressed={i === index}
+              onClick={() => setIndex(i)}
+            >
+              <span className="leading-snug">{title}</span>
+              <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 text-xs font-medium tabular-nums">
+                {summary.map(([rarity, count], j) => (
+                  <span
+                    key={rarity}
+                    className="inline-flex items-center gap-1.5"
+                  >
+                    {j > 0 && (
+                      <span aria-hidden="true" className="text-[#cfc7b8]">
+                        ·
+                      </span>
+                    )}
+                    <span className={rarityTextColors[rarity]}>
+                      {shortRarityLabels[rarity]} {count}
+                    </span>
+                  </span>
+                ))}
+              </span>
+            </button>
+          );
+        })}
       </div>
       <div aria-live="polite">
         <div className="mt-6 flex items-center bg-[radial-gradient(ellipse_at_left,#19394f88,transparent_72%)]">
@@ -45,6 +97,7 @@ export function RelicBuilds({
           <ul className="relative min-w-0 flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
             {build.slots.map((id, slot) => {
               const { name, effect, rarity } = relics[id];
+              const rarityKey = rarity as RelicRarity;
               return (
                 <li className="flex items-center gap-3 py-4" key={slot}>
                   <Image
@@ -65,13 +118,9 @@ export function RelicBuilds({
                         {name}
                       </Link>{" "}
                       <span
-                        className={`ms-1 text-xs ${rarity === "Epic" ? "text-fuchsia-300" : rarity === "Rare" ? "text-sky-300" : "text-emerald-300"}`}
+                        className={`ms-1 text-xs ${rarityTextColors[rarityKey]}`}
                       >
-                        {rarity === "Epic"
-                          ? "서사급"
-                          : rarity === "Rare"
-                            ? "희귀급"
-                            : "일반급"}
+                        {rarityLabels[rarityKey]}
                       </span>
                     </h3>
                     <p className="mt-1 text-sm leading-relaxed whitespace-pre-line text-[#ccc9ca]">
