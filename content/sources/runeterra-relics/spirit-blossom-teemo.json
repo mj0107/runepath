@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 영혼의 꽃 티모",
+  "url": "https://runeterrarelics.com/champions/spirit-blossom-teemo/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "optimal-trap-engine": [
+      "R0136",
+      "R0107",
+      "R0121"
+    ],
+    "zoe-specialized-control": [
+      "R0136",
+      "R0121",
+      "R0123"
+    ]
+  }
+}

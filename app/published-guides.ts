@@ -59,4 +59,5 @@ export const publishedGuides: Record<string, string> = {
   "98SB037": "spirit-blossom-yasuo",
   "98SB013": "spirit-blossom-evelynn",
   "98SB044": "spirit-blossom-kindred",
+  "98SB031": "spirit-blossom-teemo",
 };
