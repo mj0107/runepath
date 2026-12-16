@@ -20,7 +20,7 @@ export function Dialog({
       ref={ref}
       aria-label={title}
       onClose={onClose}
-      className={`fixed inset-0 m-auto max-h-[calc(100dvh-2rem)] overflow-y-auto overscroll-contain border-2 border-[#ceaa66] bg-linear-145 from-[#243551] to-[#101720] p-5 text-[0.9375rem] text-inherit shadow-[0_12px_60px_#0009] backdrop:bg-[#02060bbb] ${widthClass}`}
+      className={`fixed inset-0 m-auto max-h-[calc(100dvh-2rem)] overflow-y-auto overscroll-contain border-2 border-[#ceaa66] bg-linear-145 from-[#243551] to-[#101720] p-5 text-base text-inherit shadow-[0_12px_60px_#0009] backdrop:bg-[#02060bbb] ${widthClass}`}
     >
       <form method="dialog">
         <h2 className="me-9 mb-4 text-xl font-bold text-balance text-[#edbc64]">
