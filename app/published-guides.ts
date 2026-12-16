@@ -3,4 +3,5 @@ export const publishedGuides: Record<string, string> = {
   "98RU004": "fiddlesticks",
   "01DE012": "garen",
   "06SI012": "gwen",
+  "05BC161": "gnar",
 };

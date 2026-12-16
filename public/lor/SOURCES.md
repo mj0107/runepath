@@ -240,3 +240,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [Spirit Blossom Chest](rewards/chests/Spirit_Blossom_Chest.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Chest_icon.png)
 - [Superior Spirit Blossom Chest](rewards/chests/Superior_Spirit_Blossom_Chest.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Superior_Spirit_Blossom_Chest_icon.png)
 - [constellations/gwen.png](https://wiki.leagueoflegends.com/en-us/images/Gwen_TPoC_Constellation.png) / LoR 위키
+- [constellations/gnar.png](https://wiki.leagueoflegends.com/en-us/images/Gnar_TPoC_Constellation.png) / LoR 위키
