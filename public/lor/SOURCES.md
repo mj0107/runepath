@@ -279,3 +279,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/aatrox.png](https://wiki.leagueoflegends.com/en-us/images/Aatrox_TPoC_Constellation.png) / LoR 위키
 - [constellations/ambessa.png](https://wiki.leagueoflegends.com/en-us/images/Ambessa_TPoC_Constellation.png) / LoR 위키
 - [constellations/annie.png](https://wiki.leagueoflegends.com/en-us/images/Annie_TPoC_Constellation.png) / LoR 위키
+- [constellations/anivia.png](https://wiki.leagueoflegends.com/en-us/images/Anivia_TPoC_Constellation.png) / LoR 위키
