@@ -10,6 +10,8 @@
 
 ## 스웨인 변경 기록
 
+- 1.1.2 / 패치 7.12 / 아이템, 키워드, 별 능력 효과도 한국어 공식 문구로 동기화한다.
+- 1.1.1 / 패치 7.12 / 유물 목록과 미리보기의 효과를 한국어 공식 문구로 통일했다.
 - 1.1.0 / 2026-12-16 / 패치 7.12
   - 기존 세 조합에 희귀 유물로 1마나 소환하는 조합을 추가했다. 동일 유물 두 개가 필요한 경우 슬롯을 각각 기록한다.
   - 투자 목표, 모험 중 선택, 제거기 대응과 캠페인 획득처를 추가했다.
@@ -20,7 +22,7 @@
 
 클라이언트 컴포넌트에서 `@/app/_components/guide-text`의 `GuideText`에 text를 넘기면 공통 키워드, 아이템, 유물을 자동으로 찾는다. 챔피언 카드는 스웨인의 guide-text.tsx처럼 클라이언트 모듈에서 createGlossary(cards, aliases)를 한 번 호출하고 결과를 glossary 속성으로 넘긴다. 별칭은 생략할 수 있다. 문장 안에 버튼이 생기므로 링크나 버튼 안에는 넣지 않는다.
 
-- [한국어 Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/data/globals-ko_kr.json)의 키워드 설명을 바탕으로 초보자용 문장을 작성했다. 비전투 피해 예시는 편집자가 추가했다.
+- [한국어 Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/data/globals-ko_kr.json)의 keywords와 vocabTerms를 사용한다. 독립된 설명이 없는 용어는 툴팁을 생성하지 않는다.
 - [한국어 아이템](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/data/items-ko_kr.json)과 [한국어 유물](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/data/relics-ko_kr.json)의 코드를 파일명으로 사용한다. 새 이미지는 public/lor/SOURCES.md에도 기록한다.
 
 ## 한국어 Data Dragon 동기화
@@ -29,5 +31,5 @@
 - `loadDragon()`으로 원본을 읽고 `indexDragon(data)`의 byId와 byName으로 찾는다. 이름 검색은 동명 카드와 변형을 모두 반환한다. 능력은 이름이 겹치는 경우가 많아 P 코드로 연결한다.
 - content/guides 아래 챔피언 폴더에 공략 TS를 추가하거나 고친 뒤 동기화한다. 본문 이름과 R / P 코드를 찾아 cards.json, 공통 *.generated.json, 이미지, public/lor/dragon-sources.json을 생성한다. 생성 결과를 검토하고 공략과 함께 버전 관리한다. 빌드 시에는 다운로드하지 않는다.
 - 이름이 겹치면 아이템과 유물, 수집 가능한 기본 카드를 우선한다. 한 글자나 일반어로 자주 쓰이는 단어는 일부 제외한다. 예외는 해당 폴더의 dragon.json에 {"include":["02NX007T2"],"exclude":["보석"]}처럼 지정한다. 같은 이름은 한 공략에서 한 종류만 표시한다.
-- 공통 효과의 편집 문구는 effects.json, 키워드 설명은 keywords.json이 우선한다. 별자리 좌표, 추천 조합과 운영 판단, 챔피언의 길 등장 여부는 자동으로 추론하지 않는다.
+- 유물, 아이템, 키워드, 별 능력 효과는 한국어 Data Dragon의 description에서 서식 태그만 제거하고 줄바꿈을 유지한다. 스웨인의 보조 노드 대상과 수치는 위키를 사용한다. 별자리 좌표, 추천 조합과 운영 판단, 챔피언의 길 등장 여부는 자동으로 추론하지 않는다.
 - `pnpm sync:lor --offline`은 기존 캐시와 이미지만 사용한다. 패치 변경 시 version과 제공 세트 목록을 확인하고 `pnpm sync:lor --refresh`로 갱신한 뒤 편집 문구와 패치 표기를 재검토한다. Node.js와 curl이 필요하다.

@@ -11,8 +11,6 @@ const json = (file) => JSON.parse(read(file));
 const output = (path, value) =>
   save(path, JSON.stringify(value, null, 2) + "\n");
 const root = "content/glossary";
-const keywords = json(root + "/keywords.json");
-const overrides = json(root + "/effects.json");
 const used = new Map();
 const guides = [];
 const ignore = new Set(
@@ -25,10 +23,19 @@ function collect(folder) {
   const config = existsSync(folder + "/dragon.json")
     ? json(folder + "/dragon.json")
     : {};
-  const text = readdirSync(folder)
+  let text = readdirSync(folder)
     .filter((f) => f.endsWith(".ts"))
     .map((f) => read(folder + "/" + f))
     .join("\n");
+  const ids = [...text.matchAll(/\b[RPI]\d{4}\b/g)]
+    .map((m) => m[0])
+    .concat(config.include ?? []);
+  for (const id of ids) {
+    const entry = byId.get(id);
+    if (!entry) throw Error("Unknown ID " + id);
+    used.set(id, entry);
+    if (entry.kind !== "keyword") text += "\n" + entry.description;
+  }
   const cards = {};
   const choices = new Map();
   for (const [name, rows] of byName) {
@@ -46,7 +53,7 @@ function collect(folder) {
       candidates[0];
     if (entry) choices.set(name, entry);
   }
-  for (const id of config.include ?? []) {
+  for (const id of ids) {
     const entry = byId.get(id);
     if (!entry) throw Error("Unknown ID " + id);
     choices.set(entry.name, entry);
@@ -60,14 +67,7 @@ function collect(folder) {
     "gu",
   );
   const matches = new Set(text.match(pattern) ?? []);
-  for (const id of [...text.matchAll(/\b[RP]\d{4}\b/g)]
-    .map((m) => m[0])
-    .concat(config.include ?? [])) {
-    const entry = byId.get(id);
-    if (!entry) throw Error("Unknown ID " + id);
-    choices.set(entry.name, entry);
-    matches.add(entry.name);
-  }
+  for (const id of ids) matches.add(byId.get(id).name);
   for (const name of matches) {
     const entry = choices.get(name);
     if (!entry) continue;
@@ -75,20 +75,26 @@ function collect(folder) {
     if (entry.kind === "card")
       cards[name] = { id: entry.id, description: entry.description };
   }
-  guides.push({ folder, cards });
+  const preview = config.preview?.map((id) => {
+    const card = byId.get(id);
+    if (card?.kind !== "card") throw Error("Unknown card " + id);
+    used.set(id, card);
+    return { id, alt: card.alt };
+  });
+  guides.push({ folder, cards, preview });
 }
 
 for (const folder of readdirSync("content/guides", { withFileTypes: true })) {
   if (folder.isDirectory()) collect("content/guides/" + folder.name);
 }
-const generated = { items: {}, relics: {}, keywords: {} };
+const generated = { items: {}, relics: {}, powers: {}, keywords: {} };
 const sources = {};
 const manifest = "public/lor/dragon-sources.json";
 const previous = existsSync(manifest) ? json(manifest).sources : {};
 for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
   const { kind, id, name, src, description, rarity } = row;
   if (kind === "keyword") {
-    if (!keywords[name] && description) generated.keywords[name] = description;
+    if (description) generated.keywords[name] = description;
     continue;
   }
   if (!/^[A-Za-z0-9]+$/.test(id) || !src) throw Error("Invalid asset " + id);
@@ -104,13 +110,19 @@ for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
     if (image.toString("hex", 0, 8) !== "89504e470d0a1a0a") throw Error(src);
     save(path, image);
   }
-  if (kind === "item" || kind === "relic") {
-    const entry = { name, effect: overrides[id] ?? description };
+  if (kind === "item" || kind === "relic" || kind === "power") {
+    const entry = {
+      name,
+      effect: description,
+    };
     if (kind === "relic") entry.epic = rarity === "Epic";
     generated[kind + "s"][id] = entry;
   }
 }
-for (const { folder, cards } of guides) output(folder + "/cards.json", cards);
+for (const { folder, cards, preview } of guides) {
+  output(folder + "/cards.json", cards);
+  if (preview) output(folder + "/preview.generated.json", preview);
+}
 for (const [key, value] of Object.entries(generated))
   output(root + "/" + key + ".generated.json", value);
 output(manifest, { version, sources });

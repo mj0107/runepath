@@ -76,7 +76,27 @@ export function indexDragon(data) {
       id,
       name,
       src,
-      description: plain(row.description || row.descriptionRaw),
+      description:
+        kind !== "card"
+          ? (row.description || row.descriptionRaw || "")
+              .replace(/<br\s*\/?>/gi, "\n")
+              .replace(/<[^>]+>/g, "")
+              .replace(/\r\n?/g, "\n")
+              .trim()
+          : plain(row.description || row.descriptionRaw),
+      ...(kind === "card" && {
+        alt: [
+          name,
+          "비용 " + row.cost,
+          "공격력 " + row.attack,
+          "체력 " + row.health,
+          ...row.keywords,
+          plain(row.description),
+          plain(row.levelupDescription),
+        ]
+          .filter(Boolean)
+          .join(" / "),
+      }),
       rarity: row.rarityRef,
       collectible: row.collectible,
     };
