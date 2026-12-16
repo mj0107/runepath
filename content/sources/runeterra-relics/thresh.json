@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 쓰레쉬",
+  "url": "https://runeterrarelics.com/champions/thresh/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-soul-lantern-infinite": [
+      "R0139",
+      "R0043",
+      "R0050"
+    ],
+    "the-chain-warden-s-fantasy": [
+      "R0139",
+      "R0060",
+      "R0064"
+    ]
+  }
+}
