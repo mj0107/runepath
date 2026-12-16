@@ -1,5 +1,5 @@
 import type { SourceId } from "@/content/sources";
-import type { relics } from "@/content/glossary/relics";
+import type { Build } from "../types";
 
 export const revision = {
   version: "1.1.2",
@@ -18,15 +18,6 @@ export const references = {
   acquisition: ["redditProgression", "fandomRelics", "riotRelics"],
 } as const satisfies Record<string, readonly SourceId[]>;
 
-type RelicId = keyof typeof relics;
-type Build = {
-  id: string;
-  title: string;
-  slots: [RelicId, RelicId, RelicId];
-  condition: string;
-  tip: string;
-  sources: SourceId[];
-};
 export const builds = [
   {
     title: "첫 라운드에 스웨인 소환",
@@ -62,7 +53,7 @@ export const builds = [
     sources: ["runeterraRelicsSwain"],
     tip: "첫 손패에 스웨인과 군단 파괴 공작원을 함께 남기세요. 공작원의 공격 스킬로 넥서스에 피해를 준 라운드에 스웨인을 마나 1로 내세요. 관리자의 관문 부수기는 소환 후에 발동하므로 첫 할인은 직접 준비해야 합니다.",
   },
-] as const satisfies Build[];
+] as const satisfies readonly Build[];
 
 export const growth = [
   [
