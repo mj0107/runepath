@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 볼리베어",
+  "url": "https://runeterrarelics.com/champions/volibear/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "standard-titanic-spam": [
+      "R0082",
+      "R0066",
+      "R0060"
+    ],
+    "cease-and-desist-otk": [
+      "R0108",
+      "R0082",
+      "R0066"
+    ]
+  }
+}
