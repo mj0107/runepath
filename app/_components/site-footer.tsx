@@ -11,18 +11,18 @@ export function SiteFooter() {
             <span className="inline-flex text-xl">
               <Brand />
             </span>
-            <span className="text-[13px] text-[#e0d4bd]">
+            <span className="text-[0.8125rem] text-[#e0d4bd]">
               챔피언의 길 비공식 팬 가이드
             </span>
           </div>
-          <p className="mt-2 text-xs leading-relaxed break-keep text-[#acb2bb]">
+          <p className="mt-2 text-xs leading-relaxed text-pretty break-keep text-[#acb2bb]">
             runepath는 Riot Games의 공식 서비스가 아닙니다. 게임 원화와 지역
             로고의 저작권은 Riot Games에 있습니다.
           </p>
         </div>
         <nav
           aria-label="참고 자료"
-          className="flex shrink-0 flex-wrap items-center gap-x-5 text-[13px] text-[#e7c48a] [&_a]:py-2 [&_a]:hover:underline"
+          className="flex shrink-0 flex-wrap items-center gap-x-5 text-[0.8125rem] text-[#e7c48a] [&_a]:py-2 [&_a]:underline-offset-4 [&_a]:hover:underline"
         >
           <a
             href={`https://playruneterra.com/en-us/news/game-updates/${currentPatch.replace(".", "-")}-patch-notes`}
