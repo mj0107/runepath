@@ -4,6 +4,11 @@
     "effect": "레벨 업하면 결집합니다.",
     "rarity": "Rare"
   },
+  "R0002": {
+    "name": "트롤 왕의 둔기",
+    "effect": "압도",
+    "rarity": "Common"
+  },
   "R0008": {
     "name": "Z-드라이브 시제품",
     "effect": "모험 시작 시 다시 받기 +2회",
