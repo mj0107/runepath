@@ -65,7 +65,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
       </picture>
       <span className="absolute inset-x-[1%] bottom-[1%] flex min-h-[40%] flex-col items-start justify-center gap-0.5 bg-[#100c08d9] py-1.5 ps-[5%] pe-[17%] text-start text-shadow-[0_1px_3px_#140a02]">
         <strong
-          className={`break-keep text-[#f4bf51] ${name.length > 8 ? "text-[clamp(12px,7.4cqw,15px)]" : "text-[clamp(14px,8.4cqw,17px)]"}`}
+          className={`leading-tight break-keep text-[#f4bf51] ${name.length > 8 ? "text-[clamp(0.75rem,7.4cqw,0.9375rem)]" : "text-[clamp(0.875rem,8.4cqw,1.0625rem)]"}`}
         >
           {name}
         </strong>
@@ -73,7 +73,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
         <RegionIcons icons={icons} />
       </span>
       {releasePatch === currentPatch && (
-        <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-[10px] tracking-[.12em] text-[#ffdc88]">
+        <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-[0.625rem] tracking-[.12em] text-[#ffdc88]">
           NEW
         </span>
       )}
