@@ -173,6 +173,7 @@ type ViewProps = {
     nextRarity: RelicRarity | "",
     nextSort: RelicSort,
   ) => void;
+  onSearchBlur?: () => void;
   onSelectRelic: (id: string) => void;
   onReset: () => void;
 };
@@ -186,6 +187,7 @@ function RelicDirectoryView({
   selectedId,
   scrollTargetId,
   onUpdateFilters,
+  onSearchBlur,
   onSelectRelic,
   onReset,
 }: ViewProps) {
@@ -293,6 +295,7 @@ function RelicDirectoryView({
                 onChange={(event) =>
                   changeFilters(event.target.value, rarity, sort)
                 }
+                onBlur={onSearchBlur}
                 className="min-h-11 w-full min-w-0 appearance-none rounded-[2px] border border-[#e6ac5b] bg-[#16191b30] px-3 py-2 shadow-[inset_0_2px_5px_#e89b404a,0_-1px_4px_#ea9b4555] placeholder:text-[#b8b0a0] desktop:min-h-10"
               />
               {!query && (
@@ -520,47 +523,23 @@ export function RelicDirectory({
     () => new Set(items.map((item) => item.id)),
     [items],
   );
-  const searchKey = searchParams.toString();
   const parsed = parseRelicParams(searchParams, validIds);
-  const [prevSearchKey, setPrevSearchKey] = useState(searchKey);
-  const [query, setQuery] = useState(parsed.query);
-  const [rarity, setRarity] = useState<RelicRarity | "">(parsed.rarity);
-  const [sort, setSort] = useState<RelicSort>(parsed.sort);
-  const [selectedId, setSelectedId] = useState(
-    parsed.relic || items[0]?.id || "",
-  );
+  const [draftQuery, setDraftQuery] = useState<string | null>(null);
+  const [mobileDialogId, setMobileDialogId] = useState("");
+  const query = draftQuery ?? parsed.query;
+  const rarity = parsed.rarity;
+  const sort = parsed.sort;
+  const selectedId = parsed.relic;
   const dialogRef = useRef<HTMLDialogElement>(null);
-
-  if (searchKey !== prevSearchKey) {
-    setPrevSearchKey(searchKey);
-    const liveKey =
-      typeof window === "undefined"
-        ? searchKey
-        : new URLSearchParams(window.location.search).toString();
-    if (liveKey === searchKey) {
-      if (parsed.query !== query.trim()) {
-        setQuery(parsed.query);
-      }
-      setRarity(parsed.rarity);
-      setSort(parsed.sort);
-      setSelectedId(parsed.relic || items[0]?.id || "");
-    }
-  }
 
   useEffect(() => {
     function handlePopState() {
-      const next = parseRelicParams(
-        new URLSearchParams(window.location.search),
-        validIds,
-      );
-      setQuery(next.query);
-      setRarity(next.rarity);
-      setSort(next.sort);
-      setSelectedId(next.relic || items[0]?.id || "");
+      setDraftQuery(null);
+      setMobileDialogId("");
     }
     window.addEventListener("popstate", handlePopState);
     return () => window.removeEventListener("popstate", handlePopState);
-  }, [items, validIds]);
+  }, []);
 
   useEffect(() => {
     if (
@@ -576,6 +555,8 @@ export function RelicDirectory({
     const dialog = dialogRef.current;
     return () => {
       dialog?.close();
+      setDraftQuery(null);
+      setMobileDialogId("");
     };
   }, []);
 
@@ -599,43 +580,47 @@ export function RelicDirectory({
     nextRarity: RelicRarity | "",
     nextSort: RelicSort,
   ) {
-    setQuery(nextQuery);
-    setRarity(nextRarity);
-    setSort(nextSort);
-    const hasExplicitRelic = new URLSearchParams(window.location.search).has(
-      "relic",
-    );
+    if (nextQuery !== query) {
+      setDraftQuery(nextQuery);
+    }
     syncUrl(
       nextQuery,
       nextRarity,
       nextSort,
-      hasExplicitRelic ? selectedId : "",
+      nextRarity !== rarity || nextQuery !== query ? "" : selectedId,
     );
   }
 
+  function handleSearchBlur() {
+    if (draftQuery !== null && draftQuery.trim() === parsed.query) {
+      setDraftQuery(null);
+    }
+  }
+
   function handleSelectRelic(id: string) {
-    setSelectedId(id);
     syncUrl(query, rarity, sort, id);
     if (window.matchMedia("(max-width: 1023px)").matches) {
+      setMobileDialogId(id);
       dialogRef.current?.showModal();
     }
   }
 
   function handleReset() {
-    setQuery("");
-    setRarity("");
-    setSort("popular");
-    setSelectedId(items[0]?.id ?? "");
+    setDraftQuery(null);
+    setMobileDialogId("");
     syncUrl("", "", "popular", "");
   }
 
   function handleDialogClose() {
+    setMobileDialogId("");
     if (window.matchMedia("(max-width: 1023px)").matches) {
       syncUrl(query, rarity, sort, "");
     }
   }
 
-  const modalRelic = items.find((item) => item.id === selectedId) ?? items[0];
+  const modalRelic =
+    items.find((item) => item.id === (selectedId || mobileDialogId)) ??
+    items[0];
 
   return (
     <>
@@ -648,6 +633,7 @@ export function RelicDirectory({
         selectedId={selectedId}
         scrollTargetId={parsed.relic}
         onUpdateFilters={handleUpdateFilters}
+        onSearchBlur={handleSearchBlur}
         onSelectRelic={handleSelectRelic}
         onReset={handleReset}
       />

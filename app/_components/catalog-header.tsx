@@ -2,8 +2,12 @@ import Link from "next/link";
 import { Brand } from "./brand";
 import { RegionFilter } from "./region-filter";
 
-type SearchProps = { query: string; onSearch: (value: string) => void };
-function ChampionSearch({ query, onSearch }: SearchProps) {
+type SearchProps = {
+  query: string;
+  onSearch: (value: string) => void;
+  onSearchBlur?: () => void;
+};
+function ChampionSearch({ query, onSearch, onSearchBlur }: SearchProps) {
   return (
     <label className="relative flex min-w-0 flex-1 items-center desktop:max-w-sm">
       <input
@@ -13,6 +17,7 @@ function ChampionSearch({ query, onSearch }: SearchProps) {
         aria-label="챔피언 검색"
         value={query}
         onChange={(event) => onSearch(event.target.value)}
+        onBlur={onSearchBlur}
         className="min-h-11 w-full min-w-0 appearance-none rounded-[2px] border border-[#e6ac5b] bg-[#16191b30] px-3 py-2 shadow-[inset_0_2px_5px_#e89b404a,0_-1px_4px_#ea9b4555] placeholder:text-[#b8b0a0] desktop:min-h-10"
       />
       {!query && (
@@ -40,6 +45,7 @@ export function CatalogHeader({
   onReset,
   query,
   onSearch,
+  onSearchBlur,
   region,
   onRegionChange,
 }: Props) {
@@ -72,7 +78,11 @@ export function CatalogHeader({
           </Link>
         </div>
         <div className="flex min-h-11 min-w-0 items-stretch gap-3 desktop:min-h-10 desktop:w-full desktop:max-w-[34rem] desktop:flex-1 desktop:justify-end">
-          <ChampionSearch query={query} onSearch={onSearch} />
+          <ChampionSearch
+            query={query}
+            onSearch={onSearch}
+            onSearchBlur={onSearchBlur}
+          />
           <span className="flex items-center whitespace-nowrap text-[0.8125rem] text-[#cfc7b8] desktop:mx-1 desktop:text-sm">
             이름(가나다순)
           </span>

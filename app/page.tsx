@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
   buildCatalogUrl,
@@ -19,10 +19,12 @@ function CatalogContent({
   query,
   region,
   onUpdateFilters,
+  onSearchBlur,
 }: {
   query: string;
   region: string;
   onUpdateFilters: (nextQuery: string, nextRegion: string) => void;
+  onSearchBlur?: () => void;
 }) {
   const [selected, setSelected] = useState<Champion | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -55,6 +57,7 @@ function CatalogContent({
         query={query}
         region={region}
         onSearch={(value) => handleFilterChange(value, region)}
+        onSearchBlur={onSearchBlur}
         onRegionChange={(value) => handleFilterChange(query, value)}
       />
       <div ref={list} className="catalog-scroll">
@@ -76,41 +79,31 @@ function CatalogContent({
 
 function CatalogWithUrl() {
   const searchParams = useSearchParams();
-  const searchKey = searchParams.toString();
   const parsed = parseCatalogParams(searchParams);
-  const [prevSearchKey, setPrevSearchKey] = useState(searchKey);
-  const [query, setQuery] = useState(parsed.query);
-  const [region, setRegion] = useState(parsed.region);
-
-  if (searchKey !== prevSearchKey) {
-    setPrevSearchKey(searchKey);
-    const liveKey =
-      typeof window === "undefined"
-        ? searchKey
-        : new URLSearchParams(window.location.search).toString();
-    if (liveKey === searchKey) {
-      if (parsed.query !== query.trim()) {
-        setQuery(parsed.query);
-      }
-      setRegion(parsed.region);
-    }
-  }
+  const [draftQuery, setDraftQuery] = useState<string | null>(null);
+  const query = draftQuery ?? parsed.query;
+  const region = parsed.region;
 
   useEffect(() => {
     function handlePopState() {
-      const next = parseCatalogParams(
-        new URLSearchParams(window.location.search),
-      );
-      setQuery(next.query);
-      setRegion(next.region);
+      setDraftQuery(null);
     }
     window.addEventListener("popstate", handlePopState);
     return () => window.removeEventListener("popstate", handlePopState);
   }, []);
 
+  useLayoutEffect(() => {
+    return () => {
+      setDraftQuery(null);
+    };
+  }, []);
+
   function updateFilters(nextQuery: string, nextRegion: string) {
-    setQuery(nextQuery);
-    setRegion(nextRegion);
+    if (nextQuery !== query) {
+      setDraftQuery(nextQuery);
+    } else if (!nextQuery && !nextRegion) {
+      setDraftQuery(null);
+    }
     const nextUrl = buildCatalogUrl(
       nextQuery,
       nextRegion,
@@ -121,11 +114,18 @@ function CatalogWithUrl() {
     }
   }
 
+  function handleSearchBlur() {
+    if (draftQuery !== null && draftQuery.trim() === parsed.query) {
+      setDraftQuery(null);
+    }
+  }
+
   return (
     <CatalogContent
       query={query}
       region={region}
       onUpdateFilters={updateFilters}
+      onSearchBlur={handleSearchBlur}
     />
   );
 }
