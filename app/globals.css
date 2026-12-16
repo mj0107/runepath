@@ -6,17 +6,20 @@
 }
 
 @layer base {
-  body {
-    @apply m-0 bg-[#171f2c] font-sans text-base leading-[1.2] font-semibold text-[#ded7c9] scheme-dark;
+  html {
+    @apply scroll-pt-16 lg:scroll-pt-6;
   }
 
-  button,
-  a {
+  body {
+    @apply m-0 bg-[#171f2c] font-sans text-base leading-normal font-semibold text-[#ded7c9] antialiased scheme-dark;
+  }
+
+  :is(button:not(:disabled), a) {
     @apply cursor-pointer hover:brightness-[1.22] active:brightness-[.82];
     -webkit-tap-highlight-color: transparent;
   }
 
-  :is(button, a, input):focus-visible {
+  :is(button, a, input, select):focus-visible {
     @apply outline-3 outline-offset-3 outline-[#fff1be];
   }
 
