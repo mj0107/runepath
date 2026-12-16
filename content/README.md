@@ -36,7 +36,7 @@
 
 ## 챔피언 상세 페이지 추가
 
-- content/guides의 챔피언별 디렉터리에 profile.ts, game-data.ts, guide.ts를 둔다. 공통 타입은 types.ts에 있다. 별자리 좌표는 위키의 왼쪽 아래 원점을 기준으로 하고 viewport에는 왼쪽 x, 위쪽 y, 너비, 높이를 넣는다. 주요 능력 다음에 보조 노드를 지도 순서대로 연결한다.
+- content/guides의 챔피언별 디렉터리에 profile.ts, game-data.ts, guide.ts를 둔다. 공통 타입은 types.ts에 있다. 별자리 좌표는 위키의 왼쪽 아래 원점을 기준으로 하고 viewport에는 왼쪽 x, 위쪽 y, 너비, 높이를 넣는다. 보조 노드의 한국어 설명은 game-data.ts에서 위키 노드 이름으로 연결한다.
 - 한국어 세트에 카드가 없으면 위키에서 확인한 카드 이미지를 profile.ts에 지정하고 언어와 출처를 표시한다. 동기화 대상과 별도로 public/lor/SOURCES.md에 기록한다.
 - app/champions 아래 경로에서 공통 ChampionGuide에 해당 데이터를 전달한다. 검토한 가이드만 champion-card.tsx의 publishedGuides에 등록한다.
 
@@ -45,3 +45,11 @@
 - 1.0.0 / 패치 7.12 / 2026-12-16
   - 룬테라 지역 글의 기본형과 덱 파괴형에 RuneterraRelics의 서사급 없는 조합을 추가했다. 보유 유물에 따른 교체와 투자 목표는 편집자 판단이다.
 - 1.0.1 / 패치 7.12 / [한국어 tpoc](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/data/tpoc-ko_kr.json)의 카드와 효과로 교체했다. 별자리 배치와 보조 노드 연결은 위키를 참고한다.
+
+## 별자리 갱신
+
+- `pnpm sync:constellations`는 Python 3 표준 라이브러리와 curl을 사용해 위키 지도와 비용표를 가져온 뒤 기존 Data Dragon 동기화를 실행한다. 로컬 빌드와 페이지 조회는 저장된 결과를 사용한다.
+- `content/sources/wiki/<slug>.json`의 url에 영문 위키 LoR 챔피언의 /PoC 문서를 지정하고 같은 이름의 가이드 디렉터리를 만들면 자동 수집 대상에 포함된다. 한 챔피언만 갱신하려면 `python3 scripts/constellations.py swain` 후 `pnpm sync:lor`를 실행한다.
+- `data-json`에서 지도 PNG, 크기, 노드 좌표, 등급별 능력 ID를 읽는다. Stars List 표에서 능력 ID 또는 보조 별 이름으로 단일 노드 해금 비용을 찾는다. 선행 노드 비용을 합산하지 않는다. 표시 범위는 profile.ts의 viewport로 조절한다.
+- 위키 좌표와 비용은 constellation.generated.ts에, 지도는 public/lor/constellations에 저장한다. 별 능력 이름과 효과는 위키 설명을 복사하지 않고 한국어 Data Dragon의 powers.generated.json을 참조한다. 생성 파일과 이미지 변경분을 함께 검토한다.
+- 좌표 범위, PNG 크기, 비용 매핑이 맞지 않거나 알 수 없는 재화가 등장하면 위키 수집을 중단하고 기존 스냅샷을 유지한다. 새 보조 노드가 생기면 game-data.ts의 이름과 설명을 검토한다.
