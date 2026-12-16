@@ -1,11 +1,18 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useId, useState } from "react";
+import Link from "next/link";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { Entry } from "@/content/glossary";
 
 export function Term({ entry, label }: { entry: Entry; label: string }) {
   const id = useId();
+  const containerRef = useRef<HTMLSpanElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const closeTimerRef = useRef<number | null>(null);
+  const hoveredRef = useRef(false);
+  const isRelic = entry.kind === "relic";
+
   const [position, setPosition] = useState<{
     left: number;
     top: number;
@@ -13,7 +20,31 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
     maxHeight: number;
     transform: string;
   } | null>(null);
+
+  const cancelClose = useCallback(() => {
+    if (closeTimerRef.current !== null) {
+      window.clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  }, []);
+
+  const close = useCallback(() => {
+    cancelClose();
+    hoveredRef.current = false;
+    setPosition(null);
+  }, [cancelClose]);
+
+  const scheduleClose = useCallback(() => {
+    cancelClose();
+    hoveredRef.current = false;
+    closeTimerRef.current = window.setTimeout(() => {
+      setPosition(null);
+      closeTimerRef.current = null;
+    }, 250);
+  }, [cancelClose]);
+
   function show(button: HTMLButtonElement) {
+    cancelClose();
     const rect = button.getBoundingClientRect();
     const above = rect.top > innerHeight - rect.bottom;
     const maxHeight = (above ? rect.top : innerHeight - rect.bottom) - 20;
@@ -28,58 +59,119 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
         12,
         Math.min(innerWidth - width - 12, rect.left + (rect.width - width) / 2),
       ),
-      top: above ? rect.top - 8 : rect.bottom + 8,
+      top: above ? rect.top - 6 : rect.bottom + 6,
       transform: above ? "translateY(-100%)" : "none",
     });
   }
+
+  useEffect(() => {
+    return () => cancelClose();
+  }, [cancelClose]);
+
   useEffect(() => {
     if (!position) return;
-    const close = () => setPosition(null);
     const escape = (e: KeyboardEvent) => {
-      if (e.key === "Escape") close();
+      if (e.key === "Escape") {
+        const focusInside = containerRef.current?.contains(
+          document.activeElement,
+        );
+        close();
+        if (focusInside) buttonRef.current?.focus();
+      }
     };
     const outside = (e: PointerEvent) => {
-      if (!document.getElementById(id)?.contains(e.target as Node)) close();
+      if (!containerRef.current?.contains(e.target as Node)) close();
+    };
+    const onScrollOrResize = (e: Event) => {
+      if (e.type === "scroll" && containerRef.current?.contains(e.target as Node))
+        return;
+      close();
     };
     window.addEventListener("keydown", escape);
     window.addEventListener("pointerdown", outside);
-    window.addEventListener("scroll", close, true);
-    window.addEventListener("resize", close);
+    window.addEventListener("scroll", onScrollOrResize, true);
+    window.addEventListener("resize", onScrollOrResize);
     return () => {
       window.removeEventListener("keydown", escape);
       window.removeEventListener("pointerdown", outside);
-      window.removeEventListener("scroll", close, true);
-      window.removeEventListener("resize", close);
+      window.removeEventListener("scroll", onScrollOrResize, true);
+      window.removeEventListener("resize", onScrollOrResize);
     };
-  }, [position, id]);
+  }, [position, close]);
+
   return (
-    <>
+    <span ref={containerRef} className="inline">
       <button
+        ref={buttonRef}
         id={id}
         type="button"
         className="cursor-help text-[#f4d49a] underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-white focus-visible:outline-2"
-        aria-describedby={position ? id + "-preview" : undefined}
+        aria-describedby={!isRelic && position ? id + "-preview" : undefined}
+        aria-expanded={isRelic ? Boolean(position) : undefined}
+        aria-controls={isRelic && position ? id + "-preview" : undefined}
         onPointerEnter={(e) => {
-          if (e.pointerType === "mouse") show(e.currentTarget);
+          if (e.pointerType === "mouse") {
+            hoveredRef.current = true;
+            show(e.currentTarget);
+          }
         }}
         onPointerLeave={(e) => {
-          if (e.pointerType === "mouse") setPosition(null);
+          if (e.pointerType === "mouse") {
+            if (isRelic) {
+              scheduleClose();
+            } else {
+              close();
+            }
+          }
         }}
         onFocus={(e) => {
-          if (e.currentTarget.matches(":focus-visible")) show(e.currentTarget);
+          if (e.currentTarget.matches(":focus-visible")) {
+            show(e.currentTarget);
+          }
         }}
-        onBlur={() => setPosition(null)}
-        onClick={(e) => show(e.currentTarget)}
+        onBlur={(e) => {
+          if (!containerRef.current?.contains(e.relatedTarget as Node | null)) {
+            close();
+          }
+        }}
+        onClick={(e) => {
+          if (position && !hoveredRef.current) {
+            close();
+          } else {
+            show(e.currentTarget);
+          }
+        }}
       >
         {label}
       </button>
       {position && (
         <span
           id={id + "-preview"}
-          role="tooltip"
+          role={isRelic ? "region" : "tooltip"}
+          aria-label={isRelic ? entry.name : undefined}
           style={position}
+          onPointerEnter={(e) => {
+            if (isRelic && e.pointerType === "mouse") {
+              hoveredRef.current = true;
+              cancelClose();
+            }
+          }}
+          onPointerLeave={(e) => {
+            if (isRelic && e.pointerType === "mouse") {
+              scheduleClose();
+            }
+          }}
+          onBlur={(e) => {
+            if (
+              isRelic &&
+              !containerRef.current?.contains(e.relatedTarget as Node | null)
+            ) {
+              close();
+            }
+          }}
           className={
-            "pointer-events-none fixed z-50 block text-center text-sm leading-relaxed font-normal drop-shadow-xl " +
+            "fixed z-50 block text-center text-sm leading-relaxed font-normal drop-shadow-xl " +
+            (isRelic ? "" : "pointer-events-none ") +
             (entry.kind !== "card"
               ? "overflow-y-auto overscroll-contain rounded-md border border-[#b49259] bg-[#101925] p-3 text-[#eee4d4]"
               : "")
@@ -106,8 +198,18 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
               <span className="whitespace-pre-line">{entry.description}</span>
             </>
           )}
+          {isRelic && (
+            <Link
+              href={`/relics?relic=${entry.id}`}
+              onClick={close}
+              className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-[#ab9873] bg-[#182233] px-3 py-1.5 text-xs font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#23375c]"
+            >
+              <span>이 유물을 쓰는 챔피언 보기</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
         </span>
       )}
-    </>
+    </span>
   );
 }

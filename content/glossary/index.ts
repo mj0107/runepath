@@ -4,7 +4,8 @@ import { relics } from "./relics";
 
 export type Entry = { name: string; description: string } & (
   | { kind: "keyword"; src?: never }
-  | { kind: "item" | "relic" | "card"; src: string }
+  | { kind: "item" | "card"; src: string }
+  | { kind: "relic"; id: string; src: string }
 );
 type Cards = Record<string, { id: string; description: string }>;
 
@@ -27,6 +28,7 @@ export function createGlossary(
   for (const [id, { name, effect }] of Object.entries(relics)) {
     entries.set(name, {
       kind: "relic",
+      id,
       name,
       description: effect,
       src: "/lor/relics/" + id + ".png",

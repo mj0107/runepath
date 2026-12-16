@@ -1,6 +1,7 @@
 "use client";
 import { GuideText } from "./guide-text";
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import type { ReactNode } from "react";
 import type { Build } from "@/content/guides/types";
@@ -56,7 +57,13 @@ export function RelicBuilds({
                   />
                   <div className="min-w-0">
                     <h3 className="font-bold text-[#fff0d6]">
-                      {name}{" "}
+                      <Link
+                        href={`/relics?relic=${id}`}
+                        title="이 유물을 쓰는 챔피언 보기"
+                        className="underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:decoration-solid"
+                      >
+                        {name}
+                      </Link>{" "}
                       <span
                         className={`ms-1 text-xs ${rarity === "Epic" ? "text-fuchsia-300" : rarity === "Rare" ? "text-sky-300" : "text-emerald-300"}`}
                       >

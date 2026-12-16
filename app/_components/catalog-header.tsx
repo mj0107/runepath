@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Brand } from "./brand";
 import { RegionFilter } from "./region-filter";
 
@@ -45,7 +46,7 @@ export function CatalogHeader({
   return (
     <header className="relative z-10 flex-none border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003]">
       <div className="catalog-width flex flex-col gap-3 py-3.5 desktop:flex-row desktop:items-center desktop:justify-between desktop:gap-5 desktop:py-4">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 desktop:shrink-0 desktop:gap-5">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 desktop:shrink-0 desktop:gap-5">
           <button
             type="button"
             aria-label="runepath 전체 목록 보기"
@@ -63,6 +64,12 @@ export function CatalogHeader({
               <span className="sr-only">명</span>
             </span>
           </div>
+          <Link
+            href="/relics"
+            className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] text-[#efc578] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] desktop:min-h-9 desktop:text-sm"
+          >
+            유물 도감
+          </Link>
         </div>
         <div className="flex min-h-11 min-w-0 items-stretch gap-3 desktop:min-h-10 desktop:w-full desktop:max-w-[34rem] desktop:flex-1 desktop:justify-end">
           <ChampionSearch query={query} onSearch={onSearch} />

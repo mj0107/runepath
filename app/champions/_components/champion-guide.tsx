@@ -180,12 +180,20 @@ export function ChampionGuide({
             >
               <Brand />
             </Link>
-            <Link
-              href="/"
-              className="inline-flex min-h-11 items-center py-2 text-sm text-[#efc578]"
+            <nav
+              aria-label="주요 메뉴"
+              className="flex items-center gap-4 text-sm text-[#efc578]"
             >
-              챔피언 목록
-            </Link>
+              <Link href="/" className="inline-flex min-h-11 items-center py-2">
+                챔피언 목록
+              </Link>
+              <Link
+                href="/relics"
+                className="inline-flex min-h-11 items-center py-2"
+              >
+                유물 도감
+              </Link>
+            </nav>
           </div>
         </header>
         <main className="catalog-width relative grid items-start lg:grid-cols-[190px_minmax(0,1fr)] lg:gap-12 lg:pt-10">
