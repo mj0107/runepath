@@ -9,3 +9,4 @@
 - [ ] 유물 조합은 커뮤니티 자료 기반이며 모든 조합의 모험별 실전 테스트를 진행하지 않았다. 패치 변경 시 원문과 게임에서 검토한다.
 
 ## 챔피언별
+- [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
