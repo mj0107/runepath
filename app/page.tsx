@@ -76,9 +76,25 @@ function CatalogContent({
 
 function CatalogWithUrl() {
   const searchParams = useSearchParams();
-  const initial = parseCatalogParams(searchParams);
-  const [query, setQuery] = useState(initial.query);
-  const [region, setRegion] = useState(initial.region);
+  const searchKey = searchParams.toString();
+  const parsed = parseCatalogParams(searchParams);
+  const [prevSearchKey, setPrevSearchKey] = useState(searchKey);
+  const [query, setQuery] = useState(parsed.query);
+  const [region, setRegion] = useState(parsed.region);
+
+  if (searchKey !== prevSearchKey) {
+    setPrevSearchKey(searchKey);
+    const liveKey =
+      typeof window === "undefined"
+        ? searchKey
+        : new URLSearchParams(window.location.search).toString();
+    if (liveKey === searchKey) {
+      if (parsed.query !== query.trim()) {
+        setQuery(parsed.query);
+      }
+      setRegion(parsed.region);
+    }
+  }
 
   useEffect(() => {
     function handlePopState() {

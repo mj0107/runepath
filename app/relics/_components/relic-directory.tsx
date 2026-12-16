@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Brand } from "@/app/_components/brand";
 import { Dialog } from "@/app/_components/dialog";
 import { SiteFooter } from "@/app/_components/site-footer";
@@ -167,6 +167,7 @@ type ViewProps = {
   rarity: RelicRarity | "";
   sort: RelicSort;
   selectedId: string;
+  scrollTargetId?: string;
   onUpdateFilters: (
     nextQuery: string,
     nextRarity: RelicRarity | "",
@@ -183,11 +184,21 @@ function RelicDirectoryView({
   rarity,
   sort,
   selectedId,
+  scrollTargetId,
   onUpdateFilters,
   onSelectRelic,
   onReset,
 }: ViewProps) {
   const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!scrollTargetId || !window.matchMedia("(min-width: 1024px)").matches)
+      return;
+    const el = listRef.current?.querySelector<HTMLElement>(
+      `[data-relic-id="${scrollTargetId}"]`,
+    );
+    el?.scrollIntoView({ block: "nearest" });
+  }, [scrollTargetId]);
 
   const rarityCounts = useMemo(() => {
     const counts: Record<RelicRarity, number> = {
@@ -399,6 +410,7 @@ function RelicDirectoryView({
                   <li key={item.id}>
                     <button
                       type="button"
+                      data-relic-id={item.id}
                       aria-pressed={isSelected}
                       onClick={() => onSelectRelic(item.id)}
                       className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
@@ -508,14 +520,32 @@ export function RelicDirectory({
     () => new Set(items.map((item) => item.id)),
     [items],
   );
-  const initial = parseRelicParams(searchParams, validIds);
-  const [query, setQuery] = useState(initial.query);
-  const [rarity, setRarity] = useState<RelicRarity | "">(initial.rarity);
-  const [sort, setSort] = useState<RelicSort>(initial.sort);
+  const searchKey = searchParams.toString();
+  const parsed = parseRelicParams(searchParams, validIds);
+  const [prevSearchKey, setPrevSearchKey] = useState(searchKey);
+  const [query, setQuery] = useState(parsed.query);
+  const [rarity, setRarity] = useState<RelicRarity | "">(parsed.rarity);
+  const [sort, setSort] = useState<RelicSort>(parsed.sort);
   const [selectedId, setSelectedId] = useState(
-    initial.relic || items[0]?.id || "",
+    parsed.relic || items[0]?.id || "",
   );
   const dialogRef = useRef<HTMLDialogElement>(null);
+
+  if (searchKey !== prevSearchKey) {
+    setPrevSearchKey(searchKey);
+    const liveKey =
+      typeof window === "undefined"
+        ? searchKey
+        : new URLSearchParams(window.location.search).toString();
+    if (liveKey === searchKey) {
+      if (parsed.query !== query.trim()) {
+        setQuery(parsed.query);
+      }
+      setRarity(parsed.rarity);
+      setSort(parsed.sort);
+      setSelectedId(parsed.relic || items[0]?.id || "");
+    }
+  }
 
   useEffect(() => {
     function handlePopState() {
@@ -534,13 +564,20 @@ export function RelicDirectory({
 
   useEffect(() => {
     if (
-      initial.relic &&
+      parsed.relic &&
       window.matchMedia("(max-width: 1023px)").matches &&
       !dialogRef.current?.open
     ) {
       dialogRef.current?.showModal();
     }
-  }, [initial.relic]);
+  }, [parsed.relic]);
+
+  useLayoutEffect(() => {
+    const dialog = dialogRef.current;
+    return () => {
+      dialog?.close();
+    };
+  }, []);
 
   function syncUrl(
     nextQuery: string,
@@ -609,6 +646,7 @@ export function RelicDirectory({
         rarity={rarity}
         sort={sort}
         selectedId={selectedId}
+        scrollTargetId={parsed.relic}
         onUpdateFilters={handleUpdateFilters}
         onSelectRelic={handleSelectRelic}
         onReset={handleReset}
