@@ -1,6 +1,6 @@
 import type { SourceId } from "@/content/sources";
 import type { relics } from "@/content/glossary/relics";
-import type { starPowers } from "./stars";
+import type { constellation } from "./stars";
 
 type RelicId = keyof typeof relics;
 export type Build = {
@@ -38,8 +38,4 @@ export type Guide = {
   acquisition: string;
   acquisitionTitle?: string;
 };
-export type Sky = {
-  powers: ReturnType<typeof starPowers>;
-  positions: number[][];
-  bonus: readonly (readonly string[])[];
-};
+export type Sky = ReturnType<typeof constellation>;
