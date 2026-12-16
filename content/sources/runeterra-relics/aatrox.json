@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 아트록스",
+  "url": "https://runeterrarelics.com/champions/aatrox/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "aggressive-support-champion-rally": [
+      "R0113",
+      "R0164",
+      "R0080"
+    ],
+    "scaling-control": [
+      "R0020",
+      "R0159",
+      "R0019"
+    ]
+  }
+}
