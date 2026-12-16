@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 비에고",
+  "url": "https://runeterrarelics.com/champions/viego/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "turn-1-kill-machine": [
+      "R0082",
+      "R0092",
+      "R0060"
+    ],
+    "c3-rare-relic-only": [
+      "R0045",
+      "R0040",
+      "R0025"
+    ]
+  }
+}
