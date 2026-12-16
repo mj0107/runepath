@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 케이틀린",
+  "url": "https://runeterrarelics.com/champions/caitlyn/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "the-sheriff-s-arsenal": [
+      "R0107",
+      "R0121",
+      "R0113"
+    ],
+    "piltover-patrol": [
+      "R0020",
+      "R0040",
+      "R0007"
+    ]
+  }
+}

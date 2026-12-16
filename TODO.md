@@ -24,3 +24,5 @@
 - [ ] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [조이](https://wiki.leagueoflegends.com/en-us/LoR:Zoe/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [징크스](https://wiki.leagueoflegends.com/en-us/LoR:Jinx/PoC#Constellation) / 한국어 카드 미수록 / Pow-Pow
+- [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / The Sheriff of Piltover.
+- [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 한국어 카드 미수록 / House Whump
