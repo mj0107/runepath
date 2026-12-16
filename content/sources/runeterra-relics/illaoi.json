@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 일라오이",
+  "url": "https://runeterrarelics.com/champions/illaoi/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "tentacle-mastery": [
+      "R0181",
+      "R0001",
+      "R0079"
+    ],
+    "turn-3-otk": [
+      "R0050",
+      "R0001",
+      "R0059"
+    ]
+  }
+}
