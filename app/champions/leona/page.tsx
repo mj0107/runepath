@@ -1,0 +1,8 @@
+import { ChampionGuide, guideMetadata } from "../_components/champion-guide";
+import { profile } from "@/content/guides/leona/profile";
+import guide from "@/content/guides/leona/guide";
+import { sky } from "@/content/guides/leona/game-data";
+export const metadata = guideMetadata(profile.name);
+export default function Page() {
+  return <ChampionGuide profile={profile} guide={guide} sky={sky} />;
+}
