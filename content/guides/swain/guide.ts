@@ -2,7 +2,7 @@ import type { SourceId } from "@/content/sources";
 import type { relics } from "@/content/glossary/relics";
 
 export const revision = {
-  version: "1.1.0",
+  version: "1.1.2",
   patch: "7.12",
   reviewedAt: "2026-12-16",
 };
