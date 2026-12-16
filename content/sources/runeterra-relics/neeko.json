@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 니코",
+  "url": "https://runeterrarelics.com/champions/neeko/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "infinite-value-generation-gorb": [
+      "R0061",
+      "R0123",
+      "R0052"
+    ],
+    "echo-axe-otk": [
+      "R0061",
+      "R0097",
+      "R0080"
+    ]
+  }
+}
