@@ -245,3 +245,4 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/nasus.png](https://wiki.leagueoflegends.com/en-us/images/Nasus_TPoC_Constellation.png) / LoR 위키
 - [constellations/norra.png](https://wiki.leagueoflegends.com/en-us/images/Norra_TPoC_Constellation.png) / LoR 위키
 - [constellations/nautilus.png](https://wiki.leagueoflegends.com/en-us/images/Nautilus_TPoC_Constellation.png) / LoR 위키
+- [constellations/nidalee.png](https://wiki.leagueoflegends.com/en-us/images/Nidalee_TPoC_Constellation.png) / LoR 위키

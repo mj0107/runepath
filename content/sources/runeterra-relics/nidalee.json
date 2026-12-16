@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 니달리",
+  "url": "https://runeterrarelics.com/champions/nidalee/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "transmogulator-one-turn-kill": [
+      "R0081",
+      "R0092",
+      "R0015"
+    ],
+    "stun-and-rally": [
+      "R0031",
+      "R0015",
+      "R0001"
+    ]
+  }
+}
