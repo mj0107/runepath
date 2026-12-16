@@ -33,13 +33,32 @@ export function RegionFilter({ region, onChange }: Props) {
         <div className="grid grid-cols-2 gap-2">
           {["", ...Object.keys(regionIcons)].map((name) => (
             <button
-              className="game-button px-0.5 py-3 text-sm aria-pressed:border-current aria-pressed:text-[#ffce69] desktop:px-3"
+              className="game-button grid min-h-11 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-1.5 px-1.5 py-2 text-sm first:col-span-2 aria-pressed:border-current aria-pressed:text-[#ffce69] desktop:gap-2 desktop:px-2"
               key={name}
+              type="submit"
               aria-pressed={region === name}
               onClick={() => onChange(name)}
             >
-              {region === name && <span aria-hidden>✓ </span>}
-              {name || "전체"}
+              {name ? (
+                <Image
+                  alt=""
+                  width={128}
+                  height={128}
+                  className="size-5 object-contain"
+                  src={regionLogo(regionIcons[name])}
+                  unoptimized
+                />
+              ) : (
+                <svg aria-hidden="true" className="size-5" viewBox="0 0 24 24">
+                  <path d="M4 4h5v5H4zm11 0h5v5h-5zM4 15h5v5H4zm11 0h5v5h-5z" />
+                </svg>
+              )}
+              <span className="text-start leading-tight wrap-anywhere break-keep">
+                {name || "전체"}
+              </span>
+              <span aria-hidden="true" className="w-3">
+                {region === name ? "✓" : ""}
+              </span>
             </button>
           ))}
         </div>
