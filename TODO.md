@@ -11,3 +11,4 @@
 ## 챔피언별
 - [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [누누와 윌럼프](https://wiki.leagueoflegends.com/en-us/LoR:Nunu_%26_Willump/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [리산드라](https://wiki.leagueoflegends.com/en-us/LoR:Lissandra/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
