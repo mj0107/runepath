@@ -1,0 +1,17 @@
+{
+  "title": "RuneterraRelics 닐라",
+  "url": "https://runeterrarelics.com/champions/nilah/",
+  "reviewedAt": "2026-12-17",
+  "builds": {
+    "big-nilah": [
+      "R0058",
+      "R0159",
+      "R0061"
+    ],
+    "item-generation-engine": [
+      "R0061",
+      "R0062",
+      "R0052"
+    ]
+  }
+}
