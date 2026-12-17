@@ -53,8 +53,7 @@ export function ConstellationMap({
   const hasMap =
     spacing > 0 && (sky.reference ? mapped > 0 : mapped === nodes.length);
 
-  const [expanded, setExpanded] = useState(false);
-  const minWidth = Math.ceil((expanded ? 50 : 28) / spacing);
+  const minWidth = Math.ceil(28 / spacing);
   const panel = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number } | null>(null);
   const [overflow, setOverflow] = useState(false);
@@ -83,7 +82,7 @@ export function ConstellationMap({
     const observer = new ResizeObserver(align);
     observer.observe(el);
     return () => observer.disconnect();
-  }, [hasMap, selected, expanded]);
+  }, [hasMap, selected]);
   return (
     <div className="min-w-0">
       {sky.reference && hasMap && (
@@ -97,18 +96,9 @@ export function ConstellationMap({
         </div>
       )}
       {hasMap && (
-        <div className="mb-2 flex items-center justify-between gap-2">
-          <span className="text-sm text-muted">
-            {overflow ? "지도를 끌어서 이동하세요." : "별을 선택해 보세요."}
-          </span>
-          <button
-            type="button"
-            className="game-button min-h-11 shrink-0 px-3 text-sm text-accent"
-            onClick={() => setExpanded(!expanded)}
-          >
-            {expanded ? "− 축소" : "＋ 확대"}
-          </button>
-        </div>
+        <p className="mb-2 text-sm text-muted">
+          {overflow ? "지도를 끌어서 이동하세요." : "별을 선택해 보세요."}
+        </p>
       )}
       <div
         ref={panel}
@@ -142,7 +132,6 @@ export function ConstellationMap({
           style={{
             aspectRatio: width + "/" + height,
             minWidth: hasMap ? minWidth : undefined,
-            width: expanded ? "170%" : "100%",
           }}
           className="relative overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
         >
@@ -159,14 +148,25 @@ export function ConstellationMap({
           {hasMap && sky.reference && (
             <>
               {sky.reference.art && (
-                <Image
-                  unoptimized
-                  src={sky.reference.art}
-                  alt=""
-                  fill
-                  className="pointer-events-none object-cover opacity-30"
-                  draggable={false}
-                />
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 2048 1024"
+                  preserveAspectRatio="xMidYMid slice"
+                  className="pointer-events-none absolute inset-0 size-full opacity-80"
+                >
+                  <image href={sky.reference.art} width="2048" height="1024" />
+                  {slug === "garen" && (
+                    <>
+                      {/* 원화에 포함된 이전 연결선만 바로 위의 갑옷 무늬로 덮는다. */}
+                      <clipPath id="garen-art-overlay">
+                        <path d="M892 377 L1164 509 L1311 315 L1318 322 L1167 521 L892 387 Z" />
+                      </clipPath>
+                      <g clipPath="url(#garen-art-overlay)">
+                        <image href={sky.reference.art} y="12" width="2048" height="1024" />
+                      </g>
+                    </>
+                  )}
+                </svg>
               )}
               <svg
                 aria-hidden="true"
@@ -230,7 +230,7 @@ export function ConstellationMap({
                     aria-label={(i < powers.length ? i + 1 + "성 " : "") + name}
                     aria-pressed={i === selected}
                     onClick={() => select(i)}
-                    className={`group absolute grid aspect-square -translate-1/2 place-items-center rounded-full ${expanded ? "min-h-11 min-w-11" : "min-h-6 min-w-6"}`}
+                    className="group absolute grid aspect-square -translate-1/2 place-items-center rounded-full min-h-6 min-w-6"
                   >
                     {i < powers.length ? (
                       <span className="grid size-full place-items-center rounded-full border border-[#ffdc86] bg-[#251621] text-sm font-bold text-[#ffdf94] shadow-[0_0_12px_#ffc456] group-aria-pressed:bg-[#ffda86] group-aria-pressed:text-black group-aria-pressed:ring-2 group-aria-pressed:ring-white">
