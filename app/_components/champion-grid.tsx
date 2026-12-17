@@ -1,3 +1,4 @@
+import { EmptyResults } from "./catalog-controls";
 import type { CatalogChampion, CatalogFilters, Champion } from "../catalog";
 import { ChampionCard } from "./champion-card";
 
@@ -30,19 +31,11 @@ export function ChampionGrid({ results, filters, onSelect, onReset }: Props) {
           />
         ))}
         {!results.length && (
-          <div className="col-span-full py-6 text-center text-base">
-            <p className="break-keep">{emptyMessage}</p>
-            <p className="mt-1.5 text-sm text-muted">
-              검색어를 바꾸거나 필터를 초기화해 보세요.
-            </p>
-            <button
-              type="button"
-              className="game-button mx-auto mt-4 block px-4 py-3"
-              onClick={onReset}
-            >
-              전체 목록 보기
-            </button>
-          </div>
+          <EmptyResults
+            message={emptyMessage}
+            action="전체 목록 보기"
+            onReset={onReset}
+          />
         )}
       </div>
     </section>

@@ -3,6 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
+  regionIcons,
   buildCatalogUrl,
   currentPatch,
   defaultCatalogFilters,
@@ -13,6 +14,7 @@ import {
   type CatalogSort,
   type Champion,
 } from "../catalog";
+import { CatalogControls } from "@/app/_components/catalog-controls";
 import { SiteHeader } from "./site-header";
 import { ChampionGrid } from "./champion-grid";
 import { GuideDialog } from "./guide-dialog";
@@ -48,9 +50,7 @@ function CatalogContent({
     [items, filters],
   );
   const hasFilter = Boolean(
-    filters.region ||
-      filters.query ||
-      filters.sort !== "name",
+    filters.region || filters.query || filters.sort !== "name",
   );
 
   function openGuide(champion: Champion) {
@@ -82,91 +82,31 @@ function CatalogContent({
             aria-label="챔피언 검색 및 필터"
             className="rounded-[3px] border border-[#b9995c66] bg-[#0b1420cc] p-4 shadow-[inset_0_1px_0_#fff1be14,0_8px_20px_#0004] desktop:p-5"
           >
-            <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
-              <div className="relative flex-1">
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
-                >
-                  <circle
-                    cx="8.5"
-                    cy="8.5"
-                    r="5.5"
-                    stroke="currentColor"
-                    strokeWidth="1.75"
-                  />
-                  <path
-                    d="m13 13 4 4"
-                    stroke="currentColor"
-                    strokeWidth="1.75"
-                    strokeLinecap="round"
-                  />
-                </svg>
-                <input
-                  type="search"
-                  value={filters.query}
-                  onChange={(e) => onUpdate({ query: e.target.value })}
-                  onBlur={onSearchBlur}
-                  onKeyDown={(e) => {
-                    if (e.key === "Escape" && filters.query) {
-                      onUpdate({ query: "" });
-                    }
-                  }}
-                  placeholder="이름 / 초성(ㅇㄹ) / 영문 검색"
-                  aria-label="챔피언 이름, 초성, 영문, 별칭 검색"
-                  className="min-h-11 w-full rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-[#b8b0a0] transition-colors focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
-                />
-                {filters.query ? (
-                  <button
-                    type="button"
-                    aria-label="검색어 지우기"
-                    onClick={() => onUpdate({ query: "" })}
-                    className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-lg text-muted transition-colors hover:text-title"
-                  >
-                    <span aria-hidden="true">×</span>
-                  </button>
-                ) : null}
-              </div>
-
-              <div className="relative shrink-0 sm:w-44">
-                <select
-                  aria-label="정렬 기준"
-                  value={filters.sort}
-                  onChange={(e) =>
-                    onUpdate({ sort: e.target.value as CatalogSort })
-                  }
-                  className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm"
-                >
-                  {(Object.keys(sortLabels) as CatalogSort[]).map((key) => (
-                    <option
-                      key={key}
-                      value={key}
-                      className="bg-[#0b1420] text-[#f5efe2]"
-                    >
-                      정렬: {sortLabels[key]}
-                    </option>
-                  ))}
-                </select>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
-                >
-                  <path
-                    d="m4 6 4 4 4-4"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </div>
-            </div>
-
-            <div className="mt-4">
+            <CatalogControls
+              query={filters.query}
+              onQuery={(query) => onUpdate({ query })}
+              onSearchBlur={onSearchBlur}
+              placeholder="이름 / 초성(ㅇㄹ) / 영문 검색"
+              label="챔피언 이름, 초성, 영문, 별칭 검색"
+              sort={filters.sort}
+              sortLabels={sortLabels}
+              onSort={(sort) => onUpdate({ sort })}
+            >
+              <select
+                aria-label="지역 필터"
+                value={filters.region}
+                onChange={(e) => onUpdate({ region: e.target.value })}
+                className="min-h-11 min-w-0 flex-[1.5] rounded-[2px] border border-edge bg-[#08101a] px-2 text-base text-parchment sm:hidden"
+              >
+                <option value="">전체 지역</option>
+                {Object.keys(regionIcons).map((name) => (
+                  <option key={name} value={name}>
+                    {name}
+                  </option>
+                ))}
+              </select>
+            </CatalogControls>
+            <div className="mt-4 hidden sm:block">
               <p
                 id="filter-region-label"
                 className="mb-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm"
@@ -188,8 +128,7 @@ function CatalogContent({
               className="text-sm font-medium text-muted tabular-nums"
             >
               챔피언{" "}
-              <span className="font-bold text-accent">{results.length}</span>
-              명
+              <span className="font-bold text-accent">{results.length}</span>명
             </p>
             {hasFilter ? (
               <button

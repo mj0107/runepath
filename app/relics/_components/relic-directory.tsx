@@ -4,6 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import {
+  CatalogControls,
+  EmptyResults,
+} from "@/app/_components/catalog-controls";
 import { SiteHeader } from "@/app/_components/site-header";
 import { Dialog } from "@/app/_components/dialog";
 import { SiteFooter } from "@/app/_components/site-footer";
@@ -282,93 +286,16 @@ function RelicDirectoryView({
             aria-label="유물 검색 및 필터"
             className="rounded-[3px] border border-[#b9995c66] bg-[#0b1420cc] p-4 shadow-[inset_0_1px_0_#fff1be14,0_8px_20px_#0004] desktop:p-5"
           >
-            <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
-              <div className="relative flex-1">
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
-                >
-                  <circle
-                    cx="8.5"
-                    cy="8.5"
-                    r="5.5"
-                    stroke="currentColor"
-                    strokeWidth="1.75"
-                  />
-                  <path
-                    d="m13 13 4 4"
-                    stroke="currentColor"
-                    strokeWidth="1.75"
-                    strokeLinecap="round"
-                  />
-                </svg>
-                <input
-                  type="search"
-                  name="q"
-                  value={query}
-                  onChange={(event) =>
-                    changeFilters(event.target.value, rarity, sort)
-                  }
-                  onBlur={onSearchBlur}
-                  onKeyDown={(event) => {
-                    if (event.key === "Escape" && query) {
-                      changeFilters("", rarity, sort);
-                    }
-                  }}
-                  placeholder="이름 · 효과 검색 (예: 메아리)"
-                  aria-label="유물 이름, 효과 검색"
-                  className="min-h-11 w-full rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-[#b8b0a0] transition-colors focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
-                />
-                {query ? (
-                  <button
-                    type="button"
-                    aria-label="검색어 지우기"
-                    onClick={() => changeFilters("", rarity, sort)}
-                    className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-lg text-muted transition-colors hover:text-title"
-                  >
-                    <span aria-hidden="true">×</span>
-                  </button>
-                ) : null}
-              </div>
-
-              <div className="relative shrink-0 sm:w-44">
-                <select
-                  aria-label="정렬 기준"
-                  value={sort}
-                  onChange={(event) =>
-                    changeFilters(query, rarity, event.target.value as RelicSort)
-                  }
-                  className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm"
-                >
-                  {(Object.keys(sortLabels) as RelicSort[]).map((key) => (
-                    <option
-                      key={key}
-                      value={key}
-                      className="bg-[#0b1420] text-[#f5efe2]"
-                    >
-                      정렬: {sortLabels[key]}
-                    </option>
-                  ))}
-                </select>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
-                >
-                  <path
-                    d="m4 6 4 4 4-4"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </div>
-            </div>
-
+            <CatalogControls
+              query={query}
+              onQuery={(value) => changeFilters(value, rarity, sort)}
+              onSearchBlur={onSearchBlur}
+              placeholder="이름 / 효과 검색 (예: 메아리)"
+              label="유물 이름, 효과 검색"
+              sort={sort}
+              sortLabels={sortLabels}
+              onSort={(value) => changeFilters(query, rarity, value)}
+            />
             <div className="mt-4">
               <p
                 id="filter-rarity-label"
@@ -432,10 +359,7 @@ function RelicDirectoryView({
               className="text-sm font-medium text-muted tabular-nums"
             >
               유물{" "}
-              <span className="font-bold text-accent">
-                {filtered.length}
-              </span>
-              개
+              <span className="font-bold text-accent">{filtered.length}</span>개
             </p>
             {hasFilter ? (
               <button
@@ -450,97 +374,89 @@ function RelicDirectoryView({
 
           <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px] xl:grid-cols-[minmax(0,1fr)_420px]">
             <section aria-label="유물 목록" className="min-w-0">
-          {!filtered.length ? (
-            <div className="rounded-[2px] border border-[#b9995c44] bg-[#0e1624aa] px-4 py-8 text-center text-base">
-              <p className="break-keep">{emptyMessage}</p>
-              <p className="mt-1.5 text-sm text-muted">
-                검색어를 바꾸거나 필터를 초기화해 보세요.
-              </p>
-              <button
-                type="button"
-                className="game-button mx-auto mt-4 block px-4 py-3"
-                onClick={onReset}
-              >
-                전체 유물 보기
-              </button>
-            </div>
-          ) : (
-            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {filtered.map((item) => {
-                const isSelected = activeRelic?.id === item.id;
-                return (
-                  <li key={item.id}>
-                    <button
-                      type="button"
-                      data-relic-id={item.id}
-                      aria-pressed={isSelected}
-                      onClick={() => onSelectRelic(item.id)}
-                      className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
-                        isSelected
-                          ? "border-highlight bg-linear-to-b from-[#23375c] to-[#131d2e] shadow-[inset_0_1px_0_#fff1be2e,0_0_12px_#e6ac5b2b]"
-                          : "border-[#b9995cb3] bg-[#101927cc] hover:border-highlight hover:bg-[#162338dd]"
-                      }`}
-                    >
-                      <Image
-                        src={`/lor/relics/${item.id}.png`}
-                        alt=""
-                        width={56}
-                        height={56}
-                        unoptimized
-                        className="size-14 shrink-0 object-contain"
-                      />
-                      <span className="block min-w-0 flex-1">
-                        <span className="flex items-start justify-between gap-2">
-                          <strong className="leading-snug font-bold text-[#fff0d6]">
-                            {item.name}
-                          </strong>
-                          <span
-                            className={`shrink-0 text-[0.8125rem] font-semibold tabular-nums ${
-                              item.champions.length > 0
-                                ? "text-[#edbc64]"
-                                : "text-[#b8b0a0]"
-                            }`}
-                          >
-                            {item.champions.length > 0
-                              ? `추천 ${item.champions.length}명`
-                              : "추천 없음"}
-                          </span>
-                        </span>
-                        <span
-                          className={`mt-0.5 block text-[0.8125rem] font-semibold ${rarityTextColors[item.rarity]}`}
+              {!filtered.length ? (
+                <EmptyResults
+                  message={emptyMessage}
+                  action="전체 유물 보기"
+                  onReset={onReset}
+                />
+              ) : (
+                <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  {filtered.map((item) => {
+                    const isSelected = activeRelic?.id === item.id;
+                    return (
+                      <li key={item.id}>
+                        <button
+                          type="button"
+                          data-relic-id={item.id}
+                          aria-pressed={isSelected}
+                          onClick={() => onSelectRelic(item.id)}
+                          className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
+                            isSelected
+                              ? "border-highlight bg-linear-to-b from-[#23375c] to-[#131d2e] shadow-[inset_0_1px_0_#fff1be2e,0_0_12px_#e6ac5b2b]"
+                              : "border-[#b9995cb3] bg-[#101927cc] hover:border-highlight hover:bg-[#162338dd]"
+                          }`}
                         >
-                          {rarityLabels[item.rarity]}
-                        </span>
-                        <span className="mt-1.5 line-clamp-2 block text-[0.8125rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
-                          {item.effect}
-                        </span>
-                      </span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-        </section>
+                          <Image
+                            src={`/lor/relics/${item.id}.png`}
+                            alt=""
+                            width={56}
+                            height={56}
+                            unoptimized
+                            className="size-14 shrink-0 object-contain"
+                          />
+                          <span className="block min-w-0 flex-1">
+                            <span className="flex items-start justify-between gap-2">
+                              <strong className="leading-snug font-bold text-[#fff0d6]">
+                                {item.name}
+                              </strong>
+                              <span
+                                className={`shrink-0 text-[0.8125rem] font-semibold tabular-nums ${
+                                  item.champions.length > 0
+                                    ? "text-[#edbc64]"
+                                    : "text-[#b8b0a0]"
+                                }`}
+                              >
+                                {item.champions.length > 0
+                                  ? `추천 ${item.champions.length}명`
+                                  : "추천 없음"}
+                              </span>
+                            </span>
+                            <span
+                              className={`mt-0.5 block text-[0.8125rem] font-semibold ${rarityTextColors[item.rarity]}`}
+                            >
+                              {rarityLabels[item.rarity]}
+                            </span>
+                            <span className="mt-1.5 line-clamp-2 block text-[0.8125rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
+                              {item.effect}
+                            </span>
+                          </span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </section>
 
-        <aside
-          aria-label="유물 상세 및 추천 챔피언"
-          className="hidden lg:sticky lg:top-6 lg:block"
-        >
-          <span role="status" className="sr-only">
-            {activeRelic
-              ? `${activeRelic.name} 선택됨, 추천 챔피언 ${activeRelic.champions.length}명`
-              : ""}
-          </span>
-          {activeRelic && (
-            <div className="thin-scrollbar max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain rounded-[3px] border border-[#b9995c66] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
-              <RelicDetailContent
-                relic={activeRelic}
-                relicNames={relicNames}
-              />
-            </div>
-          )}
-        </aside>
+            <aside
+              aria-label="유물 상세 및 추천 챔피언"
+              className="hidden lg:sticky lg:top-6 lg:block"
+            >
+              <span role="status" className="sr-only">
+                {activeRelic
+                  ? `${activeRelic.name} 선택됨, 추천 챔피언 ${activeRelic.champions.length}명`
+                  : ""}
+              </span>
+              {activeRelic && (
+                <div className="thin-scrollbar max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain rounded-[3px] border border-[#b9995c66] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
+                  <RelicDetailContent
+                    relic={activeRelic}
+                    relicNames={relicNames}
+                  />
+                </div>
+              )}
+            </aside>
           </div>
         </main>
         <SiteFooter />
@@ -627,7 +543,12 @@ export function RelicDirectory({
     nextRelic: string,
   ) {
     const nextUrl = buildRelicUrl(
-      { query: nextQuery, rarity: nextRarity, sort: nextSort, relic: nextRelic },
+      {
+        query: nextQuery,
+        rarity: nextRarity,
+        sort: nextSort,
+        relic: nextRelic,
+      },
       window.location.search,
     );
     if (nextUrl !== window.location.pathname + window.location.search) {
