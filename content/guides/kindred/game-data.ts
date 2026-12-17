@@ -1,4 +1,3 @@
-import footage from "@/content/sources/bilibili/kindred.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -18,4 +17,4 @@ export const sky = constellation(map, {
   ],
   "Star of Legends": ["지원 챔피언", bonusEffect("I0123")],
   "Star of Wonder": ["영혼의 여정", bonusEffect("I0222")],
-}, footage);
+});

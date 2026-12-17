@@ -36,7 +36,7 @@
 - [ ] [징크스](https://wiki.leagueoflegends.com/en-us/LoR:Jinx/PoC#Constellation) / 한국어 카드 미수록 / Pow-Pow
 - [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / The Sheriff of Piltover.
 - [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 한국어 카드 미수록 / House Whump
-- [ ] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요 / [게임 화면 1:12](https://www.bilibili.com/video/BV1Depg6uEgM/?t=72)에서 좌우 대칭의 경로와 위쪽 천체 분기 확인. 전체 노드별 효과 대조 필요
+- [ ] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요 / [게임 화면 29:36](https://www.bilibili.com/video/BV13B2vBTEoT/?t=1776)에서 하단 중심에서 갈라지는 경로 확인. 전체 노드별 효과 대조 필요
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 한국어 카드 미수록 / Poro Nip
 - [ ] [헤카림](https://wiki.leagueoflegends.com/en-us/LoR:Hecarim/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
