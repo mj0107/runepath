@@ -1,4 +1,3 @@
-import footage from "@/content/sources/bilibili/veigar.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -15,4 +14,4 @@ export const sky = constellation(map, {
   "Star of Discovery": ["모험 중 얻은 요들 추종자", bonusEffect("I0205")],
   "Star of Legends": ["지원 챔피언", bonusEffect("I0067")],
   "Star of Wonder": ["위협하는 테너 / 카드", bonusEffect("I0216")],
-}, footage);
+});
