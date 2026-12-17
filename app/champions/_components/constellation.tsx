@@ -1,4 +1,5 @@
 "use client";
+import { ConstellationMap } from "./constellation-map";
 import { GuideText } from "./guide-text";
 import { resourceIcons } from "@/app/resource-icons";
 import Image from "next/image";
@@ -63,78 +64,30 @@ export function Constellation({
   viewport: Profile["viewport"];
 }) {
   const { powers, nodes } = sky;
-  const [left, top, width, height] = viewport;
+  const [, , width, height] = viewport;
   const wide = width > height * 1.5;
   const [selected, select] = useState(0);
   const node = nodes[selected];
-  const hasMap = nodes.every((n) => n.position !== null);
+
   return (
     <div
       className={
         wide
           ? "grid grid-cols-1 gap-5"
-          : "grid grid-cols-1 items-center gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]"
+          : "grid grid-cols-1 items-start gap-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]"
       }
     >
+      <ConstellationMap
+        sky={sky}
+        slug={slug}
+        viewport={viewport}
+        selected={selected}
+        select={select}
+      />
       <div
-        style={{ aspectRatio: width + "/" + height }}
-        className="relative overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
-      >
-        {!hasMap && (
-          <div className="grid h-full place-content-center px-4 text-center">
-            <p className="text-lg font-bold text-heading">
-              별자리 지도 준비 중
-            </p>
-            <p className="mt-2 text-sm text-[#cec7bc]">
-              목록에서 별 능력과 해금 비용을 확인하세요.
-            </p>
-          </div>
-        )}
-        {hasMap && (
-          <Image
-            src={`/lor/constellations/${slug}.png`}
-            alt=""
-            unoptimized
-            width={sky.width}
-            height={sky.height}
-            className="absolute max-w-none opacity-80"
-            style={{
-              left: (-100 * left) / width + "%",
-              top: (100 * (top - sky.height)) / height + "%",
-              width: (100 * sky.width) / width + "%",
-            }}
-          />
-        )}
-        {nodes.map(
-          ({ position, name, category }, i) =>
-            position && (
-              <button
-                key={i}
-                style={{
-                  left: (100 * (position[0] - left)) / width + "%",
-                  top: (100 * (top - position[1])) / height + "%",
-                  width: wide ? "clamp(22px,5%,44px)" : "9%",
-                }}
-                aria-label={(i < powers.length ? i + 1 + "성 " : "") + name}
-                aria-pressed={i === selected}
-                onClick={() => select(i)}
-                className="group absolute grid aspect-square min-h-6 min-w-6 -translate-1/2 place-items-center rounded-full"
-              >
-                {i < powers.length ? (
-                  <span className="grid size-full place-items-center rounded-full border border-[#ffdc86] bg-[#251621] text-sm font-bold text-[#ffdf94] shadow-[0_0_12px_#ffc456] group-aria-pressed:bg-[#ffda86] group-aria-pressed:text-black group-aria-pressed:ring-2 group-aria-pressed:ring-white">
-                    {i + 1}
-                  </span>
-                ) : (
-                  <span
-                    className={`size-1/3 rotate-45 border border-white shadow-[0_0_12px_white] group-aria-pressed:outline-2 group-aria-pressed:outline-offset-4 group-aria-pressed:outline-white ${category === "Celestial" ? "bg-sky-300" : "bg-amber-200"}`}
-                  />
-                )}
-              </button>
-            ),
-        )}
-      </div>
-      <div
-        className={wide ? "min-w-0 md:grid md:grid-cols-2 md:gap-x-8" : "min-w-0"}
+        className={
+          wide ? "min-w-0 md:grid md:grid-cols-2 md:gap-x-8" : "min-w-0"
+        }
       >
         <p className="mb-4 text-sm text-[#c7bdaf]">
           별을 선택하면 효과와 해금 비용을 확인할 수 있습니다.
@@ -230,7 +183,7 @@ export function Constellation({
             href={sky.source}
             target="_blank"
             rel="noreferrer"
-            className="mt-2 inline-block text-[0.8125rem] text-[#c3bdb8] underline underline-offset-4"
+            className="mt-2 inline-block py-2 text-sm text-[#c3bdb8] underline underline-offset-4"
           >
             LoR 위키 별자리 비용표 ↗
           </a>

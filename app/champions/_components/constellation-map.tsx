@@ -1,0 +1,179 @@
+import Image from "next/image";
+import { useLayoutEffect, useRef, useState } from "react";
+import type { Profile, Sky } from "@/content/guides/types";
+
+// 정사각형 버튼이 겹치지 않도록 두 축 중 더 멀리 떨어진 거리를 사용한다.
+function nodeSpacing(nodes: Sky["nodes"], width: number) {
+  let gap = width;
+  for (const [i, { position: a }] of nodes.entries()) {
+    if (!a) continue;
+    for (const { position: b } of nodes.slice(i + 1)) {
+      if (b)
+        gap = Math.min(
+          gap,
+          Math.max(Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])),
+        );
+    }
+  }
+  return gap / width;
+}
+
+export function ConstellationMap({
+  sky,
+  slug,
+  viewport,
+  selected,
+  select,
+}: {
+  sky: Sky;
+  slug: string;
+  viewport: Profile["viewport"];
+  selected: number;
+  select: (index: number) => void;
+}) {
+  const [left, top, width, height] = viewport;
+  const { nodes, powers } = sky;
+  const spacing = nodeSpacing(nodes, width);
+  const hasMap = spacing > 0 && nodes.every((n) => n.position !== null);
+  const [expanded, setExpanded] = useState(false);
+  const minWidth = Math.ceil((expanded ? 50 : 28) / spacing);
+  const panel = useRef<HTMLDivElement>(null);
+  const drag = useRef<{ x: number; y: number } | null>(null);
+  const [overflow, setOverflow] = useState(false);
+  useLayoutEffect(() => {
+    const el = panel.current;
+    if (!el || !hasMap) return;
+    function align() {
+      if (!el) return;
+      setOverflow(
+        el.scrollWidth > el.clientWidth || el.scrollHeight > el.clientHeight,
+      );
+      const active = el.querySelector<HTMLElement>(
+        'button[aria-pressed="true"]',
+      );
+      if (!active) return;
+      const bounds = el.getBoundingClientRect(),
+        rect = active.getBoundingClientRect();
+      if (rect.left < bounds.left + 4 || rect.right > bounds.right - 4)
+        el.scrollLeft +=
+          rect.left - bounds.left + (rect.width - el.clientWidth) / 2;
+      if (rect.top < bounds.top + 4 || rect.bottom > bounds.bottom - 4)
+        el.scrollTop +=
+          rect.top - bounds.top + (rect.height - el.clientHeight) / 2;
+    }
+    align();
+    const observer = new ResizeObserver(align);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [hasMap, selected, expanded]);
+  return (
+    <div className="min-w-0">
+      {hasMap && (
+        <div className="mb-2 flex items-center justify-between gap-2">
+          <span className="text-sm text-muted">
+            {overflow ? "지도를 끌어서 이동하세요." : "별을 선택해 보세요."}
+          </span>
+          <button
+            type="button"
+            className="game-button min-h-11 shrink-0 px-3 text-sm text-accent"
+            onClick={() => setExpanded(!expanded)}
+          >
+            {expanded ? "− 축소" : "＋ 확대"}
+          </button>
+        </div>
+      )}
+      <div
+        ref={panel}
+        className={`thin-scrollbar overflow-auto ${hasMap ? "max-h-[55dvh]" : ""} ${overflow ? "cursor-grab active:cursor-grabbing" : ""}`}
+        onPointerDown={(e) => {
+          if (
+            !overflow ||
+            e.pointerType !== "mouse" ||
+            e.button !== 0 ||
+            (e.target as HTMLElement).closest("button")
+          )
+            return;
+          const el = e.currentTarget;
+          el.setPointerCapture(e.pointerId);
+          drag.current = {
+            x: e.clientX + el.scrollLeft,
+            y: e.clientY + el.scrollTop,
+          };
+        }}
+        onPointerMove={(e) => {
+          if (!drag.current || !e.currentTarget.hasPointerCapture(e.pointerId))
+            return;
+          e.currentTarget.scrollLeft = drag.current.x - e.clientX;
+          e.currentTarget.scrollTop = drag.current.y - e.clientY;
+        }}
+        onLostPointerCapture={() => {
+          drag.current = null;
+        }}
+      >
+        <div
+          style={{
+            aspectRatio: width + "/" + height,
+            minWidth: hasMap ? minWidth : undefined,
+            width: expanded ? "170%" : "100%",
+          }}
+          className="relative overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
+        >
+          {!hasMap && (
+            <div className="grid h-full place-content-center px-4 text-center">
+              <p className="text-lg font-bold text-heading">
+                별자리 지도 준비 중
+              </p>
+              <p className="mt-2 text-sm text-[#cec7bc]">
+                목록에서 별 능력과 해금 비용을 확인하세요.
+              </p>
+            </div>
+          )}
+          {hasMap && (
+            <Image
+              src={`/lor/constellations/${slug}.png`}
+              alt=""
+              unoptimized
+              width={sky.width}
+              height={sky.height}
+              draggable={false}
+              className="pointer-events-none absolute max-w-none opacity-80"
+              style={{
+                left: (-100 * left) / width + "%",
+                top: (100 * (top - sky.height)) / height + "%",
+                width: (100 * sky.width) / width + "%",
+              }}
+            />
+          )}
+          {hasMap &&
+            nodes.map(
+              ({ position, name, category }, i) =>
+                position && (
+                  <button
+                    key={i}
+                    style={{
+                      left: (100 * (position[0] - left)) / width + "%",
+                      top: (100 * (top - position[1])) / height + "%",
+                      width: `min(44px, ${100 * Math.min(0.09, spacing * 0.88)}%)`,
+                    }}
+                    aria-label={(i < powers.length ? i + 1 + "성 " : "") + name}
+                    aria-pressed={i === selected}
+                    onClick={() => select(i)}
+                    className={`group absolute grid aspect-square -translate-1/2 place-items-center rounded-full ${expanded ? "min-h-11 min-w-11" : "min-h-6 min-w-6"}`}
+                  >
+                    {i < powers.length ? (
+                      <span className="grid size-full place-items-center rounded-full border border-[#ffdc86] bg-[#251621] text-sm font-bold text-[#ffdf94] shadow-[0_0_12px_#ffc456] group-aria-pressed:bg-[#ffda86] group-aria-pressed:text-black group-aria-pressed:ring-2 group-aria-pressed:ring-white">
+                        {i + 1}
+                      </span>
+                    ) : (
+                      <span
+                        className={`size-1/3 rotate-45 border border-white shadow-[0_0_12px_white] group-aria-pressed:outline-2 group-aria-pressed:outline-offset-4 group-aria-pressed:outline-white ${category === "Celestial" ? "bg-sky-300" : "bg-amber-200"}`}
+                      />
+                    )}
+                  </button>
+                ),
+            )}
+        </div>
+      </div>
+    </div>
+  );
+}
