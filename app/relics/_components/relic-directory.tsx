@@ -3,7 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import {
   CatalogControls,
   EmptyResults,
@@ -182,6 +189,14 @@ type ViewProps = {
   onReset: () => void;
 };
 
+const splitView = "(min-width: 1024px)";
+
+function watchLayout(update: () => void) {
+  const query = window.matchMedia(splitView);
+  query.addEventListener("change", update);
+  return () => query.removeEventListener("change", update);
+}
+
 const sortLabels: Record<RelicSort, string> = {
   popular: "추천순",
   name: "이름순",
@@ -206,8 +221,7 @@ function RelicDirectoryView({
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!scrollTargetId || !window.matchMedia("(min-width: 1024px)").matches)
-      return;
+    if (!scrollTargetId || !window.matchMedia(splitView).matches) return;
     const el = listRef.current?.querySelector<HTMLElement>(
       `[data-relic-id="${scrollTargetId}"]`,
     );
@@ -232,7 +246,7 @@ function RelicDirectoryView({
   );
 
   const activeRelic = useMemo(() => {
-    if (!filtered.length) return items.find((item) => item.id === selectedId);
+    if (!filtered.length) return undefined;
     return (
       filtered.find((item) => item.id === selectedId) ??
       items.find((item) => item.id === selectedId) ??
@@ -240,6 +254,11 @@ function RelicDirectoryView({
     );
   }, [filtered, items, selectedId]);
 
+  const hasSidebar = useSyncExternalStore(
+    watchLayout,
+    () => window.matchMedia(splitView).matches,
+    () => false,
+  );
   const trimmedQuery = query.trim();
   const rarityLabel = rarity ? rarityLabels[rarity] : "";
   const emptyMessage =
@@ -278,7 +297,7 @@ function RelicDirectoryView({
               유물 도감
             </h1>
             <p className="text-[0.8125rem] font-medium text-muted desktop:text-sm">
-              유물별 추천 챔피언 역검색 · 패치 {currentPatch}
+              이 유물을 쓰는 챔피언 찾기 / 패치 {currentPatch}
             </p>
           </div>
 
@@ -383,13 +402,15 @@ function RelicDirectoryView({
               ) : (
                 <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {filtered.map((item) => {
-                    const isSelected = activeRelic?.id === item.id;
+                    const isSelected =
+                      hasSidebar && activeRelic?.id === item.id;
                     return (
                       <li key={item.id}>
                         <button
                           type="button"
                           data-relic-id={item.id}
-                          aria-pressed={isSelected}
+                          aria-pressed={hasSidebar ? isSelected : undefined}
+                          aria-haspopup={hasSidebar ? undefined : "dialog"}
                           onClick={() => onSelectRelic(item.id)}
                           className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
                             isSelected
@@ -406,7 +427,7 @@ function RelicDirectoryView({
                             className="size-14 shrink-0 object-contain"
                           />
                           <span className="block min-w-0 flex-1">
-                            <span className="flex items-start justify-between gap-2">
+                            <span className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1">
                               <strong className="leading-snug font-bold text-[#fff0d6]">
                                 {item.name}
                               </strong>
@@ -427,8 +448,11 @@ function RelicDirectoryView({
                             >
                               {rarityLabels[item.rarity]}
                             </span>
-                            <span className="mt-1.5 line-clamp-2 block text-[0.8125rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
+                            <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
                               {item.effect}
+                            </span>
+                            <span className="mt-2 block text-sm text-accent lg:hidden">
+                              상세 보기 <span aria-hidden="true">›</span>
                             </span>
                           </span>
                         </button>
@@ -520,7 +544,7 @@ export function RelicDirectory({
   useEffect(() => {
     if (
       parsed.relic &&
-      window.matchMedia("(max-width: 1023px)").matches &&
+      !window.matchMedia(splitView).matches &&
       !dialogRef.current?.open
     ) {
       dialogRef.current?.showModal();
@@ -580,7 +604,7 @@ export function RelicDirectory({
 
   function handleSelectRelic(id: string) {
     syncUrl(query, rarity, sort, id);
-    if (window.matchMedia("(max-width: 1023px)").matches) {
+    if (!window.matchMedia(splitView).matches) {
       setMobileDialogId(id);
       dialogRef.current?.showModal();
     }
@@ -594,7 +618,7 @@ export function RelicDirectory({
 
   function handleDialogClose() {
     setMobileDialogId("");
-    if (window.matchMedia("(max-width: 1023px)").matches) {
+    if (!window.matchMedia(splitView).matches) {
       syncUrl(query, rarity, sort, "");
     }
   }
