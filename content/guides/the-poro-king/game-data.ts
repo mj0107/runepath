@@ -1,4 +1,3 @@
-import footage from "@/content/sources/bilibili/the-poro-king.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -18,4 +17,4 @@ export const sky = constellation(map, {
   "Star of Discovery": ["모험 중 얻은 비용 3 이상 주문", bonusEffect("I0066")],
   "Star of Legends": ["지원 챔피언", bonusEffect("I0203")],
   "Star of Wonder": ["매우 부드러운 포로", bonusEffect("I0154")],
-}, footage);
+});
