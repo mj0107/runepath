@@ -18,7 +18,7 @@
 지도 미제공 10명과 3성 지도만 있는 6명을 아래에 구분했다. 후자의 경우 6성 비용표와 별 능력을 표시하고 지도를 보류했다.
 
 - [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요 / [게임 화면 1:30](https://www.bilibili.com/video/BV1frY36SEj9/?t=90)에서 2성에서 위로 뻗는 경로와 상단의 천체 분기 확인. 전체 노드별 효과 대조 필요
-- [ ] [누누와 윌럼프](https://wiki.leagueoflegends.com/en-us/LoR:Nunu_%26_Willump/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [누누와 윌럼프](https://wiki.leagueoflegends.com/en-us/LoR:Nunu_%26_Willump/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 1:00](https://www.bilibili.com/video/BV1bGwmzqE5C/?t=60)에서 왼쪽 지그재그 경로와 오른쪽 천체 분기 확인. 전체 노드별 효과 대조 필요
 - [ ] [리산드라](https://wiki.leagueoflegends.com/en-us/LoR:Lissandra/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
 - [ ] [베이가](https://wiki.leagueoflegends.com/en-us/LoR:Veigar/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [블라디미르](https://wiki.leagueoflegends.com/en-us/LoR:Vladimir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인

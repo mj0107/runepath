@@ -1,3 +1,4 @@
+import footage from "@/content/sources/bilibili/nunu-willump.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -17,4 +18,4 @@ export const sky = constellation(map, {
   "Star of Discovery": ["모험 중 얻은 주문", bonusEffect("I0000")],
   "Star of Legends": ["지원 챔피언", bonusEffect("R0089")],
   "Star of Wonder": ["눈덩이 팡팡팡", bonusEffect("I0088")],
-});
+}, footage);
