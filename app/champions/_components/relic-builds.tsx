@@ -126,7 +126,7 @@ export function RelicBuilds({
                       </span>
                     </h3>
                     <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
-                      <GuideText text={effect} />
+                      <GuideText text={effect} preferKeywords />
                     </p>
                   </div>
                 </li>

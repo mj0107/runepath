@@ -20,7 +20,19 @@ export function GuideProvider({
     <Dictionary.Provider value={dictionary}>{children}</Dictionary.Provider>
   );
 }
-export function GuideText({ text }: { text: string }) {
+export function GuideText({
+  text,
+  preferKeywords,
+}: {
+  text: string;
+  preferKeywords?: boolean;
+}) {
   const glossary = useContext(Dictionary);
-  return <SharedText text={text} glossary={glossary} />;
+  return (
+    <SharedText
+      text={text}
+      glossary={glossary}
+      preferKeywords={preferKeywords}
+    />
+  );
 }
