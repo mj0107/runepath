@@ -1,3 +1,4 @@
+import footage from "@/content/sources/bilibili/zoe.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -14,4 +15,4 @@ export const sky = constellation(map, {
   "Star of Discovery": ["모험 중 얻은 비용 3 이상 주문", bonusEffect("I0059")],
   "Star of Legends": ["지원 챔피언", bonusEffect("R0058")],
   "Star of Wonder": ["완전 멋진 별자리 / 카드", bonusEffect("I0055")],
-});
+}, footage);
