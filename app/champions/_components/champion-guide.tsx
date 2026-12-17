@@ -17,13 +17,13 @@ import { sources } from "@/content/sources";
 
 function References({ ids }: { ids: readonly Reference[] }) {
   return (
-    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[0.8125rem] text-[#c3bdb8]">
+    <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted">
       {ids
         .map((id) => (typeof id === "string" ? sources[id] : id))
         .map(({ url, title }) => (
           <a
             key={url}
-            className="underline underline-offset-4"
+            className="inline-flex min-h-10 items-center underline decoration-ornament/60 underline-offset-4 hover:text-title"
             href={url}
             target="_blank"
             rel="noreferrer"
@@ -88,7 +88,7 @@ function Traits({ profile }: { profile: ChampionProfile }) {
           className="relative bg-linear-to-b from-[#22202c] to-[#17172244] pt-7 pb-4 before:absolute before:inset-0 before:border before:border-b-0 before:border-[#dcad60] before:mask-b-from-10% before:mask-b-to-100%"
           key={label}
         >
-          <dt className="flex flex-col items-center gap-1 text-[0.8125rem] text-[#e1dbd5]">
+          <dt className="flex flex-col items-center gap-1 text-sm text-muted">
             <span
               aria-hidden
               className="absolute -top-3 grid h-6 w-16 place-items-center bg-[#1c1a25]"
@@ -206,10 +206,12 @@ export function ChampionGuide({
               </div>
               <CardPreview preview={profile.preview} note={profile.cardNote} />
             </section>
-            <div className="grid gap-6 border-y border-[#e6be7c33] py-6 sm:grid-cols-2">
+            <div className="grid gap-x-8 gap-y-7 border-y border-[#e6be7c33] py-6 sm:grid-cols-2">
               {tactics.map(([label, text]) => (
                 <div key={label}>
-                  <h3 className="mb-2 font-bold text-heading">{label}</h3>
+                  <h3 className="mb-2 text-lg font-bold text-heading">
+                    {label}
+                  </h3>
                   <p>
                     <GuideText text={text} />
                   </p>
@@ -226,14 +228,14 @@ export function ChampionGuide({
                 viewport={profile.viewport}
                 slug={profile.slug}
               />
-              <h3 className="mt-7 font-bold text-heading">
+              <h3 className="mt-7 text-lg font-bold text-heading">
                 투자 목표별 추천
               </h3>
-              <dl className="mt-3 max-w-[70ch] space-y-4">
+              <dl className="mt-4 max-w-[70ch] space-y-6">
                 {growth.map(([label, text]) => (
                   <div key={label}>
                     <dt className="font-bold text-[#ffe3ab]">{label}</dt>
-                    <dd>
+                    <dd className="mt-1">
                       <GuideText text={text} />
                     </dd>
                   </div>
@@ -250,7 +252,7 @@ export function ChampionGuide({
                   <References key={build.id} ids={build.sources} />
                 ))}
               />
-              <h3 className="mt-6 font-bold text-heading">
+              <h3 className="mt-6 text-lg font-bold text-heading">
                 {guide.acquisitionTitle ?? "유물 획득 방법"}
               </h3>
               <p className="max-w-[70ch]">

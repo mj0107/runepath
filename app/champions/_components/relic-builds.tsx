@@ -50,7 +50,7 @@ export function RelicBuilds({
       <div
         role="group"
         aria-label="추천 유물 조합"
-        className="flex flex-wrap gap-2"
+        className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2.5"
       >
         {builds.map(({ title, id, slots }, i) => {
           const summary = summarizeBuildRarities(slots);
@@ -58,12 +58,14 @@ export function RelicBuilds({
             <button
               key={id}
               type="button"
-              className="game-button flex min-h-11 flex-auto flex-col items-center justify-center gap-0.5 px-3 py-2 text-sm aria-pressed:border-[#fcd57e] aria-pressed:text-[#ffdc90] aria-pressed:inset-ring aria-pressed:inset-ring-[#fcd57e]"
+              className="game-button flex min-h-16 min-w-0 flex-col items-center justify-center gap-1 px-3 py-3 text-base aria-pressed:border-[#fcd57e] aria-pressed:text-[#ffdc90] aria-pressed:inset-ring aria-pressed:inset-ring-[#fcd57e]"
               aria-pressed={i === index}
               onClick={() => setIndex(i)}
             >
-              <span className="leading-snug">{title}</span>
-              <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 text-[0.8125rem] font-medium tabular-nums">
+              <span className="leading-snug font-bold text-balance break-keep [overflow-wrap:anywhere]">
+                {title}
+              </span>
+              <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 text-sm font-medium tabular-nums">
                 {summary.map(([rarity, count], j) => (
                   <span
                     key={rarity}
@@ -118,12 +120,12 @@ export function RelicBuilds({
                         {name}
                       </Link>{" "}
                       <span
-                        className={`ms-1 text-[0.8125rem] ${rarityTextColors[rarityKey]}`}
+                        className={`ms-1 text-sm ${rarityTextColors[rarityKey]}`}
                       >
                         {rarityLabels[rarityKey]}
                       </span>
                     </h3>
-                    <p className="mt-1 text-sm leading-relaxed whitespace-pre-line text-copy">
+                    <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
                       <GuideText text={effect} />
                     </p>
                   </div>
