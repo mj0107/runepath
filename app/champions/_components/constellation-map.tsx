@@ -31,7 +31,7 @@ export function ConstellationMap({
   selected: number;
   select: (index: number) => void;
 }) {
-  const { nodes, powers } = sky;
+  const { nodes, powers, footage } = sky;
   // 이미지와 노드를 같은 좌표계에 두고 바깥쪽 버튼의 선택 테두리까지 확보한다.
   const [x, y, w, h] = viewport;
   const margin = w * 0.07;
@@ -134,13 +134,30 @@ export function ConstellationMap({
           className="relative overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
         >
           {!hasMap && (
-            <div className="grid h-full place-content-center px-4 text-center">
+            <div className="grid h-full place-content-center justify-items-center px-4 py-5 text-center text-balance">
               <p className="text-lg font-bold text-heading">
                 별자리 지도 준비 중
               </p>
               <p className="mt-2 text-sm text-[#cec7bc]">
                 목록에서 별 능력과 해금 비용을 확인하세요.
               </p>
+              {footage && (
+                <a
+                  className="game-button mt-4 inline-flex min-h-11 items-center gap-2 px-4 py-2 text-sm text-accent"
+                  href={footage.url}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  게임 화면 보기 ↗
+                  <span className="text-muted tabular-nums">
+                    Bilibili {Math.floor(footage.seconds / 60)}:
+                    {String(footage.seconds % 60).padStart(2, "0")}
+                  </span>
+                  <span className="sr-only">
+                    {footage.scene} / 중국어 영상 / 새 창
+                  </span>
+                </a>
+              )}
             </div>
           )}
           {hasMap && (

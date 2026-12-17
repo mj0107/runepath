@@ -35,6 +35,7 @@ type Chart = {
 export function constellation<T extends Chart>(
   map: T,
   labels: Record<keyof T["bonuses"], readonly [string, string]>,
+  footage?: { url: string; seconds: number; scene: string },
 ) {
   const powers = starPowers(map.powerIds);
   const nodes = [
@@ -55,5 +56,6 @@ export function constellation<T extends Chart>(
     width: map.width,
     height: map.height,
     source: map.source,
+    footage,
   };
 }
