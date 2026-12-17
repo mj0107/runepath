@@ -1,3 +1,4 @@
+import footage from "@/content/sources/bilibili/vladimir.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -20,4 +21,4 @@ export const sky = constellation(map, {
     "시작 덱 강화",
     "진홍회 신봉자 / 핏빛 장막\n강철 군단병 / 사악한 수확",
   ],
-});
+}, footage);
