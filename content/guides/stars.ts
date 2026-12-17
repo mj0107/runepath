@@ -39,6 +39,8 @@ type ReferenceMap<Key extends string> = {
   source: string;
   width: number;
   height: number;
+  art?: string;
+  note?: string;
   positions: Partial<Record<Key, Point>>;
   connections: readonly (readonly [Key, Key])[];
 };
@@ -46,7 +48,7 @@ type ReferenceMap<Key extends string> = {
 export function constellation<T extends Chart>(
   map: T,
   labels: Record<keyof T["bonuses"], readonly [string, string]>,
-  reference?: ReferenceMap<keyof T["nodes"] & string>,
+  reference?: ReferenceMap<(keyof T["nodes"] & string) | `@${string}`>,
 ) {
   const powers = starPowers(map.powerIds);
   const positions: Partial<Record<string, Point>> = reference?.positions ?? {};
@@ -94,6 +96,11 @@ export function constellation<T extends Chart>(
     height: reference?.height ?? map.height,
     reference: reference && {
       source: reference.source,
+      note: reference.note,
+      art: reference.art,
+      landmarks: Object.keys(positions)
+        .filter((key) => key.startsWith("@"))
+        .map(point),
       lines: reference.connections.map(
         ([a, b]) => [point(a), point(b)] as const,
       ),

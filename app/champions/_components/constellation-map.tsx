@@ -89,13 +89,11 @@ export function ConstellationMap({
       {sky.reference && hasMap && (
         <div className="mb-3 border-s-2 border-ornament bg-[#0b142099] px-4 py-3 text-sm leading-relaxed text-muted">
           <p className="font-bold text-accent">
-            참고 지도 / 노드 {mapped}개 확인 (전체 {nodes.length}개)
+            참고 지도 / 위치 {mapped + sky.reference.landmarks.length}개 표시
+            (전체 {nodes.length}개)
           </p>
           <p>{sky.reference.source}</p>
-          <p>
-            확인한 위치와 연결선만 표시합니다. 모든 효과와 비용은 목록에서
-            확인하세요.
-          </p>
+          <p>{sky.reference.note} 모든 효과와 비용은 목록에서 확인하세요.</p>
         </div>
       )}
       {hasMap && (
@@ -159,23 +157,48 @@ export function ConstellationMap({
             </div>
           )}
           {hasMap && sky.reference && (
-            <svg
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 h-full w-full stroke-accent/80 stroke-[1.5]"
-              viewBox={`${left} ${sky.height - top} ${width} ${height}`}
-              preserveAspectRatio="none"
-            >
-              {sky.reference.lines.map(([[x1, y1], [x2, y2]], i) => (
-                <line
-                  key={i}
-                  x1={x1}
-                  y1={y1}
-                  x2={x2}
-                  y2={y2}
-                  vectorEffect="non-scaling-stroke"
+            <>
+              {sky.reference.art && (
+                <Image
+                  unoptimized
+                  src={sky.reference.art}
+                  alt=""
+                  fill
+                  className="pointer-events-none object-cover opacity-30"
+                  draggable={false}
                 />
-              ))}
-            </svg>
+              )}
+              <svg
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 h-full w-full stroke-accent/80 stroke-[1.5]"
+                viewBox={`${left} ${sky.height - top} ${width} ${height}`}
+                preserveAspectRatio="none"
+              >
+                {sky.reference.lines.map(([[x1, y1], [x2, y2]], i) => (
+                  <line
+                    key={i}
+                    x1={x1}
+                    y1={y1}
+                    x2={x2}
+                    y2={y2}
+                    vectorEffect="non-scaling-stroke"
+                  />
+                ))}
+                {sky.reference.landmarks.map(([cx, cy]) => (
+                  <g
+                    key={cx + "-" + cy}
+                    transform={`translate(${cx} ${cy}) scale(${width / 3500})`}
+                    stroke="none"
+                  >
+                    <circle r="68" fill="#84caff" opacity=".22" />
+                    <path
+                      d="M0 -70 L13 -13 60 0 13 13 0 70 -13 13 -60 0 -13 -13Z"
+                      fill="#e2f5ff"
+                    />
+                  </g>
+                ))}
+              </svg>
+            </>
           )}
           {hasMap && !sky.reference && (
             <Image
