@@ -1,4 +1,3 @@
-import footage from "@/content/sources/bilibili/janna.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -18,4 +17,4 @@ export const sky = constellation(map, {
     "시작 덱 강화",
     "울부짖는 돌풍 / 초시계\n신성한 회오리바람 / 보석 건틀릿",
   ],
-}, footage);
+});
