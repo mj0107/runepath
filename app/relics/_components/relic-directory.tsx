@@ -4,10 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { Brand } from "@/app/_components/brand";
+import { CatalogHeader } from "@/app/_components/catalog-header";
 import { Dialog } from "@/app/_components/dialog";
 import { SiteFooter } from "@/app/_components/site-footer";
-import { championThumbnail } from "@/app/catalog";
+import { championThumbnail, currentPatch } from "@/app/catalog";
 import {
   buildRelicUrl,
   filterAndSortRelics,
@@ -178,6 +178,14 @@ type ViewProps = {
   onReset: () => void;
 };
 
+const sortLabels: Record<RelicSort, string> = {
+  popular: "추천순",
+  name: "이름순",
+};
+
+const chipBase =
+  "inline-flex min-h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm";
+
 function RelicDirectoryView({
   items,
   relicNames,
@@ -239,13 +247,14 @@ function RelicDirectoryView({
           ? `‘${rarityLabel}’ 등급에 해당하는 유물이 없습니다.`
           : "조건에 맞는 유물이 없습니다.";
 
+  const hasFilter = Boolean(query || rarity || sort !== "popular");
+
   function changeFilters(
     nextQuery: string,
     nextRarity: RelicRarity | "",
     nextSort: RelicSort,
   ) {
     onUpdateFilters(nextQuery, nextRarity, nextSort);
-    listRef.current?.scrollTo(0, 0);
   }
 
   return (
@@ -256,141 +265,191 @@ function RelicDirectoryView({
       >
         본문으로 건너뛰기
       </a>
-      <header className="relative z-10 flex-none border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003]">
-        <div className="catalog-width flex flex-col gap-3 py-3.5 desktop:flex-row desktop:items-center desktop:justify-between desktop:gap-5 desktop:py-4">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 desktop:shrink-0 desktop:gap-5">
-            <Link
-              href="/"
-              className="inline-flex text-2xl desktop:text-[1.875rem]"
-            >
-              <Brand />
-            </Link>
-            <div className="flex items-center gap-2 border-s border-[#b9995c70] ps-3 desktop:ps-5">
-              <h1 className="text-base leading-tight font-bold text-[#efe4cd] desktop:text-lg">
-                유물 도감
-              </h1>
-              <span
-                role="status"
-                className="text-sm text-[#edbc64] tabular-nums"
-              >
-                {filtered.length}
-                <span className="sr-only">개</span>
-              </span>
-            </div>
-            <Link
-              href="/"
-              className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-sm text-[#efc578] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] desktop:min-h-9"
-            >
-              챔피언 목록
-            </Link>
-          </div>
-          <div className="flex min-h-11 min-w-0 flex-wrap items-stretch gap-3 desktop:min-h-10 desktop:w-full desktop:max-w-[34rem] desktop:flex-1 desktop:flex-nowrap desktop:justify-end">
-            <label className="relative flex min-w-0 flex-1 items-center desktop:max-w-sm">
-              <input
-                type="search"
-                name="q"
-                placeholder="이름·효과 검색 (예: 메아리, 약탈)"
-                aria-label="유물 검색"
-                value={query}
-                onChange={(event) =>
-                  changeFilters(event.target.value, rarity, sort)
-                }
-                onBlur={onSearchBlur}
-                className="min-h-11 w-full min-w-0 appearance-none rounded-[2px] border border-[#e6ac5b] bg-[#16191b30] px-3 py-2 shadow-[inset_0_2px_5px_#e89b404a,0_-1px_4px_#ea9b4555] placeholder:text-[#b8b0a0] desktop:min-h-10"
-              />
-              {!query && (
-                <svg
-                  aria-hidden="true"
-                  className="pointer-events-none absolute end-3 w-4"
-                  viewBox="0 0 24 24"
-                >
-                  <circle cx="10" cy="10" r="7" />
-                  <path d="m15 15 6 7" />
-                </svg>
-              )}
-            </label>
-            <div
-              role="group"
-              aria-label="정렬 기준"
-              className="flex shrink-0 items-stretch gap-1"
-            >
-              {(
-                [
-                  ["popular", "추천순"],
-                  ["name", "가나다순"],
-                ] as const
-              ).map(([value, label]) => (
-                <button
-                  key={value}
-                  type="button"
-                  aria-pressed={sort === value}
-                  onClick={() => changeFilters(query, rarity, value)}
-                  className="inline-flex min-h-11 items-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold text-[#cfc7b8] transition-[background-color,border-color,color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] desktop:min-h-10"
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-        <div className="border-t border-[#b9995c26] bg-[#08101a66]">
-          <div className="catalog-width py-1">
-            <div
-              role="group"
-              aria-label="유물 등급 필터"
-              className="flex flex-wrap items-center gap-1.5 py-1.5"
-            >
-              <button
-                type="button"
-                aria-pressed={!rarity}
-                onClick={() => changeFilters(query, "", sort)}
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9"
-              >
-                <span>전체</span>
-                <span
-                  className={`text-[0.8125rem] tabular-nums ${
-                    !rarity ? "text-[#ffdd8b]" : "text-[#b8b0a0]"
-                  }`}
-                >
-                  {items.length}
-                </span>
-              </button>
-              {rarityOrder.map((key) => {
-                const selected = rarity === key;
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    aria-pressed={selected}
-                    onClick={() =>
-                      changeFilters(query, selected ? "" : key, sort)
-                    }
-                    className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-3 py-1.5 text-sm font-semibold text-[#cfc7b8] transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4db3] hover:text-[#efe4cd] aria-pressed:border-[#f0ca80] aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-[#ffdd8b] aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:min-h-9"
-                  >
-                    <span className={selected ? "" : rarityTextColors[key]}>
-                      {rarityLabels[key]}
-                    </span>
-                    <span
-                      className={`text-[0.8125rem] tabular-nums ${
-                        selected ? "text-[#ffdd8b]" : "text-[#b8b0a0]"
-                      }`}
-                    >
-                      {rarityCounts[key]}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      </header>
+      <CatalogHeader active="relics" onReset={onReset} />
 
       <div ref={listRef} className="catalog-scroll">
-        <main
-          id="main"
-          className="catalog-width grid shrink-0 grid-cols-1 items-start gap-6 py-4 lg:grid-cols-[minmax(0,1fr)_380px] xl:grid-cols-[minmax(0,1fr)_420px] desktop:py-6"
-        >
-        <section aria-label="유물 목록" className="min-w-0">
+        <main id="main" className="catalog-width shrink-0 py-5 desktop:py-6">
+          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+            <h1 className="text-xl font-bold tracking-tight text-[#fff1be] desktop:text-2xl">
+              유물 도감
+            </h1>
+            <p className="text-[0.8125rem] font-medium text-[#cfc7b8] desktop:text-sm">
+              유물별 추천 챔피언 역검색 · 패치 {currentPatch}
+            </p>
+          </div>
+
+          <section
+            aria-label="유물 검색 및 필터"
+            className="rounded-[3px] border border-[#b9995c66] bg-[#0b1420cc] p-4 shadow-[inset_0_1px_0_#fff1be14,0_8px_20px_#0004] desktop:p-5"
+          >
+            <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+              <div className="relative flex-1">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#d6ad66]"
+                >
+                  <circle
+                    cx="8.5"
+                    cy="8.5"
+                    r="5.5"
+                    stroke="currentColor"
+                    strokeWidth="1.75"
+                  />
+                  <path
+                    d="m13 13 4 4"
+                    stroke="currentColor"
+                    strokeWidth="1.75"
+                    strokeLinecap="round"
+                  />
+                </svg>
+                <input
+                  type="search"
+                  name="q"
+                  value={query}
+                  onChange={(event) =>
+                    changeFilters(event.target.value, rarity, sort)
+                  }
+                  onBlur={onSearchBlur}
+                  onKeyDown={(event) => {
+                    if (event.key === "Escape" && query) {
+                      changeFilters("", rarity, sort);
+                    }
+                  }}
+                  placeholder="이름 · 효과 검색 (예: 메아리)"
+                  aria-label="유물 이름, 효과 검색"
+                  className="min-h-11 w-full rounded-[2px] border border-[#ab9873] bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-[#b8b0a0] transition-colors focus:border-[#f0ca80] desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
+                />
+                {query ? (
+                  <button
+                    type="button"
+                    aria-label="검색어 지우기"
+                    onClick={() => changeFilters("", rarity, sort)}
+                    className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-lg text-[#cfc7b8] transition-colors hover:text-[#fff1be]"
+                  >
+                    <span aria-hidden="true">×</span>
+                  </button>
+                ) : null}
+              </div>
+
+              <div className="relative shrink-0 sm:w-44">
+                <select
+                  aria-label="정렬 기준"
+                  value={sort}
+                  onChange={(event) =>
+                    changeFilters(query, rarity, event.target.value as RelicSort)
+                  }
+                  className="min-h-11 w-full appearance-none rounded-[2px] border border-[#ab9873] bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-[#f0ca80] focus:border-[#f0ca80] desktop:min-h-10 desktop:py-1.5 desktop:text-sm"
+                >
+                  {(Object.keys(sortLabels) as RelicSort[]).map((key) => (
+                    <option
+                      key={key}
+                      value={key}
+                      className="bg-[#0b1420] text-[#f5efe2]"
+                    >
+                      정렬: {sortLabels[key]}
+                    </option>
+                  ))}
+                </select>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#d6ad66]"
+                >
+                  <path
+                    d="m4 6 4 4 4-4"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div className="mt-4">
+              <p
+                id="filter-rarity-label"
+                className="mb-2 text-[0.8125rem] font-semibold text-[#d6ad66] desktop:text-sm"
+              >
+                등급
+              </p>
+              <div
+                role="group"
+                aria-labelledby="filter-rarity-label"
+                className="flex flex-wrap items-center gap-1.5"
+              >
+                <button
+                  type="button"
+                  aria-pressed={!rarity}
+                  onClick={() => changeFilters(query, "", sort)}
+                  className={chipBase}
+                >
+                  <span>전체</span>
+                  <span
+                    className={`text-[0.8125rem] tabular-nums ${
+                      !rarity ? "text-[#ffdd8b]" : "text-[#b8b0a0]"
+                    }`}
+                  >
+                    {items.length}
+                  </span>
+                </button>
+                {rarityOrder.map((key) => {
+                  const selected = rarity === key;
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      aria-pressed={selected}
+                      onClick={() =>
+                        changeFilters(query, selected ? "" : key, sort)
+                      }
+                      className={chipBase}
+                    >
+                      <span className={selected ? "" : rarityTextColors[key]}>
+                        {rarityLabels[key]}
+                      </span>
+                      <span
+                        className={`text-[0.8125rem] tabular-nums ${
+                          selected ? "text-[#ffdd8b]" : "text-[#b8b0a0]"
+                        }`}
+                      >
+                        {rarityCounts[key]}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+
+          <div className="mt-4 mb-3 flex min-h-9 flex-wrap items-center justify-between gap-2">
+            <p
+              role="status"
+              aria-live="polite"
+              className="text-sm font-medium text-[#cfc7b8] tabular-nums"
+            >
+              유물{" "}
+              <span className="font-bold text-[#ffdd8b]">
+                {filtered.length}
+              </span>
+              개
+            </p>
+            {hasFilter ? (
+              <button
+                type="button"
+                onClick={onReset}
+                className="inline-flex min-h-9 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-3 py-1 text-[0.8125rem] font-semibold text-[#efe4cd] transition-colors hover:border-[#f0ca80] hover:bg-[#1e2f4dcc] hover:text-[#fff1be] desktop:text-sm"
+              >
+                필터 초기화
+              </button>
+            ) : null}
+          </div>
+
+          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px] xl:grid-cols-[minmax(0,1fr)_420px]">
+            <section aria-label="유물 목록" className="min-w-0">
           {!filtered.length ? (
             <div className="rounded-[2px] border border-[#b9995c44] bg-[#0e1624aa] px-4 py-8 text-center text-base">
               <p className="break-keep">{emptyMessage}</p>
@@ -474,7 +533,7 @@ function RelicDirectoryView({
               : ""}
           </span>
           {activeRelic && (
-            <div className="thin-scrollbar max-h-[calc(100dvh-11.5rem)] overflow-y-auto overscroll-contain rounded-[2px] border border-[#b9995c77] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
+            <div className="thin-scrollbar max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain rounded-[3px] border border-[#b9995c66] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
               <RelicDetailContent
                 relic={activeRelic}
                 relicNames={relicNames}
@@ -482,6 +541,7 @@ function RelicDirectoryView({
             </div>
           )}
         </aside>
+          </div>
         </main>
         <SiteFooter />
       </div>
