@@ -97,7 +97,10 @@ def parse_constellation(html, details=False):
         raise ValueError("Invalid star powers")
     image = None
     width, height = 2048, 1024
-    if chart and len(chart["markers"]) == len(rows):
+    # Only reuse a legacy map if every marker matches a current power by ID.
+    legacy = (chart and len(powers) > 3 and len(chart["markers"]) == 3
+              and {m["categoryId"] for m in chart["markers"]} == {"Power1", "Power2", "Power3"})
+    if chart and (legacy or len(chart["markers"]) == len(rows)):
         if chart["coordinateOrder"] != "xy" or chart["mapBounds"][0] != [0, 0]:
             raise ValueError("Unsupported map coordinates")
         height, width = chart["mapBounds"][1]
@@ -106,13 +109,19 @@ def parse_constellation(html, details=False):
             raise ValueError(name)
         image = WIKI+"images/"+quote(name)
         icons = {item["id"]: item.get("icon") for item in chart["categories"]}
-        markers = chart["markers"]
+        markers = list(chart["markers"])
+        if legacy:
+            if any(not m["position"] for m in markers):
+                raise ValueError("Missing legacy position")
+            markers.sort(key=lambda m: m["categoryId"])
     else:
-        # A three-star map may remain after a six-star update. Keep the verified table.
-        markers = [dict(categoryId="Power"+str(powers.index(r["title"])+1)
+        markers = []
+    if not image or legacy:
+        mapped = set(powers[:3]) if legacy else set()
+        markers.extend(dict(categoryId="Power"+str(powers.index(r["title"])+1)
                         if r["title"] in powers else
                         "Celestial" if r["title"].startswith("Celestial") else "Bonus",
-                        popup=dict(title=r["title"]), position=None) for r in rows]
+                        popup=dict(title=r["title"]), position=None) for r in rows if r["title"] not in mapped)
     nodes, bonuses, extra = {}, {}, {}
     for marker in markers:
         category = marker["categoryId"]
@@ -122,12 +131,12 @@ def parse_constellation(html, details=False):
         title = marker["popup"]["title"]
         if category.startswith("Power"):
             title = powers[int(category[5:])-1]
-            if image and Path(icons[category]).stem != title:
+            if pos and Path(icons[category]).stem != title:
                 raise ValueError((category, title, icons[category]))
         candidates = [r for r in rows if r["title"] == title]
         if not candidates:
             raise ValueError(title)
-        if len(candidates) > 1 and image:
+        if len(candidates) > 1 and pos:
             # Identically named bonus stars may grant different items or cost different amounts.
             desc = marker["popup"]["description"]
             def score(row):

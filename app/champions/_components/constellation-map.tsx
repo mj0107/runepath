@@ -31,7 +31,7 @@ export function ConstellationMap({
   selected: number;
   select: (index: number) => void;
 }) {
-  const { nodes, powers, footage } = sky;
+  const { nodes, powers } = sky;
   // 이미지와 노드를 같은 좌표계에 두고 바깥쪽 버튼의 선택 테두리까지 확보한다.
   const [x, y, w, h] = viewport;
   const margin = w * 0.07;
@@ -49,7 +49,9 @@ export function ConstellationMap({
   const width = right - left;
   const height = top - bottom;
   const spacing = nodeSpacing(nodes, width);
-  const hasMap = spacing > 0 && nodes.every((n) => n.position !== null);
+  const mapped = nodes.filter((node) => node.position !== null).length;
+  const hasMap = spacing > 0 && mapped > 0;
+  const partial = hasMap && mapped < nodes.length;
   const [expanded, setExpanded] = useState(false);
   const minWidth = Math.ceil((expanded ? 50 : 28) / spacing);
   const panel = useRef<HTMLDivElement>(null);
@@ -83,6 +85,22 @@ export function ConstellationMap({
   }, [hasMap, selected, expanded]);
   return (
     <div className="min-w-0">
+      {partial && (
+        <div className="mb-3 border-s-2 border-ornament bg-[#0b142099] px-4 py-3 text-sm leading-relaxed text-muted">
+          <a
+            href={sky.source.split("#")[0] + "#Constellation"}
+            target="_blank"
+            rel="noreferrer"
+            className="font-bold text-accent underline underline-offset-4"
+          >
+            LoR 위키 구버전 참고 지도 ↗
+          </a>
+          <p className="mt-1">
+            1~3성의 이전 배치입니다. 현재 경로와 다를 수 있습니다. 4~6성과 보조
+            노드는 목록에서 확인하세요.
+          </p>
+        </div>
+      )}
       {hasMap && (
         <div className="mb-2 flex items-center justify-between gap-2">
           <span className="text-sm text-muted">
@@ -141,23 +159,6 @@ export function ConstellationMap({
               <p className="mt-2 text-sm text-[#cec7bc]">
                 목록에서 별 능력과 해금 비용을 확인하세요.
               </p>
-              {footage && (
-                <a
-                  className="game-button mt-4 inline-flex min-h-11 items-center gap-2 px-4 py-2 text-sm text-accent"
-                  href={footage.url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  게임 화면 보기 ↗
-                  <span className="text-muted tabular-nums">
-                    Bilibili {Math.floor(footage.seconds / 60)}:
-                    {String(footage.seconds % 60).padStart(2, "0")}
-                  </span>
-                  <span className="sr-only">
-                    {footage.scene} / 중국어 영상 / 새 창
-                  </span>
-                </a>
-              )}
             </div>
           )}
           {hasMap && (
