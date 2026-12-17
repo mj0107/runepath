@@ -37,4 +37,4 @@
 - [ ] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요 / [게임 화면 1:12](https://www.bilibili.com/video/BV1Depg6uEgM/?t=72)에서 좌우 대칭의 경로와 위쪽 천체 분기 확인. 전체 노드별 효과 대조 필요
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요 / [게임 화면 29:36](https://www.bilibili.com/video/BV13B2vBTEoT/?t=1776)에서 하단 중심에서 갈라지는 경로 확인. 전체 노드별 효과 대조 필요
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 한국어 카드 미수록 / Poro Nip
-- [ ] [헤카림](https://wiki.leagueoflegends.com/en-us/LoR:Hecarim/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [헤카림](https://wiki.leagueoflegends.com/en-us/LoR:Hecarim/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 7:12](https://www.bilibili.com/video/BV1z3Kj6hEar/?t=432)에서 축복의 별과 주변 분기 확인. 전체 노드별 효과 대조 필요
