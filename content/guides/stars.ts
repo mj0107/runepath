@@ -40,6 +40,8 @@ type ReferenceMap<Key extends string> = {
   width: number;
   height: number;
   art?: string;
+  dimArt?: boolean;
+  overlayPath?: string;
   note?: string;
   positions: Partial<Record<Key, Point>>;
   connections: readonly (readonly [Key, Key])[];
@@ -98,9 +100,11 @@ export function constellation<T extends Chart>(
       source: reference.source,
       note: reference.note,
       art: reference.art,
+      dimArt: reference.dimArt,
+      overlayPath: reference.overlayPath,
       landmarks: Object.keys(positions)
         .filter((key) => key.startsWith("@"))
-        .map(point),
+        .map((key) => ({ label: key.slice(1), position: point(key) })),
       lines: reference.connections.map(
         ([a, b]) => [point(a), point(b)] as const,
       ),

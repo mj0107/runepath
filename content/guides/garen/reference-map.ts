@@ -2,6 +2,7 @@
 // 첫 화면의 x와 두 번째 화면의 y를 기준으로 겹치는 세 별을 정렬했다.
 export const referenceMap = {
   art: "/lor/constellations/garen-art.png",
+  overlayPath: "M892 377 L1164 509 L1311 315 L1318 322 L1167 521 L892 387 Z",
   source: "2026.12.18 게임 화면 3장 기준",
   note: "게임에서 별 15개의 이름과 위치를 대조했습니다.",
   width: 3500,

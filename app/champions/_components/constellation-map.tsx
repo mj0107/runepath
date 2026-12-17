@@ -3,7 +3,7 @@ import { useLayoutEffect, useRef, useState } from "react";
 import type { Profile, Sky } from "@/content/guides/types";
 
 // 정사각형 버튼이 겹치지 않도록 두 축 중 더 멀리 떨어진 거리를 사용한다.
-function nodeSpacing(nodes: Sky["nodes"], width: number) {
+function nodeSpacing(nodes: Pick<Sky["nodes"][number], "position">[], width: number) {
   let gap = width;
   for (const [i, { position: a }] of nodes.entries()) {
     if (!a) continue;
@@ -33,13 +33,22 @@ export function ConstellationMap({
 }) {
   const { nodes, powers } = sky;
   // 이미지와 노드를 같은 좌표계에 두고 바깥쪽 버튼의 선택 테두리까지 확보한다.
-  const [x, y, w, h] = viewport;
+  const landmarks = sky.reference?.landmarks ?? [];
+  const [x, y, w, h] = landmarks.length
+    ? [0, sky.height, sky.width, sky.height]
+    : viewport;
+  const points = [
+    ...nodes,
+    ...landmarks.map(({ position: [cx, cy] }) => ({
+      position: [cx, sky.height - cy] as const,
+    })),
+  ];
   const margin = w * 0.07;
   let left = x,
     top = y,
     right = x + w,
     bottom = y - h;
-  for (const { position } of nodes) {
+  for (const { position } of points) {
     if (!position) continue;
     left = Math.min(left, position[0] - margin);
     right = Math.max(right, position[0] + margin);
@@ -48,10 +57,10 @@ export function ConstellationMap({
   }
   const width = right - left;
   const height = top - bottom;
-  const spacing = nodeSpacing(nodes, width);
+  const spacing = nodeSpacing(points, width);
   const mapped = nodes.filter((n) => n.position).length;
   const hasMap =
-    spacing > 0 && (sky.reference ? mapped > 0 : mapped === nodes.length);
+    spacing > 0 && (sky.reference ? mapped + landmarks.length > 0 : mapped === nodes.length);
 
   const minWidth = Math.ceil(28 / spacing);
   const panel = useRef<HTMLDivElement>(null);
@@ -153,15 +162,16 @@ export function ConstellationMap({
                   viewBox="0 0 2048 1024"
                   preserveAspectRatio="xMidYMid slice"
                   className="pointer-events-none absolute inset-0 size-full opacity-80"
+                  style={sky.reference.dimArt ? { filter: "brightness(0.6)" } : undefined}
                 >
                   <image href={sky.reference.art} width="2048" height="1024" />
-                  {slug === "garen" && (
+                  {sky.reference.overlayPath && (
                     <>
-                      {/* 원화에 포함된 이전 연결선만 바로 위의 갑옷 무늬로 덮는다. */}
-                      <clipPath id="garen-art-overlay">
-                        <path d="M892 377 L1164 509 L1311 315 L1318 322 L1167 521 L892 387 Z" />
+                      {/* 원화에 포함된 이전 연결선만 바로 위의 그림로 덮는다. */}
+                      <clipPath id={`${slug}-art-overlay`}>
+                        <path d={sky.reference.overlayPath} />
                       </clipPath>
-                      <g clipPath="url(#garen-art-overlay)">
+                      <g clipPath={`url(#${slug}-art-overlay)`}>
                         <image href={sky.reference.art} y="12" width="2048" height="1024" />
                       </g>
                     </>
@@ -184,20 +194,19 @@ export function ConstellationMap({
                     vectorEffect="non-scaling-stroke"
                   />
                 ))}
-                {sky.reference.landmarks.map(([cx, cy]) => (
-                  <g
-                    key={cx + "-" + cy}
-                    transform={`translate(${cx} ${cy}) scale(${width / 3500})`}
-                    stroke="none"
-                  >
-                    <circle r="68" fill="#84caff" opacity=".22" />
-                    <path
-                      d="M0 -70 L13 -13 60 0 13 13 0 70 -13 13 -60 0 -13 -13Z"
-                      fill="#e2f5ff"
-                    />
-                  </g>
-                ))}
               </svg>
+              {landmarks.map(({ label, position: [cx, cy] }) => (
+                <span
+                  key={label}
+                  className="pointer-events-none absolute grid size-6 -translate-1/2 place-items-center rounded-full border border-sky-200 bg-sky-950 text-sm font-bold text-sky-100"
+                  style={{
+                    left: (100 * (cx - left)) / width + "%",
+                    top: (100 * (top - sky.height + cy)) / height + "%",
+                  }}
+                >
+                  {label}
+                </span>
+              ))}
             </>
           )}
           {hasMap && !sky.reference && (
