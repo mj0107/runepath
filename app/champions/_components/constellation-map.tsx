@@ -31,8 +31,23 @@ export function ConstellationMap({
   selected: number;
   select: (index: number) => void;
 }) {
-  const [left, top, width, height] = viewport;
   const { nodes, powers } = sky;
+  // 이미지와 노드를 같은 좌표계에 두고 바깥쪽 버튼의 선택 테두리까지 확보한다.
+  const [x, y, w, h] = viewport;
+  const margin = w * 0.07;
+  let left = x,
+    top = y,
+    right = x + w,
+    bottom = y - h;
+  for (const { position } of nodes) {
+    if (!position) continue;
+    left = Math.min(left, position[0] - margin);
+    right = Math.max(right, position[0] + margin);
+    top = Math.max(top, position[1] + margin);
+    bottom = Math.min(bottom, position[1] - margin);
+  }
+  const width = right - left;
+  const height = top - bottom;
   const spacing = nodeSpacing(nodes, width);
   const hasMap = spacing > 0 && nodes.every((n) => n.position !== null);
   const [expanded, setExpanded] = useState(false);
