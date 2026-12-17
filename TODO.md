@@ -26,7 +26,7 @@
 - [ ] [쉔](https://wiki.leagueoflegends.com/en-us/LoR:Shen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 1:44](https://www.bilibili.com/video/BV1DTp86bEbF/?t=104)에서 발견의 별과 중앙 연결선 확인. 전체 노드별 효과 대조 필요
 - [ ] [아지르](https://wiki.leagueoflegends.com/en-us/LoR:Azir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 1:42](https://www.bilibili.com/video/BV13B2vBTEoT/?t=102)에서 양 날개와 하단의 두 경로 확인. 전체 노드별 효과 대조 필요
 - [ ] [영혼의 꽃 티모](https://wiki.leagueoflegends.com/en-us/LoR:Spirit_Blossom_Teemo/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / Horrific Visage.
-- [ ] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인
+- [ ] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 2:06](https://www.bilibili.com/video/BV1wAdrBZEpZ/?t=126)에서 하단 삼각형과 상단 분기 확인. 전체 노드별 효과 대조 필요
 - [ ] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요
 - [ ] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인

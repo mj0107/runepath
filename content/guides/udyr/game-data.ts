@@ -1,3 +1,4 @@
+import footage from "@/content/sources/bilibili/udyr.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -17,4 +18,4 @@ export const sky = constellation(map, {
   "Star of Discovery": ["모험 중 얻은 유닛", bonusEffect("I0126")],
   "Star of Legends": ["지원 챔피언", bonusEffect("R0018")],
   "Star of Wonder": ["내면의 야수", bonusEffect("I0055")],
-});
+}, footage);
