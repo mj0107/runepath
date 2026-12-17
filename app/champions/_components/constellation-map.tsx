@@ -49,7 +49,9 @@ export function ConstellationMap({
   const width = right - left;
   const height = top - bottom;
   const spacing = nodeSpacing(nodes, width);
-  const hasMap = spacing > 0 && nodes.every((n) => n.position !== null);
+  const mapped = nodes.filter((n) => n.position).length;
+  const hasMap =
+    spacing > 0 && (sky.reference ? mapped > 0 : mapped === nodes.length);
 
   const [expanded, setExpanded] = useState(false);
   const minWidth = Math.ceil((expanded ? 50 : 28) / spacing);
@@ -84,6 +86,18 @@ export function ConstellationMap({
   }, [hasMap, selected, expanded]);
   return (
     <div className="min-w-0">
+      {sky.reference && hasMap && (
+        <div className="mb-3 border-s-2 border-ornament bg-[#0b142099] px-4 py-3 text-sm leading-relaxed text-muted">
+          <p className="font-bold text-accent">
+            참고 지도 / 노드 {mapped}개 확인 (전체 {nodes.length}개)
+          </p>
+          <p>{sky.reference.source}</p>
+          <p>
+            확인한 위치와 연결선만 표시합니다. 모든 효과와 비용은 목록에서
+            확인하세요.
+          </p>
+        </div>
+      )}
       {hasMap && (
         <div className="mb-2 flex items-center justify-between gap-2">
           <span className="text-sm text-muted">
@@ -144,7 +158,26 @@ export function ConstellationMap({
               </p>
             </div>
           )}
-          {hasMap && (
+          {hasMap && sky.reference && (
+            <svg
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 h-full w-full stroke-accent/80 stroke-[1.5]"
+              viewBox={`${left} ${sky.height - top} ${width} ${height}`}
+              preserveAspectRatio="none"
+            >
+              {sky.reference.lines.map(([[x1, y1], [x2, y2]], i) => (
+                <line
+                  key={i}
+                  x1={x1}
+                  y1={y1}
+                  x2={x2}
+                  y2={y2}
+                  vectorEffect="non-scaling-stroke"
+                />
+              ))}
+            </svg>
+          )}
+          {hasMap && !sky.reference && (
             <Image
               src={`/lor/constellations/${slug}.png`}
               alt=""

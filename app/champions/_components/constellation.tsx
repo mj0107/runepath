@@ -64,7 +64,10 @@ export function Constellation({
   viewport: Profile["viewport"];
 }) {
   const { powers, nodes } = sky;
-  const [, , width, height] = viewport;
+  const bounds: Profile["viewport"] = sky.reference
+    ? [0, sky.height, sky.width, sky.height]
+    : viewport;
+  const [, , width, height] = bounds;
   const wide = width > height * 1.5;
   const [selected, select] = useState(0);
   const node = nodes[selected];
@@ -80,7 +83,7 @@ export function Constellation({
       <ConstellationMap
         sky={sky}
         slug={slug}
-        viewport={viewport}
+        viewport={bounds}
         selected={selected}
         select={select}
       />

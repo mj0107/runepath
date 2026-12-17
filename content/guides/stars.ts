@@ -32,28 +32,72 @@ type Chart = {
     { position: readonly [number, number] | null; cost: Cost }
   >;
 };
+type Point = readonly [number, number];
+
+// 최신 게임 화면의 왼쪽 위를 원점으로 삼는다. 선은 직접 확인한 두 노드만 연결한다.
+type ReferenceMap<Key extends string> = {
+  source: string;
+  width: number;
+  height: number;
+  positions: Partial<Record<Key, Point>>;
+  connections: readonly (readonly [Key, Key])[];
+};
+
 export function constellation<T extends Chart>(
   map: T,
   labels: Record<keyof T["bonuses"], readonly [string, string]>,
+  reference?: ReferenceMap<keyof T["nodes"] & string>,
 ) {
   const powers = starPowers(map.powerIds);
+  const positions: Partial<Record<string, Point>> = reference?.positions ?? {};
+  function point(key: string): Point {
+    const xy = positions[key];
+    if (
+      !reference ||
+      !xy ||
+      !Number.isFinite(xy[0]) ||
+      !Number.isFinite(xy[1]) ||
+      xy[0] < 0 ||
+      xy[0] > reference.width ||
+      xy[1] < 0 ||
+      xy[1] > reference.height
+    ) {
+      throw new Error("별자리 좌표 확인 필요 / " + key);
+    }
+    return xy;
+  }
+  function node(key: string) {
+    const data = map.nodes[key];
+    if (!reference) return data;
+    const xy = positions[key] && point(key);
+    return {
+      cost: data.cost,
+      position: xy ? ([xy[0], reference.height - xy[1]] as const) : null,
+    };
+  }
   const nodes = [
     ...powers.map(([id, name, effect]) => ({
-      ...map.nodes[id],
+      ...node(id),
       name,
       effect,
       category: "Power" as const,
     })),
     ...Object.entries(map.bonuses).map(([key, category]) => {
       const [name, effect] = labels[key];
-      return { ...map.nodes[key], name, effect, category };
+      return { ...node(key), name, effect, category };
     }),
   ];
   return {
     powers,
     nodes,
-    width: map.width,
-    height: map.height,
+    width: reference?.width ?? map.width,
+    height: reference?.height ?? map.height,
+    reference: reference && {
+      source: reference.source,
+      lines: reference.connections.map(
+        ([a, b]) => [point(a), point(b)] as const,
+      ),
+    },
     source: map.source,
   };
 }
