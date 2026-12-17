@@ -1,4 +1,3 @@
-import footage from "@/content/sources/bilibili/shen.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -18,4 +17,4 @@ export const sky = constellation(map, {
   ],
   "Star of Legends": ["지원 챔피언", bonusEffect("I0012")],
   "Star of Wonder": ["유령 기수", bonusEffect("I0146")],
-}, footage);
+});

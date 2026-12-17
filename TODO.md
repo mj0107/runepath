@@ -25,7 +25,7 @@
 - [ ] [베이가](https://wiki.leagueoflegends.com/en-us/LoR:Veigar/PoC#Constellation) / 3성 지도만 확인 / 6성 지도 갱신 필요 / [게임 화면 2:56](https://www.bilibili.com/video/BV1JP4J6xEYT/?t=176)에서 하단의 시작 보너스와 위쪽 분기 확인. 전체 노드별 효과 대조 필요
 - [ ] [블라디미르](https://wiki.leagueoflegends.com/en-us/LoR:Vladimir/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 1:04](https://www.bilibili.com/video/BV1JpkQzqErb/?t=64)에서 중앙의 별과 왼쪽 분기 확인. 전체 노드별 효과 대조 필요
 - [ ] [소라카](https://wiki.leagueoflegends.com/en-us/LoR:Soraka/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 6:36](https://www.bilibili.com/video/BV1NMcvzZEAy/?t=396)에서 중앙 교차점과 양쪽으로 갈라지는 경로 확인. 전체 노드별 효과 대조 필요
-- [ ] [쉔](https://wiki.leagueoflegends.com/en-us/LoR:Shen/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 1:44](https://www.bilibili.com/video/BV1DTp86bEbF/?t=104)에서 발견의 별과 중앙 연결선 확인. 전체 노드별 효과 대조 필요
+- [ ] [쉔](https://wiki.leagueoflegends.com/en-us/LoR:Shen/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [아지르](https://wiki.leagueoflegends.com/en-us/LoR:Azir/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [영혼의 꽃 티모](https://wiki.leagueoflegends.com/en-us/LoR:Spirit_Blossom_Teemo/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / Horrific Visage.
 - [ ] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 2:06](https://www.bilibili.com/video/BV1wAdrBZEpZ/?t=126)에서 하단 삼각형과 상단 분기 확인. 전체 노드별 효과 대조 필요
