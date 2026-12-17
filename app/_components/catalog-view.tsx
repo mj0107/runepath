@@ -13,7 +13,7 @@ import {
   type CatalogSort,
   type Champion,
 } from "../catalog";
-import { CatalogHeader } from "./catalog-header";
+import { SiteHeader } from "./site-header";
 import { ChampionGrid } from "./champion-grid";
 import { GuideDialog } from "./guide-dialog";
 import { RegionFilter } from "./region-filter";
@@ -62,18 +62,18 @@ function CatalogContent({
     <div className="catalog-shell">
       <a
         href="#main"
-        className="sr-only game-button px-4 py-2 text-sm text-[#fff1be] focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
+        className="sr-only game-button px-4 py-2 text-sm text-title focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
       >
         본문으로 건너뛰기
       </a>
-      <CatalogHeader onReset={onReset} />
+      <SiteHeader active="champions" onReset={onReset} />
       <div className="catalog-scroll">
         <main id="main" className="catalog-width shrink-0 py-5 desktop:py-6">
           <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-            <h1 className="text-xl font-bold tracking-tight text-[#fff1be] desktop:text-2xl">
+            <h1 className="text-xl font-bold tracking-tight text-title desktop:text-2xl">
               챔피언 목록
             </h1>
-            <p className="text-[0.8125rem] font-medium text-[#cfc7b8] desktop:text-sm">
+            <p className="text-[0.8125rem] font-medium text-muted desktop:text-sm">
               챔피언의 길 공략 / 패치 {currentPatch}
             </p>
           </div>
@@ -88,7 +88,7 @@ function CatalogContent({
                   aria-hidden="true"
                   viewBox="0 0 20 20"
                   fill="none"
-                  className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#d6ad66]"
+                  className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
                 >
                   <circle
                     cx="8.5"
@@ -116,14 +116,14 @@ function CatalogContent({
                   }}
                   placeholder="이름 / 초성(ㅇㄹ) / 영문 검색"
                   aria-label="챔피언 이름, 초성, 영문, 별칭 검색"
-                  className="min-h-11 w-full rounded-[2px] border border-[#ab9873] bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-[#b8b0a0] transition-colors focus:border-[#f0ca80] desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
+                  className="min-h-11 w-full rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-[#b8b0a0] transition-colors focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
                 />
                 {filters.query ? (
                   <button
                     type="button"
                     aria-label="검색어 지우기"
                     onClick={() => onUpdate({ query: "" })}
-                    className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-lg text-[#cfc7b8] transition-colors hover:text-[#fff1be]"
+                    className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-lg text-muted transition-colors hover:text-title"
                   >
                     <span aria-hidden="true">×</span>
                   </button>
@@ -137,7 +137,7 @@ function CatalogContent({
                   onChange={(e) =>
                     onUpdate({ sort: e.target.value as CatalogSort })
                   }
-                  className="min-h-11 w-full appearance-none rounded-[2px] border border-[#ab9873] bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-[#f0ca80] focus:border-[#f0ca80] desktop:min-h-10 desktop:py-1.5 desktop:text-sm"
+                  className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm"
                 >
                   {(Object.keys(sortLabels) as CatalogSort[]).map((key) => (
                     <option
@@ -153,7 +153,7 @@ function CatalogContent({
                   aria-hidden="true"
                   viewBox="0 0 16 16"
                   fill="none"
-                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#d6ad66]"
+                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
                 >
                   <path
                     d="m4 6 4 4 4-4"
@@ -169,7 +169,7 @@ function CatalogContent({
             <div className="mt-4">
               <p
                 id="filter-region-label"
-                className="mb-2 text-[0.8125rem] font-semibold text-[#d6ad66] desktop:text-sm"
+                className="mb-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm"
               >
                 지역
               </p>
@@ -185,17 +185,17 @@ function CatalogContent({
             <p
               role="status"
               aria-live="polite"
-              className="text-sm font-medium text-[#cfc7b8] tabular-nums"
+              className="text-sm font-medium text-muted tabular-nums"
             >
               챔피언{" "}
-              <span className="font-bold text-[#ffdd8b]">{results.length}</span>
+              <span className="font-bold text-accent">{results.length}</span>
               명
             </p>
             {hasFilter ? (
               <button
                 type="button"
                 onClick={onReset}
-                className="inline-flex min-h-9 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-3 py-1 text-[0.8125rem] font-semibold text-[#efe4cd] transition-colors hover:border-[#f0ca80] hover:bg-[#1e2f4dcc] hover:text-[#fff1be] desktop:text-sm"
+                className="inline-flex min-h-9 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-3 py-1 text-[0.8125rem] font-semibold text-parchment transition-colors hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title desktop:text-sm"
               >
                 필터 초기화
               </button>

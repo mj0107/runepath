@@ -7,15 +7,15 @@ type Props = {
 };
 
 const activeClass =
-  "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-[#f0ca80] bg-linear-to-b from-[#324c7e] to-[#182233] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-[#ffdd8b] shadow-[inset_0_1px_0_#fff1be38] min-[380px]:px-3 min-[380px]:text-sm";
+  "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-highlight bg-linear-to-b from-[#324c7e] to-[#182233] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-accent shadow-[inset_0_1px_0_#fff1be38] min-[380px]:px-3 min-[380px]:text-sm";
 
 const inactiveClass =
-  "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-[#efe4cd] transition-[border-color,background-color,color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#1e2f4dcc] hover:text-[#fff1be] min-[380px]:px-3 min-[380px]:text-sm";
+  "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-parchment transition-[border-color,background-color,color] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title min-[380px]:px-3 min-[380px]:text-sm";
 
 const brandClass =
   "inline-flex shrink-0 text-xl min-[380px]:text-2xl desktop:text-[1.875rem]";
 
-export function CatalogHeader({ active = "champions", onReset }: Props) {
+export function SiteHeader({ active, onReset }: Props) {
   return (
     <header className="relative z-10 flex-none border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003]">
       <div className="catalog-width flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-3 desktop:py-4">

@@ -70,7 +70,7 @@ export function RelicBuilds({
                     className="inline-flex items-center gap-1.5"
                   >
                     {j > 0 && (
-                      <span aria-hidden="true" className="text-[#cfc7b8]">
+                      <span aria-hidden="true" className="text-muted">
                         ·
                       </span>
                     )}
@@ -123,7 +123,7 @@ export function RelicBuilds({
                         {rarityLabels[rarityKey]}
                       </span>
                     </h3>
-                    <p className="mt-1 text-sm leading-relaxed whitespace-pre-line text-[#ccc9ca]">
+                    <p className="mt-1 text-sm leading-relaxed whitespace-pre-line text-copy">
                       <GuideText text={effect} />
                     </p>
                   </div>

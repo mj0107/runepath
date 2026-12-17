@@ -194,7 +194,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
           )}
           {entry.kind !== "card" && (
             <>
-              <strong className="block text-[#efc578]">{entry.name}</strong>
+              <strong className="block text-heading">{entry.name}</strong>
               <span className="whitespace-pre-line">{entry.description}</span>
             </>
           )}
@@ -202,7 +202,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
             <Link
               href={`/relics?relic=${entry.id}`}
               onClick={close}
-              className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-[#ab9873] bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-[#f0ca80] hover:bg-[#23375c]"
+              className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
               <span>이 유물을 쓰는 챔피언 보기</span>
               <span aria-hidden="true">→</span>

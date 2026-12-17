@@ -11,7 +11,7 @@ export function Brand() {
         unoptimized
         className="size-[1.38em]"
       />
-      <span className="bg-linear-to-b from-[#fff1be] via-[#f0ca80] to-[#c99447] bg-clip-text pb-1 font-serif leading-none font-bold tracking-tight text-transparent forced-colors:text-current">
+      <span className="bg-linear-to-b from-title via-highlight to-[#c99447] bg-clip-text pb-1 font-serif leading-none font-bold tracking-tight text-transparent forced-colors:text-current">
         runepath
       </span>
     </span>

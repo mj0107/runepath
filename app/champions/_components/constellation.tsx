@@ -82,7 +82,7 @@ export function Constellation({
       >
         {!hasMap && (
           <div className="grid h-full place-content-center px-4 text-center">
-            <p className="text-lg font-bold text-[#efc578]">
+            <p className="text-lg font-bold text-heading">
               별자리 지도 준비 중
             </p>
             <p className="mt-2 text-sm text-[#cec7bc]">
@@ -169,7 +169,7 @@ export function Constellation({
           <label className="mt-3 flex flex-wrap items-center gap-2 text-sm text-[#e6c78c]">
             보조 노드
             <select
-              className="min-w-0 max-w-full flex-1 rounded border border-[#ab9873] bg-[#181822] px-2 py-1.5 text-base text-[#eee4d4] sm:text-sm"
+              className="min-w-0 max-w-full flex-1 rounded border border-edge bg-[#181822] px-2 py-1.5 text-base text-[#eee4d4] sm:text-sm"
               value={selected < powers.length ? "" : selected}
               onChange={(e) => select(Number(e.target.value))}
             >
@@ -195,7 +195,7 @@ export function Constellation({
               : "mt-5 min-h-36"
           }
         >
-          <p className="text-sm text-[#d6ad66]">
+          <p className="text-sm text-ornament">
             {selected < powers.length
               ? selected + 1 + "성 능력"
               : node.category === "Rune"

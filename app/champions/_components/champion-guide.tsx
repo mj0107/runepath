@@ -4,9 +4,8 @@ import { Constellation } from "./constellation";
 import { RelicBuilds } from "./relic-builds";
 
 import { GuideText, GuideProvider } from "./guide-text";
-import Link from "next/link";
 import Image from "next/image";
-import { Brand } from "../../_components/brand";
+import { SiteHeader } from "../../_components/site-header";
 import { SiteFooter } from "../../_components/site-footer";
 import type {
   Profile as ChampionProfile,
@@ -131,7 +130,7 @@ function Traits({ profile }: { profile: ChampionProfile }) {
 
 function Heading({ children }: { children: string }) {
   return (
-    <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold tracking-[-0.015em] text-balance text-[#efc578] after:h-px after:flex-1 after:bg-linear-to-r after:from-[#d5ae6a99] after:to-transparent">
+    <h2 className="mb-6 flex items-center gap-4 text-2xl font-bold tracking-[-0.015em] text-balance text-heading after:h-px after:flex-1 after:bg-linear-to-r after:from-[#d5ae6a99] after:to-transparent">
       {children}
     </h2>
   );
@@ -161,7 +160,7 @@ export function ChampionGuide({
       <div className="min-h-dvh bg-[#12131d] text-[#ddd9d6]">
         <a
           href="#main"
-          className="sr-only game-button px-4 py-2 text-sm text-[#fff1be] focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
+          className="sr-only game-button px-4 py-2 text-sm text-title focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
         >
           본문으로 건너뛰기
         </a>
@@ -172,30 +171,7 @@ export function ChampionGuide({
           }}
           className="pointer-events-none fixed inset-0 bg-cover bg-[position:68%_top]"
         />
-        <header className="relative border-b border-[#b9995c55] bg-[#0b1420e6]">
-          <div className="catalog-width flex items-center justify-between py-4">
-            <Link
-              href="/"
-              className="inline-flex text-2xl desktop:text-[1.875rem]"
-            >
-              <Brand />
-            </Link>
-            <nav
-              aria-label="주요 메뉴"
-              className="flex items-center gap-4 text-sm text-[#efc578]"
-            >
-              <Link href="/" className="inline-flex min-h-11 items-center py-2">
-                챔피언 목록
-              </Link>
-              <Link
-                href="/relics"
-                className="inline-flex min-h-11 items-center py-2"
-              >
-                유물 도감
-              </Link>
-            </nav>
-          </div>
-        </header>
+        <SiteHeader />
         <main className="catalog-width relative grid items-start lg:grid-cols-[190px_minmax(0,1fr)] lg:gap-12 lg:pt-10">
           <aside className="contents lg:sticky lg:top-6 lg:block">
             <Profile profile={profile} />
@@ -216,7 +192,7 @@ export function ChampionGuide({
                 <div className="mt-9">
                   <Traits profile={profile} />
                 </div>
-                <div className="mt-5 border-t border-[#d6ad66] bg-linear-to-b from-[#1c1d2aee] to-transparent p-4 sm:p-6">
+                <div className="mt-5 border-t border-ornament bg-linear-to-b from-[#1c1d2aee] to-transparent p-4 sm:p-6">
                   <h3 className="text-lg font-bold text-balance text-[#ffe3ab]">
                     {overview.headline}
                   </h3>
@@ -233,7 +209,7 @@ export function ChampionGuide({
             <div className="grid gap-6 border-y border-[#e6be7c33] py-6 sm:grid-cols-2">
               {tactics.map(([label, text]) => (
                 <div key={label}>
-                  <h3 className="mb-2 font-bold text-[#efc578]">{label}</h3>
+                  <h3 className="mb-2 font-bold text-heading">{label}</h3>
                   <p>
                     <GuideText text={text} />
                   </p>
@@ -250,7 +226,7 @@ export function ChampionGuide({
                 viewport={profile.viewport}
                 slug={profile.slug}
               />
-              <h3 className="mt-7 font-bold text-[#efc578]">
+              <h3 className="mt-7 font-bold text-heading">
                 투자 목표별 추천
               </h3>
               <dl className="mt-3 max-w-[70ch] space-y-4">
@@ -274,7 +250,7 @@ export function ChampionGuide({
                   <References key={build.id} ids={build.sources} />
                 ))}
               />
-              <h3 className="mt-6 font-bold text-[#efc578]">
+              <h3 className="mt-6 font-bold text-heading">
                 {guide.acquisitionTitle ?? "유물 획득 방법"}
               </h3>
               <p className="max-w-[70ch]">
