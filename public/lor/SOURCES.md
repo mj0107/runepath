@@ -315,3 +315,7 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/heimerdinger.png](https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_TPoC_Constellation.png) / LoR 위키
 
 [가렌 별자리 배경](https://wiki.leagueoflegends.com/en-us/images/Garen_TPoC_Constellation.png)은 원본을 garen-art.png로 저장했다. 원본에 그려진 선은 화면에서 가리고 사용자 제공 게임 화면 기준으로 연결선을 표시한다.
+
+[베이가 별자리 배경](https://wiki.leagueoflegends.com/en-us/images/Veigar_TPoC_Constellation.png)은 veigar-art.png로 저장했다. 원본의 연결선은 가리고 게임 화면에서 확인한 선을 별도로 표시한다.
+
+[누누와 윌럼프](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98FR021T1-full.png)와 [리산드라](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04FR005T1-full.png)의 별자리 배경은 Data Dragon 7.12의 2레벨 원화를 WebP로 변환해 사용한다. 좌표와 연결선은 사용자가 제공한 게임 화면을 기준으로 한다.

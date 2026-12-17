@@ -36,3 +36,9 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## 별자리 지도 배경
+
+- 위키의 별자리 전용 배경을 우선 사용한다.
+- 위키에 배경이 없으면 Data Dragon 원화를 인게임 캡처와 대조해 같은 그림을 사용한다. 누누와 윌럼프 / 리산드라처럼 `reference-map.ts`에 `dimArt: true`를 설정해 배경 밝기만 60%로 낮춘다. 별과 번호, 연결선에는 필터를 적용하지 않는다.
+- 일치하는 원화를 찾지 못하면 임의로 대체하지 않고 `TODO.md`에 기록한다.
