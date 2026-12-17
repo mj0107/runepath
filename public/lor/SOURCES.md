@@ -313,3 +313,5 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 - [constellations/teemo.png](https://wiki.leagueoflegends.com/en-us/images/Teemo_TPoC_Constellation.png) / LoR 위키
 - [constellations/pyke.png](https://wiki.leagueoflegends.com/en-us/images/Pyke_TPoC_Constellation.png) / LoR 위키
 - [constellations/heimerdinger.png](https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_TPoC_Constellation.png) / LoR 위키
+
+[가렌 별자리 배경](https://wiki.leagueoflegends.com/en-us/images/Garen_TPoC_Constellation.png)은 원본을 garen-art.png로 저장했다. 원본에 그려진 선은 화면에서 가리고 사용자 제공 게임 화면 기준으로 연결선을 표시한다.

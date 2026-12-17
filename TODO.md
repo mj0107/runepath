@@ -19,7 +19,7 @@
 
 지도 미제공 10명과 3성 지도만 있는 6명을 아래에 구분했다. 가렌은 사용자 제공 게임 화면으로 참고 지도를 구성했다. 다른 15명은 최신 화면 확인 전까지 목록만 제공한다.
 
-- [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 2026-12-18 사용자 화면 두 장에서 15개 위치와 최상단 6성 결정타 확인. 금색 경로 1~3성 순서 대조, 나머지 11개 위치의 효과 식별 및 연결선 확인 필요. 4~6성 및 보조 / 천체 효과는 목록에서만 제공.
+- [ ] [가렌](https://wiki.leagueoflegends.com/en-us/LoR:Garen/PoC#Constellation) / 2026-12-18 사용자 화면 3장과 번호별 이름으로 15개 위치 확인 완료. 연결선 21개는 게임에서 추가 대조 필요.
 - [ ] [누누와 윌럼프](https://wiki.leagueoflegends.com/en-us/LoR:Nunu_%26_Willump/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [리산드라](https://wiki.leagueoflegends.com/en-us/LoR:Lissandra/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [베이가](https://wiki.leagueoflegends.com/en-us/LoR:Veigar/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
