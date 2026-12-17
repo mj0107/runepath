@@ -1,4 +1,3 @@
-import footage from "@/content/sources/bilibili/xerath.json";
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
@@ -27,4 +26,4 @@ export const sky = constellation(map, {
     "모험 중 얻은 명소",
     "균형의 수정 / 연금술사의 소이탄 / 망원형 개조 중 하나",
   ],
-}, footage);
+});

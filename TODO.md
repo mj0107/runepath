@@ -31,7 +31,7 @@
 - [ ] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
-- [ ] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 2:00](https://www.bilibili.com/video/BV1oz4V6TEpC/?t=120)에서 좌측 주요 별과 중앙의 연결선 확인. 전체 노드별 효과 대조 필요
+- [ ] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 최신 게임 화면에서 1~6성, 보조 노드 5개, 천체 노드 4개의 좌표와 연결선 확인 필요
 - [ ] [조이](https://wiki.leagueoflegends.com/en-us/LoR:Zoe/PoC#Constellation) / 전체 별자리 지도 및 노드 좌표 재확인 / [게임 화면 0:48](https://www.bilibili.com/video/BV1nw5n6YEob/?t=48)에서 초반 세 별과 오른쪽 고리 확인. 전체 노드별 효과 대조 필요
 - [ ] [징크스](https://wiki.leagueoflegends.com/en-us/LoR:Jinx/PoC#Constellation) / 한국어 카드 미수록 / Pow-Pow
 - [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / The Sheriff of Piltover.
