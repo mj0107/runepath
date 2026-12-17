@@ -1,34 +1,26 @@
-import type { Champion } from "../catalog";
+import type { CatalogChampion, CatalogFilters, Champion } from "../catalog";
 import { ChampionCard } from "./champion-card";
 
 type Props = {
-  results: Champion[];
-  query: string;
-  region: string;
+  results: CatalogChampion[];
+  filters: CatalogFilters;
   onSelect: (champion: Champion) => void;
   onReset: () => void;
 };
 
-export function ChampionGrid({
-  results,
-  query,
-  region,
-  onSelect,
-  onReset,
-}: Props) {
-  const trimmedQuery = query.trim();
-  const emptyMessage =
-    region && trimmedQuery
-      ? `‘${region}’ 지역에서 ‘${trimmedQuery}’에 해당하는 챔피언이 없습니다.`
-      : trimmedQuery
-        ? `‘${trimmedQuery}’에 해당하는 챔피언이 없습니다.`
-        : region
-          ? `‘${region}’ 지역에 해당하는 챔피언이 없습니다.`
-          : "조건에 맞는 챔피언이 없습니다.";
+export function ChampionGrid({ results, filters, onSelect, onReset }: Props) {
+  const parts: string[] = [];
+  if (filters.region) parts.push(`‘${filters.region}’ 지역`);
+  const trimmedQuery = filters.query.trim();
+  if (trimmedQuery) parts.push(`‘${trimmedQuery}’`);
+
+  const emptyMessage = parts.length
+    ? `${parts.join(" / ")}에 해당하는 챔피언이 없습니다.`
+    : "검색 결과가 없습니다.";
 
   return (
     <section aria-label="공략 목록">
-      <div className="catalog-width grid grid-cols-2 gap-3 py-4 min-[520px]:grid-cols-3 min-[720px]:grid-cols-4 min-[940px]:grid-cols-5 min-[1120px]:grid-cols-6 desktop:gap-4 desktop:py-6">
+      <div className="grid grid-cols-2 gap-3 min-[520px]:grid-cols-3 min-[720px]:grid-cols-4 min-[940px]:grid-cols-5 min-[1120px]:grid-cols-6 desktop:gap-4">
         {results.map((champion, index) => (
           <ChampionCard
             key={champion.id}

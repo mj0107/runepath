@@ -4,48 +4,214 @@ import regions from "./regions.json";
 export const currentPatch = "7.12";
 export const roster = champions;
 export type Champion = (typeof champions)[number];
+export type CatalogChampion = Champion & {
+  slug?: string;
+  difficulty: 1 | 2 | 3 | 4;
+  style: string;
+};
+
+export type CatalogSort = "name" | "new" | "easy" | "hard";
+
+export type CatalogFilters = {
+  query: string;
+  region: string;
+  sort: CatalogSort;
+};
+
+export const defaultCatalogFilters: CatalogFilters = {
+  query: "",
+  region: "",
+  sort: "name",
+};
+
 export const regionIcons: Record<string, string> = regions;
 
 export const championThumbnail = (id: string, width: 384 | 640) =>
   `/lor/champions/${width}/${id}.webp`;
 export const regionLogo = (icon: string) => `/lor/regions/${icon}.png`;
 
-const normalize = (value: string) => value.replace(/[\s:：]/g, "");
+const CHOSEONG = [
+  "ㄱ",
+  "ㄲ",
+  "ㄴ",
+  "ㄷ",
+  "ㄸ",
+  "ㄹ",
+  "ㅁ",
+  "ㅂ",
+  "ㅃ",
+  "ㅅ",
+  "ㅆ",
+  "ㅇ",
+  "ㅈ",
+  "ㅉ",
+  "ㅊ",
+  "ㅋ",
+  "ㅌ",
+  "ㅍ",
+  "ㅎ",
+] as const;
 
-export function filterChampions(query: string, region: string) {
-  const term = normalize(query);
-  const icon = region ? regionIcons[region] : undefined;
-  return roster.filter(
+const normalize = (value: string) =>
+  value.replace(/[\s:：\-_·]/g, "").toLowerCase();
+
+const isChoseong = (value: string) => /^[ㄱ-ㅎ]+$/.test(value);
+
+export function extractChoseong(text: string): string {
+  let out = "";
+  for (const ch of text) {
+    const code = ch.charCodeAt(0);
+    if (code >= 0xac00 && code <= 0xd7a3) {
+      out += CHOSEONG[Math.floor((code - 0xac00) / 588)];
+    } else if (/^[ㄱ-ㅎ]$/.test(ch)) {
+      out += ch;
+    }
+  }
+  return out;
+}
+
+const championAliases: Record<string, readonly string[]> = {
+  "aurelion-sol": ["아솔", "아우솔", "asol"],
+  "miss-fortune": ["미포", "mf"],
+  "twisted-fate": ["트페", "tf"],
+  "master-yi": ["마이", "마스터이", "myi"],
+  "tahm-kench": ["탐켄", "켄치", "tk"],
+  "elder-dragon": ["장로드래곤", "장로", "엘더"],
+  "the-poro-king": ["포로왕", "포킹", "포로킹"],
+  "lux-illuminated": ["빛럭스", "광명럭스", "새럭스", "뉴럭스"],
+  "nunu-willump": ["누누", "윌럼프"],
+  "lee-sin": ["리신"],
+  fiddlesticks: ["피들"],
+  heimerdinger: ["하이머", "딩거", "하딩"],
+  mordekaiser: ["모데"],
+  leblanc: ["르블"],
+  caitlyn: ["케틀"],
+  tryndamere: ["트린"],
+  volibear: ["볼베"],
+  vladimir: ["블라디"],
+  lissandra: ["리산"],
+  kindred: ["킨드"],
+  evelynn: ["이블"],
+  morgana: ["모르"],
+  "spirit-blossom-ahri": ["영꽃아리", "영혼아리", "sbahri"],
+  "spirit-blossom-evelynn": ["영꽃이블린", "영꽃이블", "sbevelynn"],
+  "spirit-blossom-kindred": ["영꽃킨드레드", "영꽃킨드", "sbkindred"],
+  "spirit-blossom-master-yi": ["영꽃마스터이", "영꽃마이", "sbmasteryi"],
+  "spirit-blossom-teemo": ["영꽃티모", "sbteemo"],
+  "spirit-blossom-yasuo": ["영꽃야스오", "sbyasuo"],
+};
+
+export function matchesChampionQuery(
+  champion: Pick<CatalogChampion, "name" | "slug">,
+  rawQuery: string,
+): boolean {
+  const term = normalize(rawQuery);
+  if (!term) return true;
+
+  const normName = normalize(champion.name);
+  if (normName.includes(term)) return true;
+
+  const choseongOnly = isChoseong(term);
+  if (choseongOnly && extractChoseong(normName).includes(term)) {
+    return true;
+  }
+
+  const slug = champion.slug ?? "";
+  if (slug) {
+    const normSlug = normalize(slug);
+    if (normSlug.includes(term)) return true;
+    const slugInitials = slug
+      .split("-")
+      .map((part) => part[0] ?? "")
+      .join("")
+      .toLowerCase();
+    if (slugInitials.includes(term)) return true;
+
+    const aliases = championAliases[slug];
+    if (aliases) {
+      for (const alias of aliases) {
+        const normAlias = normalize(alias);
+        if (normAlias.includes(term)) return true;
+        if (choseongOnly && extractChoseong(normAlias).includes(term)) {
+          return true;
+        }
+      }
+    }
+  }
+
+  return false;
+}
+
+export function filterChampions(
+  items: readonly CatalogChampion[],
+  filters: CatalogFilters,
+) {
+  const icon = filters.region ? regionIcons[filters.region] : undefined;
+  const filtered = items.filter(
     (c) =>
-      (!region || (icon ? c.icons.includes(icon) : c.region === region)) &&
-      normalize(c.name).includes(term),
+      (!filters.region ||
+        (icon ? c.icons.includes(icon) : c.region === filters.region)) &&
+      matchesChampionQuery(c, filters.query),
+  );
+
+  return [...filtered].sort((a, b) => {
+    if (filters.sort === "new") {
+      const diff =
+        (b.releasePatch === currentPatch ? 1 : 0) -
+        (a.releasePatch === currentPatch ? 1 : 0);
+      if (diff !== 0) return diff;
+    } else if (filters.sort === "easy") {
+      const diff = a.difficulty - b.difficulty;
+      if (diff !== 0) return diff;
+    } else if (filters.sort === "hard") {
+      const diff = b.difficulty - a.difficulty;
+      if (diff !== 0) return diff;
+    }
+    return a.name.localeCompare(b.name, "ko");
+  });
+}
+
+function isCatalogSort(value: string): value is CatalogSort {
+  return (
+    value === "name" || value === "new" || value === "easy" || value === "hard"
   );
 }
 
-export function parseCatalogParams(params: Pick<URLSearchParams, "get">) {
+export function parseCatalogParams(
+  params: Pick<URLSearchParams, "get">,
+): CatalogFilters {
   const rawRegion = params.get("region") ?? "";
   const region = rawRegion in regionIcons ? rawRegion : "";
   const query = params.get("q") ?? "";
-  return { query, region };
+  const rawSort = params.get("sort") ?? "";
+  const sort: CatalogSort = isCatalogSort(rawSort) ? rawSort : "name";
+  return { query, region, sort };
 }
 
 export function buildCatalogUrl(
-  query: string,
-  region: string,
+  filters: CatalogFilters,
   currentSearch = "",
 ) {
   const params = new URLSearchParams(currentSearch);
-  if (region && region in regionIcons) {
-    params.set("region", region);
+  if (filters.region && filters.region in regionIcons) {
+    params.set("region", filters.region);
   } else {
     params.delete("region");
   }
-  const trimmed = query.trim();
+  const trimmed = filters.query.trim();
   if (trimmed) {
     params.set("q", trimmed);
   } else {
     params.delete("q");
   }
+  if (filters.sort !== "name") {
+    params.set("sort", filters.sort);
+  } else {
+    params.delete("sort");
+  }
+  params.delete("budget");
+  params.delete("stars");
+  params.delete("difficulty");
   const qs = params.toString();
   return qs ? `/?${qs}` : "/";
 }

@@ -3,16 +3,21 @@
 import Image from "next/image";
 import { regionIcons, regionLogo } from "../catalog";
 
-type Props = { region: string; onChange: (region: string) => void };
+type Props = {
+  region: string;
+  onChange: (region: string) => void;
+  labelledBy?: string;
+};
 
 const regionNames = Object.keys(regionIcons);
 
-export function RegionFilter({ region, onChange }: Props) {
+export function RegionFilter({ region, onChange, labelledBy }: Props) {
   return (
     <div
       role="group"
-      aria-label="지역 필터"
-      className="flex flex-wrap items-center gap-1.5 py-1.5"
+      aria-labelledby={labelledBy}
+      aria-label={labelledBy ? undefined : "지역 필터"}
+      className="flex flex-wrap items-center gap-1.5"
     >
       <button
         type="button"
