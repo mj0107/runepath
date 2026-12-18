@@ -58,7 +58,7 @@
 }
 
 @utility catalog-shell {
-  @apply flex min-h-dvh flex-col bg-[linear-gradient(#101821ed,#212c3de8_65%,#192335f5),url('/lor/champions/06SI012.webp')] bg-cover bg-center desktop:h-dvh;
+  @apply flex min-h-dvh flex-col bg-[linear-gradient(#101821ed,#212c3de8_65%,#192335f5),url('/lor/champions/06SI012.webp')] bg-cover bg-center desktop:bg-fixed;
 }
 
 @utility thin-scrollbar {
@@ -67,7 +67,7 @@
 }
 
 @utility catalog-scroll {
-  @apply flex flex-1 flex-col desktop:min-h-0 desktop:overflow-y-auto desktop:overscroll-contain desktop:thin-scrollbar;
+  @apply flex flex-1 flex-col;
 }
 
 @utility game-button {

@@ -472,7 +472,7 @@ function RelicDirectoryView({
 
             <aside
               aria-label="유물 상세 및 추천 챔피언"
-              className="hidden lg:sticky lg:top-6 lg:block"
+              className="hidden lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:block"
             >
               <span role="status" className="sr-only">
                 {activeRelic
@@ -480,7 +480,7 @@ function RelicDirectoryView({
                   : ""}
               </span>
               {activeRelic && (
-                <div className="thin-scrollbar max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain rounded-[3px] border border-[#b9995c66] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
+                <div className="thin-scrollbar max-h-[calc(100dvh-var(--header-h)-3rem)] overflow-y-auto overscroll-contain rounded-[3px] border border-[#b9995c66] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
                   <RelicDetailContent
                     relic={activeRelic}
                     relicNames={relicNames}
