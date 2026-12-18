@@ -38,7 +38,7 @@ export type Profile = {
   viewport: readonly [number, number, number, number];
   preview: readonly { id: string; alt: string; label?: string }[];
   cardNote?: string;
-  cards: Record<string, { id: string; description: string }>;
+  cards: Record<string, { id?: string; description: string }>;
   aliases?: Record<string, string>;
 };
 export type Guide = {

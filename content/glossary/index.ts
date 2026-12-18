@@ -7,7 +7,7 @@ export type Entry = { name: string; description: string } & (
   | { kind: "item" | "card"; src: string }
   | { kind: "relic"; id: string; src: string }
 );
-type Cards = Record<string, { id: string; description: string }>;
+type Cards = Record<string, { id?: string; description: string }>;
 
 // Data Dragon 7_12_0 미수록 아이템 (pnpm sync:lor 덮어쓰기 방지, 공식 데이터 추가 시 items가 우선한다)
 const manualItems: Record<string, { name: string; effect: string }> = {
@@ -50,12 +50,17 @@ export function createGlossary(
     });
   }
   for (const [name, { id, description }] of Object.entries(cards)) {
-    entries.set(name, {
-      kind: "card",
+    entries.set(
       name,
-      description,
-      src: "/lor/cards/" + id + ".png",
-    });
+      id
+        ? {
+            kind: "card",
+            name,
+            description,
+            src: "/lor/cards/" + id + ".png",
+          }
+        : { kind: "keyword", name, description },
+    );
   }
   for (const [alias, name] of Object.entries(aliases)) {
     const entry = entries.get(name);
