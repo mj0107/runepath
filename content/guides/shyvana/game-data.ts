@@ -12,6 +12,6 @@ export const sky = constellation(map, {
     "보상 확률",
     "서사급 아이템 및 능력 +5% / 전설급 능력 +1%",
   ],
-  "Celestial Bounty": ["데마시아 챔피언", "재생 +4"],
+  "Celestial Bounty": ["데마시아 챔피언 / 재생", "재생 +4"],
   "Celestial Insight": ["데마시아 챔피언 / 경험치", "경험치 +100%"],
 });

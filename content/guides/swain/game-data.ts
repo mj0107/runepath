@@ -11,6 +11,6 @@ export const sky = constellation(map, {
     "보상 확률",
     "서사급 아이템 및 능력 +5% / 전설급 능력 +1%",
   ],
-  "Celestial Bounty": ["녹서스 챔피언", "시작 골드 +50"],
-  "Celestial Insight": ["녹서스 챔피언", "경험치 +100%"],
+  "Celestial Bounty": ["녹서스 챔피언 / 시작 골드", "시작 골드 +50"],
+  "Celestial Insight": ["녹서스 챔피언 / 경험치", "경험치 +100%"],
 });
