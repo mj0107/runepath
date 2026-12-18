@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { Entry } from "@/content/glossary";
 
+let closeActive: (() => void) | null = null;
+
 export function Term({ entry, label }: { entry: Entry; label: string }) {
   const id = useId();
   const containerRef = useRef<HTMLSpanElement>(null);
@@ -28,22 +30,25 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
     }
   }, []);
 
-  const close = useCallback(() => {
-    cancelClose();
-    hoveredRef.current = false;
-    setPosition(null);
-  }, [cancelClose]);
+  const close = useCallback(
+    function closeCurrent() {
+      cancelClose();
+      hoveredRef.current = false;
+      setPosition(null);
+      if (closeActive === closeCurrent) closeActive = null;
+    },
+    [cancelClose],
+  );
 
   const scheduleClose = useCallback(() => {
     cancelClose();
     hoveredRef.current = false;
-    closeTimerRef.current = window.setTimeout(() => {
-      setPosition(null);
-      closeTimerRef.current = null;
-    }, 250);
-  }, [cancelClose]);
+    closeTimerRef.current = window.setTimeout(close, 150);
+  }, [cancelClose, close]);
 
   function show(button: HTMLButtonElement) {
+    if (closeActive && closeActive !== close) closeActive();
+    closeActive = close;
     cancelClose();
     const rect = button.getBoundingClientRect();
     const above = rect.top > innerHeight - rect.bottom;
@@ -65,8 +70,11 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
   }
 
   useEffect(() => {
-    return () => cancelClose();
-  }, [cancelClose]);
+    return () => {
+      cancelClose();
+      if (closeActive === close) closeActive = null;
+    };
+  }, [cancelClose, close]);
 
   useEffect(() => {
     if (!position) return;
