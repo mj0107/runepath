@@ -144,13 +144,16 @@ export function Constellation({
           </label>
         )}
         <div
-          aria-live="polite"
           className={
             wide
               ? "mt-5 min-h-36 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0"
               : "mt-5 min-h-36"
           }
         >
+          <span role="status" className="sr-only">
+            {selected < powers.length ? `${selected + 1}성 ` : ""}
+            {node.name} 선택됨
+          </span>
           <p className="text-sm text-ornament">
             {selected < powers.length
               ? selected + 1 + "성 능력"

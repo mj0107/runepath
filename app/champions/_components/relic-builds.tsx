@@ -263,7 +263,10 @@ export function RelicBuilds({
           );
         })}
       </div>
-      <div aria-live="polite">
+      <div>
+        <span role="status" className="sr-only">
+          {build.title} 조합 선택됨
+        </span>
         <div className="mt-6 flex items-center bg-[radial-gradient(ellipse_at_left,#19394f88,transparent_72%)]">
           <Image
             src={`/lor/cards/${cardId}.webp`}
