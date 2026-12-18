@@ -48,9 +48,11 @@ export function createGlossary(
     entries.set(alias, entry);
   }
   // 긴 이름부터 찾아 '넥서스 타격' 안의 '타격'이 따로 분리되지 않게 한다.
+  // 키워드와 겹치는 고유명사/복합어는 먼저 소비해 일반 텍스트로 남긴다.
+  const ignoredTerms = ["영혼의 꽃"];
   const terms = new RegExp(
     "(?<![가-힣a-zA-Z0-9])(" +
-      [...entries.keys()]
+      [...entries.keys(), ...ignoredTerms]
         .sort((a, b) => b.length - a.length)
         .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
         .join("|") +
