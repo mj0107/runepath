@@ -6,7 +6,11 @@ export const sky = constellation(map, {
   "Star of Bounty": ["시작 보너스 / 넥서스 체력", "넥서스 체력 +20"],
   "Star of Bounty #2": ["영혼의 꽃 챔피언 / 시작 골드", "시작 골드 +50"],
   "Star of Bounty #3": ["영혼의 꽃 챔피언 / 재생", "재생 +2"],
-  "Star of Legends": ["지원 챔피언", "Horrific Visage"],
+  // Data Dragon 7_12_0에 I0150이 없어 인게임 툴팁을 사용한다.
+  "Star of Legends": [
+    "지원 챔피언",
+    "무시무시한 얼굴\n사용: 적 덱에 이 유닛의 복사본 2장을 악몽 카드로 설치합니다.",
+  ],
   "Star of Blessings": ["스트레스 방어", bonusEffect("I0049")],
   "Star of Discovery": ["모험 중 얻은 추종자", bonusEffect("I0034")],
   "Star of Discovery #2": [
