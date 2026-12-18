@@ -241,12 +241,12 @@ export function ConstellationMap({
                     className="group absolute grid aspect-square -translate-1/2 place-items-center rounded-full min-h-6 min-w-6"
                   >
                     {i < powers.length ? (
-                      <span className="grid size-full place-items-center rounded-full border border-[#ffdc86] bg-[#251621] text-sm font-bold text-[#ffdf94] shadow-[0_0_12px_#ffc456] group-aria-pressed:bg-[#ffda86] group-aria-pressed:text-black group-aria-pressed:ring-2 group-aria-pressed:ring-white">
+                      <span className="grid size-full place-items-center rounded-full border border-[#ffdc86] bg-[#251621] text-sm font-bold text-[#ffdf94] shadow-[0_0_12px_#ffc456] transition-[background-color,color,box-shadow] duration-150 ease-out group-hover:bg-[#3a2334] group-hover:text-title group-aria-pressed:bg-[#ffda86] group-aria-pressed:text-black group-aria-pressed:ring-2 group-aria-pressed:ring-white">
                         {i + 1}
                       </span>
                     ) : (
                       <span
-                        className={`size-1/3 rotate-45 border border-white shadow-[0_0_12px_white] group-aria-pressed:outline-2 group-aria-pressed:outline-offset-4 group-aria-pressed:outline-white ${category === "Celestial" ? "bg-sky-300" : "bg-amber-200"}`}
+                        className={`size-1/3 rotate-45 border border-white shadow-[0_0_12px_white] transition-transform duration-150 ease-out motion-safe:group-hover:scale-125 group-aria-pressed:outline-2 group-aria-pressed:outline-offset-4 group-aria-pressed:outline-white ${category === "Celestial" ? "bg-sky-300" : "bg-amber-200"}`}
                       />
                     )}
                   </button>

@@ -29,7 +29,7 @@ export function CardPreview({
             key={id}
             aria-pressed={index === i}
             onClick={() => setIndex(i)}
-            className="min-h-10 flex-1 border-b border-[#83745566] text-[#bdb7af] aria-pressed:border-[#ffd483] aria-pressed:bg-linear-to-t aria-pressed:from-[#dba55122] aria-pressed:text-[#ffda91]"
+            className="min-h-10 flex-1 border-b border-[#83745566] text-[#bdb7af] transition-colors duration-150 ease-out hover:border-[#b9995caa] hover:text-title aria-pressed:border-[#ffd483] aria-pressed:bg-linear-to-t aria-pressed:from-[#dba55122] aria-pressed:text-[#ffda91]"
           >
             {label ?? ["기본 카드", "레벨 업", "초월"][i]}
           </button>
