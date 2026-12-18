@@ -142,6 +142,20 @@ export function matchesChampionQuery(
   return false;
 }
 
+function comparePatch(a?: string, b?: string): number {
+  if (a === b) return 0;
+  if (!a) return -1;
+  if (!b) return 1;
+  const ap = a.split(".").map(Number);
+  const bp = b.split(".").map(Number);
+  const len = Math.max(ap.length, bp.length);
+  for (let i = 0; i < len; i++) {
+    const diff = (ap[i] ?? 0) - (bp[i] ?? 0);
+    if (diff !== 0) return diff;
+  }
+  return 0;
+}
+
 export function filterChampions(
   items: readonly CatalogChampion[],
   filters: CatalogFilters,
@@ -156,9 +170,7 @@ export function filterChampions(
 
   return [...filtered].sort((a, b) => {
     if (filters.sort === "new") {
-      const diff =
-        (b.releasePatch === currentPatch ? 1 : 0) -
-        (a.releasePatch === currentPatch ? 1 : 0);
+      const diff = comparePatch(b.releasePatch, a.releasePatch);
       if (diff !== 0) return diff;
     } else if (filters.sort === "easy") {
       const diff = a.difficulty - b.difficulty;

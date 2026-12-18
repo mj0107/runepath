@@ -8,7 +8,7 @@
 
 [한국어 공략 통합본](https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=652167)의 86개 항목은 post에 지역 글 번호를 기록했습니다. 나머지 아지르, 제라스, 리산드라, 블라디미르는 wiki에 영문 위키 문서명을 기록했습니다.
 
-[라이엇 7.12 패치 노트](https://playruneterra.com/en-us/news/game-updates/7-12-patch-notes)에 따라 12월 2일(미국 태평양 시간) 추가된 리산드라와 블라디미르에 releasePatch를 기록했습니다. 이 값이 app/catalog.ts의 currentPatch와 일치할 때만 NEW를 표시합니다. 과거 전체 출시일은 수집하지 않았습니다. 패치 갱신 시 명단과 두 필드를 수동 검토합니다.
+[라이엇 공식 패치 노트](https://playruneterra.com/en-us/news/game-updates/7-12-patch-notes)와 [LoR 위키 PoC 데이터](https://wiki.leagueoflegends.com/en-us/Module:LoRPoCData/data)를 대조해 90명 전체의 챔피언의 길 합류 패치를 `releasePatch`에 기록했습니다(Data Dragon에는 PoC 합류 패치 필드가 없습니다). 신규순 정렬은 이 값을 패치 버전 내림차순으로 비교하며, `app/catalog.ts`의 `currentPatch`와 일치할 때만 카드에 NEW 배지를 표시합니다. 패치 갱신 시 명단과 두 필드를 수동 검토합니다.
 
 ## 챔피언 원화 90장
 
