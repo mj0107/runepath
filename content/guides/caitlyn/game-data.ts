@@ -6,8 +6,13 @@ export const sky = constellation(map, {
     "시작 보너스 / 다시 받기",
     "다시 받기 +1 / 시작 골드 +100",
   ],
-  "Star of Legends": ["지원 챔피언", "The Sheriff of Piltover"],
-  "Star of Blessings": ["House Whump", bonusEffect("I0012")],
+  // Data Dragon 7_12_0에 The Sheriff of Piltover 아이템이 없어 한국어 툴팁을 사용한다.
+  "Star of Legends": [
+    "지원 챔피언",
+    "필트오버의 보안관\n소환 시 손에 필트오버의 보안관 1장을 생성합니다.",
+  ],
+  // Data Dragon 7_12_0에 99PZ114 카드가 없어 인게임 한국어 명칭을 사용한다.
+  "Star of Blessings": ["애완 웜프", bonusEffect("I0012")],
   "Star of Discovery": ["모험 중 얻은 추종자", bonusEffect("I0016")],
   "Star of Wonder": ["고급 정보", bonusEffect("I0057")],
   "Celestial Legends": ["지원 카드", "추가 아이템 +1"],

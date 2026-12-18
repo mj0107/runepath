@@ -7,7 +7,8 @@ export const sky = constellation(map, {
     "다시 받기 +1 / 시작 골드 +100",
   ],
   "Star of Legends": ["지원 챔피언", bonusEffect("I0067")],
-  "Star of Blessings": ["Pow-Pow", bonusEffect("I0091")],
+  // Data Dragon 7_12_0에 99PZ130 카드가 없어 공식 유물(R0036) 기준 한국어 명칭을 사용한다.
+  "Star of Blessings": ["빵야빵야", bonusEffect("I0091")],
   "Star of Discovery": ["모험 중 얻은 피해를 주는 주문", bonusEffect("I0091")],
   "Star of Bounty #2": ["시작 보너스 / 시작 골드", "시작 골드 +200"],
   "Celestial Legends": ["지원 카드", "추가 아이템 +1"],

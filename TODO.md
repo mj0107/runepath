@@ -33,9 +33,9 @@
 - [x] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 16개 대조 완료.
 - [x] [제라스](https://wiki.leagueoflegends.com/en-us/LoR:Xerath/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 18개 대조 완료.
 - [x] [조이](https://wiki.leagueoflegends.com/en-us/LoR:Zoe/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 17개 대조 완료.
-- [ ] [징크스](https://wiki.leagueoflegends.com/en-us/LoR:Jinx/PoC#Constellation) / 한국어 카드 미수록 / Pow-Pow
-- [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / The Sheriff of Piltover.
-- [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 한국어 카드 미수록 / House Whump
+- [ ] [징크스](https://wiki.leagueoflegends.com/en-us/LoR:Jinx/PoC#Constellation) / 한국어 카드 데이터 미수록 / Pow-Pow / 공식 명칭 빵야빵야
+- [x] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 전설들의 별 지원 챔피언 아이템 필트오버의 보안관(The Sheriff of Piltover)의 이름과 효과 확인 완료.
+- [ ] [케이틀린](https://wiki.leagueoflegends.com/en-us/LoR:Caitlyn/PoC#Constellation) / 한국어 카드 데이터 미수록 / House Whump / 인게임 명칭 애완 웜프
 - [x] [킨드레드](https://wiki.leagueoflegends.com/en-us/LoR:Kindred/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 18개 대조 완료.
 - [x] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 15개 대조 완료.
 - [ ] [포로 왕](https://wiki.leagueoflegends.com/en-us/LoR:The_Poro_King/PoC#Constellation) / 한국어 카드 데이터 미수록 / Poro Nip / 인게임 명칭 포로 유인

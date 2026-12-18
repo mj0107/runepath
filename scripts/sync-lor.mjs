@@ -28,7 +28,8 @@ function collect(folder) {
   let text = readdirSync(folder)
     .filter((f) => f.endsWith(".ts"))
     .map((f) => read(folder + "/" + f))
-    .join("\n");
+    .join("\n")
+    .replace(/^\s*\/\/.*$/gm, "");
   const ids = [...text.matchAll(/\b[RPI]\d{4}\b/g)]
     .map((m) => m[0])
     .concat(config.include ?? []);
