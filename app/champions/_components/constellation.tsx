@@ -104,6 +104,7 @@ export function Constellation({
           {powers.map(([id, name], i) => (
             <button
               key={id}
+              type="button"
               onClick={() => select(i)}
               aria-pressed={selected === i}
               aria-label={`${i + 1}성 ${name} 효과`}

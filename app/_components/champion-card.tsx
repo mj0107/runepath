@@ -92,6 +92,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
     </Link>
   ) : (
     <button
+      type="button"
       className={className}
       aria-label={label}
       onClick={() => onSelect(champion)}

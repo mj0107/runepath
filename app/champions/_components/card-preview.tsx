@@ -27,6 +27,7 @@ export function CardPreview({
         {preview.map(({ label, id }, i) => (
           <button
             key={id}
+            type="button"
             aria-pressed={index === i}
             onClick={() => setIndex(i)}
             className="min-h-10 flex-1 border-b border-[#83745566] font-semibold text-[#bdb7af] transition-colors duration-150 ease-out hover:border-[#b9995caa] hover:text-title aria-pressed:border-[#ffd483] aria-pressed:bg-linear-to-t aria-pressed:from-[#dba55122] aria-pressed:text-[#ffda91]"

@@ -101,7 +101,10 @@ export function ConstellationMap({
       )}
       <div
         ref={panel}
-        className={`thin-scrollbar overflow-auto ${hasMap ? "max-h-[55dvh]" : ""} ${overflow ? "cursor-grab active:cursor-grabbing" : ""}`}
+        role={hasMap ? "region" : undefined}
+        aria-label={hasMap ? "별자리 지도" : undefined}
+        tabIndex={overflow ? 0 : undefined}
+        className={`thin-scrollbar overflow-auto focus-visible:outline-2 focus-visible:outline-[#fff1be] ${hasMap ? "max-h-[55dvh]" : ""} ${overflow ? "cursor-grab active:cursor-grabbing" : ""}`}
         onPointerDown={(e) => {
           if (
             !overflow ||
@@ -230,6 +233,7 @@ export function ConstellationMap({
                 position && (
                   <button
                     key={i}
+                    type="button"
                     style={{
                       left: (100 * (position[0] - left)) / width + "%",
                       top: (100 * (top - position[1])) / height + "%",
