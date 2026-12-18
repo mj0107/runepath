@@ -1,6 +1,7 @@
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
+import { referenceMap } from "./reference-map";
 export const sky = constellation(map, {
   "Celestial Bounty": ["슈리마 챔피언 / 시작 골드", "시작 골드 +100"],
   "Celestial Fortune": [
@@ -26,4 +27,4 @@ export const sky = constellation(map, {
     "모험 중 얻은 명소",
     "균형의 수정 / 연금술사의 소이탄 / 망원형 개조 중 하나",
   ],
-});
+}, referenceMap);
