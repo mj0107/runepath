@@ -17,7 +17,16 @@
 
 @layer base {
   html {
-    @apply scroll-pt-16 lg:scroll-pt-6;
+    --header-h: 3.75rem;
+    scroll-padding-top: calc(var(--header-h) + 3.5rem);
+
+    @variant desktop {
+      --header-h: 4.5rem;
+    }
+
+    @variant lg {
+      scroll-padding-top: calc(var(--header-h) + 1.5rem);
+    }
   }
 
   body {

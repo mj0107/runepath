@@ -173,9 +173,9 @@ export function ChampionGuide({
         />
         <SiteHeader />
         <main className="catalog-width relative grid items-start lg:grid-cols-[190px_minmax(0,1fr)] lg:gap-12 lg:pt-10">
-          <aside className="contents lg:sticky lg:top-6 lg:block">
+          <aside className="contents lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:block">
             <Profile profile={profile} />
-            <div className="sticky top-0 z-20 lg:static">
+            <div className="sticky top-(--header-h) z-20 lg:static">
               <Contents />
             </div>
           </aside>

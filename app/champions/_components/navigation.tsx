@@ -40,7 +40,7 @@ export function Contents() {
           key={id}
           href={"#" + id}
           aria-current={active === id ? "location" : undefined}
-          className="group flex flex-1 items-center justify-center gap-3 py-4 text-sm text-[#bcb2a4] hover:text-white aria-[current=location]:text-[#ffdb90] lg:justify-start lg:ps-5 lg:text-base"
+          className="group flex flex-1 items-center justify-center gap-3 py-2.5 text-sm text-[#bcb2a4] hover:text-white aria-[current=location]:text-[#ffdb90] lg:justify-start lg:py-4 lg:ps-5 lg:text-base"
         >
           <span
             className="size-2 shrink-0 rotate-45 border border-current group-aria-[current=location]:bg-[#fabe54] group-aria-[current=location]:outline group-aria-[current=location]:outline-offset-2 group-aria-[current=location]:outline-[#d1a65d]"

@@ -17,8 +17,8 @@ const brandClass =
 
 export function SiteHeader({ active, onReset }: Props) {
   return (
-    <header className="relative z-10 flex-none border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003]">
-      <div className="catalog-width flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-3 desktop:py-4">
+    <header className="sticky top-0 z-30 flex min-h-(--header-h) flex-none items-center border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003] backdrop-blur-sm">
+      <div className="catalog-width flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-2.5 desktop:py-3">
         {active === "champions" && onReset ? (
           <button
             type="button"
