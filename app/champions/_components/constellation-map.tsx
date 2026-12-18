@@ -94,10 +94,8 @@ export function ConstellationMap({
   }, [hasMap, selected]);
   return (
     <div className="min-w-0">
-      {hasMap && (
-        <p className="mb-2 text-sm text-muted">
-          {overflow ? "지도를 끌어서 이동하세요." : "별을 선택해 보세요."}
-        </p>
+      {hasMap && overflow && (
+        <p className="mb-2 text-sm text-muted">지도를 끌어서 이동하세요.</p>
       )}
       <div
         ref={panel}

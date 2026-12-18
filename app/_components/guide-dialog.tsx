@@ -16,7 +16,7 @@ export function GuideDialog({ ref, champion }: Props) {
             {champion.post
               ? "디시인사이드의 " + champion.region + " 지역 공략을"
               : "영문 위키의 챔피언의 길 정보를"}{" "}
-            새 탭에서 엽니다.
+            새 탭에서 확인할 수 있습니다.
           </p>
           <a
             className="game-button block p-3"
@@ -24,7 +24,9 @@ export function GuideDialog({ ref, champion }: Props) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {champion.post ? "공략 원문 보기" : "위키 보기"} ↗
+            {champion.post ? "공략 원문 보기" : "위키 보기"}{" "}
+            <span aria-hidden="true">↗</span>
+            <span className="sr-only"> (새 탭)</span>
           </a>
         </div>
       )}

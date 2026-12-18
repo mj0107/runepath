@@ -26,9 +26,10 @@ function References({ ids }: { ids: readonly Reference[] }) {
             className="inline-flex min-h-10 items-center underline decoration-ornament/60 underline-offset-4 hover:text-title"
             href={url}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            {title} ↗
+            {title} <span aria-hidden="true">↗</span>
+            <span className="sr-only"> (새 탭)</span>
           </a>
         ))}
     </div>

@@ -213,10 +213,11 @@ export function Constellation({
           <a
             href={sky.source}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="mt-2 inline-block py-2 text-sm text-muted underline underline-offset-4 transition-colors duration-150 ease-out hover:text-title"
           >
-            LoR 위키 별자리 비용표 ↗
+            LoR 위키 별자리 비용표 <span aria-hidden="true">↗</span>
+            <span className="sr-only"> (새 탭)</span>
           </a>
         </div>
       </div>

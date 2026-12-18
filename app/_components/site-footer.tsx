@@ -29,21 +29,23 @@ export function SiteFooter() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            패치 {currentPatch} ↗
+            패치 {currentPatch} <span aria-hidden="true">↗</span>
+            <span className="sr-only"> (새 탭)</span>
           </a>
           <a
             href="https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=652167"
             target="_blank"
             rel="noopener noreferrer"
           >
-            공략 통합본 ↗
+            공략 통합본 <span aria-hidden="true">↗</span>
+            <span className="sr-only"> (새 탭)</span>
           </a>
           <a
             href="/lor/SOURCES.md"
             download="runepath-sources.md"
             aria-label="자료 출처 다운로드, 마크다운 파일"
           >
-            자료 출처 ↓
+            자료 출처 <span aria-hidden="true">↓</span>
           </a>
         </nav>
       </div>
