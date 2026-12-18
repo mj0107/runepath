@@ -260,7 +260,7 @@ export function ChampionGuide({
               </p>
               <References ids={references.acquisition} />
             </section>
-            <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-[#b9995c55] pt-5 text-sm text-[#c3bdb8]">
+            <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-[#b9995c55] pt-5 text-sm text-muted">
               <span>운영과 투자 추천은 runepath 편집 의견입니다.</span>
               <span>runepath 편집본 v{revision.version}</span>
               <span>기준 패치 {revision.patch}</span>

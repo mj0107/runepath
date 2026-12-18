@@ -30,14 +30,14 @@ export function CardPreview({
             type="button"
             aria-pressed={index === i}
             onClick={() => setIndex(i)}
-            className="min-h-10 flex-1 border-b border-[#83745566] font-semibold text-[#bdb7af] transition-colors duration-150 ease-out hover:border-[#b9995caa] hover:text-title aria-pressed:border-[#ffd483] aria-pressed:bg-linear-to-t aria-pressed:from-[#dba55122] aria-pressed:text-[#ffda91]"
+            className="min-h-10 flex-1 border-b border-edge/70 font-semibold text-muted transition-colors duration-150 ease-out hover:border-highlight hover:text-title aria-pressed:border-[#ffd483] aria-pressed:bg-linear-to-t aria-pressed:from-[#dba55122] aria-pressed:text-[#ffda91]"
           >
             {label ?? ["기본 카드", "레벨 업", "초월"][i]}
           </button>
         ))}
       </figcaption>
       {note && (
-        <p className="mt-2 text-center text-[0.8125rem] text-[#c3bdb8]">{note}</p>
+        <p className="mt-2 text-center text-[0.8125rem] text-muted">{note}</p>
       )}
     </figure>
   );

@@ -99,7 +99,7 @@ function RelicChoiceRow({ group }: { group: RelicChoice }) {
           {group.repeatable ? "중복 장착 가능" : "중복 불가"}
         </span>
         {group.note && (
-          <span className="font-normal text-[#c7bdaf]">{group.note}</span>
+          <span className="font-normal text-muted">{group.note}</span>
         )}
       </div>
       <div
@@ -291,7 +291,7 @@ export function RelicBuilds({
         {build.rune && (
           <div className="mt-5 rounded border border-[#d3af6e44] bg-[#19394f33] px-4 py-3.5">
             <div className="flex items-center gap-2 text-xs font-bold tracking-wide">
-              <span className="text-[#c7bdaf]">추천 룬</span>
+              <span className="text-muted">추천 룬</span>
               <span
                 className={
                   build.rune.required

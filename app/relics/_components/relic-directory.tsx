@@ -134,7 +134,7 @@ function RelicDetailContent({
                                 </span>
                               )}
                             </div>
-                            <p className="mt-0.5 text-[0.8125rem] text-[#bdb7af]">
+                            <p className="mt-0.5 text-[0.8125rem] text-muted">
                               {build.condition}
                             </p>
                             <div className="mt-1.5 flex items-center gap-1.5">
@@ -343,7 +343,7 @@ function RelicDirectoryView({
                   <span>전체</span>
                   <span
                     className={`text-[0.8125rem] tabular-nums ${
-                      !rarity ? "text-accent" : "text-[#b8b0a0]"
+                      !rarity ? "text-accent" : "text-muted"
                     }`}
                   >
                     {items.length}
@@ -366,7 +366,7 @@ function RelicDirectoryView({
                       </span>
                       <span
                         className={`text-[0.8125rem] tabular-nums ${
-                          selected ? "text-accent" : "text-[#b8b0a0]"
+                          selected ? "text-accent" : "text-muted"
                         }`}
                       >
                         {rarityCounts[key]}
@@ -442,7 +442,7 @@ function RelicDirectoryView({
                                 className={`shrink-0 text-[0.8125rem] font-semibold tabular-nums ${
                                   item.champions.length > 0
                                     ? "text-[#edbc64]"
-                                    : "text-[#b8b0a0]"
+                                    : "text-muted"
                                 }`}
                               >
                                 {item.champions.length > 0

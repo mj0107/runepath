@@ -56,7 +56,7 @@ export function CatalogControls<T extends string>({
           }}
           placeholder={placeholder}
           aria-label={label}
-          className="min-h-11 w-full rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-[#b8b0a0] transition-colors focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
+          className="min-h-11 w-full rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-9 pe-9 text-base text-[#f5efe2] placeholder-muted transition-colors focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm [&::-webkit-search-cancel-button]:hidden"
         />
         {query ? (
           <button

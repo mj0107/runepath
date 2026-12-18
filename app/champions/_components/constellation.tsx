@@ -26,7 +26,7 @@ const currencies = {
 function UnlockCost({ cost }: { cost: Sky["nodes"][number]["cost"] }) {
   return (
     <div className="@container mt-4 flex flex-wrap items-center gap-3 border-t border-[#d6ad6633] pt-3 text-sm">
-      <span className="text-[#c3bdb8]">해금 비용</span>
+      <span className="text-muted">해금 비용</span>
       {(Object.keys(currencies) as (keyof typeof currencies)[]).map(
         (key) =>
           cost[key] !== undefined && (
@@ -92,7 +92,7 @@ export function Constellation({
           wide ? "min-w-0 md:grid md:grid-cols-2 md:gap-x-8" : "min-w-0"
         }
       >
-        <p className="mb-4 text-sm text-[#c7bdaf]">
+        <p className="mb-4 text-sm text-muted">
           별을 선택하면 효과와 해금 비용을 확인할 수 있습니다.
         </p>
         <div
@@ -108,7 +108,7 @@ export function Constellation({
               onClick={() => select(i)}
               aria-pressed={selected === i}
               aria-label={`${i + 1}성 ${name} 효과`}
-              className="border-b-2 border-transparent pb-2 text-[0.8125rem] font-semibold text-[#c3b9af] transition-colors duration-150 ease-out hover:text-title aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
+              className="border-b-2 border-transparent pb-2 text-[0.8125rem] font-semibold text-muted transition-colors duration-150 ease-out hover:text-title aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
             >
               <Image
                 src={"/lor/powers/" + id + ".webp"}
@@ -214,7 +214,7 @@ export function Constellation({
             href={sky.source}
             target="_blank"
             rel="noreferrer"
-            className="mt-2 inline-block py-2 text-sm text-[#c3bdb8] underline underline-offset-4 transition-colors duration-150 ease-out hover:text-title"
+            className="mt-2 inline-block py-2 text-sm text-muted underline underline-offset-4 transition-colors duration-150 ease-out hover:text-title"
           >
             LoR 위키 별자리 비용표 ↗
           </a>

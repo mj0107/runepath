@@ -135,14 +135,14 @@ export function ConstellationMap({
             aspectRatio: width + "/" + height,
             minWidth: hasMap ? minWidth : undefined,
           }}
-          className="relative overflow-hidden border border-[#af8b544d] bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
+          className="relative overflow-hidden border border-edge/65 bg-[radial-gradient(ellipse_at_bottom,#51132c,#170f21_75%)]"
         >
           {!hasMap && (
             <div className="grid h-full place-content-center justify-items-center px-4 py-5 text-center text-balance">
               <p className="text-lg font-bold text-heading">
                 별자리 지도 준비 중
               </p>
-              <p className="mt-2 text-sm text-[#cec7bc]">
+              <p className="mt-2 text-sm text-muted">
                 목록에서 별 능력과 해금 비용을 확인하세요.
               </p>
             </div>
