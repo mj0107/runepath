@@ -15,13 +15,16 @@ type Recommendation = {
   condition: string;
   tip: string;
 };
+const DEFAULT_ACQUISITION =
+  "유물 조합은 RuneterraRelics를 참고해 구성했고, 운영법과 육성 순서는 패치 데이터와 공략을 바탕으로 정리했습니다.";
+
 type Editorial = {
   revision: Guide["revision"];
   overview: Guide["overview"];
   tactics: Guide["tactics"];
   growth: Guide["growth"];
   builds: readonly Recommendation[];
-  acquisition: string;
+  acquisition?: string;
 };
 
 export function edition(
@@ -44,6 +47,7 @@ export function edition(
   const hasRune = content.builds.some((build) => build.rune);
   return {
     ...content,
+    acquisition: content.acquisition ?? DEFAULT_ACQUISITION,
     references: {
       overview: [refs.cardSet, refs.wiki, ...strategy],
       growth: [sources.riotPowers, sources.riotItems, refs.wiki],
@@ -90,7 +94,7 @@ export function edition(
         },
       ],
     })),
-    acquisitionTitle: "추천 조합의 출처와 편집 기준",
+    acquisitionTitle: "유물 조합 출처",
   };
 }
 
