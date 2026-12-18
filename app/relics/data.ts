@@ -51,10 +51,24 @@ export async function getRelicDirectory(): Promise<{
         list.push({
           title: build.title,
           condition: build.condition,
-          slots: [...build.slots] as [string, string, string],
+          slots: [...build.slots],
           count,
         });
         perRelicBuilds.set(relicId, list);
+      }
+      for (const group of build.choices ?? []) {
+        for (const relicId of group.options) {
+          if (counts.has(relicId)) continue;
+          const list = perRelicBuilds.get(relicId) ?? [];
+          list.push({
+            title: build.title,
+            condition: build.condition,
+            slots: [...build.slots, relicId],
+            choice: { pick: group.pick, repeatable: group.repeatable },
+            count: 1,
+          });
+          perRelicBuilds.set(relicId, list);
+        }
       }
     }
 

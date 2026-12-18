@@ -4,7 +4,8 @@ export type RelicSort = "popular" | "name";
 export type RelicBuildSummary = {
   title: string;
   condition: string;
-  slots: readonly [string, string, string];
+  slots: readonly string[];
+  choice?: { pick: number; repeatable?: boolean };
   count: number;
 };
 

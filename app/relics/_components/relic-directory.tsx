@@ -126,6 +126,13 @@ function RelicDetailContent({
                                   ×{build.count}
                                 </span>
                               )}
+                              {build.choice && (
+                                <span className="rounded-[2px] border border-[#d3af6e66] bg-[#19394f66] px-1.5 py-0.5 text-xs font-medium text-[#e6c78c]">
+                                  {build.choice.repeatable
+                                    ? "선택 · 중복 가능"
+                                    : "선택"}
+                                </span>
+                              )}
                             </div>
                             <p className="mt-0.5 text-[0.8125rem] text-[#bdb7af]">
                               {build.condition}
