@@ -7,7 +7,7 @@ export const sky = constellation(map, {
   "Star of Bounty #2": ["영혼의 꽃 챔피언 / 다시 받기", "다시 받기 +1"],
   "Star of Bounty #3": ["영혼의 꽃 챔피언 / 시작 골드", "시작 골드 +50"],
   "Star of Legends": ["지원 챔피언", bonusEffect("R0092")],
-  "Star of Blessings": ["", bonusEffect("I0049")],
+  "Star of Blessings": ["손짓하는 시선", bonusEffect("I0049")],
   "Star of Discovery": ["모험 중 얻은 추종자", bonusEffect("I0147")],
   "Star of Discovery #2": ["모험 중 얻은 주문", bonusEffect("I0066")],
   "Star of Wonder": ["현혹", bonusEffect("I0064")],
