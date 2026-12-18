@@ -39,6 +39,25 @@ export default edition(
         slots: ["R0185", "R0160", "R0061"],
         tip: "다시 소환할 아군을 확보하고 희생 시점을 나눠 표식을 활용하세요.",
       },
+      {
+        title: "불사 활용 (선택형)",
+        condition: "유물 슬롯 3개",
+        slots: [],
+        choices: [
+          {
+            pick: 1,
+            options: ["R0185", "R0166", "R0007"],
+            note: "불사 부여 · 추천순",
+          },
+          {
+            pick: 2,
+            options: ["R0040", "R0052", "R0018"],
+            repeatable: true,
+            note: "소환 효과 활용",
+          },
+        ],
+        tip: "불사가 붙은 킨드레드에 챔피언 주문을 반복 사용해 선택한 소환 유물 효과를 여러 번 터뜨리세요.",
+      },
     ],
     acquisition:
       "조합은 RuneterraRelics에서 골랐습니다. 운영과 육성 순서는 룬길잡이의 편집 판단입니다.",
