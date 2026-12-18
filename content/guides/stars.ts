@@ -41,6 +41,7 @@ type ReferenceMap<Key extends string> = {
   height: number;
   art?: string;
   dimArt?: boolean;
+  artViewBox?: string;
   overlayPath?: string;
   note?: string;
   positions: Partial<Record<Key, Point>>;
@@ -101,6 +102,7 @@ export function constellation<T extends Chart>(
       note: reference.note,
       art: reference.art,
       dimArt: reference.dimArt,
+      artViewBox: reference.artViewBox,
       overlayPath: reference.overlayPath,
       landmarks: Object.keys(positions)
         .filter((key) => key.startsWith("@"))

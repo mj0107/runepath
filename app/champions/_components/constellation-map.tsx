@@ -159,20 +159,28 @@ export function ConstellationMap({
               {sky.reference.art && (
                 <svg
                   aria-hidden="true"
-                  viewBox="0 0 2048 1024"
+                  viewBox={sky.reference.artViewBox ?? "0 0 2048 1024"}
                   preserveAspectRatio="xMidYMid slice"
                   className="pointer-events-none absolute inset-0 size-full opacity-80"
                   style={sky.reference.dimArt ? { filter: "brightness(0.6)" } : undefined}
                 >
-                  <image href={sky.reference.art} width="2048" height="1024" />
+                  <image
+                    href={sky.reference.art}
+                    width="2048"
+                    height="1024"
+                    clipPath={sky.reference.overlayPath ? `url(#${slug}-art-base)` : undefined}
+                  />
                   {sky.reference.overlayPath && (
                     <>
-                      {/* 원화에 포함된 이전 연결선만 바로 위의 그림로 덮는다. */}
+                      {/* 반투명 원화에서도 이전 연결선이 비치지 않도록 먼저 잘라낸다. */}
+                      <clipPath id={`${slug}-art-base`}>
+                        <path clipRule="evenodd" d={`M0 0H2048V1024H0Z ${sky.reference.overlayPath}`} />
+                      </clipPath>
                       <clipPath id={`${slug}-art-overlay`}>
                         <path d={sky.reference.overlayPath} />
                       </clipPath>
                       <g clipPath={`url(#${slug}-art-overlay)`}>
-                        <image href={sky.reference.art} y="12" width="2048" height="1024" />
+                        <image href={sky.reference.art} x={slug === "kindred" ? -12 : 0} y="12" width="2048" height="1024" />
                       </g>
                     </>
                   )}
