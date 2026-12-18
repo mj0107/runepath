@@ -1,5 +1,5 @@
 export const referenceMap = {
-  art: "/lor/constellations/janna-art.png",
+  art: "/lor/constellations/janna-art.webp",
   overlayPath: "M487 262 L675 284 L846 332 L845 342 L673 294 L487 272 Z",
   artViewBox: "325 0 1250 792",
   source: "2026-12-18 게임 화면 1장",

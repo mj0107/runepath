@@ -266,7 +266,7 @@ export function RelicBuilds({
       <div aria-live="polite">
         <div className="mt-6 flex items-center bg-[radial-gradient(ellipse_at_left,#19394f88,transparent_72%)]">
           <Image
-            src={`/lor/cards/${cardId}.png`}
+            src={`/lor/cards/${cardId}.webp`}
             width={680}
             height={1024}
             alt=""
@@ -304,7 +304,7 @@ export function RelicBuilds({
                 width={64}
                 height={64}
                 unoptimized
-                src={"/lor/powers/" + build.rune.id + ".png"}
+                src={"/lor/powers/" + build.rune.id + ".webp"}
                 alt=""
                 className="w-12 shrink-0 md:w-14"
               />

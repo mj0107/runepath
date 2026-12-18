@@ -58,7 +58,7 @@ export function createGlossary(
             kind: "card",
             name,
             description,
-            src: "/lor/cards/" + id + ".png",
+            src: "/lor/cards/" + id + ".webp",
           }
         : { kind: "keyword", name, description },
     );

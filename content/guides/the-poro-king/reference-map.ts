@@ -1,5 +1,5 @@
 export const referenceMap = {
-  art: "/lor/constellations/the-poro-king-art.png",
+  art: "/lor/constellations/the-poro-king-art.webp",
   artViewBox: "144 0 1575 1024",
   overlayPath: "M852 534 L1069 188 L1479 416 L1476 425 L1072 199 L861 536 Z",
   source: "2026-12-19 게임 화면 직접 대조",

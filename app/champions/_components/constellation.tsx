@@ -110,7 +110,7 @@ export function Constellation({
               className="border-b-2 border-transparent pb-2 text-[0.8125rem] text-[#c3b9af] aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
             >
               <Image
-                src={"/lor/powers/" + id + ".png"}
+                src={"/lor/powers/" + id + ".webp"}
                 alt=""
                 unoptimized
                 width={54}

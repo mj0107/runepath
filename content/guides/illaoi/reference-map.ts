@@ -1,5 +1,5 @@
 export const referenceMap = {
-  art: "/lor/constellations/illaoi-art.png",
+  art: "/lor/constellations/illaoi-art.webp",
   overlayPath: "M273 179 L568 113 L965 313 L963 323 L567 124 L273 189 Z",
   source: "2026-12-18 게임 화면 2장",
   width: 3000,

@@ -1,5 +1,5 @@
 export const referenceMap = {
-  art: "/lor/constellations/kindred-art.png",
+  art: "/lor/constellations/kindred-art.webp",
   artViewBox: "880 50 830 830",
   overlayPath: "M1117 371 L1397 500 L1443 295 L1452 295 L1405 512 L1117 380 Z",
   source: "2026-12-19 게임 화면 직접 대조",

@@ -209,7 +209,7 @@ export function ConstellationMap({
           )}
           {hasMap && !sky.reference && (
             <Image
-              src={`/lor/constellations/${slug}.png`}
+              src={`/lor/constellations/${slug}.webp`}
               alt=""
               unoptimized
               width={sky.width}

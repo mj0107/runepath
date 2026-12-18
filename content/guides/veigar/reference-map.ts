@@ -1,5 +1,5 @@
 export const referenceMap = {
-  art: "/lor/constellations/veigar-art.png",
+  art: "/lor/constellations/veigar-art.webp",
   overlayPath: "M674 111 L1045 346 L1255 675 L1245 681 L1037 354 L674 123 Z",
   source: "2026-12-18 게임 화면 1장",
   width: 3000,

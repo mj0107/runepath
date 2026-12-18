@@ -1,7 +1,7 @@
 // 2026-12-18 01:40:58 / 01:41:13 사용자 제공 화면.
 // 첫 화면의 x와 두 번째 화면의 y를 기준으로 겹치는 세 별을 정렬했다.
 export const referenceMap = {
-  art: "/lor/constellations/garen-art.png",
+  art: "/lor/constellations/garen-art.webp",
   overlayPath: "M892 377 L1164 509 L1311 315 L1318 322 L1167 521 L892 387 Z",
   source: "사용자 제공 화면 및 인게임 직접 대조",
   note: "인게임에서 별 15개의 이름과 위치 / 연결선 21개를 대조했습니다.",

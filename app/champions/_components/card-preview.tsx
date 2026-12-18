@@ -15,7 +15,7 @@ export function CardPreview({
   return (
     <figure className="mx-auto w-full max-w-[272px]">
       <Image
-        src={"/lor/cards/" + card.id + ".png"}
+        src={"/lor/cards/" + card.id + ".webp"}
         width={680}
         height={1024}
         unoptimized
