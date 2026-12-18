@@ -70,7 +70,19 @@ export function createGlossary(
   }
   // 긴 이름부터 찾아 '넥서스 타격' 안의 '타격'이 따로 분리되지 않게 한다.
   // 키워드와 겹치는 고유명사/복합어는 먼저 소비해 일반 텍스트로 남긴다.
-  const ignoredTerms = ["영혼의 꽃"];
+  const ignoredTerms = [
+    "영혼의 꽃",
+    "/ 재생",
+    "재생 +",
+    "재생한",
+    "룬을 장착",
+    "오른쪽",
+    "상승량",
+    "예언자",
+    "신성한",
+    "약탈자",
+    "거대괴수",
+  ];
   const terms = new RegExp(
     "(?<![가-힣a-zA-Z0-9])(" +
       [...entries.keys(), ...ignoredTerms]

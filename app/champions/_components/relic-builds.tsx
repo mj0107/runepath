@@ -321,9 +321,11 @@ export function RelicBuilds({
           </div>
         )}
         <p className="mt-5 border-s-2 border-[#c49a56] bg-[#d6ad6610] px-5 py-4">
-          <strong className="block text-[#ffe3ab]">
-            <GuideText text={build.condition} />
-          </strong>
+          {build.condition && (
+            <strong className="block text-[#ffe3ab]">
+              <GuideText text={build.condition} />
+            </strong>
+          )}
           <GuideText text={build.tip} />
         </p>
         {links[index]}

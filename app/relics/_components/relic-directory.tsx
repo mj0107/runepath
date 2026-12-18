@@ -134,9 +134,11 @@ function RelicDetailContent({
                                 </span>
                               )}
                             </div>
-                            <p className="mt-0.5 text-[0.8125rem] text-muted">
-                              {build.condition}
-                            </p>
+                            {build.condition && (
+                              <p className="mt-0.5 text-[0.8125rem] text-muted">
+                                {build.condition}
+                              </p>
+                            )}
                             <div className="mt-1.5 flex items-center gap-1.5">
                               {build.slots.map((slotId, slotIdx) => {
                                 const isCurrent = slotId === relic.id;

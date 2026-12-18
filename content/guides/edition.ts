@@ -57,43 +57,32 @@ export function edition(
         ...strategy,
       ],
     },
-    builds: content.builds.map((build, index) => ({
-      ...build,
-      rune: build.rune
-        ? {
-            id: build.rune.id,
-            name: powers[build.rune.id].name,
-            effect: powers[build.rune.id].effect,
-            required: Boolean(build.rune.required),
-          }
-        : undefined,
-      id: "build-" + index,
-      condition: [
+    builds: content.builds.map((build, index) => {
+      const starCondition =
         build.condition.replace("유물 슬롯 3개", "").replace(/ ?\/ $/, "") ||
-          (/(?:^|-)3-star(?:-|$)/.test(anchors[index]) ? "3성" : ""),
-        ...(["Epic", "Rare", "Common"] as const).map((rarity) => {
-          const count = build.slots.filter(
-            (slot) => relics[slot].rarity === rarity,
-          ).length;
-          const label = { Epic: "서사급", Rare: "희귀급", Common: "일반급" }[
-            rarity
-          ];
-          return count ? label + " " + count + "개" : "";
-        }),
-        ...(build.choices ?? []).map(
-          (choice) =>
-            `선택 ${choice.pick}개${choice.repeatable ? "(중복 가능)" : ""}`,
-        ),
-      ]
-        .filter(Boolean)
-        .join(" / "),
-      sources: [
-        {
-          title: refs.relicGuide.title,
-          url: refs.relicGuide.url + "#build-" + anchors[index],
-        },
-      ],
-    })),
+        (/(?:^|-)3-star(?:-|$)/.test(anchors[index]) ? "3성" : "");
+      return {
+        ...build,
+        rune: build.rune
+          ? {
+              id: build.rune.id,
+              name: powers[build.rune.id].name,
+              effect: powers[build.rune.id].effect,
+              required: Boolean(build.rune.required),
+            }
+          : undefined,
+        id: "build-" + index,
+        condition: /^\d+성$/.test(starCondition)
+          ? starCondition + " 기준"
+          : starCondition,
+        sources: [
+          {
+            title: refs.relicGuide.title,
+            url: refs.relicGuide.url + "#build-" + anchors[index],
+          },
+        ],
+      };
+    }),
     acquisitionTitle: "유물 조합 출처",
   };
 }
