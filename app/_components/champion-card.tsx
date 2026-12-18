@@ -69,11 +69,13 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
         >
           {name}
         </strong>
-        <span className="text-[0.8125rem] leading-tight">{region}</span>
+        <span className="text-[0.8125rem] leading-tight font-semibold">
+          {region}
+        </span>
         <RegionIcons icons={icons} />
       </span>
       {releasePatch === currentPatch && (
-        <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-xs leading-tight tracking-[.12em] text-[#ffdc88]">
+        <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-xs leading-tight font-bold tracking-[.12em] text-[#ffdc88]">
           NEW
         </span>
       )}

@@ -458,7 +458,7 @@ function RelicDirectoryView({
                             <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
                               {item.effect}
                             </span>
-                            <span className="mt-2 block text-sm text-accent lg:hidden">
+                            <span className="mt-2 block text-sm font-semibold text-accent lg:hidden">
                               상세 보기 <span aria-hidden="true">›</span>
                             </span>
                           </span>

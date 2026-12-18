@@ -30,7 +30,7 @@
   }
 
   body {
-    @apply m-0 bg-[#171f2c] font-sans text-base leading-normal font-semibold text-[#ded7c9] antialiased scheme-dark;
+    @apply m-0 bg-[#171f2c] font-sans text-base leading-normal font-normal text-[#ded7c9] antialiased scheme-dark;
   }
 
   :is(button:not(:disabled), a) {
@@ -71,7 +71,7 @@
 }
 
 @utility game-button {
-  @apply rounded-[2px] border border-[#ab9873] bg-linear-to-b from-[#293f6d] to-[#161b1a] text-center shadow-[inset_0_0_0_2px_#15203988,0_2px_4px_#0006] transition-[filter,border-color,color] duration-150 ease-out hover:brightness-[1.16] active:brightness-[.88];
+  @apply rounded-[2px] border border-[#ab9873] bg-linear-to-b from-[#293f6d] to-[#161b1a] text-center font-semibold shadow-[inset_0_0_0_2px_#15203988,0_2px_4px_#0006] transition-[filter,border-color,color] duration-150 ease-out hover:brightness-[1.16] active:brightness-[.88];
 }
 
 @utility card-frame {

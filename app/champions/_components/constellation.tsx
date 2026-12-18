@@ -107,7 +107,7 @@ export function Constellation({
               onClick={() => select(i)}
               aria-pressed={selected === i}
               aria-label={`${i + 1}성 ${name} 효과`}
-              className="border-b-2 border-transparent pb-2 text-[0.8125rem] text-[#c3b9af] transition-colors duration-150 ease-out hover:text-title aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
+              className="border-b-2 border-transparent pb-2 text-[0.8125rem] font-semibold text-[#c3b9af] transition-colors duration-150 ease-out hover:text-title aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
             >
               <Image
                 src={"/lor/powers/" + id + ".webp"}
@@ -122,7 +122,7 @@ export function Constellation({
           ))}
         </div>
         {nodes.length > powers.length && (
-          <label className="mt-3 flex flex-wrap items-center gap-2 text-sm text-[#e6c78c]">
+          <label className="mt-3 flex flex-wrap items-center gap-2 text-sm font-semibold text-[#e6c78c]">
             보조 노드
             <select
               className="min-w-0 max-w-full flex-1 rounded border border-edge bg-[#181822] px-2 py-1.5 text-base text-[#eee4d4] sm:text-sm"

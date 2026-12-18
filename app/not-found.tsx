@@ -11,7 +11,7 @@ export default function NotFound() {
       <div className="catalog-scroll">
         <main className="catalog-width grid flex-1 place-items-center py-16 text-center">
           <div className="text-balance break-keep">
-            <p className="text-xl tracking-widest text-ornament">404</p>
+            <p className="text-xl font-semibold tracking-widest text-ornament">404</p>
             <h1 className="mt-3 text-2xl font-bold text-title sm:text-3xl">
               페이지를 찾을 수 없습니다
             </h1>
