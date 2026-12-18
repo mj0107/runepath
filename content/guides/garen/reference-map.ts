@@ -3,8 +3,8 @@
 export const referenceMap = {
   art: "/lor/constellations/garen-art.png",
   overlayPath: "M892 377 L1164 509 L1311 315 L1318 322 L1167 521 L892 387 Z",
-  source: "2026.12.18 게임 화면 3장 기준",
-  note: "게임에서 별 15개의 이름과 위치를 대조했습니다.",
+  source: "사용자 제공 화면 및 인게임 직접 대조",
+  note: "인게임에서 별 15개의 이름과 위치 / 연결선 21개를 대조했습니다.",
   width: 3500,
   height: 3220,
   positions: {
