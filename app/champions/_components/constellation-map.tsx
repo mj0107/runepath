@@ -94,16 +94,6 @@ export function ConstellationMap({
   }, [hasMap, selected]);
   return (
     <div className="min-w-0">
-      {sky.reference && hasMap && (
-        <div className="mb-3 border-s-2 border-ornament bg-[#0b142099] px-4 py-3 text-sm leading-relaxed text-muted">
-          <p className="font-bold text-accent">
-            참고 지도 / 위치 {mapped + sky.reference.landmarks.length}개 표시
-            (전체 {nodes.length}개)
-          </p>
-          <p>{sky.reference.source}</p>
-          <p>{sky.reference.note} 모든 효과와 비용은 목록에서 확인하세요.</p>
-        </div>
-      )}
       {hasMap && (
         <p className="mb-2 text-sm text-muted">
           {overflow ? "지도를 끌어서 이동하세요." : "별을 선택해 보세요."}
