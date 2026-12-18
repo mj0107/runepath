@@ -2,9 +2,9 @@
 import { GuideText } from "./guide-text";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useId, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import type { Build } from "@/content/guides/types";
+import type { Build, RelicChoice } from "@/content/guides/types";
 import { relics } from "@/content/glossary/relics";
 import {
   rarityLabels,
@@ -34,6 +34,156 @@ function summarizeBuildRarities(slots: Build["slots"]) {
     .map((rarity) => [rarity, counts[rarity]] as const);
 }
 
+function RelicRow({ id }: { id: keyof typeof relics }) {
+  const { name, effect, rarity } = relics[id];
+  const rarityKey = rarity as RelicRarity;
+  return (
+    <li className="flex items-center gap-3 py-4">
+      <Image
+        width={88}
+        height={88}
+        unoptimized
+        src={"/lor/relics/" + id + ".png"}
+        alt=""
+        className="w-16 shrink-0 md:w-20"
+      />
+      <div className="min-w-0">
+        <h3 className="font-bold text-[#fff0d6]">
+          <Link
+            href={`/relics?relic=${id}`}
+            title="이 유물을 쓰는 챔피언 보기"
+            className="underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:decoration-solid"
+          >
+            {name}
+          </Link>{" "}
+          <span className={`ms-1 text-sm ${rarityTextColors[rarityKey]}`}>
+            {rarityLabels[rarityKey]}
+          </span>
+        </h3>
+        <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+          <GuideText text={effect} preferKeywords />
+        </p>
+      </div>
+    </li>
+  );
+}
+
+function RelicChoiceRow({ group }: { group: RelicChoice }) {
+  const [selected, setSelected] = useState(0);
+  const baseId = useId();
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const activeId = group.options[selected] ?? group.options[0];
+  const { name, effect, rarity } = relics[activeId];
+  const rarityKey = rarity as RelicRarity;
+
+  function moveSelection(nextIndex: number) {
+    const count = group.options.length;
+    const clamped = ((nextIndex % count) + count) % count;
+    setSelected(clamped);
+    tabRefs.current[clamped]?.focus();
+  }
+
+  return (
+    <li className="py-4">
+      <div className="flex flex-wrap items-center gap-2 text-xs font-bold tracking-wide md:ps-23">
+        <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-[#ffdc90]">
+          {group.options.length}개 중 {group.pick}개 선택
+        </span>
+        <span
+          className={
+            group.repeatable
+              ? "rounded border border-[#7dd3fc55] bg-[#0c4a6e44] px-1.5 py-0.5 text-sky-200"
+              : "rounded border border-[#d3af6e44] bg-[#19394f44] px-1.5 py-0.5 text-[#c9d8e4]"
+          }
+        >
+          {group.repeatable ? "중복 장착 가능" : "중복 불가"}
+        </span>
+        {group.note && (
+          <span className="font-normal text-[#c7bdaf]">{group.note}</span>
+        )}
+      </div>
+      <div
+        role="tablist"
+        aria-label={`${group.options.length}개 중 ${group.pick}개 선택 후보`}
+        className="mt-2.5 flex flex-wrap items-center gap-2"
+      >
+        {group.options.map((id, i) => {
+          const item = relics[id];
+          const isSelected = i === selected;
+          return (
+            <button
+              key={id}
+              ref={(el) => {
+                tabRefs.current[i] = el;
+              }}
+              id={`${baseId}-tab-${i}`}
+              type="button"
+              role="tab"
+              aria-selected={isSelected}
+              aria-controls={`${baseId}-panel`}
+              aria-label={item.name}
+              tabIndex={isSelected ? 0 : -1}
+              title={item.name}
+              onClick={() => setSelected(i)}
+              onKeyDown={(e) => {
+                if (e.key === "ArrowRight") {
+                  e.preventDefault();
+                  moveSelection(i + 1);
+                } else if (e.key === "ArrowLeft") {
+                  e.preventDefault();
+                  moveSelection(i - 1);
+                } else if (e.key === "Home") {
+                  e.preventDefault();
+                  moveSelection(0);
+                } else if (e.key === "End") {
+                  e.preventDefault();
+                  moveSelection(group.options.length - 1);
+                }
+              }}
+              className={`relative pb-2 transition-opacity motion-reduce:transition-none ${
+                isSelected
+                  ? "opacity-100 drop-shadow-[0_0_10px_#fcd57ecc] after:absolute after:inset-x-3 after:bottom-0 after:h-[3px] after:rounded-full after:bg-[#fcd57e]"
+                  : "opacity-50 hover:opacity-90"
+              }`}
+            >
+              <Image
+                width={88}
+                height={88}
+                unoptimized
+                src={"/lor/relics/" + id + ".png"}
+                alt=""
+                className="w-16 md:w-20"
+              />
+            </button>
+          );
+        })}
+      </div>
+      <div
+        role="tabpanel"
+        id={`${baseId}-panel`}
+        aria-labelledby={`${baseId}-tab-${selected}`}
+        className="mt-2.5 min-w-0 md:ps-23"
+      >
+        <h3 className="font-bold text-[#fff0d6]">
+          <Link
+            href={`/relics?relic=${activeId}`}
+            title="이 유물을 쓰는 챔피언 보기"
+            className="underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:decoration-solid"
+          >
+            {name}
+          </Link>{" "}
+          <span className={`ms-1 text-sm ${rarityTextColors[rarityKey]}`}>
+            {rarityLabels[rarityKey]}
+          </span>
+        </h3>
+        <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy md:min-h-[3.25rem]">
+          <GuideText text={effect} preferKeywords />
+        </p>
+      </div>
+    </li>
+  );
+}
+
 export function RelicBuilds({
   links,
   builds,
@@ -52,8 +202,9 @@ export function RelicBuilds({
         aria-label="추천 유물 조합"
         className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2.5"
       >
-        {builds.map(({ title, id, slots, rune }, i) => {
+        {builds.map(({ title, id, slots, choices, rune }, i) => {
           const summary = summarizeBuildRarities(slots);
+          const choiceCount = (choices ?? []).reduce((n, c) => n + c.pick, 0);
           return (
             <button
               key={id}
@@ -81,11 +232,23 @@ export function RelicBuilds({
                     </span>
                   </span>
                 ))}
+                {choiceCount > 0 && (
+                  <span className="inline-flex items-center gap-1.5">
+                    {summary.length > 0 && (
+                      <span aria-hidden="true" className="text-muted">
+                        ·
+                      </span>
+                    )}
+                    <span className="text-[#e6c78c]">선택 {choiceCount}</span>
+                  </span>
+                )}
                 {rune && (
                   <span className="inline-flex items-center gap-1.5">
-                    <span aria-hidden="true" className="text-muted">
-                      ·
-                    </span>
+                    {(summary.length > 0 || choiceCount > 0) && (
+                      <span aria-hidden="true" className="text-muted">
+                        ·
+                      </span>
+                    )}
                     <span
                       className={
                         rune.required ? "text-[#ffdc90]" : "text-[#c9d8e4]"
@@ -111,41 +274,15 @@ export function RelicBuilds({
             className="hidden w-[31%] md:block"
           />
           <ul className="relative min-w-0 flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
-            {build.slots.map((id, slot) => {
-              const { name, effect, rarity } = relics[id];
-              const rarityKey = rarity as RelicRarity;
-              return (
-                <li className="flex items-center gap-3 py-4" key={slot}>
-                  <Image
-                    width={88}
-                    height={88}
-                    unoptimized
-                    src={"/lor/relics/" + id + ".png"}
-                    alt=""
-                    className="w-16 shrink-0 md:w-20"
-                  />
-                  <div className="min-w-0">
-                    <h3 className="font-bold text-[#fff0d6]">
-                      <Link
-                        href={`/relics?relic=${id}`}
-                        title="이 유물을 쓰는 챔피언 보기"
-                        className="underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:decoration-solid"
-                      >
-                        {name}
-                      </Link>{" "}
-                      <span
-                        className={`ms-1 text-sm ${rarityTextColors[rarityKey]}`}
-                      >
-                        {rarityLabels[rarityKey]}
-                      </span>
-                    </h3>
-                    <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
-                      <GuideText text={effect} preferKeywords />
-                    </p>
-                  </div>
-                </li>
-              );
-            })}
+            {build.slots.map((id, slot) => (
+              <RelicRow key={slot} id={id} />
+            ))}
+            {build.choices?.map((group, groupIndex) => (
+              <RelicChoiceRow
+                key={`${build.id}-${groupIndex}`}
+                group={group}
+              />
+            ))}
           </ul>
         </div>
         {build.rune && (

@@ -4,6 +4,12 @@ import type { constellation } from "./stars";
 
 export type Reference = SourceId | { url: string; title: string };
 type RelicId = keyof typeof relics;
+export type RelicChoice = {
+  pick: number;
+  options: readonly RelicId[];
+  repeatable?: boolean;
+  note?: string;
+};
 export type BuildRune = {
   id: string;
   name: string;
@@ -15,7 +21,8 @@ export type Build = {
   title: string;
   condition: string;
   tip: string;
-  slots: readonly [RelicId, RelicId, RelicId];
+  slots: readonly RelicId[];
+  choices?: readonly RelicChoice[];
   rune?: BuildRune;
   sources: readonly Reference[];
 };

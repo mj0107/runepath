@@ -9,6 +9,7 @@ type Slots = Build["slots"];
 type PowerId = keyof typeof powers;
 type Recommendation = {
   slots: Slots;
+  choices?: Build["choices"];
   rune?: { id: PowerId; required?: boolean };
   title: string;
   condition: string;
@@ -75,6 +76,10 @@ export function edition(
           ];
           return count ? label + " " + count + "개" : "";
         }),
+        ...(build.choices ?? []).map(
+          (choice) =>
+            `선택 ${choice.pick}개${choice.repeatable ? "(중복 가능)" : ""}`,
+        ),
       ]
         .filter(Boolean)
         .join(" / "),
