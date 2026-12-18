@@ -124,23 +124,47 @@ export function Constellation({
         {nodes.length > powers.length && (
           <label className="mt-3 flex flex-wrap items-center gap-2 text-sm font-semibold text-[#e6c78c]">
             보조 노드
-            <select
-              className="min-w-0 max-w-full flex-1 rounded border border-edge bg-[#181822] px-2 py-1.5 text-base text-[#eee4d4] sm:text-sm"
-              value={selected < powers.length ? "" : selected}
-              onChange={(e) => select(Number(e.target.value))}
-            >
-              <option value="" disabled>
-                선택하기
-              </option>
-              {nodes.map(
-                (n, i) =>
-                  i >= powers.length && (
-                    <option key={i} value={i}>
-                      {i + 1 - powers.length}. {n.name}
-                    </option>
-                  ),
-              )}
-            </select>
+            <span className="relative min-w-0 flex-1">
+              <select
+                className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#181822] py-2 ps-3 pe-8 text-base font-semibold text-[#eee4d4] transition-colors hover:border-highlight focus:border-highlight sm:min-h-10 sm:py-1.5 sm:text-sm"
+                value={selected < powers.length ? "" : selected}
+                onChange={(e) => select(Number(e.target.value))}
+              >
+                <option
+                  value=""
+                  disabled
+                  className="bg-[#181822] text-[#eee4d4]"
+                >
+                  선택하기
+                </option>
+                {nodes.map(
+                  (n, i) =>
+                    i >= powers.length && (
+                      <option
+                        key={i}
+                        value={i}
+                        className="bg-[#181822] text-[#eee4d4]"
+                      >
+                        {i + 1 - powers.length}. {n.name}
+                      </option>
+                    ),
+                )}
+              </select>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 16 16"
+                fill="none"
+                className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
+              >
+                <path
+                  d="m4 6 4 4 4-4"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
           </label>
         )}
         <div

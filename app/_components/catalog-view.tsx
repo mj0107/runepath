@@ -92,19 +92,41 @@ function CatalogContent({
               sortLabels={sortLabels}
               onSort={(sort) => onUpdate({ sort })}
             >
-              <select
-                aria-label="지역 필터"
-                value={filters.region}
-                onChange={(e) => onUpdate({ region: e.target.value })}
-                className="min-h-11 min-w-0 flex-[1.5] rounded-[2px] border border-edge bg-[#08101a] px-2 text-base text-parchment sm:hidden"
-              >
-                <option value="">전체 지역</option>
-                {Object.keys(regionIcons).map((name) => (
-                  <option key={name} value={name}>
-                    {name}
+              <div className="relative min-w-0 flex-[1.5] sm:hidden">
+                <select
+                  aria-label="지역 필터"
+                  value={filters.region}
+                  onChange={(e) => onUpdate({ region: e.target.value })}
+                  className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight"
+                >
+                  <option value="" className="bg-[#0b1420] text-[#f5efe2]">
+                    전체 지역
                   </option>
-                ))}
-              </select>
+                  {Object.keys(regionIcons).map((name) => (
+                    <option
+                      key={name}
+                      value={name}
+                      className="bg-[#0b1420] text-[#f5efe2]"
+                    >
+                      {name}
+                    </option>
+                  ))}
+                </select>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
+                >
+                  <path
+                    d="m4 6 4 4 4-4"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
             </CatalogControls>
             <div className="mt-4 hidden sm:block">
               <p
