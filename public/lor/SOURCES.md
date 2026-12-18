@@ -327,3 +327,12 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 [잔나 별자리 배경](https://wiki.leagueoflegends.com/en-us/images/Janna_TPoC_Constellation.png)은 기존 선을 가리고 게임 화면에서 확인한 연결선을 표시한다. [제라스 1레벨](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05SH014-full.png)과 [조이 2레벨](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT009T1-full.png)은 Data Dragon 원화를 WebP로 변환해 밝기 60%로 표시한다.
 
 [킨드레드](https://wiki.leagueoflegends.com/en-us/images/Kindred_TPoC_Constellation.png)와 [포로 왕](https://wiki.leagueoflegends.com/en-us/images/ThePoroKing_TPoC_Constellation.png)은 배경의 기존 선을 가리고 게임 화면 기준 연결선을 표시한다. [헤카림 1레벨](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01SI042-full.png)은 Data Dragon 원화를 WebP로 변환해 밝기 60%로 표시한다.
+
+### Data Dragon 7.12 미수록 아이템 아이콘
+
+Data Dragon 7_12_0 한국어 번들에 없는 아이템 2종은 LoR 위키 원본 PNG를 로컬에 저장해 사용한다. 공식 데이터가 추가되면 교체한다.
+
+| 항목 | 구분 | 프로젝트 파일 | 원본 PNG |
+| --- | --- | --- | --- |
+| 무시무시한 얼굴 (I0150) | 아이템 아이콘 | [I0150.png](items/I0150.png) | [LoR 위키](https://wiki.leagueoflegends.com/en-us/images/I0150.png) |
+| 필트오버의 보안관 | 아이템 아이콘 | [The_Sheriff_of_Piltover.png](items/The_Sheriff_of_Piltover.png) | [LoR 위키](https://wiki.leagueoflegends.com/en-us/images/The_Sheriff_of_Piltover_LoR_item.png) |

@@ -9,6 +9,18 @@ export type Entry = { name: string; description: string } & (
 );
 type Cards = Record<string, { id: string; description: string }>;
 
+// Data Dragon 7_12_0 미수록 아이템 (pnpm sync:lor 덮어쓰기 방지, 공식 데이터 추가 시 items가 우선한다)
+const manualItems: Record<string, { name: string; effect: string }> = {
+  I0150: {
+    name: "무시무시한 얼굴",
+    effect: "사용: 적 덱에 이 유닛의 복사본 2장을 악몽 카드로 설치합니다.",
+  },
+  The_Sheriff_of_Piltover: {
+    name: "필트오버의 보안관",
+    effect: "소환 시 손에 필트오버의 보안관 1장을 생성합니다.",
+  },
+};
+
 export function createGlossary(
   cards: Cards = {},
   aliases: Record<string, string> = {},
@@ -17,7 +29,10 @@ export function createGlossary(
   for (const [name, description] of Object.entries(generatedKeywords)) {
     entries.set(name, { kind: "keyword", name, description });
   }
-  for (const [id, { name, effect }] of Object.entries(items)) {
+  for (const [id, { name, effect }] of Object.entries({
+    ...manualItems,
+    ...items,
+  })) {
     entries.set(name, {
       kind: "item",
       name,
