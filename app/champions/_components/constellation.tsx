@@ -157,7 +157,7 @@ export function Constellation({
               : node.category === "Rune"
                 ? "룬 별"
                 : node.category === "Gifts"
-                  ? "영혼의 꽃 선물"
+                  ? "저편에서 온 선물"
                   : node.category === "Bonus"
                     ? "추가 별"
                     : "천체 보너스"}

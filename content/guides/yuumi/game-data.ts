@@ -15,6 +15,9 @@ export const sky = constellation(map, {
     "보상 확률",
     "서사급 아이템 및 능력 +5% / 전설급 능력 +1%",
   ],
-  "Celestial Bounty": ["밴들 시티 챔피언 / 넥서스 체력", "넥서스 체력 +5"],
+  "Celestial Bounty": [
+    "밴들 시티 / 타곤 챔피언 / 넥서스 체력",
+    "넥서스 체력 +5",
+  ],
   "Celestial Insight": ["내 지역 챔피언 / 경험치", "경험치 +75%"],
 });

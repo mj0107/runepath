@@ -25,11 +25,11 @@ export const sky = constellation(map, {
   ],
   "Celestial Insight": ["영혼의 꽃 챔피언 / 경험치", "경험치 +200%"],
   "Gifts From Beyond: Yasuo": [
-    "영혼의 꽃 선물 10%",
+    "저편에서 온 선물 10%",
     "다른 영혼의 꽃 챔피언이 게임 시작 시 10% 확률로 폭풍 해방 생성",
   ],
   "Gifts From Beyond: Yasuo II": [
-    "영혼의 꽃 선물 20%",
+    "저편에서 온 선물 20%",
     "다른 영혼의 꽃 챔피언이 게임 시작 시 20% 확률로 폭풍 해방 생성",
   ],
 });
