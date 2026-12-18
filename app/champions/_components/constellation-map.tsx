@@ -212,6 +212,7 @@ export function ConstellationMap({
               src={`/lor/constellations/${slug}.webp`}
               alt=""
               unoptimized
+              loading="eager"
               width={sky.width}
               height={sky.height}
               draggable={false}
