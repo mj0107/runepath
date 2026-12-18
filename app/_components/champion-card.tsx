@@ -43,7 +43,7 @@ type Props = {
 export function ChampionCard({ champion, eager, onSelect }: Props) {
   const { id, name, focus, region, icons, releasePatch } = champion;
   const className =
-    "group card-frame relative isolate block aspect-[5/4] w-full min-w-0 overflow-clip border border-transparent bg-linear-to-b from-[#ffe2a7] via-[#815d20] via-70% to-[#503500] @container";
+    "group card-frame relative isolate block aspect-[5/4] w-full min-w-0 overflow-clip border border-transparent bg-linear-to-b from-[#ffe2a7] via-[#815d20] via-70% to-[#503500] focus-visible:outline-none @container";
   const label =
     name + " 공략, " + region + (releasePatch === currentPatch ? ", 신규" : "");
   const content = (
@@ -79,7 +79,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
       )}
       <span
         aria-hidden
-        className="pointer-events-none absolute inset-[.55%] rounded-[2%] border border-[#191326c9] shadow-[inset_0_0_18px_#280f1355] group-hover:border-accent group-hover:shadow-[inset_0_0_12px_#ffac39] group-focus-visible:border-[3px] group-focus-visible:border-white"
+        className="pointer-events-none absolute inset-[.55%] rounded-[2%] border border-[#191326c9] shadow-[inset_0_0_18px_#280f1355] transition-[border-color,box-shadow] duration-150 ease-out group-hover:border-accent group-hover:shadow-[inset_0_0_12px_#ffac39] group-focus-visible:border-[3px] group-focus-visible:border-[#fff1be] group-focus-visible:shadow-[inset_0_0_0_2px_#0b1420]"
       />
     </>
   );
