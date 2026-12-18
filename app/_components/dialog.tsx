@@ -39,10 +39,22 @@ export function Dialog({
         </h2>
         <form method="dialog">
           <button
-            className="absolute top-2 end-2 grid size-11 place-items-center text-2xl leading-none text-muted transition-colors duration-150 hover:text-title"
+            className="absolute top-2 end-2 grid size-11 place-items-center text-muted transition-colors duration-150 hover:text-title"
             aria-label="대화상자 닫기"
           >
-            <span aria-hidden="true">×</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 16 16"
+              fill="none"
+              className="size-4"
+            >
+              <path
+                d="m4 4 8 8M12 4l-8 8"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+              />
+            </svg>
           </button>
         </form>
         {children}

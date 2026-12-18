@@ -63,9 +63,21 @@ export function CatalogControls<T extends string>({
             type="button"
             aria-label="검색어 지우기"
             onClick={() => onQuery("")}
-            className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-lg text-muted transition-colors hover:text-title"
+            className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-muted transition-colors hover:text-title"
           >
-            <span aria-hidden="true">×</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 16 16"
+              fill="none"
+              className="size-4"
+            >
+              <path
+                d="m4 4 8 8M12 4l-8 8"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+              />
+            </svg>
           </button>
         ) : null}
       </div>
