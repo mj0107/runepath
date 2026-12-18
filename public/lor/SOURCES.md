@@ -321,3 +321,9 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 [누누와 윌럼프](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98FR021T1-full.png)와 [리산드라](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04FR005T1-full.png)의 별자리 배경은 Data Dragon 7.12의 2레벨 원화를 WebP로 변환해 사용한다. 좌표와 연결선은 사용자가 제공한 게임 화면을 기준으로 한다.
 
 게임 화면과 대조해 [블라디미르](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX006T1-full.png)와 [소라카](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT055T1-full.png)는 2레벨, [쉔](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO032-full.png)은 1레벨 원화를 사용했다. Data Dragon 7.12 원화를 WebP로 변환하고 배경 밝기만 60%로 낮췄다.
+
+[아지르 2레벨](https://dd.b.pvp.net/7_12_0/set4/ko_kr/img/cards/04SH003T3-full.png)과 [우디르 1레벨](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05FR013-full.png)은 Data Dragon 원화를 WebP로 변환해 밝기 60%로 표시한다. [일라오이 별자리 배경](https://wiki.leagueoflegends.com/en-us/images/Illaoi_TPoC_Constellation.png)은 기존 선을 가리고 게임 화면 기준 연결선을 표시한다.
+
+[잔나 별자리 배경](https://wiki.leagueoflegends.com/en-us/images/Janna_TPoC_Constellation.png)은 기존 선을 가리고 게임 화면에서 확인한 연결선을 표시한다. [제라스 1레벨](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05SH014-full.png)과 [조이 2레벨](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03MT009T1-full.png)은 Data Dragon 원화를 WebP로 변환해 밝기 60%로 표시한다.
+
+[킨드레드](https://wiki.leagueoflegends.com/en-us/images/Kindred_TPoC_Constellation.png)와 [포로 왕](https://wiki.leagueoflegends.com/en-us/images/ThePoroKing_TPoC_Constellation.png)은 배경의 기존 선을 가리고 게임 화면 기준 연결선을 표시한다. [헤카림 1레벨](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01SI042-full.png)은 Data Dragon 원화를 WebP로 변환해 밝기 60%로 표시한다.
