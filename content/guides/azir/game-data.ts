@@ -1,6 +1,7 @@
 import { constellation } from "../stars";
 import { bonusEffect } from "../edition";
 import map from "./constellation.generated";
+import { referenceMap } from "./reference-map";
 export const sky = constellation(map, {
   "Celestial Bounty": ["슈리마 챔피언 / 넥서스 체력", "넥서스 체력 +5"],
   "Celestial Fortune": [
@@ -17,4 +18,4 @@ export const sky = constellation(map, {
   "Star of Discovery": ["모험 중 얻은 비용 3 이상 주문", bonusEffect("I0084")],
   "Star of Legends": ["지원 챔피언", bonusEffect("I0197")],
   "Star of Wonder": ["모래 병사", bonusEffect("I0037")],
-});
+}, referenceMap);
