@@ -37,6 +37,7 @@ export default edition(
         title: "흡수된 비애 / 바위의 위력",
         condition: "유물 슬롯 3개",
         slots: ["R0138", "R0091", "R0113"],
+        rune: { id: "P0857" },
         tip: "주문 마나를 비축해 첫 교전 직후 할인된 주문을 쓰세요.",
       },
       {

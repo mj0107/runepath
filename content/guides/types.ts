@@ -4,12 +4,19 @@ import type { constellation } from "./stars";
 
 export type Reference = SourceId | { url: string; title: string };
 type RelicId = keyof typeof relics;
+export type BuildRune = {
+  id: string;
+  name: string;
+  effect: string;
+  required: boolean;
+};
 export type Build = {
   id: string;
   title: string;
   condition: string;
   tip: string;
   slots: readonly [RelicId, RelicId, RelicId];
+  rune?: BuildRune;
   sources: readonly Reference[];
 };
 export type Profile = {

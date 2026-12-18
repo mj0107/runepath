@@ -37,6 +37,7 @@ export default edition(
         title: "야스오의 바람검 / 완성형 마공학 핵",
         condition: "유물 슬롯 3개",
         slots: ["R0103", "R0125", "R0020"],
+        rune: { id: "P0084" },
         tip: "매 라운드 챔피언 주문으로 카드 사용 기회를 확보하세요.",
       },
       {

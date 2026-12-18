@@ -52,7 +52,7 @@ export function RelicBuilds({
         aria-label="추천 유물 조합"
         className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2.5"
       >
-        {builds.map(({ title, id, slots }, i) => {
+        {builds.map(({ title, id, slots, rune }, i) => {
           const summary = summarizeBuildRarities(slots);
           return (
             <button
@@ -81,6 +81,20 @@ export function RelicBuilds({
                     </span>
                   </span>
                 ))}
+                {rune && (
+                  <span className="inline-flex items-center gap-1.5">
+                    <span aria-hidden="true" className="text-muted">
+                      ·
+                    </span>
+                    <span
+                      className={
+                        rune.required ? "text-[#ffdc90]" : "text-[#c9d8e4]"
+                      }
+                    >
+                      {rune.required ? "룬 필수" : "룬"}
+                    </span>
+                  </span>
+                )}
               </span>
             </button>
           );
@@ -134,6 +148,38 @@ export function RelicBuilds({
             })}
           </ul>
         </div>
+        {build.rune && (
+          <div className="mt-5 rounded border border-[#d3af6e44] bg-[#19394f33] px-4 py-3.5">
+            <div className="flex items-center gap-2 text-xs font-bold tracking-wide">
+              <span className="text-[#c7bdaf]">추천 룬</span>
+              <span
+                className={
+                  build.rune.required
+                    ? "rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-[#ffdc90]"
+                    : "rounded border border-[#8eb2cf55] bg-[#19394f66] px-1.5 py-0.5 text-[#c9d8e4]"
+                }
+              >
+                {build.rune.required ? "필수" : "권장"}
+              </span>
+            </div>
+            <div className="mt-2.5 flex items-center gap-3">
+              <Image
+                width={64}
+                height={64}
+                unoptimized
+                src={"/lor/powers/" + build.rune.id + ".png"}
+                alt=""
+                className="w-12 shrink-0 md:w-14"
+              />
+              <div className="min-w-0">
+                <h3 className="font-bold text-[#fff0d6]">{build.rune.name}</h3>
+                <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+                  <GuideText text={build.rune.effect} preferKeywords />
+                </p>
+              </div>
+            </div>
+          </div>
+        )}
         <p className="mt-5 border-s-2 border-[#c49a56] bg-[#d6ad6610] px-5 py-4">
           <strong className="block text-[#ffe3ab]">
             <GuideText text={build.condition} />
