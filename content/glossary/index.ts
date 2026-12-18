@@ -17,7 +17,8 @@ const manualItems: Record<string, { name: string; effect: string }> = {
   },
   The_Sheriff_of_Piltover: {
     name: "필트오버의 보안관",
-    effect: "소환 시 손에 필트오버의 보안관 1장을 생성합니다.",
+    effect:
+      "소환 시 손에 필트오버의 보안관 1장을 생성합니다.\n생성 주문(비용 2 / 즉발 주문): 적 덱의 각 카드에 섬광탄 함정 하나를 설치합니다.",
   },
 };
 
