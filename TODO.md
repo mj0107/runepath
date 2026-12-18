@@ -27,7 +27,7 @@
 - [x] [소라카](https://wiki.leagueoflegends.com/en-us/LoR:Soraka/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 14개 대조 완료.
 - [x] [쉔](https://wiki.leagueoflegends.com/en-us/LoR:Shen/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 21개 대조 완료.
 - [x] [아지르](https://wiki.leagueoflegends.com/en-us/LoR:Azir/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 14개 대조 완료.
-- [ ] [영혼의 꽃 티모](https://wiki.leagueoflegends.com/en-us/LoR:Spirit_Blossom_Teemo/PoC#Constellation) / 지원 챔피언 아이템 한국어 대응 확인 / Horrific Visage.
+- [x] [영혼의 꽃 티모](https://wiki.leagueoflegends.com/en-us/LoR:Spirit_Blossom_Teemo/PoC#Constellation) / 인게임에서 전설들의 별 지원 챔피언 아이템 무시무시한 얼굴(Horrific Visage)의 이름과 효과 확인 완료.
 - [x] [우디르](https://wiki.leagueoflegends.com/en-us/LoR:Udyr/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 19개 대조 완료.
 - [x] [일라오이](https://wiki.leagueoflegends.com/en-us/LoR:Illaoi/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 19개 대조 완료.
 - [x] [잔나](https://wiki.leagueoflegends.com/en-us/LoR:Janna/PoC#Constellation) / 인게임에서 별 15개 이름과 연결선 16개 대조 완료.
