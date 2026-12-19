@@ -1,4 +1,5 @@
 import { roster } from "@/app/catalog";
+import { publishedGuides } from "@/app/published-guides";
 import { Contents } from "./navigation";
 import { CardPreview } from "./card-preview";
 import { Constellation } from "./constellation";
@@ -39,8 +40,11 @@ function References({ ids }: { ids: readonly Reference[] }) {
 export function guideMetadata(name: string) {
   const champion = roster.find((entry) => entry.name === name);
   if (!champion) throw new Error("Missing champion " + name);
+  const slug = publishedGuides[champion.id];
+  if (!slug) throw new Error("Missing guide " + name);
   return {
     title: name + " 공략 | runepath",
+    alternates: { canonical: `/champions/${slug}` },
     openGraph: {
       images: [{
         url: `/og/champions/${champion.id}.jpg`,

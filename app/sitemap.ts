@@ -4,7 +4,7 @@ import { siteOrigin } from "./site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: `${siteOrigin}/` },
+    { url: siteOrigin },
     { url: `${siteOrigin}/relics` },
     ...Object.values(publishedGuides).map((slug) => ({
       url: `${siteOrigin}/champions/${slug}`,

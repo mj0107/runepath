@@ -6,6 +6,7 @@ import {
 } from "./_components/relic-directory";
 
 export const metadata = {
+  alternates: { canonical: "/relics" },
   title: "유물 도감 | runepath",
   description:
     "챔피언의 길 유물별 추천 챔피언과 추천 유물 조합을 찾아보세요.",
