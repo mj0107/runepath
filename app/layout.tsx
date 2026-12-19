@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import { Cinzel, IBM_Plex_Sans_KR } from "next/font/google";
-import { siteOrigin } from "./site";
+import { pageTitle, siteOrigin } from "./site";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -19,7 +19,7 @@ const ibmPlexSansKr = IBM_Plex_Sans_KR({
 
 export const metadata = {
   metadataBase: new URL(siteOrigin),
-  title: "챔피언 목록 | runepath",
+  title: pageTitle("챔피언 공략 목록"),
   icons: { icon: "/runepath.svg" },
   description:
     "챔피언의 길 한국어 팬 가이드. 이름과 지역으로 챔피언 공략을 찾아보세요.",
