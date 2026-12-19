@@ -6,8 +6,12 @@
   "explicitCards": true,
   "include": [
     "04SH130",
+    "04SH130T1",
+    "04SH130T6",
     "04SH054",
+    "04SH118",
     "08SH012",
+    "04SH098",
     "04SH138",
     "04SH131"
   ]
