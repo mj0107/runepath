@@ -42,3 +42,17 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 - 위키의 별자리 전용 배경을 우선 사용한다.
 - 위키에 배경이 없으면 Data Dragon 원화를 인게임 캡처와 대조해 같은 그림을 사용한다. 누누와 윌럼프 / 리산드라처럼 `reference-map.ts`에 `dimArt: true`를 설정해 배경 밝기만 60%로 낮춘다. 별과 번호, 연결선에는 필터를 적용하지 않는다.
 - 일치하는 원화를 찾지 못하면 임의로 대체하지 않고 `TODO.md`에 기록한다.
+
+## 추천 능력 추가
+
+1. **원문 직접 확인**: 요약 검색 결과에 의존하지 않고 `content/sources/`의 출처(디시 지역 공략, RuneterraRelics, LoR 위키 등) 원문을 직접 읽어 추천 능력과 피해야 할 시너지를 확인한다. `references.powers`에는 실제로 추천 능력 근거를 확인한 출처만 넣고, 작업 보고 시 확인한 URL과 원문 해당 부분을 함께 인용한다.
+2. **Data Dragon 전체 원본 대조**: `content/glossary/powers.generated.json`은 기존 가이드에서 참조된 일부 능력만 담고 있다. ID·공식 한국어 명칭·효과·등급은 반드시 `.cache/lor/<version>/adventure/ko_kr/data/powers-ko_kr.json` 전체 원본에서 대조한다. 영문명이나 유사 효과로 추정 매칭하지 않는다(예: `Bouncing Blades`는 `P0174` 현혹의 비수가 아니라 `P0104` 단검 투척).
+3. **가이드 반영 형식** (`content/guides/<slug>/guide.ts`):
+   - `powers`의 이름·효과·등급은 직접 적지 않고 `powers.generated.json`에서 읽어온다.
+   - 숫자 순위는 매기지 않고, 여러 출처가 공통으로 짚는 최우선 핵심 능력만 `core: true`로 표시한다. 화면 정렬(`core` 우선 → `전설급 → 서사급 → 희귀급 → 일반급`)은 `champion-guide.tsx`가 자동 처리한다.
+   - 피해야 할 시너지나 주의점은 `powersNote`에 따로 적는다.
+   - 능력 표시에는 Data Dragon `-full.png` 통이미지가 아니라 `public/lor/powers/{id}.webp` 원형 아이콘 + HTML 텍스트를 사용한다.
+4. **동기화 및 검증**:
+   - `guide.ts` 수정 후 `node scripts/sync-lor.mjs`(캐시가 모두 있으면 `--offline`)를 실행해 `powers.generated.json`, `public/lor/powers/{id}.webp`, 관련 카드 툴팁(`cards.json`)을 자동 갱신한다.
+   - `note`·`powersNote`에 쓴 주문·카드명이 실제 Data Dragon 카드명과 일치하는지, 일반 명사가 의도치 않은 카드 툴팁(예: 저주 카드 `제압`)으로 매칭되지 않는지 확인한다.
+   - `humanize-scan`으로 문장을 검증하고, UI·접근성(`better-*` 스킬 또는 동등 기준)과 `pnpm exec tsc --noEmit && pnpm lint`로 마감한다.
