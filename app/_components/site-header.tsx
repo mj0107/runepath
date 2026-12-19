@@ -7,7 +7,7 @@ type Props = {
 };
 
 const activeClass =
-  "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-highlight bg-linear-to-b from-[#324c7e] to-[#182233] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-accent shadow-[inset_0_1px_0_#fff1be38] min-[380px]:px-3 min-[380px]:text-sm";
+  "selection-line inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-highlight bg-linear-to-b from-[#324c7e] to-[#182233] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-accent shadow-[inset_0_1px_0_#fff1be38] min-[380px]:px-3 min-[380px]:text-sm";
 
 const inactiveClass =
   "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-parchment transition-[border-color,background-color,color] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title min-[380px]:px-3 min-[380px]:text-sm";

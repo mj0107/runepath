@@ -213,7 +213,7 @@ const sortLabels: Record<RelicSort, string> = {
 };
 
 const chipBase =
-  "inline-flex min-h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm";
+  "filter-check inline-flex min-h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm";
 
 function RelicDirectoryView({
   items,
@@ -424,7 +424,7 @@ function RelicDirectoryView({
                           onClick={() => onSelectRelic(item.id)}
                           className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
                             isSelected
-                              ? "border-highlight bg-linear-to-b from-[#23375c] to-[#131d2e] shadow-[inset_0_1px_0_#fff1be2e,0_0_12px_#e6ac5b2b]"
+                              ? "relative before:absolute before:inset-y-2 before:start-0 before:border-s-4 before:border-highlight border-highlight bg-linear-to-b from-[#23375c] to-[#131d2e] shadow-[inset_0_1px_0_#fff1be2e,0_0_12px_#e6ac5b2b]"
                               : "border-[#b9995cb3] bg-[#101927cc] hover:border-highlight hover:bg-[#162338dd]"
                           }`}
                         >

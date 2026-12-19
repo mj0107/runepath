@@ -23,7 +23,7 @@ export function RegionFilter({ region, onChange, labelledBy }: Props) {
         type="button"
         aria-pressed={!region}
         onClick={() => onChange("")}
-        className="inline-flex min-h-9 shrink-0 items-center justify-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm"
+        className="filter-check inline-flex min-h-9 shrink-0 items-center justify-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm"
       >
         전체
       </button>
@@ -38,7 +38,7 @@ export function RegionFilter({ region, onChange, labelledBy }: Props) {
             data-region={name}
             aria-pressed={selected}
             onClick={() => onChange(selected ? "" : name)}
-            className="group inline-flex min-h-9 shrink-0 items-center gap-1 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] py-1 ps-1.5 pe-2 text-[0.8125rem] font-semibold tracking-tight whitespace-nowrap text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm"
+            className="group filter-check inline-flex min-h-9 shrink-0 items-center gap-1 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] py-1 ps-1.5 pe-2 text-[0.8125rem] font-semibold tracking-tight whitespace-nowrap text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm"
           >
             <Image
               alt=""

@@ -96,6 +96,49 @@
   @apply rounded-[2px] border border-[#ab9873] bg-linear-to-b from-[#293f6d] to-[#161b1a] text-center font-semibold shadow-[inset_0_0_0_2px_#15203988,0_2px_4px_#0006] transition-[filter,border-color,color] duration-150 ease-out hover:brightness-[1.16] active:brightness-[.88];
 }
 
+@utility selection-line {
+  position: relative;
+
+  &:is([aria-current="page"], [aria-pressed="true"])::after {
+    content: "";
+    position: absolute;
+    inset-inline: 15%;
+    bottom: 0;
+    border-bottom: 3px solid currentColor;
+    border-radius: 999px;
+  }
+}
+
+@utility filter-check {
+  position: relative;
+
+  &[aria-pressed="true"]::before {
+    content: "";
+    position: absolute;
+    top: -0.375rem;
+    inset-inline-end: -0.25rem;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  &[aria-pressed="true"]::after {
+    content: "";
+    position: absolute;
+    top: -0.25rem;
+    inset-inline-end: 0.0625rem;
+    width: 0.375rem;
+    height: 0.625rem;
+    border: solid #131e30;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    @media (forced-colors: active) {
+      border-color: ButtonText;
+    }
+  }
+}
+
 @utility card-frame {
   clip-path: polygon(
     2% 0,
