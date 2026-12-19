@@ -56,7 +56,7 @@ export function RelicDetailContent({
           </p>
         ) : (
           <ul className="space-y-2.5">
-            {relic.champions.map((champ) => (
+            {relic.champions.map(({ champion: champ, builds }) => (
               <li key={champ.id}>
                 <Link
                   href={`/champions/${champ.slug}#relics`}
@@ -83,7 +83,7 @@ export function RelicDetailContent({
                         </span>
                       </div>
                       <ul className="mt-1.5 space-y-2">
-                        {champ.builds.map((build, idx) => (
+                        {builds.map((build, idx) => (
                           <li
                             key={`${build.title}-${idx}`}
                             className="border-t border-[#b9995c26] pt-1.5 first:border-0 first:pt-0"

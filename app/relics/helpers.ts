@@ -9,12 +9,16 @@ export type RelicBuildSummary = {
   count: number;
 };
 
-export type RelicChampionUsage = {
+type RelicChampion = {
   id: string;
   slug: string;
   name: string;
   region: string;
   focus: number;
+};
+
+export type RelicChampionUsage = {
+  champion: RelicChampion;
   builds: RelicBuildSummary[];
 };
 

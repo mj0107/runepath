@@ -40,20 +40,28 @@ export async function getRelicDirectory(): Promise<{
     )) as GuideModule;
     const builds = mod.builds ?? mod.default?.builds ?? [];
 
+    const profile = {
+      id: champion.id,
+      slug,
+      name: champion.name,
+      region: champion.region,
+      focus: champion.focus,
+    };
     const perRelicBuilds = new Map<string, RelicBuildSummary[]>();
     for (const build of builds) {
       const counts = new Map<string, number>();
       for (const slotId of build.slots) {
         counts.set(slotId, (counts.get(slotId) ?? 0) + 1);
       }
+      const summary = {
+        title: build.title,
+        condition: build.condition,
+        slots: build.slots,
+        count: 1,
+      };
       for (const [relicId, count] of counts) {
         const list = perRelicBuilds.get(relicId) ?? [];
-        list.push({
-          title: build.title,
-          condition: build.condition,
-          slots: [...build.slots],
-          count,
-        });
+        list.push(count === 1 ? summary : { ...summary, count });
         perRelicBuilds.set(relicId, list);
       }
       for (const group of build.choices ?? []) {
@@ -61,11 +69,9 @@ export async function getRelicDirectory(): Promise<{
           if (counts.has(relicId)) continue;
           const list = perRelicBuilds.get(relicId) ?? [];
           list.push({
-            title: build.title,
-            condition: build.condition,
+            ...summary,
             slots: [...build.slots, relicId],
             choice: { pick: group.pick, repeatable: group.repeatable },
-            count: 1,
           });
           perRelicBuilds.set(relicId, list);
         }
@@ -76,11 +82,7 @@ export async function getRelicDirectory(): Promise<{
       const entry = map.get(relicId);
       if (!entry) continue;
       entry.champions.push({
-        id: champion.id,
-        slug,
-        name: champion.name,
-        region: champion.region,
-        focus: champion.focus,
+        champion: profile,
         builds: championBuilds,
       });
     }
@@ -90,7 +92,7 @@ export async function getRelicDirectory(): Promise<{
     .map((entry) => ({
       ...entry,
       champions: [...entry.champions].sort((a, b) =>
-        a.name.localeCompare(b.name, "ko"),
+        a.champion.name.localeCompare(b.champion.name, "ko"),
       ),
     }))
     .sort(
