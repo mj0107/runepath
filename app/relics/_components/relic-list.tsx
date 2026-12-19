@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import Image from "next/image";
 import { relicThumbnail } from "@/content/glossary/relics";
@@ -9,7 +10,7 @@ import {
   type RelicRarity,
 } from "../helpers";
 
-export function RelicList({
+export const RelicList = memo(function RelicList({
   filtered,
   activeRelic,
   hasSidebar,
@@ -107,4 +108,4 @@ export function RelicList({
       )}
     </section>
   );
-}
+});

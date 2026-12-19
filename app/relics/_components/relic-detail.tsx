@@ -58,7 +58,10 @@ export function RelicDetailContent({
         ) : (
           <ul className="space-y-2.5">
             {relic.champions.map(({ champion: champ, builds }) => (
-              <li key={champ.id}>
+              <li
+                key={champ.id}
+                className="[contain-intrinsic-block-size:auto_140px] [content-visibility:auto]"
+              >
                 <Link
                   href={`/champions/${champ.slug}#relics`}
                   className="block rounded-[2px] border border-[#b9995c99] bg-[#131e30b3] p-3 transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#1a2942cc]"

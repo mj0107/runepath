@@ -1,5 +1,6 @@
 import { useSearchParams } from "next/navigation";
 import {
+  useCallback,
   useEffect,
   useLayoutEffect,
   useMemo,
@@ -21,6 +22,27 @@ function watchLayout(update: () => void) {
   query.addEventListener("change", update);
   return () => query.removeEventListener("change", update);
 }
+
+function syncUrl(
+  nextQuery: string,
+  nextRarity: RelicRarity | "",
+  nextSort: RelicSort,
+  nextRelic: string,
+) {
+  const nextUrl = buildRelicUrl(
+    {
+      query: nextQuery,
+      rarity: nextRarity,
+      sort: nextSort,
+      relic: nextRelic,
+    },
+    window.location.search,
+  );
+  if (nextUrl !== window.location.pathname + window.location.search) {
+    window.history.replaceState(null, "", nextUrl);
+  }
+}
+
 export function useRelicDirectory(items: readonly RelicEntry[]) {
   const searchParams = useSearchParams();
   const validIds = useMemo(
@@ -58,26 +80,6 @@ export function useRelicDirectory(items: readonly RelicEntry[]) {
     };
   }, []);
 
-  function syncUrl(
-    nextQuery: string,
-    nextRarity: RelicRarity | "",
-    nextSort: RelicSort,
-    nextRelic: string,
-  ) {
-    const nextUrl = buildRelicUrl(
-      {
-        query: nextQuery,
-        rarity: nextRarity,
-        sort: nextSort,
-        relic: nextRelic,
-      },
-      window.location.search,
-    );
-    if (nextUrl !== window.location.pathname + window.location.search) {
-      window.history.replaceState(null, "", nextUrl);
-    }
-  }
-
   function handleUpdateFilters(
     nextQuery: string,
     nextRarity: RelicRarity | "",
@@ -100,14 +102,15 @@ export function useRelicDirectory(items: readonly RelicEntry[]) {
     }
   }
 
-  function handleSelectRelic(id: string) {
-    syncUrl(query, rarity, sort, id);
-  }
+  const handleSelectRelic = useCallback(
+    (id: string) => syncUrl(query, rarity, sort, id),
+    [query, rarity, sort],
+  );
 
-  function handleReset() {
+  const handleReset = useCallback(() => {
     setDraftQuery(null);
     syncUrl("", "", "popular", "");
-  }
+  }, []);
 
   function handleDialogClose() {
     if (!window.matchMedia(splitView).matches) {

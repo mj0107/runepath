@@ -49,13 +49,13 @@ function RelicDirectoryView({
   );
 
   const activeRelic = useMemo(() => {
-    if (!filtered.length) return undefined;
+    if (!hasSidebar || !filtered.length) return undefined;
     return (
       filtered.find((item) => item.id === selectedId) ??
       items.find((item) => item.id === selectedId) ??
       filtered[0]
     );
-  }, [filtered, items, selectedId]);
+  }, [filtered, hasSidebar, items, selectedId]);
 
   return (
     <div className="catalog-shell">
