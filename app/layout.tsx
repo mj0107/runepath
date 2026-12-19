@@ -14,7 +14,7 @@ const ibmPlexSansKr = IBM_Plex_Sans_KR({
   preload: false,
   weight: ["400", "500", "600", "700"],
   variable: "--font-ibm-plex-sans-kr",
-  display: "optional",
+  display: "swap",
 });
 
 export const metadata = {
