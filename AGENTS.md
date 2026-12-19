@@ -56,3 +56,12 @@ Before the final response, run one reporting pass. If candidates remain, run `np
    - `guide.ts` 수정 후 `node scripts/sync-lor.mjs`(캐시가 모두 있으면 `--offline`)를 실행해 `powers.generated.json`, `public/lor/powers/{id}.webp`, 관련 카드 툴팁(`cards.json`)을 자동 갱신한다.
    - `note`·`powersNote`에 쓴 주문·카드명이 실제 Data Dragon 카드명과 일치하는지, 일반 명사가 의도치 않은 카드 툴팁(예: 저주 카드 `제압`)으로 매칭되지 않는지 확인한다.
    - `humanize-scan`으로 문장을 검증하고, UI·접근성(`better-*` 스킬 또는 동등 기준)과 `pnpm exec tsc --noEmit && pnpm lint`로 마감한다.
+
+## 버전 관리
+
+- **개별 공략 버전** (`content/guides/<slug>/guide.ts`의 `revision`): 해당 챔피언 공략 내용을 수정할 때 `version`(섹션 추가·구조 변경은 마이너, 문구·오타·소폭 수정은 패치)과 `reviewedAt`을 함께 갱신한다.
+- **프로젝트 전체 버전** (`package.json`, `CHANGELOG.md`, `git tag vX.Y.Z`):
+  - **마이너 (`0.x.0`)**: 새 기능·새 섹션·구조 변경이 포함된 작업 단위를 마감할 때 올린다.
+  - **패치 (`0.x.y`)**: 버그 수정, 문구·오타 수정, 기존 기능의 소폭 개선을 마감할 때 올린다.
+  - 단순 메모 수정(`AGENTS.md` 단독), 리팩토링, 중간 작업 커밋에는 태그나 버전을 올리지 않는다.
+- 작업 단위가 끝나고 커밋할 때 위 기준으로 버전 갱신·`CHANGELOG.md` 기록·annotated tag(`vX.Y.Z`) 생성 여부를 스스로 판단해 처리하고 보고한다. 원격 푸시(`git push --tags`)는 사용자가 요청할 때만 실행한다.
