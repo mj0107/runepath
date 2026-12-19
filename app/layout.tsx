@@ -1,5 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import { Cinzel, IBM_Plex_Sans_KR } from "next/font/google";
+import { siteOrigin } from "./site";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -17,7 +18,7 @@ const ibmPlexSansKr = IBM_Plex_Sans_KR({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://www.runepath.info"),
+  metadataBase: new URL(siteOrigin),
   title: "챔피언 목록 | runepath",
   icons: { icon: "/runepath.svg" },
   description:
