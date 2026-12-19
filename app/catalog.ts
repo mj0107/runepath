@@ -26,7 +26,7 @@ export const defaultCatalogFilters: CatalogFilters = {
 
 export const regionIcons: Record<string, string> = regions;
 
-export const championThumbnail = (id: string, width: 384 | 640) =>
+export const championThumbnail = (id: string, width: 240 | 384 | 400 | 640) =>
   `/lor/champions/${width}/${id}.webp`;
 export const regionLogo = (icon: string) => `/lor/regions/${icon}.png`;
 

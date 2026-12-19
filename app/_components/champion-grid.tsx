@@ -25,7 +25,7 @@ export function ChampionGrid({ results, filters, onSelect, onReset }: Props) {
         {results.map((champion, index) => (
           <ChampionCard
             key={champion.id}
-            eager={index < 12}
+            eager={index < 6}
             champion={champion}
             onSelect={onSelect}
           />

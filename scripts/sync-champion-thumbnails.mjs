@@ -8,12 +8,20 @@ const champions = JSON.parse(readFileSync("app/champions.json", "utf8"));
 const root = "public/lor/champions";
 let updated = 0;
 
-for (const { id } of champions) {
+for (const { id, focus } of champions) {
   if (!/^[A-Za-z0-9]+$/.test(id)) throw Error("Invalid champion " + id);
   const original = readFileSync(`${root}/${id}.webp`);
-  for (const width of [384, 640]) {
+  // 5:4 카드에서 object-cover와 object-position이 보여 주는 영역만 저장한다.
+  const { width: fullWidth, height } = await sharp(original).metadata();
+  const cardWidth = Math.round((height * 5) / 4);
+  const left = Math.round(((fullWidth - cardWidth) * focus) / 100);
+  for (const width of [240, 400, 384, 640]) {
     const file = `${root}/${width}/${id}.webp`;
-    const thumbnail = await sharp(original)
+    const image = sharp(original);
+    if (width === 240 || width === 400) {
+      image.extract({ left, top: 0, width: cardWidth, height });
+    }
+    const thumbnail = await image
       .resize({ width })
       .webp({ quality: 80, effort: 6 })
       .toBuffer();

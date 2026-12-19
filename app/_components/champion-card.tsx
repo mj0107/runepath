@@ -58,12 +58,11 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
     <>
       <picture className="absolute inset-0 -z-10">
         <source
-          media="(min-resolution: 1.5dppx)"
-          srcSet={championThumbnail(id, 640)}
+          srcSet={`${championThumbnail(id, 240)} 1x, ${championThumbnail(id, 400)} 2x`}
         />
         <Image
           alt=""
-          src={championThumbnail(id, 384)}
+          src={championThumbnail(id, 640)}
           unoptimized
           fill
           loading={eager ? "eager" : "lazy"}
