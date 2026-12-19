@@ -1,6 +1,6 @@
 import items from "./items.generated.json";
 import generatedKeywords from "./keywords.generated.json";
-import { relics } from "./relics";
+import { relics, relicThumbnail } from "./relics";
 
 export type Entry = { name: string; description: string } & (
   | { kind: "keyword"; src?: never }
@@ -130,7 +130,7 @@ export function createGlossary(
       id,
       name,
       description: effect,
-      src: "/lor/relics/" + id + ".png",
+      src: relicThumbnail(id),
     });
   }
   for (const [name, { id, description }] of Object.entries({

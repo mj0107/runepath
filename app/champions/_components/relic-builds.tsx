@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useId, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import type { Build, RelicChoice } from "@/content/guides/types";
-import { relics } from "@/content/glossary/relics";
+import { relics, relicThumbnail } from "@/content/glossary/relics";
 import {
   rarityLabels,
   rarityOrder,
@@ -43,7 +43,7 @@ function RelicRow({ id }: { id: keyof typeof relics }) {
         width={88}
         height={88}
         unoptimized
-        src={"/lor/relics/" + id + ".png"}
+        src={relicThumbnail(id)}
         alt=""
         className="w-16 shrink-0 md:-ms-9 md:w-20"
       />
@@ -150,7 +150,7 @@ function RelicChoiceRow({ group }: { group: RelicChoice }) {
                 width={88}
                 height={88}
                 unoptimized
-                src={"/lor/relics/" + id + ".png"}
+                src={relicThumbnail(id)}
                 alt=""
                 className="w-16 md:w-20"
               />

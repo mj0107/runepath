@@ -130,6 +130,7 @@ for (const { folder, cards, preview } of guides) {
 for (const [key, value] of Object.entries(generated))
   output(root + "/" + key + ".generated.json", value);
 output(manifest, { version, sources });
+await import("./sync-relic-thumbnails.mjs");
 console.log(
   version,
   data.cards.length,

@@ -1,5 +1,6 @@
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import Image from "next/image";
+import { relicThumbnail } from "@/content/glossary/relics";
 import Link from "next/link";
 import { championThumbnail } from "@/app/catalog";
 import { rarityTextColors, rarityLabels, type RelicEntry } from "../helpers";
@@ -17,7 +18,7 @@ export function RelicDetailContent({
     <div className="space-y-4">
       <div className="flex items-start gap-3.5">
         <Image
-          src={`/lor/relics/${relic.id}.png`}
+          src={relicThumbnail(relic.id)}
           alt=""
           width={64}
           height={64}
@@ -125,7 +126,7 @@ export function RelicDetailContent({
                                     }`}
                                   >
                                     <Image
-                                      src={`/lor/relics/${slotId}.png`}
+                                      src={relicThumbnail(slotId)}
                                       alt={slotName}
                                       width={22}
                                       height={22}

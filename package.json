@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "sync:thumbnails": "node scripts/sync-champion-thumbnails.mjs",
+    "sync:thumbnails": "node scripts/sync-champion-thumbnails.mjs && node scripts/sync-relic-thumbnails.mjs",
     "sync:constellations": "python3 scripts/constellations.py && node scripts/sync-lor.mjs",
     "sync:lor": "node scripts/sync-lor.mjs"
   },

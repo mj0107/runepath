@@ -1,5 +1,6 @@
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import Image from "next/image";
+import { relicThumbnail } from "@/content/glossary/relics";
 import { EmptyResults } from "@/app/_components/catalog-controls";
 import {
   rarityLabels,
@@ -62,7 +63,7 @@ export function RelicList({
                   }`}
                 >
                   <Image
-                    src={`/lor/relics/${item.id}.png`}
+                    src={relicThumbnail(item.id)}
                     alt=""
                     width={56}
                     height={56}
