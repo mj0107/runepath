@@ -1,3 +1,4 @@
+import { roster } from "@/app/catalog";
 import { Contents } from "./navigation";
 import { CardPreview } from "./card-preview";
 import { Constellation } from "./constellation";
@@ -36,8 +37,18 @@ function References({ ids }: { ids: readonly Reference[] }) {
   );
 }
 export function guideMetadata(name: string) {
+  const champion = roster.find((entry) => entry.name === name);
+  if (!champion) throw new Error("Missing champion " + name);
   return {
     title: name + " 공략 | runepath",
+    openGraph: {
+      images: [{
+        url: `/og/champions/${champion.id}.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${name} 공략 | Runepath`,
+      }],
+    },
     description:
       "챔피언의 길 " +
       name +

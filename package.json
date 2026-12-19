@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/champion-og.mjs && next dev",
+    "build": "node scripts/champion-og.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "sync:thumbnails": "node scripts/sync-champion-thumbnails.mjs && node scripts/sync-relic-thumbnails.mjs",

@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Riot Data Dragon versioned source cache
 /.cache/lor/
+
+# Generated champion share images
+/public/og/champions/
