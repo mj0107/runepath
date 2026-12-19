@@ -1,10 +1,11 @@
 import type { SourceId } from "@/content/sources";
-import type { Build } from "../types";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.1.2",
+  version: "1.2.0",
   patch: "7.12",
-  reviewedAt: "2026-12-16",
+  reviewedAt: "2026-12-20",
 };
 export const references = {
   overview: ["dcinsideNoxus", "riotSet2", "riotPowers"],
@@ -16,6 +17,7 @@ export const references = {
     "redditSpending",
   ],
   acquisition: ["redditProgression", "fandomRelics", "riotRelics"],
+  powers: ["riotPowers", "dcinsideNoxus", "runeterraRelicsSwain"],
 } as const satisfies Record<string, readonly SourceId[]>;
 
 export const builds = [
@@ -95,3 +97,56 @@ export const tactics = [
     "주문 비용을 줄이는 능력을 우선하세요. 불점술의 반향 노드를 열었다면 새로 얻는 저비용 주문으로 넥서스도 압박할 수 있습니다. 비싼 주문만 고르면 3성의 세 번을 활용하기 어렵습니다.",
   ],
 ];
+
+const pickPower = (
+  id: keyof typeof powerGlossary,
+  note: string,
+  core = false,
+): PowerPick => {
+  const { name, effect, rarity } = powerGlossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
+export const powers: readonly PowerPick[] = [
+  pickPower(
+    "P0104",
+    "매 라운드 저비용 단검으로 비전투 피해와 넥서스 압박을 이어 갈 수 있습니다. 스웨인의 별의 힘 피해 증가와 레벨 업, 뒷줄 기절 연계를 매 턴 쉽게 발동합니다.",
+    true,
+  ),
+  pickPower(
+    "P0324",
+    "저비용 주문을 연달아 쓰는 스웨인 운영에서 모험 중 넥서스 체력을 안정적으로 유지해 줍니다. 주문 비중이 높을수록 누적 회복량이 큽니다.",
+  ),
+  pickPower(
+    "P0223",
+    "죽음의 손길이나 성난 화염불꽃처럼 직전에 쓴 핵심 번 주문을 다음 라운드에 다시 쓸 수 있어 추가 드로우 없이도 지속적인 비전투 피해와 적 정리를 이어 갈 수 있습니다.",
+  ),
+  pickPower(
+    "P0113",
+    "죽음의 손길과 모험에서 새로 얻은 주문 비용이 줄어들어 한 라운드에 여러 장을 연달아 쓸 수 있습니다. 특히 3성에서 매 라운드 3회 추가 피해를 끝까지 활용하기 좋습니다.",
+    true,
+  ),
+  pickPower(
+    "P0111",
+    "매 라운드 주문 마나를 채워 주므로 초반 유닛 전개와 제어 주문을 동시에 챙기기 수월합니다. 스웨인을 1라운드에 소환하는 조합에서도 마나 여유가 크게 늘어납니다.",
+    true,
+  ),
+  pickPower(
+    "P0326",
+    "모든 피해 주문과 스킬의 기본 피해가 2 늘어납니다. 적 넥서스 체력이 아직 많이 남아 있는 초반에도 비전투 피해 누적과 처치가 빨라집니다.",
+  ),
+  pickPower(
+    "P0683",
+    "단검이나 작은 스킬 피해까지 최소 4 피해로 끌어올립니다. 조이 같은 방어적 인카운터에서 피해 감소 효과를 뚫고 넥서스 압박과 필드 정리를 밀어붙이기 좋습니다.",
+  ),
+];
+
+export const powersNote =
+  "우울을 부여하는 능력이나 유물(예: 벡스 관련 효과)은 피하세요. 우울은 피해를 입히는 대신 대체하기 때문에 스웨인의 피해 트리거와 6성 광역 피해가 발동하지 않습니다.";

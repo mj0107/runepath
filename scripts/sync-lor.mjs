@@ -1,5 +1,8 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { createRequire } from "node:module";
 import { version, download, save, indexDragon, loadDragon } from "./dragon.mjs";
+
+const sharp = createRequire(import.meta.resolve("next"))("sharp");
 
 const offline = process.argv.includes("--offline");
 const refresh = process.argv.includes("--refresh");
@@ -104,14 +107,28 @@ for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
     continue;
   }
   if (!/^[A-Za-z0-9]+$/.test(id) || !src) throw Error("Invalid asset " + id);
-  const path = "public/lor/" + kind + "s/" + id + ".png";
+  const isPower = kind === "power";
+  const path = "public/lor/" + kind + "s/" + id + (isPower ? ".webp" : ".png");
+  const webpPath = "public/lor/" + kind + "s/" + id + ".webp";
   sources[path] = src;
-  if (!existsSync(path) || refresh || previous[path] !== src) {
+  const prevSrc =
+    previous[path] ?? previous[path.replace(/\.webp$/, ".png")];
+  if (
+    (!existsSync(path) && !existsSync(webpPath)) ||
+    refresh ||
+    (prevSrc && prevSrc !== src)
+  ) {
     const cached = ".cache/lor/" + src.split("dd.b.pvp.net/")[1];
     const available = existsSync(cached) && !refresh;
     if (offline && !available) throw Error("Missing " + path);
-    const image = available ? readFileSync(cached) : download(src);
-    if (image.toString("hex", 0, 8) !== "89504e470d0a1a0a") throw Error(src);
+    const raw = available ? readFileSync(cached) : download(src);
+    if (raw.toString("hex", 0, 8) !== "89504e470d0a1a0a") throw Error(src);
+    const image = isPower
+      ? await sharp(raw)
+          .resize(512, 512, { fit: "contain", background: "transparent" })
+          .webp({ quality: 85 })
+          .toBuffer()
+      : raw;
     save(path, image);
   }
   if (kind === "item" || kind === "relic" || kind === "power") {
@@ -119,7 +136,7 @@ for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
       name,
       effect: description,
     };
-    if (kind === "relic") entry.rarity = rarity;
+    if (kind === "relic" || kind === "power") entry.rarity = rarity;
     generated[kind + "s"][id] = entry;
   }
 }

@@ -16,6 +16,14 @@ export type BuildRune = {
   effect: string;
   required: boolean;
 };
+export type PowerPick = {
+  id: string;
+  name: string;
+  effect: string;
+  note: string;
+  rarity?: "Common" | "Rare" | "Epic" | "Legendary";
+  core?: boolean;
+};
 export type Build = {
   id: string;
   title: string;
@@ -46,12 +54,16 @@ export type Guide = {
   references: Record<
     "overview" | "growth" | "acquisition",
     readonly Reference[]
-  >;
+  > & {
+    powers?: readonly Reference[];
+  };
   overview: { headline: string; intro: string; win: string };
   tactics: readonly (readonly string[])[];
   growth: readonly (readonly string[])[];
   builds: readonly Build[];
   acquisition: string;
   acquisitionTitle?: string;
+  powers?: readonly PowerPick[];
+  powersNote?: string;
 };
 export type Sky = ReturnType<typeof constellation>;

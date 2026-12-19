@@ -17,6 +17,19 @@ import type {
 } from "@/content/guides/types";
 import type { Reference } from "@/content/guides/types";
 import { sources } from "@/content/sources";
+import { rarityLabels, rarityTextColors } from "@/app/relics/helpers";
+
+const powerRarityLabels = { ...rarityLabels, Legendary: "전설급" } as const;
+const powerRarityColors = {
+  ...rarityTextColors,
+  Legendary: "text-amber-300",
+} as const;
+const powerRarityRank = {
+  Legendary: 0,
+  Epic: 1,
+  Rare: 2,
+  Common: 3,
+} as const;
 
 function References({ ids }: { ids: readonly Reference[] }) {
   return (
@@ -170,7 +183,10 @@ export function ChampionGuide({
     tactics,
     growth,
     acquisition,
+    powers,
+    powersNote,
   } = guide;
+  const hasPowers = Boolean(powers && powers.length > 0);
   const cardId = profile.preview[0].id;
   return (
     <GuideProvider
@@ -197,7 +213,7 @@ export function ChampionGuide({
           <aside className="contents lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:block">
             <Profile profile={profile} />
             <div className="sticky top-(--header-h) z-20 -mx-4 sm:-mx-6 lg:static lg:mx-0">
-              <Contents />
+              <Contents hasPowers={hasPowers} />
             </div>
           </aside>
           <article
@@ -281,6 +297,70 @@ export function ChampionGuide({
               </p>
               <References ids={references.acquisition} />
             </section>
+            {hasPowers && powers && (
+              <section id="powers">
+                <Heading>추천 능력</Heading>
+                <ul className="divide-y divide-[#d3af6e33] border-y border-[#e6be7c33]">
+                  {[...powers]
+                    .sort((a, b) => {
+                      const coreDiff = Number(Boolean(b.core)) - Number(Boolean(a.core));
+                      if (coreDiff !== 0) return coreDiff;
+                      const rankA = a.rarity ? powerRarityRank[a.rarity] : 4;
+                      const rankB = b.rarity ? powerRarityRank[b.rarity] : 4;
+                      return rankA - rankB;
+                    })
+                    .map((power) => (
+                    <li
+                      key={power.id}
+                      className="flex items-start gap-3.5 py-4 sm:gap-4"
+                    >
+                      <Image
+                        width={64}
+                        height={64}
+                        unoptimized
+                        src={"/lor/powers/" + power.id + ".webp"}
+                        alt=""
+                        className="w-12 shrink-0 sm:w-14"
+                      />
+                      <div className="min-w-0">
+                        <h3 className="flex flex-wrap items-center gap-2 font-bold text-[#fff0d6]">
+                          <span>{power.name}</span>
+                          {power.rarity && (
+                            <span
+                              className={`text-sm ${powerRarityColors[power.rarity]}`}
+                            >
+                              {powerRarityLabels[power.rarity]}
+                            </span>
+                          )}
+                          {power.core && (
+                            <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold tracking-wide text-[#ffdc90]">
+                              핵심
+                            </span>
+                          )}
+                        </h3>
+                        <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+                          <GuideText text={power.effect} preferKeywords />
+                        </p>
+                        <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
+                          <GuideText text={power.note} />
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+                {powersNote && (
+                  <p className="mt-5 max-w-[70ch] border-s-2 border-[#e07a5f] bg-[#e07a5f14] px-5 py-4 text-sm leading-relaxed text-[#f6ddd6]">
+                    <strong className="me-2 font-bold text-[#ffb4a2]">
+                      주의
+                    </strong>
+                    <GuideText text={powersNote} />
+                  </p>
+                )}
+                {references.powers && references.powers.length > 0 && (
+                  <References ids={references.powers} />
+                )}
+              </section>
+            )}
             <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-[#b9995c55] pt-5 text-sm text-muted">
               <span>운영과 투자 추천은 참고용 공략입니다.</span>
               <span>공략 v{revision.version}</span>

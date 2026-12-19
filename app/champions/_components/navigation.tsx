@@ -2,13 +2,17 @@
 
 import { useEffect, useState } from "react";
 
-const sections = [
+const baseSections = [
   ["overview", "개요"],
   ["constellation", "별자리"],
   ["relics", "유물"],
 ] as const;
 
-export function Contents() {
+const sectionsWithPowers = [...baseSections, ["powers", "능력"]] as const;
+
+export function Contents({ hasPowers = false }: { hasPowers?: boolean }) {
+  const sections = hasPowers ? sectionsWithPowers : baseSections;
+  const lastId = sections[sections.length - 1][0];
   const [active, setActive] = useState<string>("overview");
   useEffect(() => {
     const targets = sections.map(([id]) => document.getElementById(id));
@@ -20,7 +24,7 @@ export function Contents() {
         (el) =>
           el && el.getBoundingClientRect().top <= window.innerHeight * 0.3,
       );
-      setActive(last ? "relics" : (visible.at(-1)?.id ?? "overview"));
+      setActive(last ? lastId : (visible.at(-1)?.id ?? "overview"));
     }
     update();
     window.addEventListener("scroll", update, { passive: true });
@@ -29,7 +33,7 @@ export function Contents() {
       window.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
     };
-  }, []);
+  }, [sections, lastId]);
   return (
     <nav
       aria-label="챔피언 공략 목차"
@@ -40,7 +44,7 @@ export function Contents() {
           key={id}
           href={"#" + id}
           aria-current={active === id ? "location" : undefined}
-          className="group flex flex-1 items-center justify-center gap-3 py-2.5 text-sm font-semibold text-muted hover:text-white aria-[current=location]:text-[#ffdb90] lg:justify-start lg:py-4 lg:ps-5 lg:text-base"
+          className="group flex min-h-11 flex-1 items-center justify-center gap-1.5 whitespace-nowrap py-2.5 text-sm font-semibold text-muted hover:text-white aria-[current=location]:text-[#ffdb90] sm:gap-3 lg:justify-start lg:py-4 lg:ps-5 lg:text-base"
         >
           <span
             className="size-2 shrink-0 rotate-45 border border-current group-aria-[current=location]:bg-[#fabe54] group-aria-[current=location]:outline group-aria-[current=location]:outline-offset-2 group-aria-[current=location]:outline-[#d1a65d]"
