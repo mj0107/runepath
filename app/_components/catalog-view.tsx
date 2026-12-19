@@ -86,7 +86,7 @@ function CatalogContent({
               query={filters.query}
               onQuery={(query) => onUpdate({ query })}
               onSearchBlur={onSearchBlur}
-              placeholder="이름 / 초성(ㅇㄹ) / 영문 검색"
+              placeholder="이름 / 초성 / 영문 검색"
               label="챔피언 이름, 초성, 영문, 별칭 검색"
               sort={filters.sort}
               sortLabels={sortLabels}

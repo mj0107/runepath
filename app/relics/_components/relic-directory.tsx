@@ -319,7 +319,7 @@ function RelicDirectoryView({
               query={query}
               onQuery={(value) => changeFilters(value, rarity, sort)}
               onSearchBlur={onSearchBlur}
-              placeholder="이름 / 효과 검색 (예: 메아리)"
+              placeholder="이름 또는 효과 검색"
               label="유물 이름, 효과 검색"
               sort={sort}
               sortLabels={sortLabels}
