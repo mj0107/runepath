@@ -1,5 +1,20 @@
 import { Analytics } from "@vercel/analytics/next";
+import { Cinzel, IBM_Plex_Sans_KR } from "next/font/google";
 import "./globals.css";
+
+const cinzel = Cinzel({
+  subsets: ["latin"],
+  weight: ["700"],
+  variable: "--font-cinzel",
+  display: "swap",
+});
+
+const ibmPlexSansKr = IBM_Plex_Sans_KR({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-ibm-plex-sans-kr",
+  display: "swap",
+});
 
 export const metadata = {
   title: "챔피언 목록 | runepath",
@@ -10,7 +25,7 @@ export const metadata = {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko">
+    <html lang="ko" className={`${cinzel.variable} ${ibmPlexSansKr.variable}`}>
       <body>
         {children}
         <Analytics />

@@ -12,7 +12,13 @@
   --color-copy: #ccc9ca;
 
   --breakpoint-desktop: 781px;
-  --font-sans: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+@theme inline {
+  --font-sans:
+    var(--font-ibm-plex-sans-kr), "Apple SD Gothic Neo", "Malgun Gothic",
+    sans-serif;
+  --font-brand: var(--font-cinzel), Georgia, serif;
 }
 
 @layer base {
