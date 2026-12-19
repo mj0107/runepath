@@ -3,6 +3,7 @@ import Image from "next/image";
 import {
   championThumbnail,
   currentPatch,
+  regionIcons,
   regionLogo,
   type Champion,
 } from "../catalog";
@@ -41,7 +42,14 @@ type Props = {
 };
 
 export function ChampionCard({ champion, eager, onSelect }: Props) {
-  const { id, name, focus, region, icons, releasePatch } = champion;
+  const { id, name, focus, region: primaryRegion, icons, releasePatch } = champion;
+  const regions = [
+    primaryRegion,
+    ...Object.keys(regionIcons).filter(
+      (name) => name !== primaryRegion && icons.includes(regionIcons[name]),
+    ),
+  ];
+  const region = regions.join(" / ");
   const className =
     "group card-frame relative isolate block aspect-[5/4] w-full min-w-0 overflow-clip border border-transparent bg-linear-to-b from-[#ffe2a7] via-[#815d20] via-70% to-[#503500] focus-visible:outline-none @container";
   const label =
@@ -70,9 +78,14 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
           {name}
         </strong>
         <span className="text-[0.8125rem] leading-tight font-semibold">
-          {region}
+          {regions.map((name, index) => (
+            <span key={name} className="inline-block">
+              {name}
+              {index < regions.length - 1 && " /\u00a0"}
+            </span>
+          ))}
         </span>
-        <RegionIcons icons={icons} />
+        <RegionIcons icons={regions.map((name) => regionIcons[name])} />
       </span>
       {releasePatch === currentPatch && (
         <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-xs leading-tight font-bold tracking-[.12em] text-[#ffdc88]">
