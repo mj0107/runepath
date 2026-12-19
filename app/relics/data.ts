@@ -31,15 +31,22 @@ export async function getRelicDirectory(): Promise<{
     });
   }
 
-  for (const champion of roster) {
-    const slug = publishedGuides[champion.id];
-    if (!slug) continue;
+  const guides = await Promise.all(
+    roster.map(async (champion) => {
+      const slug = publishedGuides[champion.id];
+      if (!slug) return null;
 
-    const mod = (await import(
-      `../../content/guides/${slug}/guide`
-    )) as GuideModule;
-    const builds = mod.builds ?? mod.default?.builds ?? [];
+      const mod: GuideModule = await import(
+        `../../content/guides/${slug}/guide`
+      );
+      const builds = mod.builds ?? mod.default?.builds ?? [];
+      return { champion, slug, builds };
+    }),
+  );
 
+  for (const guide of guides) {
+    if (!guide) continue;
+    const { champion, slug, builds } = guide;
     const profile = {
       id: champion.id,
       slug,

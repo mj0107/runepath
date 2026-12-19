@@ -7,30 +7,23 @@ type ProfileModule = {
 };
 
 export async function getCatalogChampions(): Promise<CatalogChampion[]> {
-  const enriched: CatalogChampion[] = [];
+  return Promise.all(
+    roster.map(async (champion): Promise<CatalogChampion> => {
+      const slug = publishedGuides[champion.id];
+      if (!slug) {
+        return { ...champion, difficulty: 2, style: "" };
+      }
 
-  for (const champion of roster) {
-    const slug = publishedGuides[champion.id];
-    if (!slug) {
-      enriched.push({
+      const { profile }: ProfileModule = await import(
+        `../content/guides/${slug}/profile`
+      );
+
+      return {
         ...champion,
-        difficulty: 2,
-        style: "",
-      });
-      continue;
-    }
-
-    const profileMod: ProfileModule = await import(
-      `../content/guides/${slug}/profile`
-    );
-
-    enriched.push({
-      ...champion,
-      slug,
-      difficulty: profileMod.profile.difficulty,
-      style: profileMod.profile.style,
-    });
-  }
-
-  return enriched;
+        slug,
+        difficulty: profile.difficulty,
+        style: profile.style,
+      };
+    }),
+  );
 }
