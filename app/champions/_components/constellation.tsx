@@ -1,9 +1,8 @@
 "use client";
 import { ConstellationMap } from "./constellation-map";
-import { GuideText } from "./guide-text";
+import { GuideText, useSelectedStar } from "./guide-text";
 import { resourceIcons } from "@/app/resource-icons";
 import Image from "next/image";
-import { useState } from "react";
 import type { Profile, Sky } from "@/content/guides/types";
 
 const currencies = {
@@ -69,7 +68,7 @@ export function Constellation({
     : viewport;
   const [, , width, height] = bounds;
   const wide = width > height * 1.5;
-  const [selected, select] = useState(0);
+  const [selected, select] = useSelectedStar();
   const node = nodes[selected];
 
   return (
@@ -191,7 +190,7 @@ export function Constellation({
                     : "천체 보너스"}
           </p>
           <h3 className="mt-1 text-xl font-bold text-balance text-[#ffe2aa]">
-            <GuideText text={node.name} />
+            <GuideText text={node.name} inConstellation />
           </h3>
           {/* 같은 칸에 겹쳐 현재 화면에서 가장 긴 설명만큼 공간을 확보한다. */}
           <div className="mt-3 grid grid-cols-1 whitespace-pre-line [overflow-wrap:anywhere]">
@@ -205,7 +204,7 @@ export function Constellation({
                     : "invisible col-start-1 row-start-1"
                 }
               >
-                {selected === i ? <GuideText text={effect} /> : effect}
+                {selected === i ? <GuideText text={effect} inConstellation /> : effect}
               </p>
             ))}
           </div>

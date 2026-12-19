@@ -157,7 +157,11 @@ export function ChampionGuide({
   } = guide;
   const cardId = profile.preview[0].id;
   return (
-    <GuideProvider cards={profile.cards} aliases={profile.aliases}>
+    <GuideProvider
+      cards={profile.cards}
+      aliases={profile.aliases}
+      powers={sky.powers}
+    >
       <div className="min-h-dvh bg-[#12131d] text-[#ddd9d6]">
         <a
           href="#main"

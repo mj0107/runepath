@@ -7,13 +7,23 @@ import type { Entry } from "@/content/glossary";
 
 let closeActive: (() => void) | null = null;
 
-export function Term({ entry, label }: { entry: Entry; label: string }) {
+export function Term({
+  entry,
+  label,
+  onSelectPower,
+}: {
+  entry: Entry;
+  label: string;
+  onSelectPower?: (index: number) => void;
+}) {
   const id = useId();
   const containerRef = useRef<HTMLSpanElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const closeTimerRef = useRef<number | null>(null);
   const hoveredRef = useRef(false);
   const isRelic = entry.kind === "relic";
+  const isPower = entry.kind === "power";
+  const isInteractive = isRelic || (isPower && Boolean(onSelectPower));
 
   const [position, setPosition] = useState<{
     left: number;
@@ -114,9 +124,11 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
         id={id}
         type="button"
         className="cursor-help text-[#f4d49a] underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-white focus-visible:outline-2"
-        aria-describedby={!isRelic && position ? id + "-preview" : undefined}
-        aria-expanded={isRelic ? Boolean(position) : undefined}
-        aria-controls={isRelic && position ? id + "-preview" : undefined}
+        aria-describedby={
+          !isInteractive && position ? id + "-preview" : undefined
+        }
+        aria-expanded={isInteractive ? Boolean(position) : undefined}
+        aria-controls={isInteractive && position ? id + "-preview" : undefined}
         onPointerEnter={(e) => {
           if (e.pointerType === "mouse") {
             hoveredRef.current = true;
@@ -125,7 +137,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
         }}
         onPointerLeave={(e) => {
           if (e.pointerType === "mouse") {
-            if (isRelic) {
+            if (isInteractive) {
               scheduleClose();
             } else {
               close();
@@ -155,23 +167,23 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
       {position && (
         <span
           id={id + "-preview"}
-          role={isRelic ? "region" : "tooltip"}
-          aria-label={isRelic ? entry.name : undefined}
+          role={isInteractive ? "region" : "tooltip"}
+          aria-label={isInteractive ? entry.name : undefined}
           style={position}
           onPointerEnter={(e) => {
-            if (isRelic && e.pointerType === "mouse") {
+            if (isInteractive && e.pointerType === "mouse") {
               hoveredRef.current = true;
               cancelClose();
             }
           }}
           onPointerLeave={(e) => {
-            if (isRelic && e.pointerType === "mouse") {
+            if (isInteractive && e.pointerType === "mouse") {
               scheduleClose();
             }
           }}
           onBlur={(e) => {
             if (
-              isRelic &&
+              isInteractive &&
               !containerRef.current?.contains(e.relatedTarget as Node | null)
             ) {
               close();
@@ -179,7 +191,7 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
           }}
           className={
             "fixed z-50 block text-center text-sm leading-relaxed font-normal drop-shadow-xl " +
-            (isRelic ? "" : "pointer-events-none ") +
+            (isInteractive ? "" : "pointer-events-none ") +
             (entry.kind !== "card"
               ? "overflow-y-auto overscroll-contain rounded-md border border-[#b49259] bg-[#101925] p-3 text-[#eee4d4]"
               : "")
@@ -202,8 +214,15 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
           )}
           {entry.kind !== "card" && (
             <>
+              {isPower && (
+                <span className="mt-1 block text-xs font-semibold text-ornament">
+                  {entry.star}성 별자리 능력
+                </span>
+              )}
               <strong className="block text-heading">{entry.name}</strong>
-              <span className="whitespace-pre-line">{entry.description}</span>
+              <span className="block whitespace-pre-line">
+                {entry.description}
+              </span>
             </>
           )}
           {isRelic && (
@@ -215,6 +234,20 @@ export function Term({ entry, label }: { entry: Entry; label: string }) {
               <span>이 유물을 쓰는 챔피언 보기</span>
               <span aria-hidden="true">→</span>
             </Link>
+          )}
+          {isPower && onSelectPower && (
+            <a
+              href="#constellation"
+              onClick={(e) => {
+                e.preventDefault();
+                close();
+                onSelectPower(entry.index);
+              }}
+              className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
+            >
+              <span>별자리에서 보기</span>
+              <span aria-hidden="true">→</span>
+            </a>
           )}
         </span>
       )}

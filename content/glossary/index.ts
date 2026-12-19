@@ -6,8 +6,10 @@ export type Entry = { name: string; description: string } & (
   | { kind: "keyword"; src?: never }
   | { kind: "item" | "card"; src: string }
   | { kind: "relic"; id: string; src: string }
+  | { kind: "power"; index: number; star: number; src: string }
 );
 type Cards = Record<string, { id?: string; description: string }>;
+type Power = readonly [id: string, name: string, effect: string];
 
 // Data Dragon 7_12_0 미수록 아이템 (pnpm sync:lor 덮어쓰기 방지, 공식 데이터 추가 시 items가 우선한다)
 const manualItems: Record<string, { name: string; effect: string }> = {
@@ -22,11 +24,92 @@ const manualItems: Record<string, { name: string; effect: string }> = {
   },
 };
 
+// 유물이 생성해 여러 챔피언 가이드에서 공통으로 언급되는 카드
+const commonCards: Cards = {
+  "경고 사격": {
+    id: "02BW020",
+    description: "적 넥서스에 피해를 1 입힙니다.",
+  },
+  독버섯: {
+    id: "01PZ022",
+    description: "아군 넥서스에 피해를 1 입힙니다.",
+  },
+  "마공학 핵 업그레이드": {
+    id: "03PZ003T11",
+    description: "빅토르에게 무작위 키워드 하나를 부여합니다.",
+  },
+  "만능 카드": {
+    id: "98BW003",
+    description: "운명 카드 1장을 사용합니다.",
+  },
+  "배가된 용기": {
+    id: "01DE044",
+    description:
+      "전장에 있는 아군 하나를 완전히 회복시키고 공격력과 체력을 두 배로 만듭니다.",
+  },
+  빵야빵야: {
+    description: "비용 2 / 즉발 주문\n유닛 하나에게 피해를 3 입힙니다.",
+  },
+  "상어 전차": {
+    id: "01SI021",
+    description:
+      "최후의 숨결: 다음에 하루살이 아군이 공격하면 이 유닛을 공격 준비 상태로 부활시킵니다.",
+  },
+  "섬광탄 함정": {
+    id: "05PZ008",
+    description: "무작위 아군 하나에게 피해를 1 입힙니다.",
+  },
+  "신성한 은혜": {
+    id: "98PZ013",
+    description:
+      "카드 2장을 상승시킨 후 카드 2장을 뽑습니다. 내 덱의 맨 위에 있는 카드 4장 중에 신성한 은혜 1장을 생성합니다.",
+  },
+  촉수: {
+    id: "06BW006T3",
+    description: "",
+  },
+  티버: {
+    id: "06NX012T1",
+    description:
+      "사용: 적 하나를 기절시키고 기절했거나 피해를 입은 모든 적에게 피해를 2 입힙니다.",
+  },
+  "포탄 세례": {
+    id: "02BW028T1",
+    description:
+      "유닛 하나에게 피해를 2 입힙니다. 유닛이 사망하거나 사라지면 대신 적 넥서스에 피해를 1 입힙니다.",
+  },
+  포획: {
+    id: "03NX018",
+    description:
+      "적 하나를 기절시킵니다. 전장에 아군 다리우스가 있으면 결집합니다.",
+  },
+  "폭풍조각 첨탑": {
+    id: "09FR014T1",
+    description: "초읽기 : 안에 보관된 유닛과 똑같은 복사본 하나를 소환합니다.",
+  },
+  "혜성 낙하": {
+    id: "03MT043",
+    description: "유닛 또는 명소 하나를 소멸시킵니다.",
+  },
+};
+
 export function createGlossary(
   cards: Cards = {},
   aliases: Record<string, string> = {},
+  powers: readonly Power[] = [],
 ) {
   const entries = new Map<string, Entry>();
+  // 별자리 능력은 가장 먼저 넣어 이름이 겹치는 키워드·아이템·유물·카드가 우선하도록 한다.
+  for (const [index, [id, name, effect]] of powers.entries()) {
+    entries.set(name, {
+      kind: "power",
+      index,
+      star: index + 1,
+      name,
+      description: effect,
+      src: "/lor/powers/" + id + ".webp",
+    });
+  }
   for (const [name, description] of Object.entries(generatedKeywords)) {
     entries.set(name, { kind: "keyword", name, description });
   }
@@ -50,7 +133,10 @@ export function createGlossary(
       src: "/lor/relics/" + id + ".png",
     });
   }
-  for (const [name, { id, description }] of Object.entries(cards)) {
+  for (const [name, { id, description }] of Object.entries({
+    ...commonCards,
+    ...cards,
+  })) {
     entries.set(
       name,
       id
@@ -72,6 +158,7 @@ export function createGlossary(
   // 키워드와 겹치는 고유명사/복합어는 먼저 소비해 일반 텍스트로 남긴다.
   const ignoredTerms = [
     "영혼의 꽃",
+    "용의 은혜",
     "/ 재생",
     "재생 +",
     "재생한",
