@@ -45,7 +45,7 @@ function RelicRow({ id }: { id: keyof typeof relics }) {
         unoptimized
         src={"/lor/relics/" + id + ".png"}
         alt=""
-        className="w-16 shrink-0 md:w-20"
+        className="w-16 shrink-0 md:-ms-9 md:w-20"
       />
       <div className="min-w-0">
         <h3 className="font-bold text-[#fff0d6]">
@@ -85,7 +85,7 @@ function RelicChoiceRow({ group }: { group: RelicChoice }) {
 
   return (
     <li className="py-4">
-      <div className="flex flex-wrap items-center gap-2 text-xs font-bold tracking-wide md:ps-23">
+      <div className="flex flex-wrap items-center gap-2 text-xs font-bold tracking-wide md:ps-14">
         <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-[#ffdc90]">
           {group.options.length}개 중 {group.pick}개 선택
         </span>
@@ -105,7 +105,7 @@ function RelicChoiceRow({ group }: { group: RelicChoice }) {
       <div
         role="tablist"
         aria-label={`${group.options.length}개 중 ${group.pick}개 선택 후보`}
-        className="mt-2.5 flex flex-wrap items-center gap-2"
+        className="mt-2.5 flex flex-wrap items-center gap-2 md:-ms-9"
       >
         {group.options.map((id, i) => {
           const item = relics[id];
@@ -162,7 +162,7 @@ function RelicChoiceRow({ group }: { group: RelicChoice }) {
         role="tabpanel"
         id={`${baseId}-panel`}
         aria-labelledby={`${baseId}-tab-${selected}`}
-        className="mt-2.5 min-w-0 md:ps-23"
+        className="mt-2.5 min-w-0 md:ps-14"
       >
         <h3 className="font-bold text-[#fff0d6]">
           <Link
@@ -276,7 +276,7 @@ export function RelicBuilds({
             unoptimized
             className="hidden w-[31%] md:block"
           />
-          <ul className="relative min-w-0 flex-1 divide-y divide-[#d3af6e33] md:-ms-9">
+          <ul className="relative min-w-0 flex-1 divide-y divide-[#d3af6e33]">
             {build.slots.map((id, slot) => (
               <RelicRow key={slot} id={id} />
             ))}
