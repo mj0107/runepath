@@ -65,15 +65,16 @@ export function ConstellationMap({
   const minWidth = Math.ceil(28 / spacing);
   const panel = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number } | null>(null);
-  const [overflow, setOverflow] = useState(false);
+  const [overflowX, setOverflowX] = useState(false);
+  const [overflowY, setOverflowY] = useState(false);
+  const overflow = overflowX || overflowY;
   useLayoutEffect(() => {
     const el = panel.current;
     if (!el || !hasMap) return;
     function align() {
       if (!el) return;
-      setOverflow(
-        el.scrollWidth > el.clientWidth || el.scrollHeight > el.clientHeight,
-      );
+      setOverflowX(el.scrollWidth > el.clientWidth);
+      setOverflowY(el.scrollHeight > el.clientHeight);
       const active = el.querySelector<HTMLElement>(
         'button[aria-pressed="true"]',
       );
@@ -102,7 +103,13 @@ export function ConstellationMap({
         role={hasMap ? "region" : undefined}
         aria-label={hasMap ? "별자리 지도" : undefined}
         tabIndex={overflow ? 0 : undefined}
-        className={`thin-scrollbar overflow-auto focus-visible:outline-2 focus-visible:outline-title ${hasMap ? "max-h-[55dvh]" : ""} ${overflow ? "cursor-grab active:cursor-grabbing" : ""}`}
+        className={[
+          "thin-scrollbar overflow-auto focus-visible:outline-2 focus-visible:outline-title",
+          hasMap && "max-h-[55dvh]",
+          overflowX && "overscroll-x-contain",
+          overflowY && "overscroll-y-contain",
+          overflow && "cursor-grab active:cursor-grabbing",
+        ].filter(Boolean).join(" ")}
         onPointerDown={(e) => {
           if (
             !overflow ||
