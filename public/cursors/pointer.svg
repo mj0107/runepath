@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffcee"/>
+      <stop offset="60%" stop-color="#f7efcf"/>
+      <stop offset="100%" stop-color="#e9d3a6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 바깥 검은 테두리 (링 형태라 안쪽을 덮지 않음) -->
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#000" stroke-opacity="0.9" stroke-width="6"/>
+  <!-- 안쪽: 반투명 검정 -->
+  <circle cx="64" cy="64" r="36" fill="#000" fill-opacity="0.3" stroke="#000" stroke-width="2"/>
+
+  <!-- 크림색 링 -->
+  <circle cx="64" cy="64" r="40" fill="none" stroke="url(#gold)" stroke-width="8"/>
+
+  <!-- 링 안쪽을 향한 작은 삼각 돌기 4개 -->
+  <g fill="url(#gold)">
+    <path d="M57 27 L71 27 L64 35 Z"/>
+    <path d="M57 101 L71 101 L64 93 Z"/>
+    <path d="M27 57 L27 71 L35 64 Z"/>
+    <path d="M101 57 L101 71 L93 64 Z"/>
+  </g>
+
+  <!-- 가운데 다이아몬드 -->
+  <path d="M64 56 L72 64 L64 72 L56 64 Z" fill="url(#gold)" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+</svg>

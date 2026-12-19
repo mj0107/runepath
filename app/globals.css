@@ -19,6 +19,7 @@
   html {
     --header-h: 3.75rem;
     scroll-padding-top: calc(var(--header-h) + 3.5rem);
+    cursor: url("/cursors/default.svg") 2 2, default;
 
     @variant desktop {
       --header-h: 4.5rem;
@@ -33,7 +34,7 @@
     @apply m-0 bg-[#171f2c] font-sans text-base leading-normal font-normal text-[#ded7c9] antialiased scheme-dark;
   }
 
-  :is(button:not(:disabled), a) {
+  :is(button:not(:disabled), a, select, summary, [role="button"]) {
     @apply cursor-pointer;
     -webkit-tap-highlight-color: transparent;
   }
@@ -62,6 +63,10 @@
       scroll-behavior: auto !important;
     }
   }
+}
+
+@utility cursor-pointer {
+  cursor: url("/cursors/pointer.svg") 16 16, pointer;
 }
 
 @utility catalog-width {

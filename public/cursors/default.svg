@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tr" x1="8" y1="8" x2="71" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f9f7ee"/>
+      <stop offset="48%" stop-color="#ece2c8"/>
+      <stop offset="100%" stop-color="#dfd3b6"/>
+    </linearGradient>
+    <linearGradient id="left" x1="12" y1="12" x2="18" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b99c7b"/>
+      <stop offset="55%" stop-color="#987b5e"/>
+      <stop offset="100%" stop-color="#7c6345"/>
+    </linearGradient>
+    <linearGradient id="br" x1="68" y1="70" x2="46" y2="107" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d6cbb0"/>
+      <stop offset="55%" stop-color="#c0b594"/>
+      <stop offset="100%" stop-color="#a99d79"/>
+    </linearGradient>
+    <linearGradient id="bl" x1="10" y1="95" x2="48" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c6a51"/>
+      <stop offset="55%" stop-color="#6d5b40"/>
+      <stop offset="100%" stop-color="#5d4d35"/>
+    </linearGradient>
+    <linearGradient id="core" x1="24" y1="50" x2="48" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2c2f36"/>
+      <stop offset="45%" stop-color="#1f222a"/>
+      <stop offset="100%" stop-color="#111520"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="27" y1="52" x2="47" y2="79" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6b6e78" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#3c3f49" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#141824" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer black border -->
+  <polygon points="8,8 71,70 48,107 9,96" fill="#050608" stroke="#050608" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- 4 metallic bevel faces -->
+  <polygon points="8,8 71,70 53,72 25,47" fill="url(#tr)"/>
+  <polygon points="8,8 25,47 24,84 9,96" fill="url(#left)"/>
+  <polygon points="71,70 48,107 43,90 53,72" fill="url(#br)"/>
+  <polygon points="9,96 24,84 43,90 48,107" fill="url(#bl)"/>
+
+  <!-- Crisp rim highlights -->
+  <polyline points="9,95 8,8 71,70" fill="none" stroke="#fffdf5" stroke-opacity="0.72" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="8" y1="8" x2="25" y2="47" stroke="#e4d6bb" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Dark obsidian core -->
+  <polygon points="25,47 53,72 43,90 24,84" fill="url(#core)"/>
+  <polygon points="26,50 49,71 42,84 30,68" fill="url(#sheen)"/>
+  <polygon points="25,47 53,72 43,90 24,84" fill="none" stroke="#0c0e14" stroke-width="2" stroke-linejoin="round"/>
+</svg>
