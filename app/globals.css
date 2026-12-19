@@ -46,7 +46,7 @@
   }
 
   :is(button, a, input, select):focus-visible {
-    @apply outline-3 outline-offset-3 outline-[#fff1be];
+    @apply outline-3 outline-offset-3 outline-title;
   }
 
   html,
@@ -93,7 +93,7 @@
 }
 
 @utility game-button {
-  @apply rounded-[2px] border border-[#ab9873] bg-linear-to-b from-[#293f6d] to-[#161b1a] text-center font-semibold shadow-[inset_0_0_0_2px_#15203988,0_2px_4px_#0006] transition-[filter,border-color,color] duration-150 ease-out hover:brightness-[1.16] active:brightness-[.88];
+  @apply rounded-[2px] border border-edge bg-linear-to-b from-[#293f6d] to-[#161b1a] text-center font-semibold shadow-[inset_0_0_0_2px_#15203988,0_2px_4px_#0006] transition-[filter,border-color,color] duration-150 ease-out hover:brightness-[1.16] active:brightness-[.88];
 }
 
 @utility selection-line {

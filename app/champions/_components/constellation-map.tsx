@@ -102,7 +102,7 @@ export function ConstellationMap({
         role={hasMap ? "region" : undefined}
         aria-label={hasMap ? "별자리 지도" : undefined}
         tabIndex={overflow ? 0 : undefined}
-        className={`thin-scrollbar overflow-auto focus-visible:outline-2 focus-visible:outline-[#fff1be] ${hasMap ? "max-h-[55dvh]" : ""} ${overflow ? "cursor-grab active:cursor-grabbing" : ""}`}
+        className={`thin-scrollbar overflow-auto focus-visible:outline-2 focus-visible:outline-title ${hasMap ? "max-h-[55dvh]" : ""} ${overflow ? "cursor-grab active:cursor-grabbing" : ""}`}
         onPointerDown={(e) => {
           if (
             !overflow ||

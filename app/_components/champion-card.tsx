@@ -94,7 +94,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
       )}
       <span
         aria-hidden
-        className="pointer-events-none absolute inset-[.55%] rounded-[2%] border border-[#191326c9] shadow-[inset_0_0_18px_#280f1355] transition-[border-color,box-shadow] duration-150 ease-out group-hover:border-accent group-hover:shadow-[inset_0_0_12px_#ffac39] group-focus-visible:border-[3px] group-focus-visible:border-[#fff1be] group-focus-visible:shadow-[inset_0_0_0_2px_#0b1420]"
+        className="pointer-events-none absolute inset-[.55%] rounded-[2%] border border-[#191326c9] shadow-[inset_0_0_18px_#280f1355] transition-[border-color,box-shadow] duration-150 ease-out group-hover:border-accent group-hover:shadow-[inset_0_0_12px_#ffac39] group-focus-visible:border-[3px] group-focus-visible:border-title group-focus-visible:shadow-[inset_0_0_0_2px_#0b1420]"
       />
     </>
   );
