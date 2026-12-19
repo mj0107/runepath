@@ -1,0 +1,109 @@
+import { EffectText } from "@/app/_components/guide-text/keyword-icon";
+import Image from "next/image";
+import { EmptyResults } from "@/app/_components/catalog-controls";
+import {
+  rarityLabels,
+  rarityTextColors,
+  type RelicEntry,
+  type RelicRarity,
+} from "../helpers";
+
+export function RelicList({
+  filtered,
+  activeRelic,
+  hasSidebar,
+  query,
+  rarity,
+  onSelectRelic,
+  onReset,
+}: {
+  filtered: readonly RelicEntry[];
+  activeRelic: RelicEntry | undefined;
+  hasSidebar: boolean;
+  query: string;
+  rarity: RelicRarity | "";
+  onSelectRelic: (id: string) => void;
+  onReset: () => void;
+}) {
+  const trimmedQuery = query.trim();
+  const rarityLabel = rarity ? rarityLabels[rarity] : "";
+  const emptyMessage =
+    rarityLabel && trimmedQuery
+      ? `‘${rarityLabel}’ 등급에서 ‘${trimmedQuery}’에 해당하는 유물이 없습니다.`
+      : trimmedQuery
+        ? `‘${trimmedQuery}’에 해당하는 유물이 없습니다.`
+        : rarityLabel
+          ? `‘${rarityLabel}’ 등급에 해당하는 유물이 없습니다.`
+          : "조건에 맞는 유물이 없습니다.";
+  return (
+    <section aria-label="유물 목록" className="min-w-0">
+      {!filtered.length ? (
+        <EmptyResults
+          message={emptyMessage}
+          action="전체 유물 보기"
+          onReset={onReset}
+        />
+      ) : (
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {filtered.map((item) => {
+            const isSelected = hasSidebar && activeRelic?.id === item.id;
+            return (
+              <li key={item.id}>
+                <button
+                  type="button"
+                  data-relic-id={item.id}
+                  aria-pressed={hasSidebar ? isSelected : undefined}
+                  aria-haspopup={hasSidebar ? undefined : "dialog"}
+                  onClick={() => onSelectRelic(item.id)}
+                  className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
+                    isSelected
+                      ? "relative before:absolute before:inset-y-2 before:start-0 before:border-s-4 before:border-highlight border-highlight bg-linear-to-b from-[#23375c] to-[#131d2e] shadow-[inset_0_1px_0_#fff1be2e,0_0_12px_#e6ac5b2b]"
+                      : "border-[#b9995cb3] bg-[#101927cc] hover:border-highlight hover:bg-[#162338dd]"
+                  }`}
+                >
+                  <Image
+                    src={`/lor/relics/${item.id}.png`}
+                    alt=""
+                    width={56}
+                    height={56}
+                    unoptimized
+                    className="size-14 shrink-0 object-contain"
+                  />
+                  <span className="block min-w-0 flex-1">
+                    <span className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1">
+                      <strong className="leading-snug font-bold text-[#fff0d6]">
+                        {item.name}
+                      </strong>
+                      <span
+                        className={`shrink-0 text-[0.8125rem] font-semibold tabular-nums ${
+                          item.champions.length > 0
+                            ? "text-[#edbc64]"
+                            : "text-muted"
+                        }`}
+                      >
+                        {item.champions.length > 0
+                          ? `추천 ${item.champions.length}명`
+                          : "추천 없음"}
+                      </span>
+                    </span>
+                    <span
+                      className={`mt-0.5 block text-[0.8125rem] font-semibold ${rarityTextColors[item.rarity]}`}
+                    >
+                      {rarityLabels[item.rarity]}
+                    </span>
+                    <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
+                      <EffectText text={item.effect} />
+                    </span>
+                    <span className="mt-2 block text-sm font-semibold text-accent lg:hidden">
+                      상세 보기 <span aria-hidden="true">›</span>
+                    </span>
+                  </span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
+  );
+}

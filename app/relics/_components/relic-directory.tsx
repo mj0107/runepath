@@ -1,221 +1,24 @@
 "use client";
 
-import { EffectText } from "@/app/_components/guide-text/keyword-icon";
-import Image from "next/image";
-import Link from "next/link";
-import { useSearchParams } from "next/navigation";
-import {
-  useEffect,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-  useState,
-  useSyncExternalStore,
-} from "react";
-import {
-  CatalogControls,
-  EmptyResults,
-} from "@/app/_components/catalog-controls";
+import { useEffect, useMemo, useRef } from "react";
 import { SiteHeader } from "@/app/_components/site-header";
-import { Dialog } from "@/app/_components/dialog";
 import { SiteFooter } from "@/app/_components/site-footer";
-import { championThumbnail, currentPatch } from "@/app/catalog";
-import {
-  buildRelicUrl,
-  filterAndSortRelics,
-  parseRelicParams,
-  rarityLabels,
-  rarityOrder,
-  rarityTextColors,
-  type RelicEntry,
-  type RelicRarity,
-  type RelicSort,
-} from "../helpers";
+import { currentPatch } from "@/app/catalog";
+import { filterAndSortRelics, type RelicEntry } from "../helpers";
+import { RelicControls, type RelicControlsProps } from "./relic-controls";
+import { RelicDetailContent } from "./relic-detail";
+import { RelicList } from "./relic-list";
+import { RelicDialog } from "./relic-dialog";
+import { useRelicDirectory } from "./use-relic-directory";
 
 const noop = () => {};
-
-function RelicDetailContent({
-  relic,
-  relicNames,
-  hideTitle = false,
-}: {
-  relic: RelicEntry;
-  relicNames: Record<string, string>;
-  hideTitle?: boolean;
-}) {
-  return (
-    <div className="space-y-4">
-      <div className="flex items-start gap-3.5">
-        <Image
-          src={`/lor/relics/${relic.id}.png`}
-          alt=""
-          width={64}
-          height={64}
-          unoptimized
-          className="size-16 shrink-0 object-contain"
-        />
-        <div className="min-w-0 flex-1">
-          {!hideTitle && (
-            <h2 className="text-xl font-bold text-balance text-[#ffe2aa]">
-              {relic.name}
-            </h2>
-          )}
-          <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.8125rem]">
-            <span className={`font-semibold ${rarityTextColors[relic.rarity]}`}>
-              {rarityLabels[relic.rarity]}
-            </span>
-            <span className="text-[#edbc64] tabular-nums">
-              {relic.champions.length > 0
-                ? `추천 챔피언 ${relic.champions.length}명`
-                : "추천 조합 없음"}
-            </span>
-          </div>
-          <p className="mt-2.5 text-[0.9375rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ddd9d6]">
-            <EffectText text={relic.effect} />
-          </p>
-        </div>
-      </div>
-
-      <div className="border-t border-[#d6ad6633] pt-4">
-        <h3 className="mb-3 text-base font-bold text-heading">
-          이 유물을 쓰는 챔피언
-        </h3>
-        {relic.champions.length === 0 ? (
-          <p className="rounded-[2px] border border-[#b9995c33] bg-[#10192599] px-4 py-5 text-center text-sm text-pretty break-keep text-muted">
-            현재 등록된 추천 조합에 포함된 챔피언이 없습니다.
-          </p>
-        ) : (
-          <ul className="space-y-2.5">
-            {relic.champions.map((champ) => (
-              <li key={champ.id}>
-                <Link
-                  href={`/champions/${champ.slug}#relics`}
-                  className="block rounded-[2px] border border-[#b9995c99] bg-[#131e30b3] p-3 transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#1a2942cc]"
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="relative size-11 shrink-0 overflow-hidden rounded-full border border-edge bg-[#141219]">
-                      <Image
-                        src={championThumbnail(champ.id, 384)}
-                        alt=""
-                        fill
-                        unoptimized
-                        className="object-cover outline outline-offset-[-1px] outline-white/10"
-                        style={{ objectPosition: `${champ.focus}% center` }}
-                      />
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-baseline justify-between gap-x-2">
-                        <span className="font-bold text-[#f4bf51]">
-                          {champ.name}
-                        </span>
-                        <span className="text-[0.8125rem] text-muted">
-                          {champ.region}
-                        </span>
-                      </div>
-                      <ul className="mt-1.5 space-y-2">
-                        {champ.builds.map((build, idx) => (
-                          <li
-                            key={`${build.title}-${idx}`}
-                            className="border-t border-[#b9995c26] pt-1.5 first:border-0 first:pt-0"
-                          >
-                            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-sm">
-                              <span className="font-semibold text-[#eee4d4]">
-                                {build.title}
-                              </span>
-                              {build.count > 1 && (
-                                <span className="rounded-[2px] border border-[#f0ca8088] bg-[#324c7e66] px-1.5 py-0.5 text-xs font-bold text-[#ffdc90] tabular-nums">
-                                  ×{build.count}
-                                </span>
-                              )}
-                              {build.choice && (
-                                <span className="rounded-[2px] border border-[#d3af6e66] bg-[#19394f66] px-1.5 py-0.5 text-xs font-medium text-[#e6c78c]">
-                                  {build.choice.repeatable
-                                    ? "선택 · 중복 가능"
-                                    : "선택"}
-                                </span>
-                              )}
-                            </div>
-                            {build.condition && (
-                              <p className="mt-0.5 text-[0.8125rem] text-muted">
-                                {build.condition}
-                              </p>
-                            )}
-                            <div className="mt-1.5 flex items-center gap-1.5">
-                              {build.slots.map((slotId, slotIdx) => {
-                                const isCurrent = slotId === relic.id;
-                                const slotName = relicNames[slotId] ?? slotId;
-                                return (
-                                  <span
-                                    key={`${slotId}-${slotIdx}`}
-                                    title={slotName}
-                                    className={`inline-flex size-7 items-center justify-center rounded-[2px] border ${
-                                      isCurrent
-                                        ? "border-highlight bg-[#324c7e88]"
-                                        : "border-[#b9995c44] bg-[#0e1624aa] opacity-80"
-                                    }`}
-                                  >
-                                    <Image
-                                      src={`/lor/relics/${slotId}.png`}
-                                      alt={slotName}
-                                      width={22}
-                                      height={22}
-                                      unoptimized
-                                      className="size-5.5 object-contain"
-                                    />
-                                  </span>
-                                );
-                              })}
-                            </div>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
-    </div>
-  );
-}
-
-type ViewProps = {
+type ViewProps = RelicControlsProps & {
   hasSidebar: boolean;
-  items: readonly RelicEntry[];
   relicNames: Record<string, string>;
-  query: string;
-  rarity: RelicRarity | "";
-  sort: RelicSort;
   selectedId: string;
   scrollTargetId?: string;
-  onUpdateFilters: (
-    nextQuery: string,
-    nextRarity: RelicRarity | "",
-    nextSort: RelicSort,
-  ) => void;
-  onSearchBlur?: () => void;
   onSelectRelic: (id: string) => void;
-  onReset: () => void;
 };
-
-const splitView = "(min-width: 1024px)";
-
-function watchLayout(update: () => void) {
-  const query = window.matchMedia(splitView);
-  query.addEventListener("change", update);
-  return () => query.removeEventListener("change", update);
-}
-
-const sortLabels: Record<RelicSort, string> = {
-  popular: "추천순",
-  name: "이름순",
-};
-
-const chipBase =
-  "filter-check inline-flex min-h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm";
-
 function RelicDirectoryView({
   hasSidebar,
   items,
@@ -233,24 +36,12 @@ function RelicDirectoryView({
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!scrollTargetId || !window.matchMedia(splitView).matches) return;
+    if (!scrollTargetId || !hasSidebar) return;
     const el = listRef.current?.querySelector<HTMLElement>(
       `[data-relic-id="${scrollTargetId}"]`,
     );
     el?.scrollIntoView({ block: "nearest" });
-  }, [scrollTargetId]);
-
-  const rarityCounts = useMemo(() => {
-    const counts: Record<RelicRarity, number> = {
-      Epic: 0,
-      Rare: 0,
-      Common: 0,
-    };
-    for (const item of items) {
-      counts[item.rarity] += 1;
-    }
-    return counts;
-  }, [items]);
+  }, [scrollTargetId, hasSidebar]);
 
   const filtered = useMemo(
     () => filterAndSortRelics(items, query, rarity, sort),
@@ -265,27 +56,6 @@ function RelicDirectoryView({
       filtered[0]
     );
   }, [filtered, items, selectedId]);
-
-  const trimmedQuery = query.trim();
-  const rarityLabel = rarity ? rarityLabels[rarity] : "";
-  const emptyMessage =
-    rarityLabel && trimmedQuery
-      ? `‘${rarityLabel}’ 등급에서 ‘${trimmedQuery}’에 해당하는 유물이 없습니다.`
-      : trimmedQuery
-        ? `‘${trimmedQuery}’에 해당하는 유물이 없습니다.`
-        : rarityLabel
-          ? `‘${rarityLabel}’ 등급에 해당하는 유물이 없습니다.`
-          : "조건에 맞는 유물이 없습니다.";
-
-  const hasFilter = Boolean(query || rarity || sort !== "popular");
-
-  function changeFilters(
-    nextQuery: string,
-    nextRarity: RelicRarity | "",
-    nextSort: RelicSort,
-  ) {
-    onUpdateFilters(nextQuery, nextRarity, nextSort);
-  }
 
   return (
     <div className="catalog-shell">
@@ -308,167 +78,26 @@ function RelicDirectoryView({
             </p>
           </div>
 
-          <section
-            aria-label="유물 검색 및 필터"
-            className="rounded-[3px] border border-[#b9995c66] bg-[#0b1420cc] p-4 shadow-[inset_0_1px_0_#fff1be14,0_8px_20px_#0004] desktop:p-5"
-          >
-            <CatalogControls
-              query={query}
-              onQuery={(value) => changeFilters(value, rarity, sort)}
-              onSearchBlur={onSearchBlur}
-              placeholder="이름 또는 효과 검색"
-              label="유물 이름, 효과 검색"
-              sort={sort}
-              sortLabels={sortLabels}
-              onSort={(value) => changeFilters(query, rarity, value)}
-            />
-            <div className="mt-4">
-              <p
-                id="filter-rarity-label"
-                className="mb-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm"
-              >
-                등급
-              </p>
-              <div
-                role="group"
-                aria-labelledby="filter-rarity-label"
-                className="flex flex-wrap items-center gap-1.5"
-              >
-                <button
-                  type="button"
-                  aria-pressed={!rarity}
-                  onClick={() => changeFilters(query, "", sort)}
-                  className={chipBase}
-                >
-                  <span>전체</span>
-                  <span
-                    className={`text-[0.8125rem] tabular-nums ${
-                      !rarity ? "text-accent" : "text-muted"
-                    }`}
-                  >
-                    {items.length}
-                  </span>
-                </button>
-                {rarityOrder.map((key) => {
-                  const selected = rarity === key;
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      aria-pressed={selected}
-                      onClick={() =>
-                        changeFilters(query, selected ? "" : key, sort)
-                      }
-                      className={chipBase}
-                    >
-                      <span className={selected ? "" : rarityTextColors[key]}>
-                        {rarityLabels[key]}
-                      </span>
-                      <span
-                        className={`text-[0.8125rem] tabular-nums ${
-                          selected ? "text-accent" : "text-muted"
-                        }`}
-                      >
-                        {rarityCounts[key]}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          </section>
-
-          <div className="mt-4 mb-3 flex min-h-9 flex-wrap items-center justify-between gap-2">
-            <p
-              role="status"
-              aria-live="polite"
-              className="text-sm font-medium text-muted tabular-nums"
-            >
-              유물{" "}
-              <span className="font-bold text-accent">{filtered.length}</span>개
-            </p>
-            {hasFilter ? (
-              <button
-                type="button"
-                onClick={onReset}
-                className="inline-flex min-h-9 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-3 py-1 text-[0.8125rem] font-semibold text-parchment transition-colors hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title desktop:text-sm"
-              >
-                필터 초기화
-              </button>
-            ) : null}
-          </div>
-
+          <RelicControls
+            items={items}
+            query={query}
+            rarity={rarity}
+            sort={sort}
+            onUpdateFilters={onUpdateFilters}
+            onSearchBlur={onSearchBlur}
+            onReset={onReset}
+            resultCount={filtered.length}
+          />
           <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px] xl:grid-cols-[minmax(0,1fr)_420px]">
-            <section aria-label="유물 목록" className="min-w-0">
-              {!filtered.length ? (
-                <EmptyResults
-                  message={emptyMessage}
-                  action="전체 유물 보기"
-                  onReset={onReset}
-                />
-              ) : (
-                <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                  {filtered.map((item) => {
-                    const isSelected =
-                      hasSidebar && activeRelic?.id === item.id;
-                    return (
-                      <li key={item.id}>
-                        <button
-                          type="button"
-                          data-relic-id={item.id}
-                          aria-pressed={hasSidebar ? isSelected : undefined}
-                          aria-haspopup={hasSidebar ? undefined : "dialog"}
-                          onClick={() => onSelectRelic(item.id)}
-                          className={`flex h-full w-full items-start gap-3 rounded-[2px] border p-3.5 text-start transition-[background-color,border-color,box-shadow] duration-150 ease-out ${
-                            isSelected
-                              ? "relative before:absolute before:inset-y-2 before:start-0 before:border-s-4 before:border-highlight border-highlight bg-linear-to-b from-[#23375c] to-[#131d2e] shadow-[inset_0_1px_0_#fff1be2e,0_0_12px_#e6ac5b2b]"
-                              : "border-[#b9995cb3] bg-[#101927cc] hover:border-highlight hover:bg-[#162338dd]"
-                          }`}
-                        >
-                          <Image
-                            src={`/lor/relics/${item.id}.png`}
-                            alt=""
-                            width={56}
-                            height={56}
-                            unoptimized
-                            className="size-14 shrink-0 object-contain"
-                          />
-                          <span className="block min-w-0 flex-1">
-                            <span className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1">
-                              <strong className="leading-snug font-bold text-[#fff0d6]">
-                                {item.name}
-                              </strong>
-                              <span
-                                className={`shrink-0 text-[0.8125rem] font-semibold tabular-nums ${
-                                  item.champions.length > 0
-                                    ? "text-[#edbc64]"
-                                    : "text-muted"
-                                }`}
-                              >
-                                {item.champions.length > 0
-                                  ? `추천 ${item.champions.length}명`
-                                  : "추천 없음"}
-                              </span>
-                            </span>
-                            <span
-                              className={`mt-0.5 block text-[0.8125rem] font-semibold ${rarityTextColors[item.rarity]}`}
-                            >
-                              {rarityLabels[item.rarity]}
-                            </span>
-                            <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
-                              <EffectText text={item.effect} />
-                            </span>
-                            <span className="mt-2 block text-sm font-semibold text-accent lg:hidden">
-                              상세 보기 <span aria-hidden="true">›</span>
-                            </span>
-                          </span>
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </section>
+            <RelicList
+              filtered={filtered}
+              activeRelic={activeRelic}
+              hasSidebar={hasSidebar}
+              query={query}
+              rarity={rarity}
+              onSelectRelic={onSelectRelic}
+              onReset={onReset}
+            />
 
             <aside
               aria-label="유물 상세 및 추천 챔피언"
@@ -526,133 +155,20 @@ export function RelicDirectory({
   items: readonly RelicEntry[];
   relicNames: Record<string, string>;
 }) {
-  const searchParams = useSearchParams();
-  const validIds = useMemo(
-    () => new Set(items.map((item) => item.id)),
-    [items],
-  );
-  const parsed = parseRelicParams(searchParams, validIds);
-  const [draftQuery, setDraftQuery] = useState<string | null>(null);
-  const hasSidebar = useSyncExternalStore(
-    watchLayout,
-    () => window.matchMedia(splitView).matches,
-    () => false,
-  );
-  const query = draftQuery ?? parsed.query;
-  const rarity = parsed.rarity;
-  const sort = parsed.sort;
-  const selectedId = parsed.relic;
-  const dialogRef = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    function handlePopState() {
-      setDraftQuery(null);
-    }
-    window.addEventListener("popstate", handlePopState);
-    return () => window.removeEventListener("popstate", handlePopState);
-  }, []);
-
-  const modalRelic = !hasSidebar && selectedId
-    ? items.find((item) => item.id === selectedId)
-    : undefined;
-
-  useLayoutEffect(() => {
-    const dialog = dialogRef.current;
-    if (modalRelic && dialog && !dialog.open) dialog.showModal();
-  }, [modalRelic]);
-
-  useLayoutEffect(() => {
-    return () => {
-      setDraftQuery(null);
-    };
-  }, []);
-
-  function syncUrl(
-    nextQuery: string,
-    nextRarity: RelicRarity | "",
-    nextSort: RelicSort,
-    nextRelic: string,
-  ) {
-    const nextUrl = buildRelicUrl(
-      {
-        query: nextQuery,
-        rarity: nextRarity,
-        sort: nextSort,
-        relic: nextRelic,
-      },
-      window.location.search,
-    );
-    if (nextUrl !== window.location.pathname + window.location.search) {
-      window.history.replaceState(null, "", nextUrl);
-    }
-  }
-
-  function handleUpdateFilters(
-    nextQuery: string,
-    nextRarity: RelicRarity | "",
-    nextSort: RelicSort,
-  ) {
-    if (nextQuery !== query) {
-      setDraftQuery(nextQuery);
-    }
-    syncUrl(
-      nextQuery,
-      nextRarity,
-      nextSort,
-      nextRarity !== rarity || nextQuery !== query ? "" : selectedId,
-    );
-  }
-
-  function handleSearchBlur() {
-    if (draftQuery !== null && draftQuery.trim() === parsed.query) {
-      setDraftQuery(null);
-    }
-  }
-
-  function handleSelectRelic(id: string) {
-    syncUrl(query, rarity, sort, id);
-  }
-
-  function handleReset() {
-    setDraftQuery(null);
-    syncUrl("", "", "popular", "");
-  }
-
-  function handleDialogClose() {
-    if (!window.matchMedia(splitView).matches) {
-      syncUrl(query, rarity, sort, "");
-    }
-  }
-
+  const { modalRelic, handleDialogClose, viewProps } = useRelicDirectory(items);
   return (
     <>
       <RelicDirectoryView
-        hasSidebar={hasSidebar}
         items={items}
         relicNames={relicNames}
-        query={query}
-        rarity={rarity}
-        sort={sort}
-        selectedId={selectedId}
-        scrollTargetId={parsed.relic}
-        onUpdateFilters={handleUpdateFilters}
-        onSearchBlur={handleSearchBlur}
-        onSelectRelic={handleSelectRelic}
-        onReset={handleReset}
+        {...viewProps}
       />
       {modalRelic && (
-        <Dialog
-          ref={dialogRef}
-          title={modalRelic.name}
+        <RelicDialog
+          relic={modalRelic}
+          relicNames={relicNames}
           onClose={handleDialogClose}
-          widthClass="w-[min(94vw,520px)]"
-        >
-          <RelicDetailContent
-            relic={modalRelic}
-            relicNames={relicNames}
-            hideTitle
-          />
-        </Dialog>
+        />
       )}
     </>
   );
