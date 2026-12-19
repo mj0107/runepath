@@ -1,5 +1,6 @@
 "use client";
 import { ConstellationMap } from "./constellation-map";
+import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import { GuideText, useSelectedStar } from "./guide-text";
 import { resourceIcons } from "@/app/resource-icons";
 import Image from "next/image";
@@ -204,7 +205,11 @@ export function Constellation({
                     : "invisible col-start-1 row-start-1"
                 }
               >
-                {selected === i ? <GuideText text={effect} inConstellation /> : effect}
+                {selected === i ? (
+                  <GuideText text={effect} inConstellation preferKeywords />
+                ) : (
+                  <EffectText text={effect} />
+                )}
               </p>
             ))}
           </div>

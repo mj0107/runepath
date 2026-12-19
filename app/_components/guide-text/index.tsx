@@ -1,7 +1,7 @@
 "use client";
 import { Term } from "./term";
-import { createGlossary } from "@/content/glossary";
-const common = createGlossary();
+import type { createGlossary } from "@/content/glossary";
+import { common } from "./keyword-icon";
 
 export function GuideText({
   text,
@@ -33,6 +33,7 @@ export function GuideText({
             key={part + i}
             entry={entry}
             label={part}
+            showIcon={preferKeywords}
             onSelectPower={onSelectPower}
           />
         ) : (

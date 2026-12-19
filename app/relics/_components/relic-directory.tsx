@@ -1,5 +1,6 @@
 "use client";
 
+import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -70,7 +71,7 @@ function RelicDetailContent({
             </span>
           </div>
           <p className="mt-2.5 text-[0.9375rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ddd9d6]">
-            {relic.effect}
+            <EffectText text={relic.effect} />
           </p>
         </div>
       </div>
@@ -458,7 +459,7 @@ function RelicDirectoryView({
                               {rarityLabels[item.rarity]}
                             </span>
                             <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
-                              {item.effect}
+                              <EffectText text={item.effect} />
                             </span>
                             <span className="mt-2 block text-sm font-semibold text-accent lg:hidden">
                               상세 보기 <span aria-hidden="true">›</span>

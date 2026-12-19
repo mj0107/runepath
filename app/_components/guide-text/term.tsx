@@ -5,15 +5,19 @@ import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { Entry } from "@/content/glossary";
 
+import { EffectText, KeywordIcon } from "./keyword-icon";
+
 let closeActive: (() => void) | null = null;
 
 export function Term({
   entry,
   label,
+  showIcon,
   onSelectPower,
 }: {
   entry: Entry;
   label: string;
+  showIcon: boolean;
   onSelectPower?: (index: number) => void;
 }) {
   const id = useId();
@@ -162,6 +166,7 @@ export function Term({
           }
         }}
       >
+        {showIcon && entry.kind === "keyword" && <KeywordIcon name={entry.name} />}
         {label}
       </button>
       {position && (
@@ -219,9 +224,16 @@ export function Term({
                   {entry.star}성 별자리 능력
                 </span>
               )}
-              <strong className="block text-heading">{entry.name}</strong>
+              <strong className="block text-heading">
+                {entry.kind === "keyword" && <KeywordIcon name={entry.name} />}
+                {entry.name}
+              </strong>
               <span className="block whitespace-pre-line">
-                {entry.description}
+                {entry.kind === "keyword" ? (
+                  entry.description
+                ) : (
+                  <EffectText text={entry.description} />
+                )}
               </span>
             </>
           )}

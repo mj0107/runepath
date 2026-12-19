@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+    <g>
+        <ellipse ry="5.155071369272539" rx="14.49396646909452" cy="22.350449356559274" cx="16.000000553072933" stroke-width="1.5" stroke="#3795e7" fill="none"/>
+        <ellipse stroke-dasharray="2,2" ry="5.155071369272539" rx="14.49396646909452" cy="21.603337845838464" cx="16.000000553072933" stroke-width="1.5" stroke="#5fd4f4" fill="none"/>
+        <ellipse ry="5.155071369272539" rx="12.999743447652897" cy="16.37355483916911" cx="16.000000553072933" stroke-width="1.5" stroke="#3795e7" fill="none"/>
+        <ellipse stroke-dasharray="2,2" ry="5.155071369272539" rx="12.999743447652897" cy="15.626443328448296" cx="16.000000553072933" stroke-width="1.5" stroke="#5fd4f4" fill="none"/>
+        <ellipse ry="5.155071369272539" rx="11.505520426211273" cy="10.396661537590779" cx="16.000000553072933" stroke-width="1.5" stroke="#3795e7" fill="none"/>
+        <ellipse stroke-dasharray="2,2" ry="5.155071369272539" rx="11.505520426211273" cy="9.649550026869967" cx="16.000000553072933" stroke-width="1.5" stroke="#5fd4f4" fill="none"/>
+    </g>
+</svg>
