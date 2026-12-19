@@ -182,6 +182,7 @@ function RelicDetailContent({
 }
 
 type ViewProps = {
+  hasSidebar: boolean;
   items: readonly RelicEntry[];
   relicNames: Record<string, string>;
   query: string;
@@ -216,6 +217,7 @@ const chipBase =
   "filter-check inline-flex min-h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm";
 
 function RelicDirectoryView({
+  hasSidebar,
   items,
   relicNames,
   query,
@@ -264,11 +266,6 @@ function RelicDirectoryView({
     );
   }, [filtered, items, selectedId]);
 
-  const hasSidebar = useSyncExternalStore(
-    watchLayout,
-    () => window.matchMedia(splitView).matches,
-    () => false,
-  );
   const trimmedQuery = query.trim();
   const rarityLabel = rarity ? rarityLabels[rarity] : "";
   const emptyMessage =
@@ -482,7 +479,7 @@ function RelicDirectoryView({
                   ? `${activeRelic.name} 선택됨, 추천 챔피언 ${activeRelic.champions.length}명`
                   : ""}
               </span>
-              {activeRelic && (
+              {hasSidebar && activeRelic && (
                 <div className="thin-scrollbar max-h-[calc(100dvh-var(--header-h)-3rem)] overflow-y-auto overscroll-contain rounded-[3px] border border-[#b9995c66] bg-[#0e1726ee] p-5 shadow-[0_8px_28px_#0005]">
                   <RelicDetailContent
                     relic={activeRelic}
@@ -508,6 +505,7 @@ export function RelicDirectoryFallback({
 }) {
   return (
     <RelicDirectoryView
+      hasSidebar={false}
       items={items}
       relicNames={relicNames}
       query=""
@@ -535,7 +533,11 @@ export function RelicDirectory({
   );
   const parsed = parseRelicParams(searchParams, validIds);
   const [draftQuery, setDraftQuery] = useState<string | null>(null);
-  const [mobileDialogId, setMobileDialogId] = useState("");
+  const hasSidebar = useSyncExternalStore(
+    watchLayout,
+    () => window.matchMedia(splitView).matches,
+    () => false,
+  );
   const query = draftQuery ?? parsed.query;
   const rarity = parsed.rarity;
   const sort = parsed.sort;
@@ -545,28 +547,23 @@ export function RelicDirectory({
   useEffect(() => {
     function handlePopState() {
       setDraftQuery(null);
-      setMobileDialogId("");
     }
     window.addEventListener("popstate", handlePopState);
     return () => window.removeEventListener("popstate", handlePopState);
   }, []);
 
-  useEffect(() => {
-    if (
-      parsed.relic &&
-      !window.matchMedia(splitView).matches &&
-      !dialogRef.current?.open
-    ) {
-      dialogRef.current?.showModal();
-    }
-  }, [parsed.relic]);
+  const modalRelic = !hasSidebar && selectedId
+    ? items.find((item) => item.id === selectedId)
+    : undefined;
 
   useLayoutEffect(() => {
     const dialog = dialogRef.current;
+    if (modalRelic && dialog && !dialog.open) dialog.showModal();
+  }, [modalRelic]);
+
+  useLayoutEffect(() => {
     return () => {
-      dialog?.close();
       setDraftQuery(null);
-      setMobileDialogId("");
     };
   }, []);
 
@@ -614,32 +611,23 @@ export function RelicDirectory({
 
   function handleSelectRelic(id: string) {
     syncUrl(query, rarity, sort, id);
-    if (!window.matchMedia(splitView).matches) {
-      setMobileDialogId(id);
-      dialogRef.current?.showModal();
-    }
   }
 
   function handleReset() {
     setDraftQuery(null);
-    setMobileDialogId("");
     syncUrl("", "", "popular", "");
   }
 
   function handleDialogClose() {
-    setMobileDialogId("");
     if (!window.matchMedia(splitView).matches) {
       syncUrl(query, rarity, sort, "");
     }
   }
 
-  const modalRelic =
-    items.find((item) => item.id === (selectedId || mobileDialogId)) ??
-    items[0];
-
   return (
     <>
       <RelicDirectoryView
+        hasSidebar={hasSidebar}
         items={items}
         relicNames={relicNames}
         query={query}
@@ -652,20 +640,20 @@ export function RelicDirectory({
         onSelectRelic={handleSelectRelic}
         onReset={handleReset}
       />
-      <Dialog
-        ref={dialogRef}
-        title={modalRelic?.name ?? "유물 정보"}
-        onClose={handleDialogClose}
-        widthClass="w-[min(94vw,520px)]"
-      >
-        {modalRelic && (
+      {modalRelic && (
+        <Dialog
+          ref={dialogRef}
+          title={modalRelic.name}
+          onClose={handleDialogClose}
+          widthClass="w-[min(94vw,520px)]"
+        >
           <RelicDetailContent
             relic={modalRelic}
             relicNames={relicNames}
             hideTitle
           />
-        )}
-      </Dialog>
+        </Dialog>
+      )}
     </>
   );
 }
