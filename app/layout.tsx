@@ -17,6 +17,7 @@ const ibmPlexSansKr = IBM_Plex_Sans_KR({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://www.runepath.info"),
   title: "챔피언 목록 | runepath",
   icons: { icon: "/runepath.svg" },
   description:
