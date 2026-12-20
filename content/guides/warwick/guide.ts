@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "작은 피해를 여러 번 주세요",
       intro:
@@ -44,7 +44,8 @@ export default edition(
     builds: [
       {
         title: "잔인한 실험 / 천상의 지팡이",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "잔인한 실험으로 워윅이 피해를 1 입은 뒤 적을 처치하면 체력을 회복합니다. 공격 토큰이 없을 때 그 라운드에 처음 회복하면 천상의 지팡이로 결집합니다." },
         slots: ["R0122", "R0153", "R0060"],
         tip: "잔인한 실험과 그림자의 사도의 소환 피해로 피해 횟수를 빠르게 채워 아군 공격력을 키우세요. 6성 처치 회복으로 워윅의 체력이 회복되면 천상의 지팡이의 결집이 발동해 추가 공격까지 이어 갈 수 있습니다.",
       },
