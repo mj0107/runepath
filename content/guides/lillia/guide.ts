@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/lillia.json";
 import relicGuide from "@/content/sources/runeterra-relics/lillia.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "잠든 아군의 소환 효과를 다시 쓰세요",
       intro:
@@ -46,6 +55,17 @@ export default edition(
         tip: "불필요한 카드를 줄여 덱을 가볍게 유지하세요. 릴리아가 깨어날 때마다 수호자의 보주 두 개의 서사급 아이템이 핵심 카드에 몰립니다.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 라운드 첫 카드가 복사돼 릴리아 전개와 수면 주문을 두 배로 돌리기 좋습니다."),
+      pickPower("P0084", "피어나는 봉오리 등 생성된 카드 비용이 줄어 아군을 재우고 깨우는 회전이 빨라집니다.", true),
+      pickPower("P0069", "영혼으로 공격력 5를 넘긴 아군이 수면에서 깨어날 때마다 최약인 적을 타격합니다.", true),
+      pickPower("P0062", "릴리아를 낼 때 하루살이 복사본이 소환돼 소환 효과와 유물 발동을 한 번 더 챙깁니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나가 차올라 피어나는 봉오리와 방어 주문을 꾸준히 쓸 수 있습니다."),
+      pickPower("P0113", "주문 비용이 줄어 수면 주문과 뇌진탕 유발자를 가볍게 운용할 수 있습니다."),
+      pickPower("P0116", "수면에서 깨어나는 아군에게 매번 무작위 키워드가 붙어 전장 유지력이 올라갑니다."),
+    ],
+    powersNote: "방어 직전에 마지막 방어 유닛을 재우는 능력이나 플레이어가 생성한 카드 비용을 올리는 저주 효과는 릴리아의 회전율을 떨어뜨리므로 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
