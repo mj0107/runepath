@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/norra.json";
 import relicGuide from "@/content/sources/runeterra-relics/norra.json";
 import regional from "@/content/sources/dcinside/652163.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "차원문이 열릴 자리를 비우세요",
       intro:
@@ -46,6 +55,17 @@ export default edition(
         tip: "노라 오른쪽에 추종자를 두고 공격하면 유령 가위가 하루살이 복사본을 소환해 3성 +3|+1 강화를 바로 받습니다. 이어서 형태변환기의 변신과 타락한 별 조각의 흡수까지 한 번에 연결돼 노라가 빠르게 강해집니다.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 라운드 첫 카드를 복사해 노라와 차원문·뽑기 카드를 한 번에 두 번씩 돌릴 수 있습니다.", true),
+      pickPower("P0090", "환영 선물과 함께 집으면 소환되는 차원문 아군 전부의 체급이 크게 올라갑니다.", true),
+      pickPower("P0116", "차원문으로 계속 소환되는 아군마다 무작위 키워드가 붙어 진화와 시너지가 뛰어납니다.", true),
+      pickPower("P0075", "매 라운드 마나 보석이 늘어 기본 비용 4 이상 카드로 차원문을 더 빠르게 심을 수 있습니다."),
+      pickPower("P0067", "시작 마나가 늘어 1라운드부터 노라와 뽑기 카드를 여유롭게 전개합니다."),
+      pickPower("P0062", "노라의 하루살이 복사본이 소환돼 생성 아군 수와 넥서스 타격 횟수를 함께 챙깁니다."),
+      pickPower("P0111", "매 라운드 회복되는 주문 마나로 뽑기·차원문 주문을 끊김 없이 사용합니다."),
+    ],
+    powersNote: "전장이 6칸 가득 차면 수수께끼 차원문이 열려도 아군이 소환되지 않으니 라운드 시작에 자동으로 유닛을 깔아 두는 능력은 자리를 비우기 어렵습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
