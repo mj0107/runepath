@@ -13,7 +13,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "초읽기가 짧은 명소부터 깨우세요",
       intro:
@@ -43,13 +43,15 @@ export default edition(
     builds: [
       {
         title: "얼음 무덤 / 수호자의 서약",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "게임을 시작할 때 서리방패 노예마다 아이템이 두 개씩 붙습니다. 유령 가위로 강화된 추종자를 복사해 함께 공격하세요." },
         slots: ["R0109", "R0064", "R0092"],
         tip: "얼음 무덤으로 리산드라를 보태고 공격할 때는 유령 가위를 낀 리산드라 오른쪽에 대형 추종자를 두세요. 하루살이 복사본이 공격 준비 상태로 함께 소환돼 전장을 빠르게 밀어붙일 수 있습니다.",
       },
       {
         title: "드레드웨이 추격포 / 드레드웨이 추격포",
-        condition: "3성 / 유물 슬롯 3개",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 3, reason: "드레드웨이 추격포 두 개로 경고 사격을 네 장 받습니다. 마나를 쓰지 않고 명소의 초읽기를 줄일 수 있습니다." },
         slots: ["R0021", "R0021", "R0007"],
         tip: "드레드웨이 추격포로 얻는 비용 0 경고 사격은 전장에 명소가 깔린 뒤 나눠 쓰세요. 주문마다 초읽기가 2라운드씩 줄어 거대 유닛을 빠르게 깨울 수 있습니다.",
       },
