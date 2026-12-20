@@ -58,7 +58,7 @@ const powersNote =
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "같은 이름의 유닛을 모아 공격하세요",
       intro:
@@ -88,13 +88,15 @@ export default edition(
     builds: [
       {
         title: "스웨인의 까마귀 군대 / 장전된 화약",
-        condition: "유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "공격력 합계가 10 이상이면 적 뒷줄에서 가장 강한 유닛을 처치합니다. 장전된 화약으로 암베사를 일찍 내서 공격에 보태세요." },
         slots: ["R0104", "R0065", "R0062"],
         tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스에 피해를 줘 장전된 화약의 약탈 조건을 바로 채웁니다. 비용이 줄어든 암베사를 일찍 꺼내 첫 공격부터 같은 이름 강화를 쌓으세요.",
       },
       {
         title: "찾아낸 행운 / 완성형 마공학 핵",
-        condition: "유물 슬롯 3개",
+        condition: "4성 추천 / 유물 슬롯 3개",
+        stage: { star: 4, reason: "완성형 마공학 핵이 만드는 업그레이드로 아군을 지정할 때마다 보호막도 함께 줄 수 있습니다." },
         slots: ["R0062", "R0125", "R0114"],
         tip: "칠흑의 방패가 부여하는 주문 방어막으로 암베사를 처치하려는 적 주문을 막아 내세요. 완성형 마공학 핵과 찾아낸 행운으로 암베사를 키우면 다음 공격까지 안정적으로 이어 갑니다.",
       },
