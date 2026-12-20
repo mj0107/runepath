@@ -1,11 +1,67 @@
 import { edition } from "../edition";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
+import powerGlossary from "@/content/glossary/powers.generated.json";
 import wiki from "@/content/sources/wiki/anivia.json";
 import relicGuide from "@/content/sources/runeterra-relics/anivia.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
-export default edition(
+const pickPower = (
+  id: keyof typeof powerGlossary,
+  note: string,
+  core = false,
+): PowerPick => {
+  const { name, effect, rarity } = powerGlossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
+export const powers: readonly PowerPick[] = [
+  pickPower(
+    "P0111",
+    "매 라운드 주문 마나를 채워 주므로 원소 주문을 꾸준히 사용해 각성을 앞당기고 초반 전장을 버티기 좋습니다.",
+    true,
+  ),
+  pickPower(
+    "P0113",
+    "원소 주문과 제거 주문의 비용이 줄어들어 한 라운드에 여러 장을 연달아 쓸 수 있습니다. 3성에서는 빈 마나 보석 확보 속도도 크게 빨라집니다.",
+    true,
+  ),
+  pickPower(
+    "P0326",
+    "애니비아의 공격 스킬과 원소 주문의 피해가 모두 2 늘어납니다. 6성 결정화로 공격력이 0이 된 적을 상대할 때는 늘어난 피해까지 두 배로 들어갑니다.",
+    true,
+  ),
+  pickPower(
+    "P0067",
+    "게임 시작부터 마나 보석이 하나 늘어나 애니비아 소환과 각성 시점을 한 라운드 앞당길 수 있습니다.",
+  ),
+  pickPower(
+    "P0137",
+    "매 라운드 최강인 적을 동상에 걸리게 해 얼음불사조 알이 깨어날 시간을 벌어 줍니다. 6성의 두 배 피해 조건도 안정적으로 채웁니다.",
+  ),
+  pickPower(
+    "P0324",
+    "원소 주문을 쓸 때마다 넥서스 체력을 2 회복하므로 마나를 모으는 동안 잃은 체력을 꾸준히 복구할 수 있습니다.",
+  ),
+  pickPower(
+    "P0223",
+    "직전에 쓴 핵심 원소 주문을 다음 라운드에 한 번 더 사용해 추가 드로우 없이도 마나 보석 확보와 필드 정리를 이어 갈 수 있습니다.",
+  ),
+];
+
+export const powersNote =
+  "애니비아와 원소 주문의 비용이 무거운 편이라 초반에 손패가 말리기 쉽습니다. 공격력 버프 위주 능력보다는 마나 보석, 주문 마나 회복, 주문 비용 감소, 동상 능력을 우선 고르세요.";
+
+const base = edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "원소 주문으로 각성을 앞당기세요",
       intro:
@@ -51,3 +107,13 @@ export default edition(
     },
   },
 );
+
+export default {
+  ...base,
+  references: {
+    ...base.references,
+    powers: [sources.riotPowers, wiki, relicGuide, regional],
+  },
+  powers,
+  powersNote,
+};
