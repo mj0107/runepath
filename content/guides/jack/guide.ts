@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/jack.json";
 import relicGuide from "@/content/sources/runeterra-relics/jack.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "마나를 먼저 쓴 뒤 동전을 나눠 쓰세요",
       intro: "공격 전에 마나를 여러 번 회복해 아군 전체의 공격력을 높이세요.",
@@ -45,6 +54,16 @@ export default edition(
         tip: "광전사의 죔쇠로 피해를 버틸 때마다 잭에게 +2|+2를 쌓으세요. 동전으로 회복한 마나는 대장군의 대책 챔피언 주문과 무덤지기의 삽으로 뽑은 일회용 카드에 쏟아부으면 됩니다.",
       },
     ],
+    powers: [
+      pickPower("P0075", "라운드마다 마나 보석이 늘어 한 라운드 마나 12 소비 조건을 빠르게 채우기 좋습니다."),
+      pickPower("P0599", "주문을 사용할 때마다 일회용 복사본이 생겨 동전과 저비용 주문을 연달아 돌릴 수 있습니다."),
+      pickPower("P0112", "매 라운드 결집해 2성 능력의 내기 결투를 자주 받고 잭의 타격 동전 수급을 이어 가기 좋습니다.", true),
+      pickPower("P0024", "라운드 첫 주문 사용 시 비용만큼 마나를 회복해 별 능력의 공격력 증가와 광역 피해를 바로 발동시킵니다."),
+      pickPower("P0111", "라운드 시작마다 주문 마나를 회복해 전투 초반부터 별 능력의 전체 공격력 증가와 광역 피해를 꾸준히 터뜨릴 수 있습니다.", true),
+      pickPower("P0830", "매 라운드 손에 동전이 추가되어 원하는 타이밍에 마나 회복 효과를 나눠 발동하기 편해집니다."),
+    ],
+    powersNote: "마나 회복 효과를 살리려면 마나가 가득 찬 상태에서 동전을 한꺼번에 쓰지 말고, 주문이나 유닛으로 마나를 먼저 쓴 뒤 동전을 나눠 사용하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
