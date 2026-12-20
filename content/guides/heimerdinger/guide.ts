@@ -18,7 +18,7 @@ function pickPower(id: string, note: string, core?: boolean): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "포탑을 놓을 자리를 비우세요",
       intro:
@@ -48,7 +48,8 @@ export default edition(
     builds: [
       {
         title: "방위 예산 / 그림자의 사도",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "게임 시작부터 공학 유닛이 전장에 나옵니다. 그림자의 사도로 하이머딩거의 비용을 줄일 때 이 유닛도 포함됩니다." },
         slots: ["R0118", "R0060", "R0046"],
         tip: "그림자의 사도로 작은 아군을 희생해 하이머딩거의 소환 비용을 줄이세요. 방위 예산으로 아군 넥서스에 강인함을 확보한 뒤 남은 마나로 신비로운 유성의 혜성 낙하를 써서 첫 포탑을 뽑으면 됩니다.",
       },
@@ -57,6 +58,13 @@ export default edition(
         condition: "유물 슬롯 3개",
         slots: ["R0048", "R0046", "R0045"],
         tip: "마나 보석 6개 이후 화학공학 복제기로 신비로운 유성의 혜성 낙하 같은 주문을 복제해 포탑을 둘씩 만드세요. 타락한 별 조각으로 오른쪽 포탑을 흡수하면 하이머딩거의 능력치와 다음 포탑 소환 자리를 함께 챙길 수 있습니다.",
+      },
+      {
+        title: "스웨인의 까마귀 군대 / 천벌자리의 보물",
+        condition: "5성 이전 / 유물 슬롯 3개",
+        stage: { star: 5, before: true, reason: "시작 마나가 부족해도 천벌자리의 보물 두 개로 하이머딩거의 비용을 4 줄일 수 있습니다." },
+        slots: ["R0104", "R0012", "R0012"],
+        tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스의 체력을 흡수해 약탈이 발동합니다. 첫 라운드에 하이머딩거를 낸 뒤 저비용 주문으로 포탑을 만드세요.",
       },
     ],
     powers: [
