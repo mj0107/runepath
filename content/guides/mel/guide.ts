@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/mel.json";
 import relicGuide from "@/content/sources/runeterra-relics/mel.json";
 import regional from "@/content/sources/dcinside/680508.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "체력이 낮은 적을 주문으로 마무리하세요",
       intro:
@@ -46,6 +55,16 @@ export default edition(
         tip: "사라진 양피지로 주문 마나를 채운 뒤 마나 보석이 6개에 닿으면 화학공학 복제기로 주문을 두 번씩 사용하세요. 첫 주문에 적이 바로 쓰러지면 두 번째 복제 주문이 대상을 잃을 수 있으니 체력이 넉넉한 적을 고르세요.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 턴 첫 주문을 복사해 멜의 레벨 업 조건을 빠르게 채우고 2성 피해량도 두 배로 쌓습니다.", true),
+      pickPower("P0113", "주문 비용이 1 줄어 빛의 세례 같은 반복 주문을 한 라운드에 여러 장 굴리기 좋습니다.", true),
+      pickPower("P0111", "라운드마다 주문 마나를 회복해 초반부터 주문 처치와 연쇄 피해를 안정적으로 노릴 수 있습니다.", true),
+      pickPower("P0114", "울부짖는 돌풍 같은 집중 주문을 두 번 사용해 적 핵심 유닛을 끊기 좋습니다."),
+      pickPower("P0059", "주문을 많이 사용하는 멜의 운영과 맞물려 적 넥서스 압박을 크게 높입니다."),
+      pickPower("P0104", "매 라운드 일회용 단검으로 체력이 낮은 적을 마무리해 3성 연쇄 피해를 터뜨리기 좋습니다."),
+    ],
+    powersNote: "첫 주문에 적이 바로 쓰러지면 복사된 주문이 대상을 잃을 수 있으니 체력이 넉넉한 적을 우선 노리세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
