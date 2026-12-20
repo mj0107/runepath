@@ -2,10 +2,19 @@ import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/nidalee.json";
 import relicGuide from "@/content/sources/runeterra-relics/nidalee.json";
 import regional from "@/content/sources/dcinside/680513.json";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
+
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
 
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "매복 비용까지 남겨 두세요",
       intro:
@@ -46,6 +55,15 @@ export default edition(
         tip: "사라진 양피지로 변신 마나를 넉넉히 확보하고 공격 토큰을 먼저 쓴 뒤 레벨 업하세요. 적 전체가 폭풍의 검으로 기절한 상태에서 크라운가드 유산의 결집까지 바로 이어져 일방적으로 마무리할 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 턴 처음 쓰는 카드를 복사해 수풀 소환·변신·주문을 한 번에 두 배로 굴릴 수 있습니다.", true),
+      pickPower("P0111", "라운드마다 주문 마나를 회복해 매복과 영리한 위장에 쓸 마나가 부족하지 않습니다.", true),
+      pickPower("P0062", "니달리를 낼 때 하루살이 복사본이 함께 소환돼 레벨 업 조건과 공격 화력을 빠르게 채웁니다."),
+      pickPower("P0090", "아군이 키워드마다 +1|+1을 얻어 여파·압도·선제공격과 함께 화력이 크게 불어납니다."),
+      pickPower("P0041", "모든 카드 비용이 2 감소해 수풀 소환과 변신을 같은 라운드에 몰아치기 편합니다."),
+    ],
+    powersNote: "아군이 하루살이로 변하거나 무작위 유닛으로 강제 변신하는 능력은 니달리의 레벨 업 흐름과 수풀 운영을 꼬이게 하므로 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
