@@ -59,6 +59,12 @@
     @apply w-[1em] fill-none stroke-current stroke-[2.5];
   }
 
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

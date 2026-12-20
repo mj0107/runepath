@@ -27,7 +27,11 @@ export const metadata = {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko" className={`${cinzel.variable} ${ibmPlexSansKr.variable}`}>
+    <html
+      lang="ko"
+      data-scroll-behavior="smooth"
+      className={`${cinzel.variable} ${ibmPlexSansKr.variable}`}
+    >
       <body>
         {children}
         <Analytics />
