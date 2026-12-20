@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/mordekaiser.json";
 import relicGuide from "@/content/sources/runeterra-relics/mordekaiser.json";
 import regional from "@/content/sources/dcinside/652162.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "희생할 아군과 돌아올 자리를 준비하세요",
       intro:
@@ -46,6 +55,38 @@ export default edition(
         tip: "아군을 미리 펼쳐 두면 그림자의 사도 효과로 모데카이저의 비용을 크게 줄일 수 있습니다. 다만 사용 시 다른 모든 아군에게 피해를 3 입히므로 수비할 유닛이 한꺼번에 비지 않게 체력과 부활 자리를 확인하세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0069",
+        "2성 효과로 부활한 아군에 +2|+0이 붙어 공격력 5 이상 조건을 쉽게 채우며, 되살아날 때마다 적을 타격해 사망 횟수와 필드 정리를 동시에 챙깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 사용하는 유닛이나 주문을 한 번 더 복사해 희생할 아군과 소환 효과를 두 배로 늘립니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "고비용인 모데카이저와 핵심 주문을 빠르게 꺼낼 수 있게 마나 보석을 매 라운드 늘려 줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0062",
+        "모데카이저를 낼 때 하루살이 복사본을 함께 소환해 부활 연계를 즉시 한 번 더 굴릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0067",
+        "시작 마나를 늘려 모데카이저가 전장에 나오는 타이밍을 앞당깁니다.",
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 1성 불멸 부여와 공격 시 흡수 효과를 더 자주 발동시킵니다.",
+      ),
+    ],
+    powersNote:
+      "아군을 자동으로 소환하는 능력이나 하루살이 복사본을 지나치게 많이 얹는 조합은 전장 6칸을 먼저 채워 부활할 아군이 사라지게 만들 수 있습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
