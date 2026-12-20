@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "강화된 유닛을 여럿 보내세요",
       intro: "공격력이 오른 아군으로 공격을 반복해 손에 있는 케일을 키우세요.",
@@ -43,7 +43,8 @@ export default edition(
     builds: [
       {
         title: "비밀 기술 / 정지 명령",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "케일의 공격력이 10 이상일 때 내면 모든 적을 타격합니다. 비밀 기술로 강화 주문의 효과를 두 배로 늘려 공격력을 먼저 올리세요." },
         slots: ["R0085", "R0108", "R0080"],
         tip: "비밀 기술로 주문 강화 수치를 두 배로 늘린 뒤 여러 아군에게 나눠 공격력을 올려 주세요. 내면의 야수의 압도와 정지 명령의 자유 공격이 더해지면 적 넥서스까지 그대로 뚫어 낼 수 있습니다.",
       },
