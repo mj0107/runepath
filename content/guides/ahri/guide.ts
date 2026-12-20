@@ -1,11 +1,66 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/ahri.json";
 import relicGuide from "@/content/sources/runeterra-relics/ahri.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
-export default edition(
+const pickPower = (
+  id: keyof typeof powerGlossary,
+  note: string,
+  core = false,
+): PowerPick => {
+  const { name, effect, rarity } = powerGlossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
+export const powers: readonly PowerPick[] = [
+  pickPower(
+    "P0075",
+    "매 라운드 마나 보석이 늘어 귀환시킨 아군을 다시 소환할 여유가 커집니다. 공격과 수비 템포를 모두 지키기 쉽습니다.",
+  ),
+  pickPower(
+    "P0074",
+    "매 턴 처음 사용하는 아군이나 주문이 복사됩니다. 저비용 유닛 순환과 영혼 누적 속도가 한 번에 빨라집니다.",
+  ),
+  pickPower(
+    "P0090",
+    "2성 전생의 속삭임으로 귀환 후에도 키워드가 유지되므로, 키워드를 쌓아 둔 아군이 다시 소환될수록 능력치가 크게 불어납니다.",
+  ),
+  pickPower(
+    "P0067",
+    "시작 마나가 1 늘어 1라운드부터 아리와 저비용 유닛을 함께 전개하거나 귀환 주문을 바로 쓰기 수월합니다.",
+  ),
+  pickPower(
+    "P0062",
+    "아리를 사용하면 하루살이 복사본이 함께 소환됩니다. 레벨 업 후 공격할 때 자리를 바꾸며 귀환과 타격 횟수를 빠르게 채울 수 있습니다.",
+    true,
+  ),
+  pickPower(
+    "P0113",
+    "매혹이나 모험 중 얻은 귀환 주문 비용이 줄어 한 라운드에 여러 번 아군을 돌리고 영혼을 쌓기 좋습니다.",
+    true,
+  ),
+  pickPower(
+    "P0111",
+    "매 라운드 주문 마나가 채워져 귀환 주문을 쓸 마나와 유닛을 다시 소환할 마나를 분리해 쓰기 편해집니다.",
+    true,
+  ),
+];
+
+export const powersNote =
+  "하루살이 복사본이나 무작위 소환 능력이 많으면 아리가 자리를 바꿀 공간이나 손패가 막힐 수 있습니다. 귀환시킬 아군을 다시 낼 마나와 전장 칸을 함께 확인하세요.";
+
+const base = edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "아리 오른쪽에 다시 쓸 아군을 두세요",
       intro:
@@ -57,3 +112,13 @@ export default edition(
     },
   },
 );
+
+export default {
+  ...base,
+  references: {
+    ...base.references,
+    powers: ["riotPowers"] as const,
+  },
+  powers,
+  powersNote,
+};
