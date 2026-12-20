@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/nasus.json";
 import relicGuide from "@/content/sources/runeterra-relics/nasus.json";
 import regional from "@/content/sources/dcinside/680513.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "체력이 낮은 적부터 직접 처치하세요",
       intro:
@@ -46,6 +55,45 @@ export default edition(
         tip: "추적자의 검 두 개로 적을 바로 처치할 수 있는 시점에 나서스를 소환하세요. 소환 즉시 연속 타격으로 살해 횟수와 능력치가 오르며 10피해 레벨 업까지 한 번에 연결하기 좋습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0069",
+        "살해 횟수로 공격력이 오른 아군이나 나서스를 소환할 때 최약 적을 바로 타격해 살해 횟수와 10피해 레벨 업을 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석을 얻어 6비용 나서스를 훨씬 빠르게 내고 초반 살해 횟수를 쌓을 템포를 확보합니다.",
+        true,
+      ),
+      pickPower(
+        "P0078",
+        "라운드 종료마다 모든 아군을 키워 2성·3성 살해 강화와 겹치면서 초반 교전을 안정적으로 넘기기 좋습니다.",
+      ),
+      pickPower(
+        "P0090",
+        "키워드당 능력치가 올라 압도나 공포 같은 키워드를 챙겼을 때 나서스의 타격 피해를 크게 끌어올립니다.",
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 살해 횟수로 크게 자란 나서스로 적 넥서스를 연속 압박할 수 있습니다.",
+      ),
+      pickPower(
+        "P0083",
+        "적에게 준 피해만큼 공격력을 깎아 2성 슈리마 보전과 함께 일방적인 교전을 만들기 쉽습니다.",
+      ),
+      pickPower(
+        "P0055",
+        "모든 적 공격력을 1 낮춰 2성 슈리마 보전과 중첩되며 초반 아군이 살해할 기회를 넓혀 줍니다.",
+      ),
+      pickPower(
+        "P0071",
+        "살해 횟수로 크게 키운 나서스의 타격 피해를 적 넥서스까지 그대로 밀어 넣을 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "상대가 스스로 희생한 유닛은 내 살해 횟수에 포함되지 않으므로, 직접 처치하거나 타격으로 정리하는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
