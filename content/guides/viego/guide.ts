@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "양쪽 전장에서 처치를 따로 챙기세요",
       intro:
@@ -50,7 +50,8 @@ export default edition(
       },
       {
         title: "타락한 별 조각 / 추적자의 검",
-        condition: "3성 / 유물 슬롯 3개",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 4, before: true, reason: "3성에서는 트롤 왕의 왕관으로 모든 아군에게 압도를 주세요. 4성 파괴를 찍으면 같은 효과를 얻으니 왕관을 빼도 됩니다." },
         slots: ["R0045", "R0040", "R0025"],
         tip: "라운드 끝에 사라질 잠식하는 안개를 비에고 오른쪽에 두고 공격해 타락한 별 조각으로 능력치를 흡수하세요. 추적자의 검으로 소환 직후 적을 정리하고 트롤 왕의 왕관의 압도로 적 넥서스까지 뚫을 수 있습니다.",
       },
