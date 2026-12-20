@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "라운드가 끝날 때 키워드를 세세요",
       intro:
@@ -44,13 +44,15 @@ export default edition(
     builds: [
       {
         title: "부흐루의 영혼 / 칠흑의 방패",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "포로 왕을 내지 않아도 포로를 쓸 때마다 특별 간식을 얻습니다. 부흐루의 영혼으로 작은 포로부터 강화하세요." },
         slots: ["R0079", "R0114", "R0123"],
         tip: "부흐루의 영혼으로 비용 1 포로들에게 압도와 선제공격, 분노를 주면 첫 라운드부터 키워드 4개 조건을 채우기 쉽습니다. 칠흑의 방패의 주문 방어막으로 포로 왕을 지키면서 이글거리는 광휘로 강화된 주문으로 전장을 계속 키우세요.",
       },
       {
         title: "왕가의 간식 / 부흐루의 영혼",
-        condition: "유물 슬롯 3개",
+        condition: "6성 이전 / 유물 슬롯 3개",
+        stage: { star: 6, before: true, reason: "간식을 꾸준히 얻으려면 포로 왕이 전장에 있어야 합니다. 왕가의 간식으로 소환 비용을 줄이세요." },
         slots: ["R0151", "R0079", "R0048"],
         tip: "부흐루의 영혼을 받은 비용 1 포로를 먼저 펼쳐 왕가의 간식으로 포로 왕을 저렴하게 내세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 포로 간식을 두 번씩 써서 아군 전체를 빠르게 키울 수 있습니다.",
       },
