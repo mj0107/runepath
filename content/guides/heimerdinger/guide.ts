@@ -1,11 +1,24 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/heimerdinger.json";
 import relicGuide from "@/content/sources/runeterra-relics/heimerdinger.json";
 import regional from "@/content/sources/dcinside/652163.json";
 
+const powersById = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, note: string, core?: boolean): PowerPick {
+  const { name, effect, rarity } = powersById[id];
+  return { id, name, effect, rarity: rarity as PowerPick["rarity"], note, ...(core ? { core } : {}) };
+}
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "포탑을 놓을 자리를 비우세요",
       intro:
@@ -46,6 +59,34 @@ export default edition(
         tip: "마나 보석 6개 이후 화학공학 복제기로 신비로운 유성의 혜성 낙하 같은 주문을 복제해 포탑을 둘씩 만드세요. 타락한 별 조각으로 오른쪽 포탑을 흡수하면 하이머딩거의 능력치와 다음 포탑 소환 자리를 함께 챙길 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음 쓰는 주문이나 하이머딩거를 복사해 포탑 생성 속도와 전장 압박을 크게 높입니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "라운드마다 주문 마나를 회복해 6마나 이상 주문 조건과 포탑 생성을 꾸준히 이어 갈 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용을 줄여 한 라운드에 여러 주문을 돌리며 공학 유닛을 빠르게 전개할 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0114",
+        "집중 주문을 두 번 써서 같은 비용으로 더 많은 포탑과 업그레이드를 챙길 수 있습니다.",
+      ),
+      pickPower(
+        "P0116",
+        "소환하는 포탑마다 무작위 키워드가 붙어 업그레이드 중첩 전까지 버티기 쉬워집니다.",
+      ),
+    ],
+    powersNote:
+      "주문 비용을 줄이는 능력을 집을 때는 1성·3성 업그레이드가 실제 주문에 쓴 마나 6 기준이라는 점을 기억하세요. 포탑이 전장을 가득 채우기 쉬우므로 소환 공간을 먼저 확인하고 주문을 써야 합니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
