@@ -3,9 +3,9 @@ import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.2.0",
+  version: "1.2.1",
   patch: "7.12",
-  reviewedAt: "2026-12-20",
+  reviewedAt: "2026-12-21",
 };
 export const references = {
   overview: ["dcinsideNoxus", "riotSet2", "riotPowers"],
@@ -25,6 +25,7 @@ export const builds = [
     title: "첫 라운드에 스웨인 소환",
     id: "early",
     condition: "1성부터 / 첫 라운드에 스웨인이 손에 있어야 합니다.",
+    stage: { star: 1, reason: "비용을 줄이는 유물을 두 개 장착하세요. 첫 손패에 스웨인이 있다면 첫 라운드에 내세요." },
     sources: ["dcinsideNoxus"],
     slots: ["R0104", "R0065", "R0012"],
     tip: "까마귀 군대가 첫 라운드에 약탈 조건을 채우면 두 유물의 비용 감소가 겹칩니다. 마나 1로 스웨인을 낸 뒤, 회복한 주문 마나로 상대의 첫 유닛을 정리하세요. 장전된 화약이 없다면 천벌자리의 보물을 두 개 써도 됩니다.",
@@ -32,8 +33,8 @@ export const builds = [
   {
     title: "역조 포대로 적 유닛 정리",
     id: "barrage",
-    condition:
-      "첫 라운드 소환은 5성 또는 시작 마나 3 이상 / 6성에서 광역 피해 강화",
+    condition: "5성 또는 시작 마나 3 이상 / 6성에서 광역 피해 강화",
+    stage: { star: 5, reason: "시작 마나가 3이면 비용 감소 유물 하나를 역조 포대로 바꿀 수 있습니다. 첫 라운드부터 포탄 세례로 적을 정리하세요." },
     sources: ["runeterraRelicsSwain"],
     slots: ["R0104", "R0034", "R0065"],
     tip: "시작 마나가 3이면 첫 라운드에 바로 낼 수 있습니다. 포탄 세례가 적에게 맞도록 상대가 먼저 유닛을 낼 때까지 기다리세요. 6성에서는 한 발이 다른 적에게도 피해를 줍니다.",
