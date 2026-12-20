@@ -61,7 +61,7 @@ export const powers: readonly PowerPick[] = [
 ];
 
 export const powersNote =
-  "장비를 장착할 저비용 유닛이 부족한 상태에서 장비만 늘리는 능력을 고르면 초반 손패가 말릴 수 있습니다. 이미 내면의 야수 유물을 쓰는 조합이라면 압도를 주는 파괴(P0071)의 우선도는 낮습니다.";
+  "장비를 장착할 저비용 유닛이 부족한 상태에서 장비만 늘리는 능력을 고르면 초반 손패가 말릴 수 있습니다. 이미 내면의 야수 유물을 쓰는 조합이라면 압도를 주는 파괴의 우선도는 낮습니다.";
 
 export const references = {
   powers: ["riotPowers"],
@@ -70,6 +70,9 @@ export const references = {
 export default edition(
   {
     revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    powers,
+    powersNote,
+    powerRefs: [sources.riotPowers],
     overview: {
       headline: "장비를 든 아군으로 먼저 타격하세요",
       intro:
