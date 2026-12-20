@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/warwick.json";
 import relicGuide from "@/content/sources/runeterra-relics/warwick.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "작은 피해를 여러 번 주세요",
       intro:
@@ -46,6 +55,16 @@ export default edition(
         tip: "사악한 수확의 전체 3피해와 잔인한 실험으로 피해 횟수를 몰아 쌓고 체력이 낮은 적부터 정리하세요. 서큐버스의 낙인으로 만든 껍데기와 압도 아군을 보태면 워윅의 공격이 훨씬 강해집니다.",
       },
     ],
+    powers: [
+      pickPower("P0083", "작은 피해를 여러 번 주는 덱 특성상 적 전체의 공격력을 빠르게 깎아 버티기 좋습니다.", true),
+      pickPower("P0063", "유닛을 전개할 때마다 적 넥서스에 피해를 줘 워윅 레벨 업과 아군 강화 스택을 함께 쌓습니다.", true),
+      pickPower("P0059", "피의 사냥 등 주문을 쓸 때마다 피해 횟수를 1회 더 보탤 수 있습니다."),
+      pickPower("P0104", "매 라운드 무료로 얻는 일회용 단검으로 피해 횟수와 부상 적 조건을 손쉽게 채웁니다."),
+      pickPower("P0000", "광역 피해 주문과 스킬의 화력을 올려 적 정리 속도를 높입니다."),
+      pickPower("P0074", "매 턴 첫 카드를 복사해 피해 횟수와 전개 속도를 한 번에 끌어올립니다."),
+    ],
+    powersNote: "한 번에 큰 피해를 주는 능력보다 피해 횟수를 늘리는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
