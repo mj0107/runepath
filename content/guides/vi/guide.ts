@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/vi.json";
 import relicGuide from "@/content/sources/runeterra-relics/vi.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "바이를 손에 두고 싼 카드부터 쓰세요",
       intro:
@@ -46,6 +55,41 @@ export default edition(
         tip: "이글거리는 광휘의 저비용 주문으로 손패를 돌리고 바위의 위력으로 체력이 오른 아군을 앞세우세요. 별벼림 건틀릿의 시작 마나까지 받으면 바이를 일찍 소환해 도전자로 까다로운 적을 정리하기 쉽습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0087",
+        "카드를 뽑을 때마다 아군 전체 공격력이 올라 바이의 별 능력과 가장 잘 맞습니다.",
+        true,
+      ),
+      pickPower(
+        "P0105",
+        "매 라운드 일회용 카드를 1장 더 뽑아 별 능력 강화를 꾸준히 발동합니다.",
+        true,
+      ),
+      pickPower(
+        "P0106",
+        "매 라운드 0비용 일회용 모조품이 생겨 손에 든 바이의 공격력을 부담 없이 올릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0097",
+        "게임 시작 시 카드를 2장 더 뽑아 초반부터 별 능력 강화와 전개 속도를 높입니다.",
+      ),
+      pickPower(
+        "P0071",
+        "공격력이 크게 오른 바이가 도전자로 약한 적을 끌어내도 넥서스까지 피해를 넘깁니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 저비용 주문을 더 자주 써서 손에 든 바이를 키우기 좋습니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 만들어 손에 든 바이의 공격력을 꾸준히 올립니다.",
+      ),
+    ],
+    powersNote:
+      "단순히 아군을 많이 까는 능력은 3성 뽑기 강화가 바이 대신 다른 유닛에 들어갈 수 있으니 뽑기 시점을 함께 조절하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
