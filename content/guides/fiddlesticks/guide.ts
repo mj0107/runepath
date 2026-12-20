@@ -17,9 +17,9 @@ function pickPower(id: string, reason: string, core = false): PowerPick {
 }
 
 export const revision = {
-  version: "1.1.0",
+  version: "1.1.1",
   patch: "7.12",
-  reviewedAt: "2026-12-20",
+  reviewedAt: "2026-12-21",
 };
 export const references = {
   overview: ["dcinsideRuneterra", "riotTpoc", "riotPowers"],
@@ -88,6 +88,7 @@ export const builds = [
     title: "6성 덱 파괴",
     slots: ["R0100", "R0094", "R0008"],
     condition: "6성 추천 / 피해 횟수 전략은 3성부터",
+    stage: { star: 6, reason: "비용이 낮은 아군 여럿으로 넥서스에 피해를 자주 주려면 충격과 공포를 장착하세요. 이 조합은 3성부터 쓸 수 있습니다." },
     tip: "비용 1인 아군을 여럿 내고 함께 공격하세요. 충격과 공포로 공격할 때, 생성된 아군의 여파로 타격할 때 각각 피해를 노립니다. Z-드라이브 시제품의 다시 받기는 저비용 유닛을 공급하는 능력을 찾는 데 쓰세요.",
     sources: ["dcinsideRuneterra", "runeterraRelicsFiddlesticks"],
   },
@@ -96,6 +97,7 @@ export const builds = [
     title: "서사급 없이 시작",
     slots: ["R0048", "R0008", "R0008"],
     condition: "3성 추천 / Z-드라이브 시제품 2개 필요",
+    stage: { star: 3, reason: "서사급 유물이 없다면 Z-드라이브 시제품 두 개로 다시 받기 횟수를 늘려 넥서스에 피해를 주는 능력을 찾으세요." },
     tip: "다시 받기로 유닛을 소환하거나 주문을 사용할 때 적 넥서스에 피해를 주는 능력을 찾으세요. 초반에는 방어에 집중하고 피들스틱이 전장에 나온 뒤 마나 보석이 6개 이상일 때 광역 주문으로 역전하세요.",
     sources: ["runeterraRelicsFiddlesticks"],
   },
