@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import { sources } from "@/content/sources";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/annie.json";
 import relicGuide from "@/content/sources/runeterra-relics/annie.json";
 import regional from "@/content/sources/dcinside/680508.json";
 
+const powersById = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = powersById[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -46,6 +66,42 @@ export default edition(
         tip: "돌풍의 정찰로 공격 기회를 늘리면 한 라운드에 애니의 스킬이 두 번 발동합니다. 두 번째 공격에서는 쌍둥이 용사냥개의 광역 피해까지 함께 터집니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0104",
+        "매 라운드 생기는 일회용 단검으로 주문·스킬 사용 횟수를 채워 애니 레벨 업을 앞당기고, 별의 힘 추가 피해와 겹쳐 저비용 정리를 돕습니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "책략과 모험에서 새로 얻은 주문 비용이 줄어 한 라운드에 여러 번 주문과 스킬을 이어 쓸 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0326",
+        "모든 주문과 스킬 피해가 2 늘어 애니의 공격 스킬과 저비용 피해 주문으로 적 방어 유닛을 훨씬 쉽게 끊어 냅니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 채워 줘 저비용 유닛 전개와 책략·피해 주문 사용을 함께 가져가기 수월합니다.",
+      ),
+      pickPower(
+        "P0683",
+        "작은 스킬이나 단검 피해도 최소 4로 끌어올려 체력이 높은 방어 유닛을 한 번에 정리하기 좋습니다.",
+      ),
+      pickPower(
+        "P0223",
+        "직전에 쓴 핵심 피해 주문이나 저비용 주문을 다음 라운드에 다시 쓸 수 있어 레벨 업 조건을 꾸준히 채우기 좋습니다.",
+      ),
+      pickPower(
+        "P0324",
+        "저비용 주문을 자주 쓰는 애니 운영에서 모험 내내 넥서스 체력을 안정적으로 보충해 줍니다.",
+      ),
+    ],
+    powersNote:
+      "주문과 스킬의 피해량을 직접 대체하거나, 손패가 너무 많이 차 일회용 책략을 받지 못하는 효과는 피하세요. 손이 가득 차면 매 라운드 생기는 일회용 책략이 버려집니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
