@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "체력이 낮은 적을 주문으로 마무리하세요",
       intro:
@@ -44,7 +44,8 @@ export default edition(
     builds: [
       {
         title: "메아리치는 영혼 / 드레드웨이 추격포",
-        condition: "유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "한 라운드에 주문마다 한 번씩 일회용 복사본을 받습니다. 드레드웨이 추격포가 주는 경고 사격은 복사본도 마나 없이 쓸 수 있습니다." },
         slots: ["R0061", "R0021", "R0021"],
         tip: "드레드웨이 추격포로 얻는 경고 사격은 넥서스 압박과 2성 피해량 누적에 활용하세요. 적 유닛을 마무리해 3성 광역 피해를 터뜨릴 주문은 따로 남겨 두는 편이 좋습니다.",
       },
