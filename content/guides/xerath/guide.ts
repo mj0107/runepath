@@ -1,10 +1,19 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/xerath.json";
 import relicGuide from "@/content/sources/runeterra-relics/xerath.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "명소가 깨질 때 적이 있도록 하세요",
       intro:
@@ -39,6 +48,37 @@ export default edition(
         tip: "찾아낸 행운으로 뽑은 0비용 카드와 숨겨진 고서의 주문 마나로 명소 파괴 시점을 자유롭게 조절하세요. 대상 지정과 생성 카드가 이어지면 별에게 선택받은 자의 운명과 증강으로 제라스의 능력치도 함께 올라갑니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0232",
+        "라운드 시작마다 일회용 초읽기 명소를 만들고 소환 시 2라운드 진행시켜 명소 파괴와 3레벨 달성을 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0130",
+        "시작 마나가 늘어나고 아군 명소가 파괴될 때마다 모든 아군의 공격력이 올라갑니다.",
+        true,
+      ),
+      pickPower(
+        "P0384",
+        "라운드마다 처음 내는 명소의 비용만큼 마나를 돌려받아 명소 연계를 매끄럽게 이어갈 수 있습니다.",
+      ),
+      pickPower(
+        "P0111",
+        "라운드마다 주문 마나를 채워 줘 마법사의 고서와 명소 파괴 주문 활용이 편해집니다.",
+      ),
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석을 하나 더 얻어 제라스의 마나 보석 파괴 효과로 생기는 공백을 메웁니다.",
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용을 1 낮춰 마법사의 고서와 명소 생성 주문을 가볍게 돌릴 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "아군 명소나 마나 보석을 소모하는 구성이라 초반 마나와 명소 수급이 끊기지 않게 능력을 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
