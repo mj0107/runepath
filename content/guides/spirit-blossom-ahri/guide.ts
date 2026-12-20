@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/spirit-blossom-ahri.json";
 import relicGuide from "@/content/sources/runeterra-relics/spirit-blossom-ahri.json";
 import regional from "@/content/sources/dcinside/680516.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "주문을 쓰기 전에 여우불 자리를 비우세요",
       intro:
@@ -48,6 +57,33 @@ export default edition(
         tip: "럭스의 찬란히 빛나는 지휘봉으로 초반 추종자를 챙기고 주문으로 여우불을 여럿 소환해 그림자의 사도로 비용을 줄이세요. 저렴하게 낸 영혼의 꽃 아리를 별에게 선택받은 자로 키워 압도와 재생으로 밀어붙이면 됩니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 라운드 첫 주문을 복사해 여우불을 한 번 더 소환하고 레벨 업 조건을 빠르게 채워줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 초반부터 여우불을 소환할 주문을 안정적으로 돌릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "마나 보석을 빨리 확보해 고비용 주문으로 강한 여우불을 소환하는 3성 능력과 잘 맞습니다.",
+      ),
+      pickPower(
+        "P0026",
+        "라운드 첫 주문에 사용한 마나를 주문 마나로 돌려받아 후속 주문을 이어가기 좋습니다.",
+      ),
+      pickPower(
+        "P0071",
+        "도전자와 압도가 겹치면 여우불이 적을 정리하면서 넥서스 피해와 레벨 업 조건까지 함께 채웁니다.",
+      ),
+    ],
+    powersNote:
+      "주문 비용을 0까지 줄이는 능력은 피하세요. 비용이 0이 된 주문으로는 남은 정수의 여우불이 소환되지 않습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
