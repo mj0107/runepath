@@ -29,7 +29,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "저비용 카드로 어스름을 여세요",
       intro:
@@ -68,6 +68,13 @@ export default edition(
         condition: "유물 슬롯 3개",
         slots: ["R0020", "R0013", "R0025"],
         tip: "대천사의 지팡이로 회복한 주문 마나로 대장군의 대책이 주는 챔피언 주문을 먼저 써서 어스름을 여세요. 트롤 왕의 왕관으로 모든 아군에게 압도가 붙어 추가 공격의 초과 피해가 그대로 적 넥서스에 들어갑니다.",
+      },
+      {
+        title: "완전한 채비 / 콜필드의 전투 망치",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 3, reason: "콜필드의 전투 망치 두 개로 공격력을 4 높이고 완전한 채비로 압도를 얻습니다. 방어하는 적을 쓰러뜨리고 남은 피해가 넥서스에 들어갑니다." },
+        slots: ["R0089", "R0003", "R0003"],
+        tip: "다른 카드를 먼저 써서 어스름 조건을 채운 다음 다이애나를 내세요. 도전자로 체력이 낮은 적을 끌어내면 압도로 더 큰 피해를 줄 수 있습니다.",
       },
     ],
     powers: [
