@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/morgana.json";
 import relicGuide from "@/content/sources/runeterra-relics/morgana.json";
 import regional from "@/content/sources/dcinside/680512.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "위협적인 적에게 족쇄를 겹치세요",
       intro:
@@ -46,6 +55,37 @@ export default edition(
         tip: "대천사의 지팡이로 주문 마나를 확보하고 대장군의 대책으로 매 라운드 챔피언 주문을 받아 오세요. 사악한 수확으로 전장을 한 번 정리한 뒤 새로 나오는 적 유닛까지 계속 족쇄로 묶으면 안정적으로 버틸 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 채워 줘 초반부터 쉿과 챔피언 주문을 막힘없이 쓰고 족쇄를 겹칠 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 받는 일회용 단검으로 적은 마나만 쓰고 적을 대상으로 지정해 1성 족쇄 저주를 쉽게 걸 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 쓰는 카드를 복사해 대상 지정 횟수와 족쇄 중첩 속도를 크게 끌어올립니다.",
+      ),
+      pickPower(
+        "P0064",
+        "가장 강한 적을 라운드마다 기절시켜 족쇄로 묶어 두는 동안 받는 피해를 확실히 줄여 줍니다.",
+      ),
+      pickPower(
+        "P0083",
+        "2성 효과나 주문으로 적에게 피해를 줄 때마다 공격력까지 깎아 버티기가 훨씬 편해집니다.",
+      ),
+      pickPower(
+        "P0107",
+        "가장 강한 적의 공격력을 0으로 묶어 족쇄가 모자란 초반 라운드에도 안전하게 교전을 넘길 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "매 라운드 저렴하게 적을 대상으로 지정할 수 있는 능력과 주문 마나 회복을 우선 고르세요. 약한 적을 기절·동상시켜 묶는 능력은 족쇄가 겹치기 전까지 시간을 버는 데 도움이 됩니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
