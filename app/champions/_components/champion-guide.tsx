@@ -32,11 +32,13 @@ const powerRarityRank = {
 } as const;
 
 function References({ ids }: { ids: readonly Reference[] }) {
+  const visible = ids
+    .map((id) => (typeof id === "string" ? sources[id] : id))
+    .filter(({ url }) => !url.includes("dd.b.pvp.net"));
+  if (visible.length === 0) return null;
   return (
     <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted">
-      {ids
-        .map((id) => (typeof id === "string" ? sources[id] : id))
-        .map(({ url, title }) => (
+      {visible.map(({ url, title }) => (
           <a
             key={url}
             className="inline-flex min-h-10 items-center underline decoration-ornament/60 underline-offset-4 hover:text-title"
