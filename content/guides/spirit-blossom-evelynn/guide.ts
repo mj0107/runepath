@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/spirit-blossom-evelynn.json";
 import relicGuide from "@/content/sources/runeterra-relics/spirit-blossom-evelynn.json";
 import regional from "@/content/sources/dcinside/680516.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "타격할 아군을 여러 명 준비하세요",
       intro:
@@ -47,6 +56,19 @@ export default edition(
         tip: "비밀 기술로 주문 강화량을 두 배로 키워 빼앗은 아군을 강하게 만드세요. 메아리치는 영혼으로 챔피언 주문을 자주 돌리고 내면의 야수의 압도로 넥서스를 뚫으면 다음 손짓하는 시선 비용도 함께 줄어듭니다.",
       },
     ],
+    powers: [
+      pickPower("P0075", "매 라운드 마나 보석이 늘어 핵심 유닛과 빼앗기 주문을 훨씬 빠르게 전개할 수 있습니다.", true),
+      pickPower("P0112", "매 라운드 공격해 타격 횟수를 늘리면 손짓하는 시선 생성과 비용 감소, 레벨 업이 모두 빨라집니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 비용이 줄어든 손짓하는 시선과 매혹 주문을 바로 이어 쓰기 좋습니다.", true),
+      pickPower("P0074", "첫 카드를 복사해 타격용 유닛이나 할인된 손짓하는 시선의 효율을 두 배로 끌어올립니다."),
+      pickPower("P0084", "생성된 카드인 손짓하는 시선의 비용을 항상 1 줄여 초반부터 적 유닛을 빼앗기 쉬워집니다."),
+      pickPower("P0113", "손짓하는 시선과 매혹 주문 전반의 비용을 낮춰 한 턴에 여러 장을 돌리기 좋습니다."),
+      pickPower("P0071", "강화된 아군과 빼앗은 유닛이 방어벽을 뚫고 적 넥서스에 안정적으로 피해를 넣도록 돕습니다."),
+      pickPower("P0083", "타격으로 적의 공격력을 낮춰 작은 아군도 살아남아 다시 타격할 기회를 만들기 좋습니다."),
+    ],
+    powersNote:
+      "단순 능력치만 올리는 능력보다 타격 횟수를 늘리거나 손짓하는 시선 비용을 줄이는 능력을 우선하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
