@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/jax.json";
 import relicGuide from "@/content/sources/runeterra-relics/jax.json";
 import regional from "@/content/sources/dcinside/680514.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "공격 전에 장비를 나눠 주세요",
       intro:
@@ -32,6 +41,38 @@ export default edition(
         "아군이 공격할 때 얻는 능력치가 +1|+0에서 +1|+1로 올라가고 장착한 장비의 영구 공격력 증가량도 +1|+0에서 +2|+0으로 두 배가 됩니다. 체력까지 함께 늘어 생존력이 좋아지고 잭스의 공격력 합 16 레벨 업도 훨씬 빨리 채워집니다.",
       ],
     ],
+    powers: [
+      pickPower(
+        "P0112",
+        "매 라운드 결집하면 별 능력의 공격 강화와 장비 영구 공격력 증가를 두 배로 쌓을 수 있어 잭스 레벨 업이 크게 빨라집니다.",
+        true,
+      ),
+      pickPower(
+        "P0071",
+        "장비로 공격력이 높아진 아군들의 피해가 넥서스로 그대로 이어져 내면의 야수나 트롤 왕의 왕관 없이도 마무리하기 쉬워집니다.",
+        true,
+      ),
+      pickPower(
+        "P0389",
+        "장비를 장착한 아군에게 +2|+2를 더해 초반 교전력을 높이고 공격력 합 16 레벨 업 조건도 빠르게 채웁니다.",
+        true,
+      ),
+      pickPower(
+        "P0090",
+        "급조 장비와 잭스의 기본 키워드가 겹치며 아군 전체 능력치가 크게 올라갑니다.",
+      ),
+      pickPower(
+        "P0115",
+        "소환 시 급조나 유물로 얻은 압도·도전자 같은 키워드를 전장의 모든 아군에게 퍼뜨려 일괄 공격 화력을 키웁니다.",
+      ),
+      pickPower(
+        "P0086",
+        "공격력 위주로 자라는 장비 아군의 체력을 공격력에 맞춰 올려 주므로 거친 교환 뒤에도 장비를 유지하기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "잭스는 장비를 장착한 아군으로 자주 공격할 때 가장 강합니다. 매 라운드 유닛을 희생시키거나 아군을 비우는 능력은 장착한 장비를 잃기 쉬워 피하는 편이 낫습니다.",
+    powerRefs: [sources.riotPowers],
     builds: [
       {
         title: "내면의 야수 / 크라운가드 유산",
