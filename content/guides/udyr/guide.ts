@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/udyr.json";
 import relicGuide from "@/content/sources/runeterra-relics/udyr.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "태세 전환을 쓸 대상을 먼저 정하세요",
       intro:
@@ -46,6 +55,37 @@ export default edition(
         tip: "빛나는 구로 체력을 보강해 별벼림 건틀릿의 시작 마나 효과를 챙기고 튼튼한 아군을 먼저 전개하세요. 그 아군에게 비밀 기술로 두 배 강화되는 태세 전환을 몰아주면 전장을 쉽게 장악할 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0112",
+        "공격 토큰을 얻을 때마다 태세 전환을 손에 생성하는 2성 효과와 맞물려 매 라운드 태세 전환과 공격 기회를 동시에 챙깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "태세 전환을 비롯한 모든 주문 비용이 1 줄어 우디르 레벨 업 속도와 한 턴 강화량이 크게 올라갑니다.",
+        true,
+      ),
+      pickPower(
+        "P0090",
+        "재생·압도·강인함 등 태세 전환으로 부여하는 키워드가 그대로 추가 +1|+1 능력치로 이어집니다.",
+      ),
+      pickPower(
+        "P0325",
+        "라운드 시작마다 손에 든 태세 전환 비용이 계속 줄어 마나 여유 없이도 잦은 강화가 가능합니다.",
+      ),
+      pickPower(
+        "P0107",
+        "라운드마다 가장 강한 적을 동상에 걸리게 해 우디르와 아군이 태세 전환을 쌓는 초반 턴을 안정적으로 넘깁니다.",
+      ),
+      pickPower(
+        "P0386",
+        "태세 전환으로 아군을 지정할 때마다 보호막이 붙어 3성 효과의 적 타격까지 안전하게 주고받을 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "생성 카드 비용을 늘리는 뜻밖의 탄생(P0485) 같은 변형 규칙이나 아군을 동상에 걸리게 하는 불안감(P0874)은 태세 전환 운영을 크게 방해합니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
