@@ -1,11 +1,32 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/vayne.json";
 import relicGuide from "@/content/sources/runeterra-relics/vayne.json";
 import regional from "@/content/sources/dcinside/652160.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    powers: [
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 구르기를 부담 없이 써서 추가 공격을 이어 가기 좋습니다.", true),
+      pickPower("P0112", "매 라운드 결집해 장비 장착 후 정찰과 구르기로 이어지는 공격 템포가 크게 빨라집니다.", true),
+      pickPower("P0389", "장비를 장착한 아군이 +2|+2를 얻어 교전력이 오르고 첫 공격에서 살아남기 쉬워집니다.", true),
+      pickPower("P0075", "매 라운드 마나 보석을 얻어 베인과 장비, 주문을 함께 전개하는 속도가 크게 빨라집니다."),
+      pickPower("P0074", "매 턴 처음 쓰는 베인이나 장비 유닛을 복사해 공격 횟수와 레벨 업 조건을 빠르게 채웁니다."),
+      pickPower("P0090", "3성 황금 뒤집개 등으로 키워드가 늘어난 아군의 능력치가 함께 크게 오릅니다."),
+      pickPower("P0113", "구르기를 비롯한 주문 비용을 줄여 한 라운드에 여러 번 행동하기 편해집니다."),
+      pickPower("P0084", "생성되는 구르기와 황금 뒤집개의 비용을 1씩 줄여 마나 효율이 크게 좋아집니다."),
+    ],
+    powersNote: "일회용 카드나 손패가 너무 많아지는 능력은 매 라운드 생성되는 구르기와 황금 뒤집개 때문에 손패가 넘칠 수 있으니 주의하세요.",
+    powerRefs: [sources.riotPowers],
     overview: {
       headline: "구르기로 공격을 한 번 더 여세요",
       intro:
