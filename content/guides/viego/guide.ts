@@ -2,10 +2,19 @@ import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/viego.json";
 import relicGuide from "@/content/sources/runeterra-relics/viego.json";
 import regional from "@/content/sources/dcinside/652162.json";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
+
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
 
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "양쪽 전장에서 처치를 따로 챙기세요",
       intro:
@@ -46,6 +55,37 @@ export default edition(
         tip: "라운드 끝에 사라질 잠식하는 안개를 비에고 오른쪽에 두고 공격해 타락한 별 조각으로 능력치를 흡수하세요. 추적자의 검으로 소환 직후 적을 정리하고 트롤 왕의 왕관의 압도로 적 넥서스까지 뚫을 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0069",
+        "잠식하는 안개와 비에고가 공격력 5 이상으로 소환될 때마다 최약인 적을 타격해 전장을 빠르게 정리하고 처치 조건까지 채웁니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 내는 비에고나 잠식하는 안개 생성 카드를 복사해 안개 성장과 비용 감소를 두 배 속도로 끌어올립니다.",
+        true,
+      ),
+      pickPower(
+        "P0062",
+        "비에고를 소환할 때 하루살이 복사본이 함께 나와 안개 소환과 레벨 업 조건을 한 턴에 크게 앞당깁니다.",
+      ),
+      pickPower(
+        "P0071",
+        "커진 잠식하는 안개와 비에고의 공격력이 그대로 적 넥서스로 들어가 마무리 힘이 크게 올라갑니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 아군 희생·처치 주문을 매 턴 부담 없이 굴릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0116",
+        "소환할 때마다 무작위 키워드가 붙어 비에고와 안개가 생존·압박 수단을 동시에 얻습니다.",
+      ),
+    ],
+    powersNote:
+      "아군 소환이나 처치 시 전장이 가득 차면 잠식하는 안개가 잘릴 수 있으니, 빈자리를 한 칸 이상 남겨 둔 상태에서 소환·복사 효과를 쓰세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
