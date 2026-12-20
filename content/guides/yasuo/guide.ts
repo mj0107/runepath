@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/yasuo.json";
 import relicGuide from "@/content/sources/runeterra-relics/yasuo.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "야스오를 낸 뒤 기절을 이어 가세요",
       intro:
@@ -46,6 +55,15 @@ export default edition(
         tip: "만년서리의 소환 시 기절로 레벨 업 횟수를 채우면 폭풍의 검의 전체 기절이 바로 이어집니다. 야스오가 쓰러져도 수호 천사로 부활하면서 만년서리의 기절이 한 번 더 발동합니다.",
       },
     ],
+    powers: [
+      pickPower("P0064", "라운드 시작 기절로 레벨 업을 앞당기고 레벨 업 후 야스오의 타격을 매 라운드 발동시킵니다.", true),
+      pickPower("P0113", "강철 폭풍 등 기절·귀환 주문의 비용을 줄여 한 라운드에 여러 번 묶기 좋습니다.", true),
+      pickPower("P0107", "붙잡아!가 없을 때 매 라운드 최강인 적을 동상에 걸리게 해 안정적으로 방어합니다."),
+      pickPower("P0111", "라운드 시작마다 주문 마나를 채워 기절 주문과 방어 주문을 꾸준히 사용할 수 있습니다."),
+      pickPower("P0112", "기절로 적의 방어를 비운 뒤 매 라운드 결집해 빠르게 끝내기 좋습니다."),
+    ],
+    powersNote: "기절·귀환 자체를 무효화하거나 전장을 좁혀 야스오 소환을 늦추는 능력은 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
