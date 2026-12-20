@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "상대가 카드를 뽑기 전에 섬광탄 함정을 심으세요",
       intro:
@@ -55,7 +55,8 @@ export default edition(
     builds: [
       {
         title: "마법공학 소총 / 무해한 허수아비",
-        condition: "유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "비장의 한 발을 쓸 마나를 남기기 어렵다면 숨겨진 고서로 케이틀린을 낼 때 주문 마나를 채우세요." },
         slots: ["R0107", "R0121", "R0113"],
         tip: "마법공학 소총으로 게임 시작부터 함정을 깔고 빗나간 함정도 다시 심어 낭비를 줄이세요. 숨겨진 고서로 주문 마나를 확보한 뒤 무해한 허수아비의 공포 선사로 적 덱을 깎아 함정 발동을 앞당기면 좋습니다.",
       },
