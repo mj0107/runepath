@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "용을 낼 때 처치할 적을 남기세요",
       intro: "소환 타격으로 약한 적을 정리하고 분노로 강해진 용 아군을 앞세우세요.",
@@ -43,13 +43,15 @@ export default edition(
     builds: [
       {
         title: "메아리치는 영혼 / 수호자의 보주",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "공격할 때 뽑은 용이 바로 전투에 합류합니다. 메아리치는 영혼으로 덱에 쉬바나를 늘려 수호자의 보주를 자주 발동하세요." },
         slots: ["R0061", "R0052", "R0052"],
         tip: "메아리치는 영혼으로 덱에 쉬바나를 늘려 반복 소환하세요. 소환할 때마다 수호자의 보주 두 개의 서사급 아이템과 3성의 소환 타격이 동시에 발동합니다.",
       },
       {
         title: "대장군의 대책 / 추적자의 검",
-        condition: "3성 / 유물 슬롯 3개",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 3, reason: "소환 시 타격에 추적자의 검을 더해 레벨 업을 앞당기고 크라운가드 유산으로 추가 공격을 노리세요." },
         slots: ["R0020", "R0040", "R0001"],
         tip: "추적자의 검의 소환 타격만으로 바로 레벨 업할 상황이라면 공격 토큰을 먼저 쓰세요. 공격을 마친 뒤 쉬바나를 내야 크라운가드 유산의 결집을 온전히 활용할 수 있습니다.",
       },
