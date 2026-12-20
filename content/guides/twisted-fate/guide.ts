@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/twisted-fate.json";
 import relicGuide from "@/content/sources/runeterra-relics/twisted-fate.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "세 번째 카드까지 마나를 남기세요",
       intro:
@@ -46,6 +55,37 @@ export default edition(
         tip: "스웨인의 까마귀 군대로 게임 시작부터 적 넥서스에 피해를 입혀 장전된 화약의 약탈로 비용을 바로 줄이세요. 일찍 소환한 트위스티드 페이트의 푸른 카드로 마나를 돌려받으면 카드 연계를 길게 이어 갈 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0087",
+        "카드를 뽑을 때마다 모든 아군 공격력이 올라 뽑기를 반복하는 트위스티드 페이트와 그대로 맞물립니다.",
+        true,
+      ),
+      pickPower(
+        "P0084",
+        "만능 카드와 생성 주문의 비용이 줄어 라운드마다 세 장 이상 몰아 쓰기가 훨씬 쉬워집니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 라운드 첫 카드를 복사해 초반 템포와 뽑기 수단을 동시에 불려 줍니다.",
+      ),
+      pickPower(
+        "P0105",
+        "라운드 시작에 일회용 카드를 한 장 더 뽑아 레벨 업과 뽑기 운 연계를 앞당깁니다.",
+      ),
+      pickPower(
+        "P0104",
+        "라운드 시작마다 일회용 단검을 만들어 약탈 조건과 세 번째 카드 조건을 편하게 채웁니다.",
+      ),
+      pickPower(
+        "P0106",
+        "비용 0 일회용 모조품으로 손패 순환과 세 번째 카드 조건을 부담 없이 맞출 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "손패가 가득 차면 새로 생성되는 만능 카드와 추가 뽑기가 사라지므로, 신속 거래·모조품 제작·단검 투척처럼 매 라운드 카드를 늘리는 능력은 손패 칸수를 먼저 확인하고 쓰세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
