@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "잠든 아군의 소환 효과를 다시 쓰세요",
       intro:
@@ -53,6 +53,13 @@ export default edition(
         condition: "유물 슬롯 3개",
         slots: ["R0061", "R0052", "R0052"],
         tip: "불필요한 카드를 줄여 덱을 가볍게 유지하세요. 릴리아가 깨어날 때마다 수호자의 보주 두 개의 서사급 아이템이 핵심 카드에 몰립니다.",
+      },
+      {
+        title: "유령 가위 / 형태변환기 / 죽음의 항거",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "라운드 첫 유닛의 하루살이 복사본이 공격에 나섭니다. 죽음의 항거를 장착한 릴리아의 복사본은 공격 중에 죽지 않습니다." },
+        slots: ["R0092", "R0081", "R0059"],
+        tip: "릴리아를 라운드 첫 유닛으로 내세요. 직접 공격할 때는 릴리아 오른쪽에 추종자를 두어 유령 가위로 복사하세요.",
       },
     ],
     powers: [

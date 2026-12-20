@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 릴리아",
   "url": "https://runeterrarelics.com/champions/lillia/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-21",
   "builds": {
     "the-infinite-engine": [
       "R0061",
@@ -12,6 +12,11 @@
       "R0061",
       "R0052",
       "R0052"
+    ],
+    "one-turn-kill-combo": [
+      "R0092",
+      "R0081",
+      "R0059"
     ]
   }
 }
