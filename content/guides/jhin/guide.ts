@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "네 번째 주문과 스킬을 공격 전에 맞추세요",
       intro:
@@ -44,7 +44,8 @@ export default edition(
     builds: [
       {
         title: "운명의 덱 / 역조 포대",
-        condition: "유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "기절한 적이 받는 피해가 네 배가 됩니다. 정지 명령으로 자유 공격을 시작하기 전에 역조 포대가 발동하도록 순서를 맞추세요." },
         slots: ["R0134", "R0034", "R0108"],
         tip: "적 넥서스에 먼저 피해를 입혀 약탈을 켠 뒤 진을 소환하면 역조 포대의 포탄 세례가 연달아 발동합니다. 한 번에 3성 조건과 레벨 업 횟수를 크게 쌓고 운명의 덱과 정지 명령으로 화력을 이어 가세요.",
       },
