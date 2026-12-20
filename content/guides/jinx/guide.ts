@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/jinx.json";
 import relicGuide from "@/content/sources/runeterra-relics/jinx.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "버릴 카드도 피해로 계산하세요",
       intro:
@@ -29,6 +38,33 @@ export default edition(
         "카드를 사용하거나 버릴 때마다 적 넥서스에 피해를 1 주는 효과에 더해 무작위 적 유닛 하나에도 피해를 1 입힙니다. 손패를 털기만 해도 적 전장이 함께 정리되어 수비 부담이 크게 줄어듭니다.",
       ],
     ],
+    powers: [
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검이 생성되어 값싼 주문 사용이나 버리기로 3성 피해를 꾸준히 쌓을 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0105",
+        "매 라운드 일회용 카드를 1장 더 뽑아 손패를 돌리고, 버린 카드의 복사본을 덱에 채워 줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0326",
+        "주문과 스킬 피해가 2 늘어 초강력 초토화 로켓!과 빵야빵야의 정리력이 크게 올라갑니다.",
+      ),
+      pickPower(
+        "P0466",
+        "3성 효과나 로켓으로 적을 전투 외 처치할 때마다 적 넥서스에 피해를 4 추가로 입힙니다.",
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 사용하는 카드를 복사해 징크스의 폭발적인 턴과 로켓 화력을 두 배로 키웁니다.",
+      ),
+    ],
+    powersNote:
+      "시작 마나나 카드 생성 위주의 능력과 잘 맞습니다. 다만 손패가 지나치게 불어나는 능력은 징크스를 낼 때 한꺼번에 버리지 못해 레벨 업이 늦어질 수 있습니다.",
+    powerRefs: [sources.riotPowers],
     builds: [
       {
         title: "난폭한 말괄량이의 폭발력 / 킨드레드의 표식",
