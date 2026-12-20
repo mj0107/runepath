@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/sett.json";
 import relicGuide from "@/content/sources/runeterra-relics/sett.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "동전으로 마나 소비를 이어 가세요",
       intro:
@@ -40,6 +49,17 @@ export default edition(
         tip: "빛나는 구로 거대함 조건을 채워 별벼림 건틀릿의 시작 마나를 챙기면 초반 전개가 빨라집니다. 마나 보석이 6개 이상 모인 뒤 화학공학 복제기로 동전을 두 번 써서 3성의 12마나 결집을 한 라운드에 터뜨리세요.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 턴 처음 사용하는 카드를 복사해 동전과 주력 주문 효율을 두 배로 끌어올립니다.", true),
+      pickPower("P0075", "매 라운드 마나 보석을 얻어 마나 6·12 소비 조건과 세트 레벨 업을 크게 앞당깁니다.", true),
+      pickPower("P0599", "주문 사용 시 일회용 복사본을 생성해 동전과 주문을 한 라운드에 여러 번 이어 쓸 수 있습니다."),
+      pickPower("P0067", "시작 마나 보석이 늘어 초반 전개와 마나 6 조건 달성이 빨라집니다."),
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 동전과 함께 마나 6·12 소비를 매끄럽게 이어 줍니다.", true),
+      pickPower("P0084", "생성된 카드 비용을 1 줄여 동전이나 대미 장식을 부담 없이 사용할 수 있습니다."),
+    ],
+    powersNote:
+      "주문술사나 자연의 마법처럼 주문 비용을 줄이는 능력은 한 라운드에 소모하는 마나도 함께 줄여 마나 6·12 조건 달성이 늦어질 수 있으니 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
