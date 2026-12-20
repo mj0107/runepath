@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/elder-dragon.json";
 import relicGuide from "@/content/sources/runeterra-relics/elder-dragon.json";
 import regional from "@/content/sources/dcinside/680514.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = glossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "기본 비용이 6 이상인 유닛을 먼저 찾으세요",
       intro:
@@ -46,6 +66,46 @@ export default edition(
         tip: "사라진 양피지로 주문 마나를 회복해 용맹의 찬가가 만든 배가된 용기를 바로 쓰세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 배가된 용기가 두 번 발동해 공격력이 네 배로 뛰어오릅니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0069",
+        "기본 비용이 6 이상인 아군은 대부분 공격력이 5 이상으로 나와 소환 즉시 최약인 적을 정리합니다. 초반부터 전장 주도권을 잡는 데 가장 안정적입니다.",
+        true,
+      ),
+      pickPower(
+        "P0067",
+        "시작 마나가 1 늘어나 고룡으로 비용이 줄어든 대형 유닛을 한 라운드 먼저 전개할 수 있습니다. 별벼림 건틀릿까지 있으면 초반 전개 속도가 크게 빨라집니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석이 늘어나 고비용 유닛을 연달아 내고 장로 드래곤의 레벨 업 조건을 훨씬 빠르게 채웁니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 내는 대형 유닛을 복사해 용의 은혜와 공격력 합계를 한 번에 두 배로 늘립니다.",
+      ),
+      pickPower(
+        "P0601",
+        "공격력이 5 이상인 아군을 사용할 때마다 모든 적에게 피해를 3 입힙니다. 대형 유닛이 많은 덱이라 전장 전체를 정리하기 좋습니다.",
+      ),
+      pickPower(
+        "P1057",
+        "공격력이 5 이상인 아군을 사용할 때 최강인 적을 바로 타격합니다. 장로 드래곤이 나오면 그 적을 침묵시켜 까다로운 키워드까지 함께 끊습니다.",
+      ),
+      pickPower(
+        "P0064",
+        "매 라운드 최강인 적을 기절시켜 대형 유닛이 나오기 전 초반 넥서스 체력을 지키기 수월합니다.",
+      ),
+      pickPower(
+        "P0107",
+        "매 라운드 최강인 적을 동상에 걸리게 해 초반 방어 부담을 덜어 줍니다.",
+      ),
+    ],
+    powersNote:
+      "기본 비용이 6 이상인 유닛이 주력이라 저비용 주문·생성 카드 중심 능력은 효율이 떨어집니다. 초반에 손패가 말리지 않도록 마나 보충과 즉시 타격 능력을 우선 챙기는 편이 안전합니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
