@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "첫 공격 전에 덱 위를 확인하세요",
       intro:
@@ -44,7 +44,8 @@ export default edition(
     builds: [
       {
         title: "내면의 야수 / 속임수 덱",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "잠복으로 추종자를 바로 소환할 수 있습니다. 파이크가 손에 없어도 내면의 야수와 칠흑의 방패로 공격에 나선 아군을 강화할 수 있습니다." },
         slots: ["R0080", "R0116", "R0114"],
         tip: "카드 뽑기가 끝난 뒤 예언으로 덱 맨 위를 잠복 카드로 맞추세요. 속임수 덱으로 능력치를 보태고 내면의 야수의 압도로 방어를 뚫으면 적 넥서스에 큰 피해를 줄 수 있습니다.",
       },
@@ -53,6 +54,13 @@ export default edition(
         condition: "유물 슬롯 3개",
         slots: ["R0090", "R0049", "R0040"],
         tip: "사악한 수확의 광역 피해 3으로 적 체력을 먼저 깎아 두세요. 이어서 추적자의 검의 소환 타격으로 처치할 적을 남기면 공허 태생 껍질의 키워드 흡수와 연쇄 처치가 자연스럽게 이어집니다.",
+      },
+      {
+        title: "추적자의 검 / 내면의 야수",
+        condition: "6성 이전 / 유물 슬롯 3개",
+        stage: { star: 6, before: true, reason: "파이크가 직접 적을 처치할 기회를 만드세요. 추적자의 검 두 개로 소환 직후 두 번 타격해 레벨 업에 필요한 피해를 쌓습니다." },
+        slots: ["R0040", "R0040", "R0080"],
+        tip: "잠복으로 파이크의 공격력을 높인 뒤 적이 여럿 있을 때 소환하세요. 레벨 업한 파이크가 적을 처치하면 다음 적도 타격합니다.",
       },
     ],
     powers: [
