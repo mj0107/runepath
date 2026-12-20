@@ -58,6 +58,10 @@ Before the final response, run one reporting pass. If candidates remain, run `np
    - `humanize-scan`으로 문장을 검증하고, UI·접근성(`better-*` 스킬 또는 동등 기준)과 `pnpm exec tsc --noEmit && pnpm lint`로 마감한다.
    - Data Dragon에서 가져온 공식 명칭·효과 문구는 원문 그대로 두고, 직접 작성하는 설명(`note`, `powersNote` 등)만 `humanize-scan` 기준으로 자연스럽게 다듬는다. 본문에는 내부 능력 ID(`P0071` 등)를 적지 않는다.
 
+## UI·UX 검증
+
+- 컴포넌트나 UI/UX를 수정한 뒤에는 마감 전에 항상 해당 영역에 맞는 `better-*` 스킬(`better-interface`, `better-accessibility`, `better-layout`, `better-ui`, `better-typography`, `better-colors`, `better-writing`, `better-motion`)로 검증한다.
+
 ## 버전 관리
 
 - **개별 공략 버전** (`content/guides/<slug>/guide.ts`의 `revision`): 해당 챔피언 공략 내용을 수정할 때 `version`(섹션 추가·구조 변경은 마이너, 문구·오타·소폭 수정은 패치)과 `reviewedAt`을 함께 갱신한다.
