@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/vex.json";
 import relicGuide from "@/content/sources/runeterra-relics/vex.json";
 import regional from "@/content/sources/dcinside/652163.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "우울을 여러 적에게 나누세요",
       intro:
@@ -40,6 +49,19 @@ export default edition(
         tip: "사기 주사위의 다시 받기로 광역 피해 능력을 찾고 얼음 무덤에서 벡스가 합류할 때까지 버티세요. 대형 화기의 추가 피해 1이 더해지면 주문 한 장으로 적 유닛 여럿에게 우울을 넓게 퍼뜨릴 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0465", "전투 외로 적이 사망하면 남은 적 전체에 우울이 퍼져 연쇄적으로 전장을 무력화할 수 있습니다.", true),
+      pickPower("P0466", "우울로 인한 전투 외 사망마다 적 넥서스에 피해가 누적되어 마무리 속도가 빨라집니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나가 차올라 피해 주문을 끊김 없이 굴리며 우울을 쌓기 좋습니다."),
+      pickPower("P0074", "매 라운드 첫 피해 주문을 복사해 우울 부여 속도와 광역 정리력을 크게 높입니다."),
+      pickPower("P0084", "파이 던지기와 단검 같은 생성 주문의 비용을 줄여 턴당 우울 부여 횟수를 늘려 줍니다."),
+      pickPower("P0104", "매 라운드 생성되는 일회용 단검이 2성 이후 우울 부여 수단으로 쓰여 레벨 업을 앞당깁니다."),
+      pickPower("P0083", "주문 피해가 우울로 들어가기 전에도 공격력을 추가로 깎아 방어 안정성이 높아집니다."),
+      pickPower("P0584", "주문으로 적을 처치할 때마다 광역 피해가 터져 남은 적들에게 우울을 넓게 퍼뜨립니다."),
+    ],
+    powersNote:
+      "단일 대상 고비용 주문 위주의 능력보다 저비용 피해 주문이나 전투 외 사망을 연계할 수 있는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
