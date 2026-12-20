@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Brand } from "./brand";
 
 type Props = {
-  active?: "champions" | "relics";
+  active?: "champions" | "relics" | "updates";
   onReset?: () => void;
 };
 
@@ -13,7 +13,7 @@ const inactiveClass =
   "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-parchment transition-[border-color,background-color,color] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title min-[380px]:px-3 min-[380px]:text-sm";
 
 const brandClass =
-  "inline-flex shrink-0 text-base transition-opacity duration-150 ease-out hover:opacity-85 min-[360px]:text-xl min-[400px]:text-2xl desktop:text-[1.875rem]";
+  "inline-flex shrink-0 text-base transition-opacity duration-150 ease-out hover:opacity-85 min-[400px]:text-xl min-[460px]:text-2xl desktop:text-[1.875rem]";
 
 export function SiteHeader({ active, onReset }: Props) {
   return (
@@ -38,7 +38,7 @@ export function SiteHeader({ active, onReset }: Props) {
           </Link>
         )}
 
-        <nav aria-label="주요 메뉴" className="flex shrink-0 items-center gap-1.5">
+        <nav aria-label="주요 메뉴" className="flex shrink-0 items-center gap-1.5 max-[440px]:gap-1 max-[440px]:[&>*]:px-1.5">
           {active === "champions" ? (
             <button
               type="button"
@@ -67,6 +67,18 @@ export function SiteHeader({ active, onReset }: Props) {
               유물 도감
             </Link>
           )}
+          <Link
+            href="/updates"
+            aria-label="업데이트 내역"
+            title="업데이트 내역"
+            aria-current={active === "updates" ? "page" : undefined}
+            className={active === "updates" ? activeClass : inactiveClass}
+          >
+            <svg aria-hidden="true" className="size-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round">
+              <path d="M3 9v6h4l13 5V4L7 9H3ZM7 9v6m-3 0 2 6h4l-2-5" />
+            </svg>
+            <span className="hidden sm:inline">업데이트</span>
+          </Link>
         </nav>
       </div>
     </header>

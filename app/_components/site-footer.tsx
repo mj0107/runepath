@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { currentPatch } from "../catalog";
 import { Brand } from "./brand";
 
@@ -24,6 +25,7 @@ export function SiteFooter() {
           aria-label="참고 자료"
           className="flex shrink-0 flex-wrap items-center gap-x-5 text-[0.8125rem] font-medium text-[#e7c48a] [&_a]:py-2 [&_a]:underline-offset-4 [&_a]:transition-colors [&_a]:duration-150 [&_a]:hover:text-title [&_a]:hover:underline"
         >
+          <Link href="/updates">업데이트 내역</Link>
           <a
             href={`https://playruneterra.com/en-us/news/game-updates/${currentPatch.replace(".", "-")}-patch-notes`}
             target="_blank"
