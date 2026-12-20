@@ -1,11 +1,35 @@
 import { edition } from "../edition";
+import { sources } from "@/content/sources";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/diana.json";
 import relicGuide from "@/content/sources/runeterra-relics/diana.json";
 import regional from "@/content/sources/dcinside/680512.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = glossary[id] ?? {
+    name: id,
+    effect: "",
+    rarity: "일반급",
+  };
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "저비용 카드로 어스름을 여세요",
       intro:
@@ -46,6 +70,43 @@ export default edition(
         tip: "대천사의 지팡이로 회복한 주문 마나로 대장군의 대책이 주는 챔피언 주문을 먼저 써서 어스름을 여세요. 트롤 왕의 왕관으로 모든 아군에게 압도가 붙어 추가 공격의 초과 피해가 그대로 적 넥서스에 들어갑니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음으로 사용하는 카드를 복사해 어스름을 여는 전개와 핵심 카드 활용을 동시에 크게 높여 줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 공격할 수 있어 선제공격과 추가 공격을 얻는 다이애나로 적을 끊임없이 압박하기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 채워 주므로 어스름을 열기 위한 주문을 부담 없이 먼저 쓸 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용이 줄어들어 어스름 조건을 가볍게 채우고 같은 라운드에 다이애나나 다른 어스름 유닛을 이어 내기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 얻어 손패를 아끼면서도 손쉽게 어스름 조건을 열 수 있습니다.",
+      ),
+      pickPower(
+        "P0106",
+        "매 라운드 비용이 0인 일회용 모조품으로 어스름을 열면서 덱에 핵심 카드를 더 늘릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0180",
+        "어스름을 열기 위해 주문을 쓸 때마다 주문 마나를 1 돌려받아 연속 전개에 여유가 생깁니다.",
+      ),
+    ],
+    powersNote:
+      "모험 중에는 비용이 높은 카드만 고르지 마세요. 매 라운드 첫 카드로 낼 저비용 주문이나 유닛이 부족해지면 어스름 효과를 제때 켜기 어렵습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
