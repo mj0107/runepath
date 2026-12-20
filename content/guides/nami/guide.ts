@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/nami.json";
 import relicGuide from "@/content/sources/runeterra-relics/nami.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "네 번째 주문을 미리 정하세요",
       intro:
@@ -46,6 +55,17 @@ export default edition(
         tip: "메아리치는 영혼과 대장군의 대책으로 비용이 줄어든 챔피언 주문을 매 라운드 이어 쓰세요. 3성이나 화학공학 복제기로 주문이 두 번 발동할 때는 카드 뽑기로 손패가 타지 않게 미리 공간을 비워 두는 편이 좋습니다.",
       },
     ],
+    powers: [
+      pickPower("P0599", "사용한 주문마다 일회용 복사본이 손에 생겨 네 번째 주문 발동과 아군 강화 속도가 크게 빨라집니다.", true),
+      pickPower("P0113", "주문 비용이 1 줄어 나미의 주문 마나 회복과 겹치면 1비용 주문을 마나 손실 없이 계속 돌릴 수 있습니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나가 가득 차 나미가 나오기 전부터 주문을 아끼지 않고 운영할 수 있습니다.", true),
+      pickPower("P0118", "나미나 가장 약한 아군에게 거는 강화 주문이 동시에 다른 최약 아군에게도 적용돼 전장이 빠르게 커집니다."),
+      pickPower("P0114", "집중 주문을 한 번 더 발동시켜 나미의 강화 스택과 레벨 업 진행도를 손쉽게 채울 수 있습니다."),
+      pickPower("P0059", "값싼 주문을 연달아 쓰는 덱 구조상 적 넥서스 체력을 꾸준히 깎아 마무리 압박을 보탭니다."),
+      pickPower("P0325", "손에 든 주문 비용을 매 라운드 줄여 두면 3성 네 번째 주문 복사 타이밍을 잡기 수월합니다."),
+    ],
+    powersNote: "3성 효과로 네 번째 주문이 한 번 더 발동하고 영혼의 반향까지 겹치면 손패가 빠르게 찹니다. 뽑기 효과가 붙은 주문을 연달아 쓸 때는 핵심 카드가 타지 않게 손패 자리를 미리 비워 두세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
