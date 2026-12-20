@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "야스오를 낸 뒤 기절을 이어 가세요",
       intro:
@@ -53,6 +53,20 @@ export default edition(
         condition: "유물 슬롯 3개",
         slots: ["R0018", "R0007", "R0031"],
         tip: "만년서리의 소환 시 기절로 레벨 업 횟수를 채우면 폭풍의 검의 전체 기절이 바로 이어집니다. 야스오가 쓰러져도 수호 천사로 부활하면서 만년서리의 기절이 한 번 더 발동합니다.",
+      },
+      {
+        title: "리글의 랜턴 / 폭풍의 검",
+        condition: "6성 이전 / 유물 슬롯 3개",
+        stage: { star: 6, before: true, reason: "리글의 랜턴으로 여파를 쌓는 동안 야스오의 레벨 업 시점을 조절해야 합니다. 6성의 자동 귀환 때문에 레벨 업이 앞당겨지면 쓰기 어렵습니다." },
+        slots: ["R0054", "R0054", "R0031"],
+        tip: "야스오를 손에 두고 여파를 쌓으세요. 공격 중에 신속 주문으로 마지막 기절 조건을 채우면 폭풍의 검이 적 전체를 기절시키고 야스오가 타격할 때마다 여파가 발동합니다.",
+      },
+      {
+        title: "말썽꾼의 플룻 / 야스오의 바람검 / 메아리치는 영혼",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "라운드가 끝날 때 기절한 적이 귀환합니다. 야스오가 그 적에게 피해를 줄 때 말썽꾼의 플룻으로 독버섯을 심을 수 있습니다." },
+        slots: ["R0136", "R0103", "R0061"],
+        tip: "야스오의 바람검으로 시작 마나를 늘려 야스오를 일찍 내세요. 메아리치는 영혼으로 강철 폭풍의 비용을 줄여 매 라운드 적을 기절시키세요.",
       },
     ],
     powers: [
