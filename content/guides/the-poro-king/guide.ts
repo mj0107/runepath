@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/the-poro-king.json";
 import relicGuide from "@/content/sources/runeterra-relics/the-poro-king.json";
 import regional from "@/content/sources/dcinside/680514.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "라운드가 끝날 때 키워드를 세세요",
       intro:
@@ -46,6 +55,42 @@ export default edition(
         tip: "부흐루의 영혼을 받은 비용 1 포로를 먼저 펼쳐 왕가의 간식으로 포로 왕을 저렴하게 내세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 포로 간식을 두 번씩 써서 아군 전체를 빠르게 키울 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0115",
+        "아군을 소환할 때마다 키워드를 전장의 모든 아군과 나눠, 키워드 4개 조건과 전체 강화를 순식간에 완성합니다.",
+        true,
+      ),
+      pickPower(
+        "P0116",
+        "소환하는 포로마다 무작위 키워드가 붙어 서로 다른 키워드 수를 빠르게 채우고 포로 왕의 레벨 업을 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0109",
+        "매 라운드 비용 1 포로를 자동으로 소환해 전장 유지력과 포로 왕의 레벨 업 속도를 동시에 끌어올립니다.",
+        true,
+      ),
+      pickPower(
+        "P0090",
+        "다양한 키워드가 겹치는 포로 덱의 특성상 키워드당 +1|+1 효과가 아군 전체에 크게 적용됩니다.",
+      ),
+      pickPower(
+        "P0114",
+        "포로 간식이나 특별 간식을 한 번 더 써서 아군 전체의 능력치와 키워드를 두 배로 불릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 포로 간식과 포로 이야기를 부담 없이 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용을 줄여 간식과 전개 주문의 회전율을 높입니다.",
+      ),
+    ],
+    powersNote:
+      "서로 다른 키워드 4개 유지와 포로 소환 수, 간식 주문 회전율에 직결되는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
