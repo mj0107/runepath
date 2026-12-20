@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/viktor.json";
 import relicGuide from "@/content/sources/runeterra-relics/viktor.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "생성된 카드는 증강 아군 뒤에 쓰세요",
       intro:
@@ -46,6 +55,16 @@ export default edition(
         tip: "적 넥서스에 먼저 피해를 입혀 장전된 화약의 약탈 비용 감소로 빅토르를 싸게 소환하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 완성형 마공학 핵이 만든 마공학 핵 업그레이드를 두 번씩 쓸 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0084", "생성된 카드의 비용을 줄여 마공학 핵 업그레이드와 반복 개선을 더 많이 돌릴 수 있습니다.", true),
+      pickPower("P0074", "매 라운드 첫 카드를 복사해 증강 발동과 레벨 업 조건을 빠르게 채웁니다.", true),
+      pickPower("P0090", "증강과 마공학 핵 업그레이드로 쌓은 키워드가 그대로 능력치로 이어집니다."),
+      pickPower("P0113", "저비용 주문 위주인 덱에서 한 라운드에 쓸 수 있는 주문 수를 늘려 줍니다."),
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 발화와 생성 주문을 꾸준히 굴리기 좋습니다."),
+      pickPower("P0104", "매 라운드 일회용 단검을 생성해 공짜로 증강을 발동하고 레벨 업을 앞당깁니다."),
+    ],
+    powersNote: "손패를 빠르게 채우는 능력은 생성된 카드로 손이 꽉 차 중요 카드를 놓칠 수 있으니 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
