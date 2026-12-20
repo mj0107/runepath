@@ -1,11 +1,35 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import { sources } from "@/content/sources";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/bard.json";
 import relicGuide from "@/content/sources/runeterra-relics/bard.json";
 import regional from "@/content/sources/dcinside/680514.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (
+  id: string,
+  note: string,
+  core = false,
+): PowerPick => {
+  const { name, effect, rarity } = glossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "손에서 강화한 유닛을 내세요",
       intro:
@@ -46,6 +70,41 @@ export default edition(
         tip: "카멜레온의 목걸이로 덱에 바드를 늘려 매 라운드 심는 고대의 종을 보태세요. 대천사의 지팡이로 회복한 주문 마나로 대장군의 대책이 주는 챔피언 주문을 쓰면 종을 끊임없이 쌓을 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0090",
+        "별의 힘으로 무작위 키워드가 붙은 아군이 키워드 수만큼 추가 능력치를 얻어 전장이 빠르게 커집니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 라운드 처음 내는 유닛이나 주문이 한 번 더 발동해 강화된 아군과 고대의 종을 함께 늘리기 좋습니다.",
+      ),
+      pickPower(
+        "P0069",
+        "고대의 종으로 손에서 공격력을 쉽게 5 이상으로 키울 수 있어 아군을 낼 때마다 최약인 적을 바로 정리합니다.",
+        true,
+      ),
+      pickPower(
+        "P0105",
+        "매 라운드 추가 드로우로 고대의 종을 더 자주 터뜨리고 바드 레벨 업 속도를 끌어올립니다.",
+      ),
+      pickPower(
+        "P0097",
+        "게임 시작 시 손패를 2장 더 받아 초반부터 고대의 종이 강화할 유닛을 안정적으로 확보할 수 있습니다.",
+      ),
+      pickPower(
+        "P0117",
+        "소환 직후 능력치가 올라 별의 힘의 무작위 키워드 조건을 바로 채울 수 있습니다.",
+      ),
+      pickPower(
+        "P0682",
+        "주문을 쓸 때마다 손에 든 아군을 강화해 고대의 종이 덜 터지는 라운드에도 레벨 업 진행을 이어 갑니다.",
+      ),
+    ],
+    powersNote:
+      "손패를 비우는 버리기 위주 카드나 초반부터 유닛을 모두 전개해 손에 남길 유닛이 사라지는 구성은 피하세요. 고대의 종은 손에 든 아군이 있어야 제 역할을 합니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
