@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 에코",
   "url": "https://runeterrarelics.com/champions/ekko/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-21",
   "builds": {
     "searing-brilliance-combo": [
       "R0123",
@@ -12,6 +12,11 @@
       "R0058",
       "R0113",
       "R0061"
+    ],
+    "the-oath-engine-c6": [
+      "R0064",
+      "R0043",
+      "R0043"
     ]
   }
 }
