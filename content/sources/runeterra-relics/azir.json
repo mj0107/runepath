@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 아지르",
   "url": "https://runeterrarelics.com/champions/azir/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-21",
   "builds": {
     "the-ascendant-swarm": [
       "R0064",
@@ -12,6 +12,11 @@
       "R0060",
       "R0053",
       "R0001"
+    ],
+    "emperor-s-vanguard-pre-c6": [
+      "R0045",
+      "R0059",
+      "R0080"
     ]
   }
 }

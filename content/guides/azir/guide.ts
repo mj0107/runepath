@@ -24,7 +24,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "모래 병사가 나올 자리를 남기세요",
       intro:
@@ -54,15 +54,23 @@ export default edition(
     builds: [
       {
         title: "수호자의 서약 / 별 보석",
-        condition: "유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "수호자의 서약으로 덱에 넣은 챔피언을 별 보석 두 개로 저렴하게 내세요. 6성 능력으로 게임을 시작할 때 덱에 들어오는 챔피언도 비용이 줄어듭니다." },
         slots: ["R0064", "R0043", "R0043"],
         tip: "수호자의 서약으로 덱에 섞은 2레벨 챔피언을 별 보석 두 개의 비용 감소로 저렴하게 전개하세요. 아지르를 전장에 살려 두면 비용 감소와 +2|+2 강화가 그대로 유지됩니다.",
       },
       {
         title: "그림자의 사도 / 서큐버스의 낙인",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
         slots: ["R0060", "R0053", "R0001"],
         tip: "그림자의 사도로 아지르를 저렴하게 소환하면 아군에게 피해를 주며 서큐버스의 낙인으로 껍데기 소환 횟수까지 보탤 수 있습니다. 첫 공격에서 레벨 업하면 크라운가드 유산으로 결집해 모래 병사를 한 번 더 불러내세요.",
+      },
+      {
+        title: "타락한 별 조각 / 죽음의 항거 / 내면의 야수",
+        condition: "6성 이전 / 유물 슬롯 3개",
+        stage: { star: 6, before: true, reason: "황제의 덱을 뽑기 전까지는 타락한 별 조각으로 모래 병사를 흡수해 아지르를 키우세요." },
+        slots: ["R0045", "R0059", "R0080"],
+        tip: "소환한 모래 병사가 아지르의 지원을 받도록 공격 순서를 정하세요. 죽음의 항거로 공격 중인 아지르를 지키고 내면의 야수의 압도로 넥서스에 피해를 줄 수 있습니다.",
       },
     ],
     powers: [
