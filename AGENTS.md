@@ -56,6 +56,7 @@ Before the final response, run one reporting pass. If candidates remain, run `np
    - `guide.ts` 수정 후 `node scripts/sync-lor.mjs`(캐시가 모두 있으면 `--offline`)를 실행해 `powers.generated.json`, `public/lor/powers/{id}.webp`, 관련 카드 툴팁(`cards.json`)을 자동 갱신한다.
    - `note`·`powersNote`에 쓴 주문·카드명이 실제 Data Dragon 카드명과 일치하는지, 일반 명사가 의도치 않은 카드 툴팁(예: 저주 카드 `제압`)으로 매칭되지 않는지 확인한다.
    - `humanize-scan`으로 문장을 검증하고, UI·접근성(`better-*` 스킬 또는 동등 기준)과 `pnpm exec tsc --noEmit && pnpm lint`로 마감한다.
+   - Data Dragon에서 가져온 공식 명칭·효과 문구는 원문 그대로 두고, 직접 작성하는 설명(`note`, `powersNote` 등)만 `humanize-scan` 기준으로 자연스럽게 다듬는다. 본문에는 내부 능력 ID(`P0071` 등)를 적지 않는다.
 
 ## 버전 관리
 
