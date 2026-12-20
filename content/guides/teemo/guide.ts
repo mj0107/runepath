@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/teemo.json";
 import relicGuide from "@/content/sources/runeterra-relics/teemo.json";
 import regional from "@/content/sources/dcinside/652163.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "공격으로 심고 타격으로 늘리세요",
       intro:
@@ -46,6 +55,38 @@ export default edition(
         tip: "1비용 티모를 낸 뒤 수호자의 서약으로 덱에 능력치가 두 배인 2레벨 챔피언을 섞으세요. 별 보석 두 개가 챔피언 비용을 4 줄여 주므로 뽑아 온 2레벨 챔피언들을 곧바로 쏟아낼 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "1비용 티모를 복사해 첫 공격부터 적 덱의 독버섯을 배로 불립니다.",
+        true,
+      ),
+      pickPower(
+        "P0062",
+        "티모를 낼 때 하루살이 복사본을 함께 소환해 타격 횟수와 독버섯 증식을 가속합니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 포착 불가인 티모로 넥서스를 연속 타격할 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "라운드마다 주문 마나를 채워 2성 능력의 독화살과 저비용 주문을 부담 없이 사용합니다.",
+      ),
+      pickPower(
+        "P0083",
+        "독버섯 피해가 아니라 직격 주문·타격으로 적의 공격력을 깎아 티모와 넥서스를 지킵니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 생성되는 일회용 단검으로 적의 포착 불가 방어 유닛을 미리 정리하기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "티모 자체는 체력이 낮아 전장을 비우기 쉬우므로, 적의 포착 불가 유닛이나 제압 수단을 처리할 수 있는 주문·제거 능력을 함께 챙기면 안정적입니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
