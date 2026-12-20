@@ -1,11 +1,35 @@
 import { edition } from "../edition";
+import { sources } from "@/content/sources";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/ashe.json";
 import relicGuide from "@/content/sources/runeterra-relics/ashe.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
+const powersById = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = powersById[id] ?? {
+    name: id,
+    effect: "",
+    rarity: "일반급",
+  };
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "공격력이 0인 적은 잡지 말고 남겨 두세요",
       intro:
@@ -46,6 +70,33 @@ export default edition(
         tip: "얼음 무덤으로 애쉬를 안전하게 불러낸 뒤 대장군의 대책과 메아리치는 영혼으로 챔피언 주문을 꾸준히 확보하세요. 라운드 시작 동상에 걸리지 않은 다른 적을 얼려 공격로를 열기 좋습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석이 늘어 애쉬와 동상 주문을 빠르게 이어 갈 수 있습니다.",
+      ),
+      pickPower(
+        "P0074",
+        "첫 카드를 복사해 애쉬 소환이나 동상 주문을 한 번 더 활용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0107",
+        "매 라운드 최강인 적을 동상에 걸리게 해 애쉬의 레벨 업과 아바로사 영혼을 꾸준히 채웁니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 얼음 무덤이나 챔피언 주문을 부담 없이 사용할 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0036",
+        "매 라운드 최강인 적을 기절시켜 공격로를 열고 3성 서리 화살 II와 겹치지 않게 다른 적을 묶기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "동상은 이미 공격력이 0인 적에게 중복으로 걸려도 애쉬의 레벨 업 횟수가 오르지 않습니다. 공격력이 남아 있는 다른 적에게 분배할 수 있는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
