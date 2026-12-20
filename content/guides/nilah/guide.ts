@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/nilah.json";
 import relicGuide from "@/content/sources/runeterra-relics/nilah.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "일회용부터 사용하세요",
       intro:
@@ -46,6 +55,42 @@ export default edition(
         tip: "메아리치는 영혼으로 덱에 닐라를 넉넉히 섞어 두고 찾아낸 행운으로 0비용 카드를 뽑아 내세요. 닐라를 반복 소환하거나 일회용으로 복사하면 수호자의 보주의 서사급 아이템이 덱 전체에 빠르게 쌓입니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음 사용하는 카드를 복사해 닐라의 일회용 복사와 겹치면 한 라운드에 같은 카드를 여러 번 굴릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "라운드마다 마나 보석이 늘어 일회용 카드를 마나 부족으로 흘리지 않고 꾸준히 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0084",
+        "급류와 생성된 일회용 복사본의 비용을 줄여 뽑기 순환과 전장 전개가 훨씬 부드러워집니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "급류를 비롯한 뽑기 주문의 비용을 1 낮춰 초반부터 카드 뽑기 횟수를 빠르게 채울 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "라운드 시작마다 주문 마나를 회복해 급류나 저비용 주문을 부담 없이 먼저 쓸 수 있습니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 생성해 닐라의 일회용 복사 능력을 안정적으로 발동시킵니다.",
+      ),
+      pickPower(
+        "P0106",
+        "비용이 0인 일회용 모조품으로 닐라나 급류를 덱에 섞으면서 일회용 복사까지 함께 챙깁니다.",
+      ),
+    ],
+    powersNote:
+      "일회용 카드는 마나가 모자라면 라운드 끝에 사라집니다. 뽑기 수단을 지나치게 늘리기보다 비용 감소나 마나 확보 능력을 함께 챙기세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
