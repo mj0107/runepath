@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/kaisa.json";
 import relicGuide from "@/content/sources/runeterra-relics/kaisa.json";
 import regional from "@/content/sources/dcinside/680513.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "서로 다른 키워드를 모으세요",
       intro:
@@ -46,6 +55,30 @@ export default edition(
         tip: "완전한 채비와 두 번째 피부로 카이사의 이로운 키워드 수를 먼저 늘리세요. 공격 스킬이 발사되는 횟수마다 루덴의 폭풍 두 개의 추가 피해가 함께 들어가 적 전장과 넥서스를 한 번에 녹입니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0090",
+        "카이사 덱은 아군마다 이로운 키워드를 여러 개 쌓아 올리는 구조라 키워드당 +1|+1이 곧장 막대한 능력치로 이어집니다.",
+        true,
+      ),
+      pickPower(
+        "P0115",
+        "아군을 소환할 때마다 키워드가 전장 전체로 퍼져 진화 조건을 단숨에 채우고 2성 공허의 손길 보너스도 모두 함께 받습니다.",
+        true,
+      ),
+      pickPower(
+        "P0116",
+        "소환할 때마다 무작위 키워드가 붙어 서로 다른 키워드 6개를 모으는 속도가 크게 빨라집니다.",
+        true,
+      ),
+      pickPower(
+        "P0118",
+        "두 번째 피부 같은 단일 대상 주문을 쓸 때 최약인 아군에게도 키워드가 함께 옮겨가 전장 전체가 빠르게 강해집니다.",
+      ),
+    ],
+    powersNote:
+      "이미 카이사나 전장에 있는 키워드와 겹치는 효과보다는 서로 다른 키워드를 새로 채워 주는 능력과 소환 시 키워드를 퍼뜨리는 능력을 우선하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
