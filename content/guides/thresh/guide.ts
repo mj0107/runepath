@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/thresh.json";
 import relicGuide from "@/content/sources/runeterra-relics/thresh.json";
 import regional from "@/content/sources/dcinside/652162.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "쓰레쉬가 볼 수 있게 교환하세요",
       intro:
@@ -46,6 +55,16 @@ export default edition(
         tip: "값싼 아군을 먼저 깔아 두면 그림자의 사도로 쓰레쉬를 일찍 내면서 동시에 아군 사망 횟수도 채울 수 있습니다. 수호자의 서약으로 덱에 능력치가 두 배인 2레벨 챔피언을 채워 영혼 랜턴으로 계속 불러내세요.",
       },
     ],
+    powers: [
+      pickPower("P0109", "매 라운드 희생할 저비용 유닛을 자동 공급해 쓰레쉬 비용 감소, 레벨 업, 별 능력 강화를 모두 빠르게 채웁니다.", true),
+      pickPower("P0062", "하루살이 쓰레쉬가 함께 소환되어 레벨 업 공격으로 지원 챔피언을 두 번 불러내거나 사망 횟수를 빠르게 쌓기 좋습니다.", true),
+      pickPower("P0112", "매 라운드 공격 토큰을 얻어 아군 교환 타이밍을 잡고, 레벨 업 후 공격으로 지원 챔피언을 바로 불러낼 수 있습니다."),
+      pickPower("P0075", "마나가 빠르게 늘어나 쓰레쉬와 지원 챔피언을 초반부터 여유 있게 전개할 수 있습니다."),
+      pickPower("P0116", "소환되는 아군이 무작위 키워드를 들고 나오므로, 사망 시 1·3성 능력으로 넘겨줄 키워드가 계속 늘어납니다."),
+      pickPower("P0090", "쓰레쉬의 키워드 계승 능력으로 쌓은 키워드가 곧장 추가 능력치로 이어집니다."),
+    ],
+    powersNote: "아군 유닛이 적에게만 묶여 사망 횟수를 채우기 어려운 느린 방어 위주 능력보다, 매 라운드 유닛을 공급하거나 키워드를 늘려 주는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
