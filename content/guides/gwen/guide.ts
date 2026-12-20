@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/gwen.json";
 import relicGuide from "@/content/sources/runeterra-relics/gwen.json";
 import regional from "@/content/sources/dcinside/652162.json";
 
+const powerEntries = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, note: string, core = false): PowerPick {
+  const entry = powerEntries[id];
+  return {
+    id,
+    name: entry?.name ?? id,
+    effect: entry?.effect ?? "",
+    rarity: entry?.rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core: true }),
+  };
+}
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "그웬을 두 번째에 놓으세요",
       intro:
@@ -46,6 +66,37 @@ export default edition(
         tip: "추적자의 검의 소환 타격으로 그웬의 레벨 업을 앞당기세요. 이어서 크라운가드 유산의 결집과 루덴의 폭풍이 더해져 같은 라운드에 한 번 더 흡수 공격을 넣을 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0112",
+        "매 라운드 공격할 수 있어 신성 공격력과 그웬의 흡수 스킬을 쉴 새 없이 돌릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0062",
+        "그웬을 내면 하루살이 복사본이 함께 소환되어 레벨 업과 흡수 피해를 한 번에 크게 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 사용하는 유닛이나 주문을 복사해 신성 중첩과 그웬 화력을 동시에 불립니다.",
+      ),
+      pickPower(
+        "P0075",
+        "라운드마다 마나 보석이 늘어 그웬과 핵심 지원 유닛을 빠르게 전개할 수 있습니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 초반 전장 유지와 그웬 보호 주문을 부담 없이 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0388",
+        "모든 아군에게 신성 효과를 부여해 초반 교환만으로도 신성 수치가 가파르게 쌓입니다.",
+      ),
+    ],
+    powersNote:
+      "그웬은 공격할 때마다 신성 중첩과 흡수 스킬로 승부를 보므로, 전투 슬롯을 미리 채워 그웬이 들어갈 자리를 막는 능력은 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
