@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "생성 카드를 먼저 사용하세요",
       intro:
@@ -61,9 +61,17 @@ export default edition(
       },
       {
         title: "별벼림 건틀릿 / 완성형 마공학 핵",
-        condition: "유물 슬롯 3개",
+        condition: "4성 추천 / 유물 슬롯 3개",
+        stage: { star: 4, reason: "유닛을 사용하면 능력치가 두 배가 됩니다. 데마시아의 수호자로 얻은 챔피언을 손에서 내면 큰 아군을 빠르게 늘릴 수 있습니다." },
         slots: ["R0082", "R0125", "R0130"],
         tip: "별벼림 건틀릿의 시작 마나와 완성형 마공학 핵의 생성 카드로 첫 챔피언을 빠르게 소환하세요. 챔피언을 낼 때마다 즉시 레벨 업하므로 데마시아의 수호자 효과로 럭스와 가렌까지 연달아 불러냅니다.",
+      },
+      {
+        title: "환술사의 문장 / 폭풍의 검 / 크라운가드 유산",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 3, reason: "아우렐리온 솔이 레벨 업할 때 폭풍의 검으로 적을 모두 기절시키고 크라운가드 유산으로 결집합니다." },
+        slots: ["R0011", "R0031", "R0001"],
+        tip: "환술사의 문장으로 받은 챔피언 주문은 이번 라운드에 비용이 0입니다. 적이 방어할 수 없을 때 공격하고 새로 나온 적은 주문으로 정리하세요.",
       },
     ],
     powers: [
