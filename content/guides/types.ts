@@ -8,6 +8,12 @@ export type RelicChoice = {
   pick: number;
   options: readonly RelicId[];
   repeatable?: boolean;
+  starGuide?: {
+    star: number;
+    beforeLabel: string;
+    before: string;
+    after: string;
+  };
   note?: string;
 };
 export type BuildRune = {
@@ -28,6 +34,11 @@ export type Build = {
   id: string;
   title: string;
   condition: string;
+  stage?: {
+    star: number;
+    before?: boolean;
+    reason: string;
+  };
   tip: string;
   slots: readonly RelicId[];
   choices?: readonly RelicChoice[];

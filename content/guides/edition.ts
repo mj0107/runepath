@@ -9,6 +9,8 @@ type Slots = Build["slots"];
 type PowerId = keyof typeof powers;
 type Recommendation = {
   slots: Slots;
+  stage?: Build["stage"];
+  alternateSource?: { anchor: string; star: number };
   choices?: Build["choices"];
   rune?: { id: PowerId; required?: boolean };
   title: string;
@@ -61,7 +63,7 @@ export function edition(
       ],
       ...(content.powerRefs && { powers: content.powerRefs }),
     },
-    builds: content.builds.map((build, index) => {
+    builds: content.builds.map(({ alternateSource, ...build }, index) => {
       const starCondition =
         build.condition.replace("유물 슬롯 3개", "").replace(/ ?\/ $/, "") ||
         (/(?:^|-)3-star(?:-|$)/.test(anchors[index]) ? "3성" : "");
@@ -80,11 +82,14 @@ export function edition(
           ? starCondition + " 기준"
           : starCondition,
         sources: [
-          {
-            title: refs.relicGuide.title,
-            url: refs.relicGuide.url + "#build-" + anchors[index],
-          },
-        ],
+          anchors[index],
+          ...(alternateSource ? [alternateSource.anchor] : []),
+        ].map((anchor) => ({
+          title: alternateSource
+            ? `${refs.relicGuide.title} (${alternateSource.star}성${anchor === alternateSource.anchor ? " 이전" : ""})`
+            : refs.relicGuide.title,
+          url: refs.relicGuide.url + "#build-" + anchor,
+        })),
       };
     }),
     acquisitionTitle: "유물 조합 출처",
