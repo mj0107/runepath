@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/pyke.json";
 import relicGuide from "@/content/sources/runeterra-relics/pyke.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "첫 공격 전에 덱 위를 확인하세요",
       intro:
@@ -46,6 +55,29 @@ export default edition(
         tip: "사악한 수확의 광역 피해 3으로 적 체력을 먼저 깎아 두세요. 이어서 추적자의 검의 소환 타격으로 처치할 적을 남기면 공허 태생 껍질의 키워드 흡수와 연쇄 처치가 자연스럽게 이어집니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0072",
+        "비용 3 이하 아군이 모두 잠복자와 잠복을 얻어 모험 중 집은 저비용 유닛도 덱 맨 위에서 잠복 발동을 끊지 않습니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 공격 토큰을 받아 잠복을 쉬지 않고 발동하며 공격력을 빠르게 쌓습니다.",
+        true,
+      ),
+      pickPower(
+        "P0071",
+        "잠복으로 불린 높은 공격력이 방어 유닛을 뚫고 적 넥서스에 그대로 들어갑니다.",
+      ),
+      pickPower(
+        "P0078",
+        "매 라운드 종료마다 모든 아군이 어디에 있든 +1|+1을 받아 파이크와 잠복 유닛의 전투력이 꾸준히 올라갑니다.",
+      ),
+    ],
+    powersNote:
+      "호시탐탐이 없는 상태에서는 잠복 키워드가 없는 카드를 너무 많이 집지 마세요. 덱 맨 위에 비잠복 카드가 올라오면 첫 공격의 잠복 발동이 끊겨 성장이 멈춥니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
