@@ -1,5 +1,14 @@
 # 변경 내역
 
+## [0.3.0] - 2026-12-20
+
+### 추가
+- 전체 챔피언 공략 90명 중 나머지 89명 모두에 추천 능력(`powers`, `powersNote`, `powerRefs`) 추가 완료
+- 신규 추천 능력의 Data Dragon `7_12_0` 공식 명칭·효과·등급 및 `webp` 아이콘 동기화
+
+### 변경
+- `content/guides/edition.ts` 스키마에 `powers`, `powersNote`, `powerRefs` 옵션 및 `references.powers` 매핑 추가
+
 ## [0.2.0] - 2026-12-20
 
 ### 추가
