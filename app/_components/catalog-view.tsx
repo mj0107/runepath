@@ -1,6 +1,6 @@
 "use client";
 
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
   regionIcons,
@@ -193,6 +193,7 @@ export function CatalogFallback({
 }
 
 export function CatalogView({ items }: { items: readonly CatalogChampion[] }) {
+  const router = useRouter();
   const searchParams = useSearchParams();
   const parsed = parseCatalogParams(searchParams);
   const [draftQuery, setDraftQuery] = useState<string | null>(null);
@@ -217,9 +218,7 @@ export function CatalogView({ items }: { items: readonly CatalogChampion[] }) {
 
   function syncUrl(nextFilters: CatalogFilters) {
     const nextUrl = buildCatalogUrl(nextFilters, window.location.search);
-    if (nextUrl !== window.location.pathname + window.location.search) {
-      window.history.replaceState(null, "", nextUrl);
-    }
+    router.replace(nextUrl, { scroll: false });
   }
 
   function updateFilters(patch: Partial<CatalogFilters>) {

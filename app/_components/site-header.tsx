@@ -38,7 +38,7 @@ export function SiteHeader({ active, onReset }: Props) {
           </Link>
         )}
 
-        <nav aria-label="주요 메뉴" className="flex shrink-0 items-center gap-1.5 max-[440px]:gap-1 max-[440px]:[&>*]:px-1.5">
+        <nav aria-label="주요 메뉴" className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[440px]:gap-1 max-[440px]:[&>*]:px-1.5">
           {active === "champions" ? (
             <button
               type="button"

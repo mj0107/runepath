@@ -37,7 +37,7 @@ export function Contents({ hasPowers = false }: { hasPowers?: boolean }) {
   return (
     <nav
       aria-label="챔피언 공략 목차"
-      className="flex border-b border-[#d8b37644] bg-[#14151ff5] px-4 sm:px-6 lg:flex-col lg:gap-1 lg:border-0 lg:bg-transparent lg:px-0"
+      className="flex overflow-x-auto @max-[20rem]/guide:gap-4 border-b border-[#d8b37644] bg-[#14151ff5] px-4 sm:px-6 lg:flex-col lg:gap-1 lg:border-0 lg:bg-transparent lg:px-0"
     >
       {sections.map(([id, label]) => (
         <a

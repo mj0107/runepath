@@ -244,6 +244,7 @@ export function ConstellationMap({
                       top: (100 * (top - position[1])) / height + "%",
                       width: `min(44px, ${100 * Math.min(0.09, spacing * 0.88)}%)`,
                     }}
+                    id={i < powers.length ? `star-power-${i + 1}` : undefined}
                     aria-label={(i < powers.length ? i + 1 + "성 " : "") + name}
                     aria-pressed={i === selected}
                     onClick={() => select(i)}

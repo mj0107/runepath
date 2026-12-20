@@ -14,6 +14,7 @@ import type { Profile, Sky } from "@/content/guides/types";
 const Dictionary = createContext<
   | {
       glossary: ReturnType<typeof createGlossary>;
+      powers: Sky["powers"];
       selected: number;
       select: (index: number) => void;
     }
@@ -35,8 +36,8 @@ export function GuideProvider({
   );
   const [selected, select] = useState(0);
   const value = useMemo(
-    () => ({ glossary, selected, select }),
-    [glossary, selected],
+    () => ({ glossary, powers, selected, select }),
+    [glossary, powers, selected],
   );
   return <Dictionary.Provider value={value}>{children}</Dictionary.Provider>;
 }
@@ -46,6 +47,27 @@ export function useSelectedStar() {
   const ctx = useContext(Dictionary);
   const local = useState(0);
   return ctx ? ([ctx.selected, ctx.select] as const) : local;
+}
+
+export function StarPowerLink({ star }: { star: number }) {
+  const ctx = useContext(Dictionary);
+  const power = ctx?.powers[star - 1];
+  if (!ctx || !power) return null;
+  return (
+    <a
+      href="#constellation"
+      onClick={() => {
+        ctx.select(star - 1);
+        requestAnimationFrame(() => {
+          document.getElementById(`star-power-${star}`)?.focus({ preventScroll: true });
+        });
+      }}
+      className="inline-flex min-h-9 items-center font-semibold text-accent underline decoration-ornament underline-offset-4 hover:text-title"
+    >
+      {star}성 {power[1]}
+      <span className="sr-only"> 별자리 지도에서 보기</span>
+    </a>
+  );
 }
 
 export function GuideText({

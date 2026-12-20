@@ -114,7 +114,7 @@ function Profile({ profile }: { profile: ChampionProfile }) {
 
 function Traits({ profile }: { profile: ChampionProfile }) {
   return (
-    <dl className="grid grid-cols-2 gap-5 text-center">
+    <dl className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,7rem),1fr))] gap-5 text-center">
       {["플레이 스타일", "난이도"].map((label, i) => (
         <div
           className="relative bg-linear-to-b from-[#22202c] to-[#17172244] pt-7 pb-4 before:absolute before:inset-0 before:border before:border-b-0 before:border-[#dcad60] before:mask-b-from-10% before:mask-b-to-100%"
@@ -196,7 +196,7 @@ export function ChampionGuide({
       aliases={profile.aliases}
       powers={sky.powers}
     >
-      <div className="min-h-dvh bg-[#12131d] text-[#ddd9d6]">
+      <div className="@container/guide min-h-dvh bg-[#12131d] text-[#ddd9d6] @max-[20rem]/guide:[&>header]:static">
         <a
           href="#main"
           className="sr-only game-button px-4 py-2 text-sm text-title focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
@@ -211,16 +211,16 @@ export function ChampionGuide({
           className="pointer-events-none fixed inset-0 bg-cover bg-[position:68%_top]"
         />
         <SiteHeader />
-        <main className="catalog-width relative grid items-start lg:grid-cols-[190px_minmax(0,1fr)] lg:gap-12 lg:pt-10">
+        <main className="catalog-width relative grid grid-cols-1 items-start lg:grid-cols-[190px_minmax(0,1fr)] lg:gap-12 lg:pt-10">
           <aside className="contents lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:block">
             <Profile profile={profile} />
-            <div className="sticky top-(--header-h) z-20 -mx-4 sm:-mx-6 lg:static lg:mx-0">
+            <div className="sticky top-(--header-h) @max-[20rem]/guide:top-0 z-20 -mx-4 sm:-mx-6 lg:static lg:mx-0">
               <Contents hasPowers={hasPowers} />
             </div>
           </aside>
           <article
             id="main"
-            className="min-w-0 space-y-14 pt-7 pb-16 text-base leading-[1.75] font-normal text-pretty break-keep lg:pt-3"
+            className="min-w-0 space-y-14 pt-7 pb-16 text-base leading-[1.75] font-normal text-pretty break-keep [overflow-wrap:anywhere] lg:pt-3"
           >
             <section
               id="overview"
@@ -285,6 +285,7 @@ export function ChampionGuide({
             <section id="relics">
               <Heading>유물</Heading>
               <RelicBuilds
+                key={cardId}
                 builds={builds}
                 cardId={cardId}
                 links={builds.map((build) => (

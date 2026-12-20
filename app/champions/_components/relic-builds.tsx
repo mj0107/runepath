@@ -1,8 +1,9 @@
 "use client";
-import { GuideText } from "./guide-text";
+import { Dialog } from "@/app/_components/dialog";
+import { GuideText, StarPowerLink } from "./guide-text";
 import Image from "next/image";
 import Link from "next/link";
-import { useId, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import type { Build, RelicChoice } from "@/content/guides/types";
 import { relics, relicThumbnail } from "@/content/glossary/relics";
@@ -34,153 +35,318 @@ function summarizeBuildRarities(slots: Build["slots"]) {
     .map((rarity) => [rarity, counts[rarity]] as const);
 }
 
-function RelicRow({ id }: { id: keyof typeof relics }) {
+function RelicRow({ id, swap }: { id: keyof typeof relics; swap?: ReactNode }) {
   const { name, effect, rarity } = relics[id];
   const rarityKey = rarity as RelicRarity;
   return (
-    <li className="flex items-center gap-3 py-4">
+    <li className="relative isolate flex items-center gap-2 py-1 focus-within:z-1 hover:z-1 md:gap-2.5 @max-[17rem]:grid @max-[17rem]:grid-cols-[1fr_auto]">
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-px right-0 left-7.5 -z-1 border-y border-[#b99558a6] bg-[linear-gradient(100deg,#13151e_15%,#142331e6_78%,transparent)] [clip-path:polygon(0_12%,8%_0,100%_0,100%_100%,8%_100%,0_88%)] [mask-image:linear-gradient(to_right,black_75%,transparent)] md:left-10 @max-[17rem]:left-0 @max-[17rem]:[clip-path:none]"
+      />
       <Image
         width={88}
         height={88}
         unoptimized
         src={relicThumbnail(id)}
         alt=""
-        className="w-16 shrink-0 md:-ms-9 md:w-20"
+        className="w-15 shrink-0 scale-123 md:w-20 @max-[17rem]:w-12 @max-[17rem]:scale-100"
       />
-      <div className="min-w-0">
-        <h3 className="font-bold text-[#fff0d6]">
+      <div className="min-w-0 flex-1 [overflow-wrap:anywhere] @max-[17rem]:col-span-full @max-[17rem]:row-start-2">
+        <h3
+          aria-live={swap ? "polite" : undefined}
+          aria-atomic={swap ? true : undefined}
+          className="text-[1.0625rem] leading-tight font-bold text-[#fff0d6]"
+        >
           <Link
             href={`/relics?relic=${id}`}
             title="이 유물을 쓰는 챔피언 보기"
-            className="underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:decoration-solid"
+            className="decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:underline"
           >
             {name}
           </Link>{" "}
-          <span className={`ms-1 text-sm ${rarityTextColors[rarityKey]}`}>
+          <span className={`block text-sm ${rarityTextColors[rarityKey]}`}>
             {rarityLabels[rarityKey]}
           </span>
         </h3>
-        <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+        <p className="text-[0.9375rem] leading-normal whitespace-pre-line text-[#e1d6c4]">
           <GuideText text={effect} preferKeywords />
         </p>
       </div>
+      {swap}
     </li>
   );
 }
 
-function RelicChoiceRow({ group }: { group: RelicChoice }) {
-  const [selected, setSelected] = useState(0);
-  const baseId = useId();
-  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
-  const activeId = group.options[selected] ?? group.options[0];
-  const { name, effect, rarity } = relics[activeId];
-  const rarityKey = rarity as RelicRarity;
+function SwapButton({
+  label,
+  onClick,
+  popup,
+  children,
+}: {
+  label: string;
+  onClick: React.MouseEventHandler<HTMLButtonElement>;
+  popup?: "dialog";
+  children?: ReactNode;
+}) {
+  const [dismissed, setDismissed] = useState(false);
+  const hasPreview = Boolean(children);
+  useEffect(() => {
+    if (!hasPreview) return;
+    function dismiss(event: KeyboardEvent) {
+      if (event.key === "Escape") setDismissed(true);
+    }
+    document.addEventListener("keydown", dismiss);
+    return () => document.removeEventListener("keydown", dismiss);
+  }, [hasPreview]);
+  return (
+    <button
+      type="button"
+      onPointerEnter={() => setDismissed(false)}
+      onFocus={() => setDismissed(false)}
+      aria-label={label}
+      aria-haspopup={popup}
+      onClick={onClick}
+      className="group relative flex shrink-0 @max-[17rem]:col-start-2 @max-[17rem]:row-start-1 cursor-pointer flex-col items-center gap-1 rounded-md text-xs font-semibold whitespace-nowrap text-[#ffdc90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffdc90]"
+    >
+      <span className="grid size-11 place-items-center rounded-full border border-[#cfac72] bg-linear-to-b from-[#344768] to-[#101828] shadow-[inset_0_0_0_3px_#121927,inset_0_0_0_4px_#cfac7280] group-hover:border-[#ffe5a5] group-hover:brightness-125">
+        <svg
+          aria-hidden="true"
+          className="size-6"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+        >
+          <path d="M3 8l6-5v3h8v4H9v3zm18 8-6 5v-3H7v-4h8v-3z" />
+        </svg>
+      </span>
+      {!dismissed && children}
+    </button>
+  );
+}
 
-  function moveSelection(nextIndex: number) {
-    const count = group.options.length;
-    const clamped = ((nextIndex % count) + count) % count;
-    setSelected(clamped);
-    tabRefs.current[clamped]?.focus();
+type RelicId = Build["slots"][number];
+
+function initialSlots(build: Build) {
+  const choices = build.choices ?? [];
+  return [
+    ...build.slots,
+    ...choices.flatMap(({ options, pick }) => options.slice(0, pick)),
+  ];
+}
+
+function ChoiceSlot({
+  number,
+  id,
+  group,
+  equipped,
+  onChoose,
+}: {
+  number: number;
+  id: Build["slots"][number];
+  group: RelicChoice;
+  equipped: Build["slots"];
+  onChoose: (next: Build["slots"][number]) => void;
+}) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  return (
+    <RelicRow
+      id={id}
+      swap={
+        <>
+          <SwapButton
+            label={`${number}번 슬롯 ${relics[id].name} 교체`}
+            popup="dialog"
+            onClick={(event) => {
+              const panel = dialog.current;
+              if (!panel) return;
+              const rect = event.currentTarget.getBoundingClientRect();
+              panel.style.setProperty("--anchor-x", rect.left + "px");
+              panel.style.setProperty(
+                "--anchor-y",
+                rect.top + rect.height / 2 + "px",
+              );
+              panel.showModal();
+              panel
+                .querySelector<HTMLButtonElement>('[aria-pressed="true"]')
+                ?.focus();
+            }}
+          />
+          <Dialog
+            ref={dialog}
+            title={`${number}번 슬롯 유물 교체`}
+            widthClass="mb-0 w-full max-w-[25rem] rounded-t-2xl md:inset-auto md:top-[clamp(1rem,var(--anchor-y)_-_11rem,100dvh_-_26rem)] md:left-[clamp(1rem,var(--anchor-x)_-_23rem,100vw_-_23rem)] md:m-0 md:w-88 md:rounded-xl"
+          >
+            <div className="mb-3 text-sm text-copy [overflow-wrap:anywhere]">
+              {group.note}
+              {group.pick > 1 && (
+                <div>
+                  {group.repeatable
+                    ? "같은 유물을 두 번 장착할 수 있어요."
+                    : "두 슬롯에 서로 다른 유물을 장착하세요."}
+                </div>
+              )}
+            </div>
+            {group.options.map((option) => {
+              const current = option === id;
+              const locked =
+                !current && !group.repeatable && equipped.includes(option);
+              return (
+                <button
+                  type="button"
+                  key={option}
+                  aria-pressed={current}
+                  disabled={locked}
+                  className="flex w-full cursor-pointer items-center gap-2 rounded-md border border-transparent px-2 py-2 text-left text-sm [overflow-wrap:anywhere] hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-[#ffdc90] disabled:cursor-not-allowed disabled:text-muted aria-pressed:border-[#cfac72] aria-pressed:bg-[#cfac721a] aria-pressed:text-[#ffdc90]"
+                  onClick={() => {
+                    onChoose(option);
+                    dialog.current?.close();
+                  }}
+                >
+                  <Image
+                    src={relicThumbnail(option)}
+                    width={42}
+                    height={42}
+                    alt=""
+                    unoptimized
+                  />
+                  {relics[option].name}
+                  {current && (
+                    <span className="ms-auto" aria-hidden="true">
+                      ✓
+                    </span>
+                  )}
+                  {locked && <span className="ms-auto text-xs">장착 중</span>}
+                </button>
+              );
+            })}
+          </Dialog>
+        </>
+      }
+    />
+  );
+}
+
+function ToggleRelicRow({
+  active,
+  alternative,
+  onChoose,
+}: {
+  active: RelicId;
+  alternative: RelicId;
+  onChoose: (next: RelicId) => void;
+}) {
+  const other = relics[alternative].name;
+  return (
+    <RelicRow
+      id={active}
+      swap={
+        <SwapButton
+          label={`${other} 장착`}
+          onClick={() => onChoose(alternative)}
+        >
+          <span
+            aria-hidden="true"
+            className="absolute right-0 bottom-full z-10 hidden w-max max-w-[85vw] items-center whitespace-normal gap-2 rounded-md border border-[#cfac7280] bg-[#101828] px-3 py-2 text-sm shadow-lg group-focus-visible:flex [@media(hover:hover)]:group-hover:flex"
+          >
+            <Image
+              width={40}
+              height={40}
+              unoptimized
+              src={relicThumbnail(alternative)}
+              alt=""
+            />
+            {other}
+          </span>
+        </SwapButton>
+      }
+    />
+  );
+}
+
+function stageLabel(build: Build) {
+  if (/^(?:[1-6]성|낮은 성급)/.test(build.condition)) {
+    return build.condition.split(" / ")[0];
   }
+  return build.condition.startsWith("별 등급 무관") ? "별 등급 무관" : "";
+}
+
+function StageComparison({
+  builds,
+  loadouts,
+  index,
+  onSelect,
+}: {
+  builds: readonly Build[];
+  loadouts: readonly Build["slots"][];
+  index: number;
+  onSelect: (index: number) => void;
+}) {
+  const stages = builds
+    .flatMap((build, i) =>
+      build.stage ? [{ build, stage: build.stage, i }] : [],
+    )
+    .sort(
+      (a, b) =>
+        a.stage.star - b.stage.star ||
+        Number(Boolean(b.stage.before)) - Number(Boolean(a.stage.before)),
+    );
+  if (!stages.length || (stages.length === 1 && !builds[index].stage))
+    return null;
 
   return (
-    <li className="py-4">
-      <div className="flex flex-wrap items-center gap-2 text-xs font-bold tracking-wide md:ps-14">
-        <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-[#ffdc90]">
-          {group.options.length}개 중 {group.pick}개 선택
-        </span>
-        <span
-          className={
-            group.repeatable
-              ? "rounded border border-[#7dd3fc55] bg-[#0c4a6e44] px-1.5 py-0.5 text-sky-200"
-              : "rounded border border-[#d3af6e44] bg-[#19394f44] px-1.5 py-0.5 text-[#c9d8e4]"
-          }
-        >
-          {group.repeatable ? "중복 장착 가능" : "중복 불가"}
-        </span>
-        {group.note && (
-          <span className="font-normal text-muted">{group.note}</span>
-        )}
-      </div>
-      <div
-        role="tablist"
-        aria-label={`${group.options.length}개 중 ${group.pick}개 선택 후보`}
-        className="mt-2.5 flex flex-wrap items-center gap-2 md:-ms-9"
+    <div className="@container mt-4">
+      <dl
+        aria-label="성급별 추천 유물"
+        className={`grid gap-3 ${stages.length > 1 ? "@min-[36rem]:grid-cols-2" : ""}`}
       >
-        {group.options.map((id, i) => {
-          const item = relics[id];
-          const isSelected = i === selected;
-          return (
-            <button
-              key={id}
-              ref={(el) => {
-                tabRefs.current[i] = el;
-              }}
-              id={`${baseId}-tab-${i}`}
-              type="button"
-              role="tab"
-              aria-selected={isSelected}
-              aria-controls={`${baseId}-panel`}
-              aria-label={item.name}
-              tabIndex={isSelected ? 0 : -1}
-              title={item.name}
-              onClick={() => setSelected(i)}
-              onKeyDown={(e) => {
-                if (e.key === "ArrowRight") {
-                  e.preventDefault();
-                  moveSelection(i + 1);
-                } else if (e.key === "ArrowLeft") {
-                  e.preventDefault();
-                  moveSelection(i - 1);
-                } else if (e.key === "Home") {
-                  e.preventDefault();
-                  moveSelection(0);
-                } else if (e.key === "End") {
-                  e.preventDefault();
-                  moveSelection(group.options.length - 1);
-                }
-              }}
-              className={`relative pb-2 transition-opacity motion-reduce:transition-none ${
-                isSelected
-                  ? "opacity-100 drop-shadow-[0_0_10px_#fcd57ecc] after:absolute after:inset-x-3 after:bottom-0 after:h-[3px] after:rounded-full after:bg-[#fcd57e]"
-                  : "opacity-50 hover:opacity-90"
-              }`}
-            >
-              <Image
-                width={88}
-                height={88}
-                unoptimized
-                src={relicThumbnail(id)}
-                alt=""
-                className="w-16 md:w-20"
-              />
-            </button>
-          );
-        })}
-      </div>
-      <div
-        role="tabpanel"
-        id={`${baseId}-panel`}
-        aria-labelledby={`${baseId}-tab-${selected}`}
-        className="mt-2.5 min-w-0 md:ps-14"
-      >
-        <h3 className="font-bold text-[#fff0d6]">
-          <Link
-            href={`/relics?relic=${activeId}`}
-            title="이 유물을 쓰는 챔피언 보기"
-            className="underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-[#ffdc90] hover:decoration-solid"
+        {stages.map(({ build, stage, i }) => (
+          <div
+            key={build.id}
+            className={`flex min-w-0 flex-col rounded-md border bg-[#101828]/80 px-4 py-3 [overflow-wrap:anywhere] ${i === index ? "border-ornament" : "border-ornament/35"}`}
           >
-            {name}
-          </Link>{" "}
-          <span className={`ms-1 text-sm ${rarityTextColors[rarityKey]}`}>
-            {rarityLabels[rarityKey]}
-          </span>
-        </h3>
-        <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy md:min-h-[3.25rem]">
-          <GuideText text={effect} preferKeywords />
-        </p>
-      </div>
-    </li>
+            <dt>
+              <span className="flex flex-wrap items-center justify-between gap-x-2 text-sm">
+                <span className="inline-flex min-h-9 min-w-0 flex-wrap items-center gap-x-1 text-muted">
+                  <StarPowerLink star={stage.star} />
+                  {stage.before
+                    ? "획득 전"
+                    : stages.some(
+                        (other) =>
+                          other.stage.before && other.stage.star === stage.star,
+                      ) && "획득 후"}
+                </span>
+                {stages.length > 1 && (
+                  <button
+                    type="button"
+                    aria-pressed={i === index}
+                    aria-label={`${stageLabel(build)} ${i === index ? "선택 중" : "조합 선택"}`}
+                    onClick={() => onSelect(i)}
+                    className="min-h-11 rounded border border-edge px-2 font-semibold text-parchment hover:bg-white/10 aria-pressed:border-transparent aria-pressed:text-accent"
+                  >
+                    {i === index ? "✓ 선택 중" : "조합 선택"}
+                  </button>
+                )}
+              </span>
+              <strong className="block text-base leading-snug text-title">
+                {[...new Set(loadouts[i])]
+                  .map((id) => {
+                    const count = loadouts[i].filter(
+                      (item) => item === id,
+                    ).length;
+                    return relics[id].name + (count > 1 ? ` ×${count}` : "");
+                  })
+                  .join(" / ")}
+              </strong>
+            </dt>
+            <dd className="mt-2 text-[0.9375rem] leading-relaxed text-parchment">
+              <GuideText text={stage.reason} />
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </div>
   );
 }
 
@@ -195,6 +361,18 @@ export function RelicBuilds({
 }) {
   const [index, setIndex] = useState(0);
   const build = builds[index];
+  const listRef = useRef<HTMLDivElement>(null);
+  const starChoice = build.choices?.find((group) => group.starGuide);
+  const starGuide = starChoice?.starGuide;
+  const [loadouts, setLoadouts] = useState(() => builds.map(initialSlots));
+
+  function choose(slot: number, next: RelicId) {
+    setLoadouts((current) =>
+      current.map((items, i) =>
+        i === index ? items.map((id, j) => (j === slot ? next : id)) : items,
+      ),
+    );
+  }
   return (
     <>
       <div
@@ -202,9 +380,10 @@ export function RelicBuilds({
         aria-label="추천 유물 조합"
         className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2.5"
       >
-        {builds.map(({ title, id, slots, choices, rune }, i) => {
-          const summary = summarizeBuildRarities(slots);
-          const choiceCount = (choices ?? []).reduce((n, c) => n + c.pick, 0);
+        {builds.map(({ id, slots, rune }, i) => {
+          const label = stageLabel(builds[i]);
+          const equipped = loadouts[i];
+          const summary = summarizeBuildRarities(equipped);
           return (
             <button
               key={id}
@@ -213,8 +392,42 @@ export function RelicBuilds({
               aria-pressed={i === index}
               onClick={() => setIndex(i)}
             >
-              <span className="leading-snug font-bold text-balance break-keep [overflow-wrap:anywhere]">
-                {title}
+              <span className="sr-only">유물 조합 {i + 1}</span>
+              {label && (
+                <span className="text-sm font-semibold text-accent">
+                  <span aria-hidden="true">★ </span>
+                  {label}
+                </span>
+              )}
+              <span className="flex w-full max-w-40 items-center justify-center gap-1.5">
+                {equipped.map((relicId, slot) => {
+                  const name = relics[relicId].name;
+                  const canSwap = slot >= slots.length;
+                  return (
+                    <span
+                      key={slot}
+                      title={name}
+                      className="relative min-w-0 flex-1"
+                    >
+                      <Image
+                        src={relicThumbnail(relicId)}
+                        width={48}
+                        height={48}
+                        alt={canSwap ? `${name} 교체 가능` : name}
+                        unoptimized
+                        className="mx-auto w-full max-w-12"
+                      />
+                      {canSwap && (
+                        <span
+                          aria-hidden="true"
+                          className="absolute right-0 bottom-0 grid size-5 place-items-center rounded-full border border-ornament bg-[#101828] text-sm leading-none text-accent"
+                        >
+                          ⇄
+                        </span>
+                      )}
+                    </span>
+                  );
+                })}
               </span>
               <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 text-sm font-medium tabular-nums">
                 {summary.map(([rarity, count], j) => (
@@ -224,7 +437,7 @@ export function RelicBuilds({
                   >
                     {j > 0 && (
                       <span aria-hidden="true" className="text-muted">
-                        ·
+                        /
                       </span>
                     )}
                     <span className={rarityTextColors[rarity]}>
@@ -232,21 +445,11 @@ export function RelicBuilds({
                     </span>
                   </span>
                 ))}
-                {choiceCount > 0 && (
+                {rune && (
                   <span className="inline-flex items-center gap-1.5">
                     {summary.length > 0 && (
                       <span aria-hidden="true" className="text-muted">
-                        ·
-                      </span>
-                    )}
-                    <span className="text-[#e6c78c]">선택 {choiceCount}</span>
-                  </span>
-                )}
-                {rune && (
-                  <span className="inline-flex items-center gap-1.5">
-                    {(summary.length > 0 || choiceCount > 0) && (
-                      <span aria-hidden="true" className="text-muted">
-                        ·
+                        /
                       </span>
                     )}
                     <span
@@ -265,9 +468,15 @@ export function RelicBuilds({
       </div>
       <div>
         <span role="status" className="sr-only">
-          {build.title} 조합 선택됨
+          {loadouts[index].map((id) => relics[id].name).join(" / ")} 조합 선택됨
         </span>
-        <div className="mt-6 flex items-center bg-[radial-gradient(ellipse_at_left,#19394f88,transparent_72%)]">
+        <div
+          tabIndex={-1}
+          ref={listRef}
+          aria-label="선택한 유물"
+          role="group"
+          className="mt-6 flex items-center focus-visible:outline-2 focus-visible:outline-ornament bg-[radial-gradient(ellipse_at_left,#19394f88,transparent_72%)]"
+        >
           <Image
             src={`/lor/cards/${cardId}.webp`}
             width={680}
@@ -276,18 +485,98 @@ export function RelicBuilds({
             unoptimized
             className="hidden w-[31%] md:block"
           />
-          <ul className="relative min-w-0 flex-1 divide-y divide-[#d3af6e33]">
+          <ul className="@container relative min-w-0 flex-1 md:-ml-10">
             {build.slots.map((id, slot) => (
               <RelicRow key={slot} id={id} />
             ))}
-            {build.choices?.map((group, groupIndex) => (
-              <RelicChoiceRow
-                key={`${build.id}-${groupIndex}`}
-                group={group}
-              />
-            ))}
+            {build.choices?.flatMap((group, groupIndex, groups) => {
+              const start =
+                build.slots.length +
+                groups
+                  .slice(0, groupIndex)
+                  .reduce((sum, item) => sum + item.pick, 0);
+              const equipped = loadouts[index].slice(start, start + group.pick);
+              return equipped.map((id, offset) => {
+                const slot = start + offset;
+                const key = `${build.id}-${slot}`;
+                const onChoose = (next: RelicId) => choose(slot, next);
+                if (group.pick === 1 && group.options.length === 2) {
+                  const [first, second] = group.options;
+                  return (
+                    <ToggleRelicRow
+                      key={key}
+                      active={id}
+                      alternative={id === first ? second : first}
+                      onChoose={onChoose}
+                    />
+                  );
+                }
+                return (
+                  <ChoiceSlot
+                    key={key}
+                    number={slot + 1}
+                    id={id}
+                    group={group}
+                    equipped={equipped}
+                    onChoose={onChoose}
+                  />
+                );
+              });
+            })}
           </ul>
         </div>
+        <StageComparison
+          builds={builds}
+          loadouts={loadouts}
+          index={index}
+          onSelect={(next) => {
+            setIndex(next);
+            requestAnimationFrame(() => {
+              listRef.current?.focus({ preventScroll: true });
+              listRef.current?.scrollIntoView({ block: "start" });
+            });
+          }}
+        />
+        {starChoice && starGuide && (
+          <div className="@container mt-4">
+            <dl className="grid gap-3 @min-[36rem]:grid-cols-2">
+              {starChoice.options.map((id, i) => {
+                const selected = loadouts[index].includes(id);
+                return (
+                  <div
+                    key={id}
+                    className={`min-w-0 rounded-md border bg-[#101828]/80 px-4 pt-2 pb-4 [overflow-wrap:anywhere] ${selected ? "border-ornament" : "border-ornament/35"}`}
+                  >
+                    <dt>
+                      <span className="flex min-h-9 flex-wrap items-center gap-x-1 text-sm text-muted">
+                        {i === 0 ? (
+                          starGuide.beforeLabel
+                        ) : (
+                          <>
+                            <StarPowerLink star={starGuide.star} /> 획득 후
+                          </>
+                        )}
+                      </span>
+                      <strong className="flex flex-wrap items-center gap-x-2 text-[1.0625rem] text-title">
+                        {relics[id].name}
+                        {selected && (
+                          <span className="text-sm font-medium text-accent">
+                            <span aria-hidden="true">✓ </span>선택 중
+                          </span>
+                        )}
+                      </strong>
+                    </dt>
+                    <dd className="mt-1 text-[0.9375rem] leading-relaxed text-parchment">
+                      <GuideText
+                        text={i === 0 ? starGuide.before : starGuide.after}
+                      />
+                    </dd>
+                  </div>
+                );
+              })}
+            </dl>
+          </div>
+        )}
         {build.rune && (
           <div className="mt-5 rounded border border-[#d3af6e44] bg-[#19394f33] px-4 py-3.5">
             <div className="flex items-center gap-2 text-xs font-bold tracking-wide">
@@ -313,7 +602,7 @@ export function RelicBuilds({
               />
               <div className="min-w-0">
                 <h3 className="font-bold text-[#fff0d6]">{build.rune.name}</h3>
-                <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+                <p className="text-[0.9375rem] leading-normal whitespace-pre-line text-[#e1d6c4]">
                   <GuideText text={build.rune.effect} preferKeywords />
                 </p>
               </div>
@@ -321,7 +610,10 @@ export function RelicBuilds({
           </div>
         )}
         <p className="mt-5 border-s-2 border-[#c49a56] bg-[#d6ad6610] px-5 py-4">
-          {build.condition && (
+          {starGuide && (
+            <strong className="block text-heading">공통 운영 팁</strong>
+          )}
+          {!starGuide && build.condition && (
             <strong className="block text-[#ffe3ab]">
               <GuideText text={build.condition} />
             </strong>
