@@ -60,10 +60,20 @@ export async function getRelicDirectory(): Promise<{
       for (const slotId of build.slots) {
         counts.set(slotId, (counts.get(slotId) ?? 0) + 1);
       }
+      const choices = build.choices ?? [];
+      const slotsFor = (selected?: Build["slots"][number]) => [
+        ...build.slots,
+        ...choices.flatMap(({ options, pick }) => {
+          const defaults = options.slice(0, pick);
+          if (selected && options.includes(selected) && !defaults.includes(selected)) {
+            defaults[pick - 1] = selected;
+          }
+          return defaults;
+        }),
+      ];
       const summary = {
-        title: build.title,
         condition: build.condition,
-        slots: build.slots,
+        slots: slotsFor(),
         count: 1,
       };
       for (const [relicId, count] of counts) {
@@ -71,13 +81,13 @@ export async function getRelicDirectory(): Promise<{
         list.push(count === 1 ? summary : { ...summary, count });
         perRelicBuilds.set(relicId, list);
       }
-      for (const group of build.choices ?? []) {
+      for (const group of choices) {
         for (const relicId of group.options) {
           if (counts.has(relicId)) continue;
           const list = perRelicBuilds.get(relicId) ?? [];
           list.push({
             ...summary,
-            slots: [...build.slots, relicId],
+            slots: slotsFor(relicId),
             choice: { pick: group.pick, repeatable: group.repeatable },
           });
           perRelicBuilds.set(relicId, list);

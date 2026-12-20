@@ -64,9 +64,9 @@ export function RelicDetailContent({
               >
                 <Link
                   href={`/champions/${champ.slug}#relics`}
-                  className="block rounded-[2px] border border-[#b9995c99] bg-[#131e30b3] p-3 transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#1a2942cc]"
+                  className="@container block rounded-[2px] border border-[#b9995c99] bg-[#131e30b3] p-3 transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#1a2942cc]"
                 >
-                  <div className="flex items-center gap-3">
+                  <div className="flex flex-col items-start gap-3 @[13rem]:flex-row @[13rem]:items-center">
                     <div className="relative size-11 shrink-0 overflow-hidden rounded-full border border-edge bg-[#141219]">
                       <Image
                         src={championThumbnail(champ.id, 384)}
@@ -77,7 +77,7 @@ export function RelicDetailContent({
                         style={{ objectPosition: `${champ.focus}% center` }}
                       />
                     </div>
-                    <div className="min-w-0 flex-1">
+                    <div className="max-w-full min-w-0 @[13rem]:flex-1">
                       <div className="flex flex-wrap items-baseline justify-between gap-x-2">
                         <span className="font-bold text-[#f4bf51]">
                           {champ.name}
@@ -89,12 +89,14 @@ export function RelicDetailContent({
                       <ul className="mt-1.5 space-y-2">
                         {builds.map((build, idx) => (
                           <li
-                            key={`${build.title}-${idx}`}
+                            key={`${build.slots.join("-")}-${idx}`}
                             className="border-t border-[#b9995c26] pt-1.5 first:border-0 first:pt-0"
                           >
                             <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-sm">
-                              <span className="font-semibold text-[#eee4d4]">
-                                {build.title}
+                              <span className="min-w-0 font-semibold break-keep [overflow-wrap:anywhere] text-[#eee4d4]">
+                                {build.slots
+                                  .map((id) => relicNames[id] ?? id)
+                                  .join(" / ")}
                               </span>
                               {build.count > 1 && (
                                 <span className="rounded-[2px] border border-[#f0ca8088] bg-[#324c7e66] px-1.5 py-0.5 text-xs font-bold text-[#ffdc90] tabular-nums">
@@ -104,7 +106,7 @@ export function RelicDetailContent({
                               {build.choice && (
                                 <span className="rounded-[2px] border border-[#d3af6e66] bg-[#19394f66] px-1.5 py-0.5 text-xs font-medium text-[#e6c78c]">
                                   {build.choice.repeatable
-                                    ? "선택 · 중복 가능"
+                                    ? "선택 / 중복 가능"
                                     : "선택"}
                                 </span>
                               )}
@@ -114,7 +116,7 @@ export function RelicDetailContent({
                                 {build.condition}
                               </p>
                             )}
-                            <div className="mt-1.5 flex items-center gap-1.5">
+                            <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
                               {build.slots.map((slotId, slotIdx) => {
                                 const isCurrent = slotId === relic.id;
                                 const slotName = relicNames[slotId] ?? slotId;
