@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     powers: [
       pickPower("P0111", "매 라운드 주문 마나를 회복해 구르기를 부담 없이 써서 추가 공격을 이어 가기 좋습니다.", true),
       pickPower("P0112", "매 라운드 결집해 장비 장착 후 정찰과 구르기로 이어지는 공격 템포가 크게 빨라집니다.", true),
@@ -56,9 +56,22 @@ export default edition(
     builds: [
       {
         title: "별에게 선택받은 자 / 죽음의 항거",
-        condition: "유물 슬롯 3개",
-        slots: ["R0058", "R0059", "R0113"],
-        tip: "죽음의 항거 덕분에 공격 중 죽지 않는 베인에게 황금 뒤집개와 장비를 갈아 끼워 별에게 선택받은 자의 운명과 증강을 발동하세요. 숨겨진 고서로 주문 마나를 회복하면 구르기로 추가 공격을 안전하게 이어 갈 수 있습니다.",
+        condition: "6성 전후 / 유물 슬롯 3개",
+        slots: ["R0058", "R0059"],
+        alternateSource: { anchor: "pre-c6-scaling-combatant", star: 6 },
+        choices: [
+          {
+            pick: 1,
+            options: ["R0097", "R0113"],
+            starGuide: {
+              star: 6,
+              beforeLabel: "6성 이전",
+              before: "공포분쇄 도끼의 가속 효과로 공격할 때마다 영혼이 쌓입니다. 공격력이 10에 도달하면 별에게 선택받은 자로 압도와 재생, 도전자를 얻습니다.",
+              after: "공격할 때마다 그 라운드 동안 공격력이 4씩 올라 무기 강화 조건을 채우기 쉽습니다. 숨겨진 고서로 주문 마나를 채워 구르기로 다시 공격하세요.",
+            },
+          },
+        ],
+        tip: "죽음의 항거를 장착한 베인은 공격 중에 피해를 입지 않습니다. 구르기로 베인을 지정해 운명을 발동하고 황금 뒤집개를 장착하세요.",
       },
       {
         title: "구인수의 격노검 / 로렌트가 무기 보관인",

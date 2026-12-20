@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 베인",
   "url": "https://runeterrarelics.com/champions/vayne/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-21",
   "builds": {
     "optimal-aggression": [
       "R0058",
@@ -12,6 +12,11 @@
       "R0024",
       "R0023",
       "R0015"
+    ],
+    "pre-c6-scaling-combatant": [
+      "R0058",
+      "R0059",
+      "R0097"
     ]
   }
 }
