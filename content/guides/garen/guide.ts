@@ -1,11 +1,25 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/garen.json";
 import relicGuide from "@/content/sources/runeterra-relics/garen.json";
 import regional from "@/content/sources/dcinside/652160.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, note: string, core = false): PowerPick {
+  const entry = glossary[id];
+  if (!entry) return { id, name: id, effect: "", note, core };
+  return { id, ...entry, rarity: entry.rarity as PowerPick["rarity"], note, core };
+}
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "아군이 살아남을 수 있는 적부터 타격하세요",
       intro:
@@ -46,6 +60,33 @@ export default edition(
         tip: "대천사의 지팡이로 주문 마나를 확보해 대장군의 대책이 매 라운드 주는 챔피언 주문으로 아군을 강화하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 챔피언 주문과 일대일 결투가 두 번씩 발동해 전장을 순식간에 밀어붙입니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0112",
+        "가렌이 레벨 업하기 전부터 매 라운드 결집해 수비 라운드에도 공격으로 타격 스택과 성장을 쌓을 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0069",
+        "공격력 5 이상으로 소환된 가렌과 강화된 아군이 나오자마자 최약인 적을 타격해 레벨 업과 보드 정리를 동시에 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 회복되는 주문 마나로 일대일 결투와 전투 강화 주문을 부담 없이 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0071",
+        "타격마다 커지는 아군의 초과 피해를 적 넥서스로 연결해 중반 이후 결정력을 크게 높입니다.",
+      ),
+      pickPower(
+        "P0821",
+        "아군이 타격할 때마다 공격력이 추가로 올라 가렌의 별 능력치 강화와 맞물려 전장을 빠르게 키웁니다.",
+      ),
+    ],
+    powersNote:
+      "아군을 살리며 타격 횟수를 쌓는 능력과 매 라운드 공격·주문 마나를 보조하는 능력을 우선 고르세요. 적 유닛을 소환만으로 정리하는 트리파르의 힘과 매 라운드 결집하는 지배는 가렌의 레벨 업 조건을 직접 당겨 줍니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
