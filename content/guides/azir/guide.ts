@@ -1,10 +1,30 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import { sources } from "@/content/sources";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/azir.json";
 import relicGuide from "@/content/sources/runeterra-relics/azir.json";
 
+const powerMap = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = powerMap[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "모래 병사가 나올 자리를 남기세요",
       intro:
@@ -45,6 +65,42 @@ export default edition(
         tip: "그림자의 사도로 아지르를 저렴하게 소환하면 아군에게 피해를 주며 서큐버스의 낙인으로 껍데기 소환 횟수까지 보탤 수 있습니다. 첫 공격에서 레벨 업하면 크라운가드 유산으로 결집해 모래 병사를 한 번 더 불러내세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0112",
+        "매 라운드 공격할 수 있어 모래 병사 소환 횟수가 빠르게 쌓이고 레벨 업과 태양 원판 복원이 앞당겨집니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "마나 보석이 매 라운드 늘어 아지르 전개와 저비용 유닛·명소 연계를 한 박자 빠르게 밀어붙일 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0384",
+        "라운드마다 첫 명소 카드의 마나를 돌려받아 3성 태양 원판 진행과 전장 전개를 부담 없이 동시에 이어 갈 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0891",
+        "하루살이인 모래 병사가 받는 능력치 증가가 두 배가 되어 2성 황제의 맹공 효율이 크게 올라갑니다.",
+      ),
+      pickPower(
+        "P1036",
+        "공격할 때마다 어디에 있든 하루살이 아군의 공격력이 영구히 올라 모래 병사 하나하나의 압박력이 누적됩니다.",
+      ),
+      pickPower(
+        "P1035",
+        "하루살이 아군이 여럿 함께 공격할 때 즉시 공격력이 더해져 좁은 타이밍에도 큰 피해를 낼 수 있습니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나가 차올라 모래늪 같은 대응 주문을 쓰면서도 유닛과 명소에 마나를 아낌없이 쓸 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "매몰된 태양 원판이 전장 한 칸을 차지하므로 포로나 유닛을 계속 자동 소환하는 능력(예: 작은 친구들, 선봉대 감시병)을 겹쳐 고르면 전장이 꽉 차서 아지르가 소환할 모래 병사 자리가 막힙니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
