@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/tryndamere.json";
 import relicGuide from "@/content/sources/runeterra-relics/tryndamere.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "출전 명령을 쓸 시점을 고르세요",
       intro:
@@ -46,6 +55,47 @@ export default edition(
         tip: "카멜레온의 목걸이로 덱에 트린다미어 비중을 높여 두세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 용맹의 찬가가 만든 배가된 용기를 두 번 써서 공격력을 크게 키울 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음으로 사용하는 카드를 복사해 출전 명령이나 대형 유닛 전개를 두 배로 키울 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석이 늘어 트린다미어와 고비용 대형 유닛을 훨씬 빠르게 꺼낼 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 공격 토큰을 얻으므로 2성 피의 갈망의 덱 전체 강화 효과를 자주 발동하기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0069",
+        "덱에서 키워 소환한 공격력 5 이상 유닛과 트린다미어가 등장하자마자 최약인 적을 타격해 전장을 정리합니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 주므로 3성 출전 명령을 부담 없이 매 턴 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용을 1 줄여 출전 명령과 강화 주문을 더 가볍게 돌릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0084",
+        "생성된 카드 비용이 1 줄어 3성 출전 명령을 거의 부담 없이 매 라운드 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0107",
+        "매 라운드 최강인 적을 동상에 걸리게 해 대형 아군으로 교전할 때 피해를 줄이고 안전하게 버티기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "출전 명령은 생성된 카드이자 주문이라 주문 마나·비용 감소 능력과 잘 맞지만, 침묵이나 소멸로 트린다미어의 사망 레벨 업이 막히는 구간에서는 방어·동상 계열로 시간을 버세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
