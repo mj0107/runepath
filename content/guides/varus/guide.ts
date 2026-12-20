@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/varus.json";
 import relicGuide from "@/content/sources/runeterra-relics/varus.json";
 import regional from "@/content/sources/dcinside/680514.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "강화 주문 한 장으로 두 명을 키우세요",
       intro:
@@ -46,6 +55,33 @@ export default edition(
         tip: "사라진 양피지로 채운 주문 마나로 용맹의 찬가가 만든 배가된 용기를 바로 써서 바루스 공격력을 키우세요. 첫 공격으로 레벨 업하면 크라운가드 유산의 결집이 발동해 한 번 더 공격하며 마무리할 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0113",
+        "모든 주문 비용을 1 줄여 3성 복사 효과와 함께 한 라운드에 강화 주문을 여러 장 연달아 쓰기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 시작 시 주문 마나를 회복해 2성 복사 주문과 용맹의 찬가로 만든 주문을 부담 없이 굴릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0084",
+        "2성 타락의 선물과 베푸는 자·루나리 광신도가 만드는 일회용 주문 및 보석의 비용을 1 줄여 바루스 레벨 업이 빨라집니다.",
+      ),
+      pickPower(
+        "P0118",
+        "단일 대상 강화 주문을 최약 아군에게도 함께 걸어 3성 효과와 겹치면서 필드 전체의 공격력과 체력을 빠르게 키웁니다.",
+      ),
+      pickPower(
+        "P0325",
+        "라운드 시작마다 손에 든 주문 비용이 1 줄어 초반부터 낮은 비용으로 대상 지정 횟수를 쌓기 수월합니다.",
+      ),
+    ],
+    powersNote:
+      "아군에게 단일 대상 주문을 복사하는 능력과 겹칠 수 있으니, 주문을 쓰기 전에 최강 아군이 바루스인지 먼저 확인하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
