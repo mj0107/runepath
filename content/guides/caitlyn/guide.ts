@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import { sources } from "@/content/sources";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/caitlyn.json";
 import relicGuide from "@/content/sources/runeterra-relics/caitlyn.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const powersById: Record<
+  string,
+  { name: string; effect: string; rarity: string }
+> = powerGlossary;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = powersById[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "상대가 카드를 뽑기 전에 섬광탄 함정을 심으세요",
       intro:
@@ -46,6 +66,46 @@ export default edition(
         tip: "추적자의 검의 소환 타격으로 케이틀린을 내자마자 섬광탄 함정을 심으세요. 대장군의 대책이 매 라운드 주는 챔피언 주문과 수호 천사의 부활로 타격 횟수를 계속 늘릴 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음 쓰는 유닛이나 주문이 두 번 발동해 섬광탄 함정을 훨씬 빠르게 쌓을 수 있습니다. 초반 필드 전개와 함정 누적을 동시에 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0642",
+        "섬광탄 함정이 터질 때마다 함정에 걸린 적 카드의 일회용 복사본을 비용이 크게 줄어든 상태로 손에 가져옵니다. 상대 자원으로 템포를 뒤집기 좋습니다.",
+      ),
+      pickPower(
+        "P0466",
+        "섬광탄 함정으로 전투 밖에서 적 유닛을 처치할 때마다 적 넥서스에 피해 4가 들어갑니다. 별도로 넥서스를 압박할 수단이 부족한 구간에서 게임을 빠르게 끝내기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0083",
+        "섬광탄 함정이 적 유닛을 처치하지 못하더라도 피해량만큼 공격력을 깎아 냅니다. 공격력이 높은 적을 상대하는 고난도 모험에서 방어 부담을 크게 줄여 줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 채워 주므로 아군 전개와 함정 설치 주문을 같은 라운드에 묶어 쓰기 수월합니다.",
+      ),
+      pickPower(
+        "P0113",
+        "고급 정보나 챔피언 주문처럼 함정을 심는 주문 비용이 줄어 한 라운드에 더 많은 함정과 드로우를 돌릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0084",
+        "대장군의 대책이나 그것도 내가 가져가지로 생성한 카드 비용을 줄여 손패 순환과 마나 효율을 높여 줍니다.",
+      ),
+      pickPower(
+        "P0063",
+        "2성 수사 진행과 맞물려 아군을 소환할 때마다 함정 누적과 넥서스 압박을 동시에 챙길 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "우울을 부여하는 효과는 피해 판정을 대체해 약화의 일격과 폭발적 피날레 연계를 끊을 수 있으므로 피하세요. 적 전장이 비었을 때 강제 드로우를 쓰면 섬광탄 함정이 빗나가므로 드로우 주문은 적이 유닛을 낸 뒤에 사용하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
