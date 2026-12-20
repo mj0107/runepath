@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/zoe.json";
 import relicGuide from "@/content/sources/runeterra-relics/zoe.json";
 import regional from "@/content/sources/dcinside/680512.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "서로 다른 이름의 카드를 사용하세요",
       intro:
@@ -46,6 +55,53 @@ export default edition(
         tip: "수호자의 서약으로 덱에 2레벨 챔피언 5장을 섞어 넣으세요. 별 보석 두 개로 비용이 4 줄어든 서로 다른 챔피언들을 차례로 내면 조이 레벨 업과 전장 마무리를 한꺼번에 노릴 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0084",
+        "기원과 천상 카드로 생성한 카드의 비용을 줄여 조이 레벨 업과 전개를 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "기원 주문과 천상 주문의 비용을 함께 낮춰 한 라운드에 여러 이름의 카드를 쓰기 쉬워집니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 초반부터 기원 주문과 조이 주문을 안정적으로 돌릴 수 있습니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 생성해 조이 레벨 업에 필요한 카드 이름 수를 쉽게 채울 수 있습니다.",
+      ),
+      pickPower(
+        "P0106",
+        "비용이 0인 일회용 모조품으로 카드 이름 수를 채우고 원하는 천상 카드를 덱에 복사할 수 있습니다.",
+      ),
+      pickPower(
+        "P0075",
+        "마나 보석을 빠르게 늘려 고비용 천상 카드와 여러 카드를 같은 라운드에 전개하기 좋아집니다.",
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 첫 기원 카드나 핵심 주문을 복사해 전장 압박과 카드 수급을 동시에 높입니다.",
+      ),
+      pickPower(
+        "P0116",
+        "소환한 아군에게 무작위 키워드가 붙어 조이 레벨 업 이후 키워드 공유 효율이 크게 오릅니다.",
+      ),
+      pickPower(
+        "P0090",
+        "키워드당 능력치가 올라 조이 레벨 업 효과와 천상 유닛들의 키워드 시너지를 극대화합니다.",
+      ),
+      pickPower(
+        "P0115",
+        "조이가 레벨 업하기 전이나 제거된 상황에도 소환한 아군의 키워드를 전체에 공유할 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "생성된 카드 비용 감소나 저비용 일회용 카드를 우선 고르고, 이미 사용한 카드와 같은 이름만 반복하는 능력은 레벨 업 속도가 늦어지므로 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
