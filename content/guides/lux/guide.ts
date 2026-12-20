@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/lux.json";
 import relicGuide from "@/content/sources/runeterra-relics/lux.json";
 import regional from "@/content/sources/dcinside/652160.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "주문 마나를 결집으로 바꾸세요",
       intro:
@@ -32,6 +41,17 @@ export default edition(
         "1성에서는 첫 주문 사용 시 주문 마나만 최대 3까지 회복하지만 3성에서는 카드 비용만큼 일반 마나를 그대로 돌려받습니다. 3비용 계승이나 6비용 주문을 사실상 무료처럼 쓰며 한 라운드에 유닛 전개와 결집을 함께 이어 갈 수 있습니다.",
       ],
     ],
+    powers: [
+      pickPower("P0114", "황금빛 방패와 최후의 섬광 같은 집중 주문을 두 번씩 사용해 결집과 적 정리를 한꺼번에 밀어붙이기 좋습니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 6마나 주문 사이클을 끊김 없이 이어 갈 수 있습니다.", true),
+      pickPower("P0074", "매 턴 처음 사용하는 카드를 복사해 초반 전개와 주문 연계를 동시에 강화합니다."),
+      pickPower("P0075", "매 라운드 마나 보석을 하나 얻어 6마나 주문과 황금빛 방패 결집 타이밍을 크게 앞당깁니다."),
+      pickPower("P0494", "비용 6 이상 주문을 쓸 때마다 피해 10을 추가로 입혀 럭스의 주문 운영과 맞물립니다."),
+      pickPower("P0067", "시작 마나를 늘려 럭스와 고비용 주문을 일찍 꺼낼 수 있습니다."),
+      pickPower("P0113", "주문 비용이 줄어 한 라운드에 여러 주문을 이어 쓰기 편해집니다."),
+    ],
+    powersNote: "주문술사(P0113)처럼 주문 비용을 줄이는 능력은 럭스의 레벨 업과 황금빛 방패가 ‘실제 소비 마나 6’ 기준이라 조건 달성이 늦어질 수 있으니, 마나 회복·보석 수급 능력을 먼저 집는 편이 안정적입니다.",
+    powerRefs: [sources.riotPowers],
     builds: [
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 화학공학 복제기",
