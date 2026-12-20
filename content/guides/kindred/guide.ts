@@ -1,11 +1,30 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/kindred.json";
 import relicGuide from "@/content/sources/runeterra-relics/kindred.json";
 import regional from "@/content/sources/dcinside/652162.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return {
+    id,
+    name: entry?.name ?? id,
+    effect: entry?.effect ?? "",
+    rarity: entry?.rarity as PowerPick["rarity"],
+    note,
+    ...(core ? { core: true } : {}),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "사냥감을 첫 희생에 쓰세요",
       intro:
@@ -59,6 +78,37 @@ export default edition(
         tip: "불사가 붙은 킨드레드에 챔피언 주문을 반복 사용해 선택한 소환 유물 효과를 여러 번 터뜨리세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0466",
+        "표식이나 주문으로 전투 외 사망한 적이 생길 때마다 적 넥서스에 큰 피해를 줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 첫 카드를 복사해 사냥감·살해 주문과 표식을 빠르게 굴릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0064",
+        "최강인 적을 매 라운드 기절시켜 표식이 터지는 라운드 종료까지 버티기 쉽습니다.",
+      ),
+      pickPower(
+        "P0113",
+        "영혼의 여정과 칠흑의 창 같은 살해 주문 비용을 줄여 매 라운드 회전력을 높입니다.",
+      ),
+      pickPower(
+        "P0084",
+        "2성 효과로 생성되는 영혼의 여정 비용을 추가로 줄여 줍니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검으로 체력 1 적이나 사냥감을 정리해 살해와 표식을 발동합니다.",
+      ),
+    ],
+    powersNote:
+      "표식이 붙은 적은 라운드 종료에 처치되므로 추가 처치 주문을 아끼고, 전투 외 사망·살해 트리거를 살리는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
