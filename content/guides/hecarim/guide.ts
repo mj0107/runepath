@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/hecarim.json";
 import relicGuide from "@/content/sources/runeterra-relics/hecarim.json";
 import regional from "@/content/sources/dcinside/652162.json";
 
+const powersById = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, note: string, core = false): PowerPick {
+  const entry = powersById[id];
+  return {
+    id,
+    name: entry?.name ?? id,
+    effect: entry?.effect ?? "",
+    rarity: entry?.rarity as PowerPick["rarity"],
+    note,
+    ...(core ? { core: true } : {}),
+  };
+}
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "하루살이가 사라지기 전에 공격하세요",
       intro:
@@ -43,6 +63,38 @@ export default edition(
         tip: "공격 중 레벨 업하면 폭풍의 검의 전체 기절과 크라운가드 유산의 결집이 바로 이어집니다. 타락한 별 조각으로 어차피 사라질 하루살이를 흡수해 헤카림의 능력치를 키우세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석을 얻어 6비용 헤카림과 고비용 하루살이 전개를 크게 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 하루살이 공격 횟수를 빠르게 채우고 파멸의 돌격 강화 효과를 매 턴 쌓습니다.",
+        true,
+      ),
+      pickPower(
+        "P0062",
+        "헤카림을 내면 하루살이 복사본이 함께 소환되어 레벨 업과 적 넥서스 압박이 한 번에 이어집니다.",
+        true,
+      ),
+      pickPower(
+        "P0067",
+        "게임 시작 마나를 늘려 초반 템포를 당기고 헤카림 등장 시점을 앞당깁니다.",
+      ),
+      pickPower(
+        "P0033",
+        "공격 라운드마다 가장 강한 적을 기절시켜 하루살이 아군이 안전하게 넥서스를 두드리게 돕습니다.",
+      ),
+      pickPower(
+        "P0054",
+        "하루살이를 포함한 모든 아군의 공격력을 올려 초반 화력을 보강합니다.",
+      ),
+    ],
+    powersNote:
+      "일반 유닛에게 무작정 하루살이를 붙이는 능력은 수비 병력을 잃어 버티기가 어려워지므로 피하세요. 마나와 결집으로 공격 횟수를 늘리고, 복사본과 전체 강화로 레벨 업 이후 화력을 극대화하는 조합을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
