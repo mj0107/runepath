@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/leona.json";
 import relicGuide from "@/content/sources/runeterra-relics/leona.json";
 import regional from "@/content/sources/dcinside/680512.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "해오름 기절로 적 수비를 먼저 뚫으세요",
       intro:
@@ -46,6 +55,33 @@ export default edition(
         tip: "해오름 기절로 시간을 벌면서 메아리치는 영혼으로 저렴해진 챔피언 주문과 완성형 마공학 핵의 마공학 핵 업그레이드로 아군을 키우세요. 찾아낸 행운으로 뽑는 0비용 서사급 카드까지 보태면 전장 전개 속도가 한층 빨라집니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0036",
+        "매 라운드 시작 시 가장 강한 적을 기절시켜 레오나의 해오름 기절과 함께 적 수비를 계속 묶어 둡니다.",
+        true,
+      ),
+      pickPower(
+        "P0118",
+        "천공의 검과 여명의 광채 같은 단일 대상 주문을 쓰면 가장 약한 아군에도 같이 적용되어 성장 속도가 배로 늘어납니다.",
+        true,
+      ),
+      pickPower(
+        "P0026",
+        "라운드 첫 주문 마나를 돌려받아 해오름 주문 연계를 부담 없이 이어 갈 수 있습니다.",
+      ),
+      pickPower(
+        "P0125",
+        "레오나가 레벨 업하는 순간 모든 아군이 +2|+2를 받아 중반 전장 힘이 크게 오릅니다.",
+      ),
+      pickPower(
+        "P0062",
+        "레오나를 낼 때 하루살이 복사본이 함께 소환되어 해오름 발동 시 기절과 전체 성장이 겹쳐 터집니다.",
+      ),
+    ],
+    powersNote:
+      "해오름이 발동하려면 라운드 첫 카드가 해오름 카드여야 합니다. 일반 주문을 먼저 쓰는 능력이나 습관은 해오름 연계를 끊을 수 있으니 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
