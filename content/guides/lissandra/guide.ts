@@ -1,10 +1,19 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/lissandra.json";
 import relicGuide from "@/content/sources/runeterra-relics/lissandra.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "초읽기가 짧은 명소부터 깨우세요",
       intro:
@@ -45,6 +54,18 @@ export default edition(
         tip: "드레드웨이 추격포로 얻는 비용 0 경고 사격은 전장에 명소가 깔린 뒤 나눠 쓰세요. 주문마다 초읽기가 2라운드씩 줄어 거대 유닛을 빠르게 깨울 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 명소 초읽기를 당길 주문을 꾸준히 쓰기 좋습니다.", true),
+      pickPower("P0113", "모든 주문 비용이 줄어 냉기에 굴복하라와 방어 주문을 더 가볍게 돌릴 수 있습니다.", true),
+      pickPower("P0221", "시작부터 얼음 노예가 깔려 첫 라운드부터 초읽기 진행 효과를 바로 누립니다.", true),
+      pickPower("P0599", "사용한 주문의 일회용 복사본이 생겨 한 라운드에 초읽기를 여러 번 앞당깁니다."),
+      pickPower("P0084", "손에 생성되는 냉기에 굴복하라와 얼음 파편 비용을 줄여 전개 속도를 높입니다."),
+      pickPower("P0384", "명소 카드를 낸 비용만큼 마나를 돌려받아 주문과 방어 유닛을 함께 전개합니다."),
+      pickPower("P0026", "라운드 첫 주문 비용 한도 내에서 주문 마나를 회복해 운영 부담을 줄입니다."),
+      pickPower("P0104", "매 라운드 일회용 단검이 생겨 스타 파워의 초읽기 진행을 공짜로 발동하기 좋습니다."),
+    ],
+    powersNote: "명소를 지나치게 늘리는 능력은 방어할 전장 칸을 막아 불리해질 수 있으니, 초읽기를 당기거나 주문 회전율을 높이는 능력을 우선하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
