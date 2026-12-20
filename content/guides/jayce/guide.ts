@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/jayce.json";
 import relicGuide from "@/content/sources/runeterra-relics/jayce.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "6마나 주문 뒤에 유닛을 내세요",
       intro:
@@ -46,6 +55,17 @@ export default edition(
         tip: "대천사의 지팡이로 회복한 주문 마나를 대장군의 대책 챔피언 주문에 계속 투자하세요. 마나 보석 6개 이후에는 화학공학 복제기까지 겹쳐 주문을 연달아 복제하며 전장을 정리할 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 턴 첫 카드를 복사해 6비용 이상 주문의 효율과 제이스 레벨 업 속도를 두 배로 끌어올립니다.", true),
+      pickPower("P0075", "라운드마다 마나 보석이 늘어 6비용 이상 주문과 제이스 전개를 빠르게 앞당깁니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 6비용 이상 주문을 끊김 없이 사용할 수 있습니다.", true),
+      pickPower("P0067", "시작 마나 보석 추가로 첫 6비용 이상 주문 사용 시점을 앞당깁니다."),
+      pickPower("P0024", "라운드 첫 주문 비용만큼 마나를 회복해 6비용 주문 뒤 바로 유닛을 전개하기 좋습니다."),
+      pickPower("P0026", "라운드 첫 주문 사용 시 주문 마나를 회복해 다음 6비용 이상 주문을 준비할 수 있습니다."),
+      pickPower("P0599", "사용한 주문의 일회용 복사본을 생성해 6비용 이상 주문을 반복 활용하기 좋습니다."),
+    ],
+    powersNote: "주문술사(P0113)나 헬리아의 잔재(P0234)처럼 주문 비용을 1 줄이는 능력은 6비용 주문을 5비용으로 만들어 제이스의 레벨 업 및 6비용 이상 주문 시너지가 발동하지 않으므로 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
