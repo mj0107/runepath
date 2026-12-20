@@ -1,11 +1,64 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import { sources } from "@/content/sources";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/ambessa.json";
 import relicGuide from "@/content/sources/runeterra-relics/ambessa.json";
 import regional from "@/content/sources/dcinside/680508.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = glossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
+const powers: readonly PowerPick[] = [
+  pickPower(
+    "P0112",
+    "매 라운드 결집하므로 공격 횟수를 빠르게 채워 암베사를 레벨 업시키고 군사 훈련 강화도 쉴 틈 없이 쌓을 수 있습니다.",
+    true,
+  ),
+  pickPower(
+    "P0069",
+    "군사 훈련으로 공격력이 오른 같은 이름 유닛이 소환 즉시 최약인 적을 타격해 전장을 정리합니다. 징병으로 복사한 유닛과도 잘 맞습니다.",
+    true,
+  ),
+  pickPower(
+    "P0084",
+    "2성 진형 훈련이 매 라운드 손에 만들어 주는 징병의 비용이 줄어듭니다. 초반부터 같은 이름 유닛을 부담 없이 복사하기 좋습니다.",
+    true,
+  ),
+  pickPower(
+    "P0062",
+    "암베사를 내면 하루살이 복사본이 함께 소환되어 첫 공격부터 같은 이름 강화와 공격 횟수를 두 배로 챙길 수 있습니다.",
+  ),
+  pickPower(
+    "P0111",
+    "매 라운드 주문 마나가 회복되어 유닛을 전개하면서도 징병이나 교활한 휩쓸기에 쓸 마나를 넉넉히 남길 수 있습니다.",
+  ),
+  pickPower(
+    "P0101",
+    "게임 시작 시 2비용 유닛이 바로 전장에 나와 첫 라운드부터 공격과 징병 대상 확보가 한결 수월해집니다.",
+  ),
+];
+
+const powersNote =
+  "군사 훈련의 효율은 같은 이름의 유닛이 반복해서 공격할 때 높아집니다. 무작위 추종자를 매번 소환하거나 전장 칸을 쉽게 채워 버리는 능력은 복사본을 꺼낼 자리를 막을 수 있으니 주의하세요.";
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "같은 이름의 유닛을 모아 공격하세요",
       intro:
@@ -46,6 +99,9 @@ export default edition(
         tip: "칠흑의 방패가 부여하는 주문 방어막으로 암베사를 처치하려는 적 주문을 막아 내세요. 완성형 마공학 핵과 찾아낸 행운으로 암베사를 키우면 다음 공격까지 안정적으로 이어 갑니다.",
       },
     ],
+    powers,
+    powersNote,
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
