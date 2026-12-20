@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/janna.json";
 import relicGuide from "@/content/sources/runeterra-relics/janna.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "비용이 줄어든 카드를 쓰고 다음 장을 뽑으세요",
       intro: "덱 위 카드의 비용이 줄어든 뒤 뽑기를 사용해 비용 감소를 이어 가세요.",
@@ -45,6 +54,15 @@ export default edition(
         tip: "잔나를 낸 뒤 수호자의 서약과 별 보석으로 비용이 줄어든 챔피언들을 연달아 사용하세요. 별 보석 두 개가 겹치면 2레벨 챔피언을 훨씬 가볍게 꺼내며 3성 비용 감소까지 이어 갈 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0056", "뽑는 모든 카드의 비용이 즉시 줄어 잔나 레벨 업 조건과 2·3성 별의 힘을 매 라운드 쉽게 발동합니다.", true),
+      pickPower("P0113", "주문이 가벼워져 연쇄 시전과 비용 감소 효과를 초반부터 매끄럽게 이어 갑니다.", true),
+      pickPower("P0084", "탄도 로봇의 발화 등 생성된 카드 비용을 줄여 3성 비용 감소와 2성 능력치 버프를 더 자주 터뜨립니다."),
+      pickPower("P0111", "매 라운드 주문 마나가 채워져 드로우 주문과 제거 주문을 쉬지 않고 돌릴 수 있습니다."),
+      pickPower("P0074", "비용이 줄어든 첫 카드가 복사돼 잔나의 전장 템포와 레벨 업 속도가 크게 올라갑니다."),
+    ],
+    powersNote: "손패를 채우는 능력은 뽑기 속도가 빠른 잔나와 겹치면 패가 넘쳐 중요한 카드를 태울 수 있으니 드로우·생성 비중을 조절하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
