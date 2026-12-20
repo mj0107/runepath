@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import { sources } from "@/content/sources";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/ekko.json";
 import relicGuide from "@/content/sources/runeterra-relics/ekko.json";
 import regional from "@/content/sources/dcinside/680510.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = glossary[id];
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "예언한 유닛을 바로 뽑으세요",
       intro:
@@ -46,6 +66,42 @@ export default edition(
         tip: "숨겨진 고서로 에코를 소환하거나 레벨 업할 때마다 주문 마나를 회복하세요. 메아리치는 영혼의 저렴한 챔피언 주문으로 예언과 아군 지정을 이어 가면 별에게 선택받은 자 조건도 금세 채워집니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음 사용하는 카드를 복사합니다. 시간의 속임수나 시공간 붕괴를 두 번씩 돌려 예언 횟수와 전장 전개 속도를 크게 끌어올립니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 공격 토큰을 얻습니다. 에코의 타격으로 생성하는 일회용 시간의 속임수를 더 자주 확보할 수 있습니다.",
+      ),
+      pickPower(
+        "P0115",
+        "소환한 아군의 키워드를 전장 전체에 나눕니다. 3성 가능성의 갈래 II로 무작위 키워드를 얻은 유닛을 소환할 때 화력이 크게 늡니다.",
+      ),
+      pickPower(
+        "P0084",
+        "생성된 카드의 비용을 1 더 줄여 2성 Z 드라이브 공진과 중첩됩니다. 반복 개선 복사본과 시간의 속임수, 시공간 붕괴를 훨씬 가볍게 돌릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복합니다. 초반부터 예언 주문과 드로우를 이어 가며 에코 레벨 업 조건을 빠르게 채우기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용을 1 줄여 덱에 든 예언 주문과 시간의 속임수를 한 라운드에 여러 장 쓰기 수월해집니다.",
+      ),
+      pickPower(
+        "P0223",
+        "직전에 사용한 일회용이 아닌 카드의 복사본을 다음 라운드에 다시 받아, 추가 드로우 없이도 예언과 반복 개선 연계를 이어 갈 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "예언으로 덱 맨 위에 올려둔 카드를 뽑기 전에 다른 예언 효과를 다시 발동하면 덱이 섞여 순서가 바뀝니다. 원하는 카드를 고른 뒤에는 먼저 뽑고 다음 예언을 이어 가세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
