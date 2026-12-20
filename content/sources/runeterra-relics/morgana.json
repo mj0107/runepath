@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 모르가나",
   "url": "https://runeterrarelics.com/champions/morgana/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-21",
   "builds": {
     "infinite-stall": [
       "R0061",
@@ -12,6 +12,11 @@
       "R0013",
       "R0020",
       "R0090"
+    ],
+    "aggressive-support-champion-speedrun-c6": [
+      "R0123",
+      "R0113",
+      "R0115"
     ]
   }
 }

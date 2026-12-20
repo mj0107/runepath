@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "위협적인 적에게 족쇄를 겹치세요",
       intro:
@@ -53,6 +53,13 @@ export default edition(
         condition: "유물 슬롯 3개",
         slots: ["R0013", "R0020", "R0090"],
         tip: "대천사의 지팡이로 주문 마나를 확보하고 대장군의 대책으로 매 라운드 챔피언 주문을 받아 오세요. 사악한 수확으로 전장을 한 번 정리한 뒤 새로 나오는 적 유닛까지 계속 족쇄로 묶으면 안정적으로 버틸 수 있습니다.",
+      },
+      {
+        title: "이글거리는 광휘 / 숨겨진 고서 / 사기 주사위",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "적에게 저주를 걸 때마다 모든 아군의 공격력이 오릅니다. 지원 챔피언에게 집중의 수정을 주는 별까지 찍었을 때 추천합니다." },
+        slots: ["R0123", "R0113", "R0115"],
+        tip: "사기 주사위로 다시 받기 횟수를 늘려 비용이 낮은 지원 챔피언을 찾으세요. 지원 챔피언을 낸 뒤 숨겨진 고서로 회복한 주문 마나를 써서 적을 저주하세요.",
       },
     ],
     powers: [
