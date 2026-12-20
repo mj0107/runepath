@@ -1,11 +1,28 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/volibear.json";
 import relicGuide from "@/content/sources/runeterra-relics/volibear.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    powers: [
+      pickPower("P0069", "2성 효과와 겹쳐 거대 유닛을 낼 때마다 최약인 적을 두 번 타격해 폭풍의 인장과 50 피해 조건을 빠르게 채웁니다.", true),
+      pickPower("P0327", "공격력·체력·비용이 8인 유닛을 +8|+8로 키워 소환 즉시 타격 피해량과 전장 장악력을 크게 끌어올립니다.", true),
+      pickPower("P0601", "볼리베어나 대형 아군을 낼 때 모든 적에게 광역 피해나 타격을 넣어 50 피해 레벨 업 조건을 단숨에 채우기 좋습니다."),
+      pickPower("P0083", "볼리베어의 스킬과 소환 타격으로 적 공격력을 깎아 초반 교전과 처치 각을 안전하게 만듭니다."),
+    ],
+    powersNote: "볼리베어보다 먼저 다른 거대 유닛을 소환하면 모아 둔 폭풍의 인장이 소모됩니다. 타격·강화 능력은 거대 유닛을 내는 순서에 맞춰 활용하세요.",
+    powerRefs: [sources.riotPowers],
     overview: {
       headline: "첫 처치로 폭풍의 인장을 모으세요",
       intro:
