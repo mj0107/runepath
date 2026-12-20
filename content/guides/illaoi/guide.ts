@@ -1,11 +1,28 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/illaoi.json";
 import relicGuide from "@/content/sources/runeterra-relics/illaoi.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const powersById = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, core = false): PowerPick => ({
+  id,
+  name: powersById[id]?.name ?? id,
+  effect: powersById[id]?.effect ?? "",
+  rarity: powersById[id]?.rarity as PowerPick["rarity"],
+  note: "",
+  ...(core ? { core: true } : {}),
+});
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "공격하기 전까지 촉수를 살려 두세요",
       intro:
@@ -46,6 +63,18 @@ export default edition(
         tip: "죽음의 항거로 공격 중 생존을 보장한 채 돌풍의 정찰로 촉수를 한 라운드에 두 번 키우세요. 곧바로 레벨 업해 크라운가드 유산의 결집 공격으로 마무리하면 됩니다.",
       },
     ],
+    powers: [
+      pickPower("P0112", true),
+      pickPower("P0071", true),
+      pickPower("P0074"),
+      pickPower("P0075"),
+      pickPower("P0064"),
+      pickPower("P0111"),
+      pickPower("P0069"),
+    ],
+    powersNote:
+      "매 라운드 공격 시 촉수 소환을 발동하는 지배와, 키운 촉수의 피해를 적 넥서스로 밀어 넣는 파괴를 최우선으로 고르세요. 부흐루의 영혼으로 이미 압도를 챙긴 빌드라면 파괴의 우선순위는 낮아집니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
