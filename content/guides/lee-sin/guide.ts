@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/lee-sin.json";
 import relicGuide from "@/content/sources/runeterra-relics/lee-sin.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "두 번째 주문 강화를 공격에 맞추세요",
       intro:
@@ -46,6 +55,17 @@ export default edition(
         tip: "별벼림 건틀릿의 시작 마나와 완성형 마공학 핵의 업그레이드 주문으로 초반부터 주문 횟수를 빠르게 쌓으세요. 리 신이 공격하는 라운드에는 트롤 왕의 둔기의 압도를 살릴 수 있도록 주문 두 장 분량의 마나를 꼭 남겨 두세요.",
       },
     ],
+    powers: [
+      pickPower("P0113", "모든 주문 비용이 줄어 한 라운드 주문 2회 조건과 레벨 업 속도가 크게 빨라집니다.", true),
+      pickPower("P0071", "리 신이 도전자와 +8|+8 강화로 끌어온 적을 뚫고 적 넥서스까지 큰 피해를 넣습니다.", true),
+      pickPower("P0111", "매 라운드 주문 마나가 차올라 리 신 소환과 주문 연계를 여유롭게 이어 갑니다.", true),
+      pickPower("P0084", "2성에서 매 라운드 생성되는 양면의 규율과 일회용 주문의 비용을 줄여 줍니다."),
+      pickPower("P0114", "집중 주문을 한 번 더 사용해 주문 한 장만으로 강화 조건을 채울 수 있습니다."),
+      pickPower("P0059", "주문을 연달아 쓸 때마다 적 넥서스에 누적 피해를 얹습니다."),
+    ],
+    powersNote:
+      "트롤 왕의 둔기처럼 압도 유물을 이미 장착했다면 파괴의 우선순위를 낮추고 주문술사나 마법 같은 주문 회전 능력부터 챙기세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
