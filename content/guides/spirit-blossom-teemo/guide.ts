@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/spirit-blossom-teemo.json";
 import relicGuide from "@/content/sources/runeterra-relics/spirit-blossom-teemo.json";
 import regional from "@/content/sources/dcinside/680516.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -48,6 +57,41 @@ export default edition(
         tip: "말썽꾼의 플룻으로 독버섯을 심고 무해한 허수아비로 상대 덱을 빠르게 깎으세요. 이글거리는 광휘가 강화한 저비용 주문과 상대에게서 훔쳐 온 복사본 유닛을 전장에 더해 공세를 이어 가면 됩니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0074",
+        "매 턴 처음 쓰는 카드를 복사해 함정 설치 주문이나 빼앗은 고효율 카드를 두 번 활용할 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "모든 주문의 비용이 줄어들어 함정 주문과 일회용 복사본 주문을 손패가 넘치기 전에 처리하기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0842",
+        "아군이 소환되거나 공격할 때마다 적 덱 위쪽 8장에 섬광탄 함정을 설치해 함정 발동 빈도를 꾸준히 높입니다.",
+      ),
+      pickPower(
+        "P0059",
+        "주문을 쓸 때마다 적 넥서스에 피해를 입혀 버섯 확산 룬과 맞물려 독버섯을 빠르게 불립니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 생성해 넥서스 피해와 주문 발동 횟수를 안정적으로 채워 줍니다.",
+      ),
+      pickPower(
+        "P0325",
+        "라운드 시작마다 손에 든 주문의 비용을 줄여 빼앗은 카드와 함정 주문을 매끄럽게 전개합니다.",
+      ),
+      pickPower(
+        "P0114",
+        "집중 주문을 한 번 더 사용해 함정 설치와 전개 효율을 크게 끌어올립니다.",
+      ),
+    ],
+    powersNote:
+      "함정으로 얻는 일회용 복사본이 손패를 빠르게 채우므로, 생성 카드가 비용이 늘어나게 만드는 효과(뜻밖의 탄생 등)나 불필요하게 손패를 막는 능력은 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
