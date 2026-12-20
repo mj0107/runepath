@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 아리",
   "url": "https://runeterrarelics.com/champions/ahri/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-21",
   "builds": {
     "infinite-fortune-c6-optimal": [
       "R0061",
@@ -12,6 +12,11 @@
       "R0058",
       "R0037",
       "R0113"
+    ],
+    "the-gatebreaker-loop-pre-c6": [
+      "R0037",
+      "R0015",
+      "R0038"
     ]
   }
 }
