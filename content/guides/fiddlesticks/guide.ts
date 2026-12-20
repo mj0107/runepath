@@ -1,9 +1,25 @@
-import type { Build } from "../types";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { Build, PowerPick } from "../types";
+
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, reason: string, core = false): PowerPick {
+  return {
+    id,
+    ...glossary[id],
+    rarity: glossary[id]?.rarity as PowerPick["rarity"],
+    note: reason,
+    ...(core && { core }),
+  };
+}
 
 export const revision = {
-  version: "1.0.1",
+  version: "1.1.0",
   patch: "7.12",
-  reviewedAt: "2026-12-16",
+  reviewedAt: "2026-12-20",
 };
 export const references = {
   overview: ["dcinsideRuneterra", "riotTpoc", "riotPowers"],
@@ -18,6 +34,7 @@ export const references = {
     "dcinsideRuneterra",
     "runeterraRelicsFiddlesticks",
   ],
+  powers: ["riotPowers"],
 } as const;
 export const overview = {
   headline: "적 덱을 비우고 악몽으로 전장을 채우세요",
@@ -86,3 +103,31 @@ export const builds = [
 export const acquisitionTitle = "보유 유물에 따른 대체 선택";
 export const acquisition =
   "Z-드라이브 시제품이 하나뿐이라면 남은 자리에 카멜레온의 목걸이를 넣고, 다시 받기는 첫 능력 선택에 아껴 두세요. 노라의 차원문 가속기가 없다면 무해한 허수아비로 바꾸고 비용 3 이상인 카드를 함께 확보하세요.";
+
+export const powers: readonly PowerPick[] = [
+  pickPower(
+    "P0109",
+    "매 라운드 비용이 1인 포로를 소환해 방어선을 세우고, 충격과 공포를 쓰는 조합에서 공격할 때마다 공포 선사를 안정적으로 노릴 수 있습니다.",
+    true,
+  ),
+  pickPower(
+    "P0100",
+    "게임 시작 시 선봉대 감시병 둘이 나와 초반 방어 부담을 덜어 주고, 첫 공격에서 상대가 막지 못하는 피해를 남기기 좋습니다.",
+  ),
+  pickPower(
+    "P0104",
+    "매 라운드 일회용 단검으로 적 넥서스에 여러 번 피해를 나눠 줄 수 있어 3성 이후 공포 선사를 자주 발동합니다.",
+    true,
+  ),
+  pickPower(
+    "P0688",
+    "아군이 공격할 때 전투 중인 적과 적 넥서스에 피해를 1씩 입혀 공격 횟수를 그대로 공포 선사로 연결합니다.",
+  ),
+  pickPower(
+    "P0840",
+    "유닛이 사망할 때마다 적 넥서스에 피해를 1 입혀 저비용 아군을 교환하거나 적을 정리하는 흐름에서도 덱 파괴가 멈추지 않습니다.",
+  ),
+];
+
+export const powersNote =
+  "적 넥서스가 피해 1을 막는 전투에서는 단검이나 소량 피해 능력이 크게 약해집니다. 이런 모험에서는 무해한 허수아비와 비용 3 이상인 카드로 직접 공포 선사를 이어 가세요.";
