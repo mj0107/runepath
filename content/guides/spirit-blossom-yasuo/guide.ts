@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/spirit-blossom-yasuo.json";
 import relicGuide from "@/content/sources/runeterra-relics/spirit-blossom-yasuo.json";
 import regional from "@/content/sources/dcinside/680516.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "폭풍 전달자가 된 카드를 확인하세요",
       intro:
@@ -47,6 +56,42 @@ export default edition(
         tip: "완성형 마공학 핵과 주문술사의 교향곡이 만들어 주는 0비용 주문으로 폭풍 결집을 연달아 발동하세요. 영혼의 꽃 야스오를 일찍 낸 뒤에는 차원문 친구들로 뽑은 대형 아군을 앞세워 전장을 굳힐 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석을 늘려 폭풍 전달자를 한 턴에 여러 번 이어 쓸 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 첫 카드를 복사해 폭풍 결집 시전 횟수와 필드 전개를 동시에 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0067",
+        "초반부터 마나 여유가 생겨 손패의 폭풍 전달자가 막히지 않습니다.",
+      ),
+      pickPower(
+        "P0084",
+        "유물이나 능력으로 생성된 카드의 비용을 줄여 폭풍 결집 연계를 매끄럽게 만듭니다.",
+        true,
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 저비용 주문과 폭풍 전달자 연계를 이어 가기 좋습니다.",
+      ),
+      pickPower(
+        "P0113",
+        "주문 비용을 낮춰 한 라운드에 여러 번 폭풍 결집을 쌓을 수 있습니다.",
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 손에 0~1비용 생성 카드를 보충해 폭풍 전달자 연계를 끊기지 않게 돕습니다.",
+      ),
+    ],
+    powersNote:
+      "손패가 무거운 카드 위주로 구성되면 폭풍 전달자가 지정되어도 바로 쓰기 어렵습니다. 카드 비용을 높이거나 손패를 불필요하게 늘리는 능력은 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
