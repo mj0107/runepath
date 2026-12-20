@@ -38,6 +38,25 @@ const revisions: Partial<Record<string, Revision>> = {
 
 export const updates = [
   {
+    date: "2026-12-21",
+    title: "모든 챔피언의 추천 유물을 게임 화면처럼 배치했어요",
+    changes: [
+      { kind: "추가", text: "성급에 따라 추천 유물이 달라지는 공략에서 조합별 추천 이유를 비교할 수 있어요. 베인은 6성 능력을 찍기 전에는 공포분쇄 도끼를, 찍은 뒤에는 숨겨진 고서를 추천해요." },
+      { kind: "추가", text: "조합 버튼에서 유물 세 개를 모두 볼 수 있어요. 유물을 바꾸면 버튼의 아이콘과 등급별 개수도 함께 바뀌어요." },
+      { kind: "수정", text: "유물 사이 간격을 줄이고 이름 아래에 등급과 효과를 표시했어요. 글자를 크게 키우면 설명이 아이콘 아래로 내려가요." },
+      { kind: "추가", text: "블라디미르와 킨드레드는 교체 버튼을 누르면 해당 슬롯에 장착할 수 있는 유물이 보여요. 킨드레드는 같은 소환 유물을 두 번 고를 수 있어요." },
+      { kind: "수정", text: "‘마나 보석’에 ‘보석’ 카드 설명이 뜨던 문제를 고쳤어요." },
+      { kind: "수정", text: "유미의 조합 버튼에 추천 성급을 표시했어요. 마나순환을 찍기 전과 후에 어떤 유물을 왜 추천하는지 나눠서 설명했어요." },
+    ],
+    links: [
+      { href: "/champions/vayne", label: "베인 공략" },
+      { href: "/champions/kaisa", label: "카이사 공략" },
+      { href: "/champions/yuumi", label: "유미 공략" },
+      { href: "/champions/vladimir", label: "블라디미르 공략" },
+      { href: "/champions/kindred", label: "킨드레드 공략" },
+    ],
+  },
+  {
     date: "2026-12-20",
     title: "챔피언 90명의 공략에 추천 능력을 추가했어요",
     changes: [
