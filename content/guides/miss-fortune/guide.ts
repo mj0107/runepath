@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/miss-fortune.json";
 import relicGuide from "@/content/sources/runeterra-relics/miss-fortune.json";
 import regional from "@/content/sources/dcinside/680511.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "작은 공격도 빠뜨리지 마세요",
       intro:
@@ -46,6 +55,17 @@ export default edition(
         tip: "루덴의 폭풍으로 미스 포츈의 공격 스킬과 총알은 비를 타고 피해를 높이세요. 대천사의 지팡이와 대장군의 대책으로 매 라운드 주문을 이어 쓰면 적 방어 유닛이 전투에서 버티기 전에 정리됩니다.",
       },
     ],
+    powers: [
+      pickPower("P0434", "전투 중 주문 및 스킬 피해가 4 늘어 공격 스킬과 총알은 비를 타고의 화력이 폭발적으로 올라갑니다.", true),
+      pickPower("P0112", "매 라운드 결집해 공격 횟수를 빠르게 채우고 미스 포츈의 공격 스킬을 반복 발동합니다.", true),
+      pickPower("P0001", "주문과 스킬 피해가 2 늘어 방어선 정리와 넥서스 압박이 한결 수월해집니다.", true),
+      pickPower("P0063", "화약 나르는 원숭이와 저비용 유닛을 계속 소환해 넥서스 피해를 누적합니다."),
+      pickPower("P0000", "방화광 II가 없을 때 무난하게 챙길 수 있는 주문 및 스킬 피해 증폭 능력입니다."),
+      pickPower("P0059", "저렴한 주문을 돌릴 때마다 적 넥서스를 추가로 깎고 약탈 조건을 쉽게 엽니다."),
+      pickPower("P0104", "매 라운드 일회용 단검을 생성해 약탈 조건을 열거나 잔여 체력을 마무리합니다."),
+    ],
+    powersNote: "주문 및 스킬 피해 증폭과 결집 계열을 최우선으로 고르고, 손패가 쉽게 마르는 고비용 주문이나 느린 성장형 능력은 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
