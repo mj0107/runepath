@@ -1,11 +1,35 @@
 import { edition } from "../edition";
+import { sources } from "@/content/sources";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/evelynn.json";
 import relicGuide from "@/content/sources/runeterra-relics/evelynn.json";
 import regional from "@/content/sources/dcinside/680514.json";
 
+const glossary = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const { name, effect, rarity } = glossary[id] ?? {
+    name: id,
+    effect: "",
+    rarity: "일반급",
+  };
+  return {
+    id,
+    name,
+    effect,
+    rarity: rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "껍데기를 한 번에 하나씩 쓰세요",
       intro:
@@ -46,6 +70,43 @@ export default edition(
         tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스에 피해를 줘 장전된 화약의 약탈 비용 감소로 이블린을 일찍 꺼냅니다. 상대가 공격을 준비할 때 레벨 업을 맞춰 폭풍의 검으로 적 전체를 기절시키세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석을 얻어 이블린과 껍데기 카드를 빠르게 전개하고 여러 번 레벨 업하기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0090",
+        "껍데기를 흡수하며 이로운 키워드를 쌓는 이블린 덱의 모든 아군이 키워드 수만큼 추가 능력치를 얻습니다.",
+        true,
+      ),
+      pickPower(
+        "P0115",
+        "키워드를 가진 껍데기나 아군을 소환하면 그 키워드를 전장의 모든 아군과 나눠 폭발적인 시너지를 냅니다.",
+        true,
+      ),
+      pickPower(
+        "P0116",
+        "소환하는 껍데기와 아군에 무작위 키워드가 붙어 이블린의 키워드 공유와 진화 효율을 크게 높여 줍니다.",
+        true,
+      ),
+      pickPower(
+        "P0067",
+        "시작 마나가 1 늘어 이블린을 한 라운드 일찍 꺼내 레벨 업 반복을 앞당길 수 있습니다.",
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 레벨 업으로 강화된 아군과 키워드 시너지를 곧바로 공격으로 이어 갈 수 있습니다.",
+      ),
+      pickPower(
+        "P0064",
+        "라운드마다 가장 강한 적을 기절시켜 이블린이 나올 때까지 아군 사망 횟수를 아끼기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "모험 중에는 이블린이 전장에 나오기 전에 아군을 불필요하게 소환하거나 처치하는 능력은 피하세요. 아군 사망 횟수가 6명에 닿으면 이블린이 라운드 종료 시 1레벨로 돌아가지 않아 레벨 업 강화를 더는 반복할 수 없습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
