@@ -1,10 +1,19 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/vladimir.json";
 import relicGuide from "@/content/sources/runeterra-relics/vladimir.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "피해를 견딜 아군을 남기세요",
       intro:
@@ -58,6 +67,16 @@ export default edition(
         tip: "광전사의 죔쇠로 피해를 버티며 강해진 아군을 블라디미르 오른쪽에 두고 공격해 타락한 별 조각으로 능력치를 흡수하세요. 트롤 왕의 왕관의 압도가 더해지면 적 넥서스까지 한 번에 뚫을 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower("P0089", "자해 피해를 버틴 아군에게 매번 +1|+1이 쌓여 블라디미르 레벨 업과 전투력 강화가 동시에 이루어집니다.", true),
+      pickPower("P0074", "매 턴 처음 사용하는 유닛이나 혈마법 카드를 복사해 전장 전개와 자해 생존 스택을 빠르게 늘립니다.", true),
+      pickPower("P0075", "매 라운드 마나 보석을 늘려 블라디미르와 핵심 추종자를 앞당겨 전개할 수 있습니다."),
+      pickPower("P0067", "게임 시작 시 마나 보석을 하나 더 얻어 초반부터 체력이 높은 아군을 안정적으로 소환합니다."),
+      pickPower("P0111", "매 라운드 주문 마나를 채워 혈마법과 피에는 피를 부담 없이 사용하도록 돕습니다."),
+      pickPower("P0935", "체력 1로 자해 피해를 버틴 아군을 완전히 회복시켜 다음 라운드에도 생존 효과를 다시 발동할 수 있습니다."),
+    ],
+    powersNote: "아군에게 추가 피해를 주는 효과는 체력이 낮은 유닛이 3성 핏빛 격노 II 효과나 자해 피해로 바로 쓰러지게 만들 수 있으니 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
