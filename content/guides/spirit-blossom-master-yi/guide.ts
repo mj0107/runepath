@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/spirit-blossom-master-yi.json";
 import relicGuide from "@/content/sources/runeterra-relics/spirit-blossom-master-yi.json";
 import regional from "@/content/sources/dcinside/680516.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "아군만 지정하는 주문을 모으세요",
       intro:
@@ -48,6 +57,16 @@ export default edition(
         tip: "먼저 적 넥서스에 피해를 입혀 천벌자리의 보물 두 개와 장전된 화약의 약탈 비용 감소를 모두 켜세요. 8비용인 영혼의 꽃 마스터 이를 2비용으로 싸게 내고 아낀 마나로 아군 강화 주문을 이어 쓰기 좋습니다.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 라운드 첫 아군 지정 주문을 복사해 생기 부여 횟수와 레벨 업 조건을 빠르게 채웁니다.", true),
+      pickPower("P0075", "8비용인 영혼의 꽃 마스터 이를 빨리 꺼내고 남는 마나로 주문을 연달아 쓸 수 있습니다.", true),
+      pickPower("P0599", "사용한 주문의 일회용 복사본이 손에 생겨 같은 아군 지정 주문을 한 라운드에 한 번 더 돌릴 수 있습니다."),
+      pickPower("P0182", "주문을 쓸 때마다 주문 마나를 1 회복하고 네 번째 주문은 한 번 더 사용되어 연속 전개에 유리합니다."),
+      pickPower("P0180", "주문 사용마다 주문 마나를 1 회복해 저비용 아군 지정 주문을 부담 없이 이어 쓸 수 있습니다."),
+      pickPower("P0026", "라운드 첫 주문 비용을 주문 마나로 돌려받아 초반 전개와 강화 흐름이 부드럽습니다."),
+    ],
+    powersNote: "아군과 적을 동시에 지정하는 주문은 아군만을 대상으로 지정하는 조건을 채우지 못합니다. 주문 관련 능력을 고를 때는 대상 범위가 아군 전용인지 먼저 확인하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
