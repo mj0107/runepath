@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -55,7 +55,8 @@ export default edition(
     builds: [
       {
         title: "운명의 덱 / 이글거리는 광휘",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "공격 전에 운명의 덱으로 얻은 주문을 써서 적을 약화시키세요. 공격할 때는 아군의 스킬이 두 번 발동합니다." },
         slots: ["R0134", "R0123", "R0144"],
         tip: "정서적 지원 곰으로 강화된 티버와 이글거리는 광휘의 생성 주문으로 전장을 넓히세요. 6성 어둠의 아이와 함께 공격 스킬이 있는 아군을 보내면 피해가 두 번씩 쌓입니다.",
       },
