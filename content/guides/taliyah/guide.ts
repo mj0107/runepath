@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/taliyah.json";
 import relicGuide from "@/content/sources/runeterra-relics/taliyah.json";
 import regional from "@/content/sources/dcinside/680513.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "초읽기가 끝나기 전에 복사하세요",
       intro:
@@ -46,6 +55,15 @@ export default edition(
         tip: "스웨인의 까마귀 군대의 시작 피해로 약탈을 켜면 장전된 화약 덕분에 탈리야를 3비용으로 일찍 낼 수 있습니다. 얼음 무덤이나 잠든 명소의 초읽기가 끝나기 전에 탈리야로 바로 복제해 전장을 넓히세요.",
       },
     ],
+    powers: [
+      pickPower("P0075", "명소 전개와 5비용 탈리야 소환 속도를 크게 앞당깁니다.", true),
+      pickPower("P0062", "탈리야를 낼 때 하루살이 복사본이 함께 나와 명소를 두 번 복제하고 화력을 배로 올립니다.", true),
+      pickPower("P0067", "시작 마나를 늘려 초반부터 명소와 탈리야를 빠르게 전개합니다."),
+      pickPower("P0090", "3성 압도 효과를 받는 모든 아군의 기본 능력치가 크게 올라갑니다."),
+      pickPower("P0112", "매 라운드 공격해 레벨 업한 탈리야의 바위 엮기 투사체를 자주 발동합니다."),
+    ],
+    powersNote: "전장 칸을 차지하는 소환 능력은 탈리야로 명소를 복제할 빈자리를 막아 명소가 소멸할 수 있으니 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
