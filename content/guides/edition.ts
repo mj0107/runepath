@@ -25,6 +25,9 @@ type Editorial = {
   growth: Guide["growth"];
   builds: readonly Recommendation[];
   acquisition?: string;
+  powers?: Guide["powers"];
+  powersNote?: Guide["powersNote"];
+  powerRefs?: readonly Reference[];
 };
 
 export function edition(
@@ -56,6 +59,7 @@ export function edition(
         ...(hasRune ? [sources.riotPowers] : []),
         ...strategy,
       ],
+      ...(content.powerRefs && { powers: content.powerRefs }),
     },
     builds: content.builds.map((build, index) => {
       const starCondition =
