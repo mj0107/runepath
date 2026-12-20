@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/leblanc.json";
 import relicGuide from "@/content/sources/runeterra-relics/leblanc.json";
 import regional from "@/content/sources/dcinside/680508.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "복제할 때마다 타격하세요",
       intro:
@@ -37,6 +46,38 @@ export default edition(
         tip: "상대가 유닛을 전개한 뒤 르블랑을 내면 추적자의 검 두 개가 약한 적부터 타격해 레벨 업 조건을 단숨에 채웁니다. 별에게 선택받은 자로 공격력을 10 이상까지 키우면 압도와 재생, 도전자까지 붙어 2성 하루살이 르블랑 복제 공격만으로 전장을 쓸어 버립니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0069",
+        "르블랑을 소환할 때마다 최약인 적을 타격해 레벨 업 조건을 즉시 앞당깁니다. 2성 능력으로 공격 시 하루살이 르블랑이 소환될 때도 발동해 전장을 빠르게 정리합니다.",
+        true,
+      ),
+      pickPower(
+        "P0062",
+        "르블랑을 사용하면 하루살이 복사본이 함께 소환되어 추적자의 검 같은 소환 효과와 피해 15 누적 조건을 두 배로 채웁니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 사용하는 르블랑과 주요 주문을 그대로 복제해 소환·타격·피해 누적을 한 번에 두 배로 늘립니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 공격 토큰을 얻어 2성 능력으로 하루살이 르블랑을 매 턴 소환하며 쉴 새 없이 압박할 수 있습니다.",
+      ),
+      pickPower(
+        "P0071",
+        "공격력이 높은 르블랑과 하루살이 복제본의 피해가 적 방어 유닛을 넘어 넥서스로 그대로 이어집니다.",
+      ),
+      pickPower(
+        "P0084",
+        "레벨 업으로 손에 들어오는 거울 환영과 3성 예리한 결의 등 생성된 카드의 비용을 줄여 복제 공격과 마나 활용이 훨씬 매끄러워집니다.",
+      ),
+    ],
+    powersNote:
+      "아군이 6명 가득 차 있으면 하루살이 르블랑 복제본이 전장에 들어올 자리가 없어 소환되지 않습니다. 트리파르의 힘이나 안정화를 집었다면 공격 전에 자리를 1~2칸 비워 두세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
