@@ -2,10 +2,19 @@ import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/yuumi.json";
 import relicGuide from "@/content/sources/runeterra-relics/yuumi.json";
 import regional from "@/content/sources/dcinside/652163.json";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
+
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
 
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "오래 살아남을 아군에게 밀착하세요",
       intro:
@@ -46,6 +55,45 @@ export default edition(
         tip: "부흐루의 영혼으로 강해진 비용 1 이하 아군을 깔아 두고 그림자의 사도로 유미를 싸게 소환하세요. 서큐버스의 낙인으로 소환되는 껍데기에도 부흐루의 영혼이 적용되며 밀착 대상이 쓰러져 유미가 손으로 돌아와도 다음 아군에게 바로 붙일 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0090",
+        "유미의 밀착과 레벨 업 주문 방어막, 포로의 기본 키워드가 더해져 전장의 아군 능력치가 빠르게 불어납니다.",
+        true,
+      ),
+      pickPower(
+        "P0118",
+        "보석이나 조그마한 창·조그마한 방패 같은 단일 대상 주문을 쓸 때 최약인 아군까지 함께 운명과 3성 강화를 받습니다.",
+        true,
+      ),
+      pickPower(
+        "P0109",
+        "매 라운드 유미를 밀착하거나 운명 강화를 걸어 줄 비용 1 포로가 자동으로 보충됩니다.",
+      ),
+      pickPower(
+        "P0116",
+        "소환된 포로와 아군에게 무작위 키워드가 붙어 진화나 밀착과의 시너지가 커집니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나가 회복되어 운명을 발동할 강화 주문을 끊김 없이 사용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0113",
+        "강화 주문의 비용이 줄어 한 라운드에 여러 번 대상을 지정하며 3성 능력치를 쌓기 쉬워집니다.",
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 유미 또는 밀착 아군의 3회 공격 레벨 업 조건을 앞당깁니다.",
+      ),
+      pickPower(
+        "P0067",
+        "시작 마나가 늘어나 첫 라운드부터 유미 밀착과 강화 주문을 함께 전개할 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "아군을 대상으로 지정하는 단일 강화 주문이 핵심이므로, 아군을 무작위로 처치하거나 교체하는 능력은 밀착 대상과 쌓아 둔 능력치를 잃기 쉬워 피하는 편이 좋습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
