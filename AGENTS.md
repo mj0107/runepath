@@ -62,6 +62,11 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 
 - 컴포넌트나 UI/UX를 수정한 뒤에는 마감 전에 항상 해당 영역에 맞는 `better-*` 스킬(`better-interface`, `better-accessibility`, `better-layout`, `better-ui`, `better-typography`, `better-colors`, `better-writing`, `better-motion`)로 검증한다.
 
+## 문서·커밋 규칙
+
+- 어떤 문서나 글을 작성하거나 수정할 때는 항상 `humanize-scan`(문단 단위는 `humanize-korean`, 커밋 메시지는 `commit-ko`)으로 검증해 자연스러운 한국어로 다듬는다. Data Dragon에서 가져온 공식 명칭·효과 문구는 원문 그대로 둔다.
+- 커밋은 최대한 챔피언별로 나누어 작성한다.
+
 ## 버전 관리
 
 - **개별 공략 버전** (`content/guides/<slug>/guide.ts`의 `revision`): 해당 챔피언 공략 내용을 수정할 때 `version`(섹션 추가·구조 변경은 마이너, 문구·오타·소폭 수정은 패치)과 `reviewedAt`을 함께 갱신한다.
