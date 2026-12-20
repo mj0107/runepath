@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/samira.json";
 import relicGuide from "@/content/sources/runeterra-relics/samira.json";
 import regional from "@/content/sources/dcinside/680508.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "첫 피해 뒤에 비싼 카드를 쓰세요",
       intro:
@@ -46,6 +55,33 @@ export default edition(
         tip: "스웨인의 까마귀 군대의 시작 피해로 약탈이 켜지면 장전된 화약 덕분에 첫 라운드부터 사미라를 무료로 낼 수 있습니다. 찾아낸 행운으로 뽑은 0비용 카드를 바로 이어 써서 카드 사용 횟수를 채우세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0111",
+        "라운드마다 주문 마나를 회복해 저비용 주문을 연달아 쓰고 사미라의 카드 사용 횟수와 2성 강화 조건을 빠르게 채우기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 얻어 적 넥서스에 첫 피해를 쉽게 주고 약탈과 카드 사용 횟수를 함께 챙길 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 공격 토큰을 얻어 사미라의 레벨 업 조건 초기화와 초반 압박이 훨씬 수월해집니다.",
+      ),
+      pickPower(
+        "P0074",
+        "라운드마다 처음 쓰는 카드를 복사해 사미라나 핵심 저비용 카드를 두 배로 활용할 수 있습니다.",
+      ),
+      pickPower(
+        "P0075",
+        "마나 보석을 매 라운드 얻어 중반 이후 고비용 카드까지 부담 없이 이어 쓰며 결집을 노리기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "공격 토큰이 남아 있는 상태에서 결집하면 토큰이 낭비되므로 지배를 고른 경우에도 공격을 마친 뒤 6번째 카드를 사용하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
