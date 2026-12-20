@@ -13,7 +13,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "피해를 견딜 아군을 남기세요",
       intro:
@@ -62,7 +62,8 @@ export default edition(
       },
       {
         title: "광전사의 죔쇠 / 타락한 별 조각",
-        condition: "3성 / 유물 슬롯 3개",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 3, reason: "라운드가 끝나면 사라지는 아군의 강화 효과를 타락한 별 조각으로 흡수하면 블라디미르에게 남길 수 있습니다." },
         slots: ["R0019", "R0045", "R0025"],
         tip: "광전사의 죔쇠로 피해를 버티며 강해진 아군을 블라디미르 오른쪽에 두고 공격해 타락한 별 조각으로 능력치를 흡수하세요. 트롤 왕의 왕관의 압도가 더해지면 적 넥서스까지 한 번에 뚫을 수 있습니다.",
       },
