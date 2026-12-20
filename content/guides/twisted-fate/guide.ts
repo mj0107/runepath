@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "세 번째 카드까지 마나를 남기세요",
       intro:
@@ -44,13 +44,15 @@ export default edition(
     builds: [
       {
         title: "운명의 덱 / 이글거리는 광휘",
-        condition: "유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "운명 카드가 강화되므로 운명의 덱으로 만능 카드를 더 자주 쓰는 편이 좋습니다." },
         slots: ["R0134", "R0123", "R0061"],
         tip: "이글거리는 광휘와 메아리치는 영혼으로 비용이 낮은 주문을 계속 돌리세요. 운명의 덱으로 얻은 만능 카드와 3성 능력까지 겹치면 전장을 지키면서 뽑기 횟수를 빠르게 채울 수 있습니다.",
       },
       {
         title: "스웨인의 까마귀 군대 / 장전된 화약",
-        condition: "유물 슬롯 3개",
+        condition: "5성 이전 / 유물 슬롯 3개",
+        stage: { star: 5, before: true, reason: "시작 마나가 2일 때 스웨인의 까마귀 군대와 장전된 화약을 함께 쓰면 첫 라운드에 트위스티드 페이트를 낼 수 있습니다." },
         slots: ["R0104", "R0065", "R0061"],
         tip: "스웨인의 까마귀 군대로 게임 시작부터 적 넥서스에 피해를 입혀 장전된 화약의 약탈로 비용을 바로 줄이세요. 일찍 소환한 트위스티드 페이트의 푸른 카드로 마나를 돌려받으면 카드 연계를 길게 이어 갈 수 있습니다.",
       },
