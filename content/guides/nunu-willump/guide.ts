@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/nunu-willump.json";
 import relicGuide from "@/content/sources/runeterra-relics/nunu-willump.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "덱을 키운 다음 설인을 뽑으세요",
       intro:
@@ -46,6 +55,15 @@ export default edition(
         tip: "수호자의 보주로 덱에 서사급 아이템을 보태고 타락한 별 조각으로 강화된 추종자의 능력치와 키워드를 흡수하세요. 대천사의 지팡이로 매 라운드 채워지는 주문 마나는 눈덩이 팡팡팡 같은 주문에 아낌없이 쓰면 됩니다.",
       },
     ],
+    powers: [
+      pickPower("P0074", "매 턴 처음 쓰는 유닛이나 눈덩이를 두 번씩 전개해 덱 강화와 레벨 업을 한꺼번에 앞당깁니다.", true),
+      pickPower("P0069", "덱 강화가 누적된 뒤 소환하는 설인과 눈덩이가 소환 즉시 적 유닛을 타격해 전장을 정리합니다.", true),
+      pickPower("P0062", "누누와 윌럼프의 하루살이 복사본을 함께 소환해 덱 강화와 눈덩이 전개를 빠르게 굴립니다."),
+      pickPower("P0056", "강화된 눈덩이나 설인을 뽑은 라운드에 바로 가볍게 내려 전개 속도를 끌어올립니다."),
+      pickPower("P0111", "매 라운드 주문 마나를 회복해 눈덩이 팡팡팡 같은 저비용 주문을 부담 없이 사용할 수 있습니다."),
+    ],
+    powersNote: "유닛을 내며 덱을 키워야 하므로, 유닛 비용이 늘어나는 진보의 대가는 피하는 편이 좋습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
