@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import { sources } from "@/content/sources";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/kayle.json";
 import relicGuide from "@/content/sources/runeterra-relics/kayle.json";
 import regional from "@/content/sources/dcinside/680512.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "강화된 유닛을 여럿 보내세요",
       intro: "공격력이 오른 아군으로 공격을 반복해 손에 있는 케일을 키우세요.",
@@ -45,6 +54,16 @@ export default edition(
         tip: "케일이 어느 정도 자란 뒤 용맹의 찬가가 만든 배가된 용기를 사용하세요. 비밀 기술의 두 배 강화와 화학공학 복제기의 주문 복제가 겹치면 케일의 공격력이 단숨에 크게 뛰어오릅니다.",
       },
     ],
+    powers: [
+      pickPower("P0078", "라운드가 끝날 때마다 전장과 손에 있는 아군까지 모두 +1|+1씩 커져 케일 레벨 업 조건을 쉽게 채웁니다."),
+      pickPower("P0118", "단일 대상 강화 주문이 최약인 아군에게도 적용돼 전장 강화와 손패 케일 육성 효율이 두 배로 오릅니다.", true),
+      pickPower("P0112", "매 라운드 결집해 강화된 아군으로 공격을 반복하고 승부를 빠르게 굳힙니다."),
+      pickPower("P0115", "케일이 레벨 업하며 얻는 압도나 생성한 키워드를 모든 아군에게 퍼뜨립니다."),
+      pickPower("P0113", "타곤의 축복과 방호의 도약 같은 핵심 강화 주문 비용을 낮춰 초반부터 전장을 빠르게 키웁니다.", true),
+      pickPower("P0084", "2성 능력으로 매 라운드 받는 타곤의 축복과 보석처럼 생성된 카드의 비용을 줄입니다."),
+    ],
+    powersNote: "기본 공격력만 높이고 강화 주문을 줄이는 선택은 손에 있는 케일을 키우는 축복 공유 흐름과 어긋나기 쉬우니 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
