@@ -69,15 +69,15 @@ export function SiteHeader({ active, onReset }: Props) {
           )}
           <Link
             href="/updates"
-            aria-label="업데이트 내역"
-            title="업데이트 내역"
+            aria-label="패치노트"
+            title="패치노트"
             aria-current={active === "updates" ? "page" : undefined}
             className={active === "updates" ? activeClass : inactiveClass}
           >
             <svg aria-hidden="true" className="size-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round">
               <path d="M3 9v6h4l13 5V4L7 9H3ZM7 9v6m-3 0 2 6h4l-2-5" />
             </svg>
-            <span className="hidden sm:inline">업데이트</span>
+            <span className="hidden sm:inline">패치노트</span>
           </Link>
         </nav>
       </div>

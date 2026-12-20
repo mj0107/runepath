@@ -6,7 +6,7 @@ import { SiteHeader } from "../_components/site-header";
 import { pageTitle } from "../site";
 
 export const metadata = {
-  title: pageTitle("업데이트 내역"),
+  title: pageTitle("패치노트"),
   alternates: { canonical: "/updates" },
   description: "runepath 챔피언 공략과 유물 도감에 새로 추가되거나 달라진 내용을 날짜별로 확인하세요.",
 };
@@ -17,7 +17,7 @@ export default function UpdatesPage() {
       <SiteHeader active="updates" />
       <div className="catalog-scroll">
         <main className="mx-auto w-full max-w-3xl px-5 py-10 break-keep sm:py-16">
-          <h1 className="text-3xl font-bold text-title sm:text-4xl">업데이트 내역</h1>
+          <h1 className="text-3xl font-bold text-title sm:text-4xl">패치노트</h1>
           <p className="mt-3 text-muted">runepath의 공략과 도감에서 달라진 내용을 모았어요.</p>
           <ol className="mt-10 ml-1.5 border-l border-ornament/40">
             {updates.map(({ date, title, changes, links, champions }) => (
