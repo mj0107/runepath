@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/lux-illuminated.json";
 import relicGuide from "@/content/sources/runeterra-relics/lux-illuminated.json";
 import regional from "@/content/sources/dcinside/652160.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "지원받을 아군을 오른쪽에 놓으세요",
       intro:
@@ -40,6 +49,33 @@ export default edition(
         tip: "공격 전에 영혼과 여파를 여러 아군에게 미리 붙여 두세요. 공격 시 공포분쇄 도끼의 가속 효과가 발동해 전장의 아군 전체가 한꺼번에 강해집니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0090",
+        "영혼·여파와 지원으로 이로운 키워드가 빠르게 늘어나 아군 전체의 능력치가 크게 상승합니다.",
+        true,
+      ),
+      pickPower(
+        "P0112",
+        "매 라운드 결집해 지원과 대상 지정 효과를 반복 발동하면 레벨 업과 넥서스 압박이 빨라집니다.",
+        true,
+      ),
+      pickPower(
+        "P0386",
+        "프리즘 보호막이나 강화 주문으로 아군을 지정할 때마다 보호막이 붙어 전열이 안정적으로 유지됩니다.",
+      ),
+      pickPower(
+        "P0116",
+        "소환할 때부터 키워드가 추가되어 럭스 레벨 업 조건인 이로운 키워드 총합을 쉽게 채웁니다.",
+      ),
+      pickPower(
+        "P0093",
+        "일시 버프 주문의 능력치를 영구히 남겨 지원 연계로 키운 아군을 오래 유지할 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "유닛이 먼저 끊기면 지원과 영혼 누적이 멈추므로 하루살이 복사나 자해 계열 능력보다는 키워드·보호막·결집 능력을 우선 챙기는 편이 안정적입니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
