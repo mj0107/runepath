@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/gnar.json";
 import relicGuide from "@/content/sources/runeterra-relics/gnar.json";
 import regional from "@/content/sources/dcinside/652163.json";
 
+const powersById = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, note: string, core = false): PowerPick {
+  const entry = powersById[id];
+  return {
+    id,
+    name: entry?.name ?? id,
+    effect: entry?.effect ?? "",
+    rarity: entry?.rarity as PowerPick["rarity"],
+    note,
+    ...(core ? { core: true } : {}),
+  };
+}
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "수비 라운드에도 넥서스를 노리세요",
       intro:
@@ -46,6 +66,29 @@ export default edition(
         tip: "대천사의 지팡이로 회복한 주문 마나로 대장군의 대책 챔피언 주문을 매 라운드 활용하세요. Z-드라이브 시제품의 다시 받기는 저비용 적 넥서스 피해 능력을 찾는 데 쓰면 좋습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0104",
+        "매 라운드 일회용 단검을 얻어 수비 라운드에도 손쉽게 적 넥서스 피해 조건을 채울 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0063",
+        "유닛을 소환하기만 해도 적 넥서스에 피해를 줘 변신과 격분 발동이 안정적으로 이어집니다.",
+        true,
+      ),
+      pickPower(
+        "P0059",
+        "매 라운드 손에 들어오는 쿵쾅 같은 주문만 써도 적 넥서스 피해 조건이 충족됩니다.",
+      ),
+      pickPower(
+        "P0688",
+        "공격할 때마다 적 넥서스에 피해를 더해 라운드 종료 조건을 꾸준히 유지하기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "단순히 공격력만 올려 주는 능력보다 수비 라운드에도 적 넥서스 피해를 발생시킬 수 있는 능력을 우선 고르세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
