@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/shen.json";
 import relicGuide from "@/content/sources/runeterra-relics/shen.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "보호막을 공격 순서에 맞추세요",
       intro: "쉔 오른쪽에 타격할 아군을 배치하고 보호막이 유지된 상태에서 교전하세요.",
@@ -45,6 +54,21 @@ export default edition(
         tip: "칠흑의 방패의 주문 방어막으로 핵심 아군을 처치하려는 적 주문을 막아 내세요. 3성 능력과 속임수 덱으로 키운 아군의 공격력을 내면의 야수의 압도로 적 넥서스에 밀어 넣기 좋습니다.",
       },
     ],
+    powers: [
+      pickPower("P0118", "보호막 주문을 아군에게 쓰면 최약인 아군에도 복사돼 보호막 횟수와 쉔 레벨 업이 두 배로 빨라집니다.", true),
+      pickPower("P0112", "매 라운드 결집해 지원과 보호막 보너스를 쉬지 않고 발동시킵니다.", true),
+      pickPower("P0115", "아군 소환 시 키워드를 전장 전체로 퍼뜨려 킨코우 전통과 보호막 빌드의 효율을 끌어올립니다.", true),
+      pickPower("P0075", "매 라운드 마나 보석을 늘려 쉔과 고비용 보호막 주문을 빠르게 전개합니다."),
+      pickPower("P0090", "킨코우 전통이나 환영 선물로 쌓은 키워드를 공격력과 체력으로 바꿉니다."),
+      pickPower("P0067", "시작 마나를 늘려 초반부터 아군 전개와 보호막 유지를 안정적으로 시작합니다."),
+      pickPower("P0111", "매 라운드 회복되는 주문 마나로 정신적 지원과 보호막 주문을 끊기지 않게 사용합니다."),
+      pickPower("P0113", "보호막 주문의 비용을 줄여 교전 중 여러 번 대응하기 쉬워집니다."),
+      pickPower("P0116", "소환되는 아군마다 키워드를 붙여 나눔의 힘, 진화와 함께 시너지를 냅니다."),
+      pickPower("P0071", "키운 아군의 공격력을 적 넥서스로 그대로 밀어 넣습니다."),
+      pickPower("P0081", "보호막을 지닌 아군으로 유리한 적을 끌어와 손해 없이 제거합니다."),
+    ],
+    powersNote: "아군에 자해 피해를 주는 능력이나 일회용 유닛 위주 능력은 보호막이 먼저 벗겨져 시너지가 떨어지므로 피하는 편이 좋습니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
