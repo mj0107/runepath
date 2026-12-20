@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/master-yi.json";
 import relicGuide from "@/content/sources/runeterra-relics/master-yi.json";
 import regional from "@/content/sources/dcinside/680509.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "강화 주문을 공격 직전까지 아끼세요",
       intro:
@@ -46,6 +55,38 @@ export default edition(
         tip: "이글거리는 광휘로 비용이 줄고 카드 뽑기가 붙은 주문을 연달아 사용하세요. 비밀 기술로 능력치 강화가 두 배로 들어가므로 마스터 이가 손에 없어도 다른 아군을 크게 키워 밀어붙일 수 있습니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0599",
+        "라운드마다 주문당 한 번 손에 일회용 복사본을 생성해 양면의 규율과 강화 주문을 한 턴에 두 번씩 돌릴 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0113",
+        "모든 주문의 비용이 1 줄어 일회용 양면의 규율을 0비용으로 쓰고 매 라운드 흐름 조건을 쉽게 채울 수 있습니다.",
+        true,
+      ),
+      pickPower(
+        "P0180",
+        "주문을 쓸 때마다 주문 마나를 1 회복해 저비용 주문을 연달아 사용하며 마스터 이의 공격력을 빠르게 끌어올립니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음 쓰는 카드를 복사해 핵심 강화 주문이나 마스터 이 본체를 한 번 더 확보하기 좋습니다.",
+      ),
+      pickPower(
+        "P0381",
+        "라운드마다 처음 쓰는 주문의 비용을 10 줄여 고비용 주문도 부담 없이 꺼내고 흐름을 바로 켤 수 있습니다.",
+      ),
+      pickPower(
+        "P0212",
+        "아군에게 단일 대상 주문을 쓸 때 가장 강한 아군에게도 똑같이 적용돼 마스터 이의 화력을 두 배로 키우기 좋습니다.",
+      ),
+    ],
+    powersNote:
+      "일회용 주문만 잔뜩 늘리면 양면의 규율 생성 조건(일회용이 아닌 주문)을 채우기 어려워집니다. 페트리사이트의 존재감처럼 주문 비용을 고정하는 능력이나 뜻밖의 탄생처럼 생성 카드 비용을 올리는 능력은 피하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
