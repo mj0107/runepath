@@ -1,11 +1,20 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/ornn.json";
 import relicGuide from "@/content/sources/runeterra-relics/ornn.json";
 import regional from "@/content/sources/dcinside/652161.json";
 
+const glossary = powerGlossary as Record<string, { name: string; effect: string; rarity: string }>;
+const pickPower = (id: string, note: string, core = false): PowerPick => {
+  const entry = glossary[id];
+  return { id, name: entry?.name ?? id, effect: entry?.effect ?? "", rarity: entry?.rarity as PowerPick["rarity"], note, ...(core ? { core: true } : {}) };
+};
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "장비를 든 아군 하나를 매 라운드 단련하세요",
       intro:
@@ -46,6 +55,38 @@ export default edition(
         tip: "별벼림 건틀릿의 시작 마나로 초반 장비 전개를 앞당기고 죽음의 항거로 오른이 공격 중 쓰러지지 않게 지키세요. 오른이 공격할 때 숫양의 정령과 유령 가위 복사본이 모두 나올 수 있도록 전장 빈칸을 여유 있게 남겨 두세요.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0075",
+        "매 라운드 마나 보석을 하나 더 얻어 7비용 오른의 등판과 장비 단련을 훨씬 앞당깁니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 처음으로 사용하는 장비나 오른, 시간과 헌신을 복사해 필드 장악력과 단련 속도를 두 배로 끌어올립니다.",
+        true,
+      ),
+      pickPower(
+        "P0067",
+        "게임 시작부터 마나 보석을 하나 더 확보해 1라운드부터 수습 무기 제작자·타고난 장인과 장비를 함께 전개하기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0118",
+        "단일 대상 주문인 시간과 헌신이 최약 아군에게도 함께 적용돼 초반 전장을 고르게 키울 수 있습니다.",
+      ),
+      pickPower(
+        "P0389",
+        "장비를 장착한 아군에게 +2|+2를 더해 초반 교환력을 높이고 오른의 8피해 레벨 업 조건을 쉽게 채웁니다.",
+      ),
+      pickPower(
+        "P0111",
+        "매 라운드 주문 마나를 회복해 장비 장착과 단련 주문을 매 턴 부담 없이 이어 갈 수 있습니다.",
+      ),
+    ],
+    powersNote:
+      "오른은 공격 시 숫양의 정령을 소환하고 유령 가위 복사본까지 전장에 올리므로, 라운드 시작마다 유닛을 자동으로 소환해 전장 칸을 채우는 능력은 빈칸이 부족해지지 않도록 주의하세요.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
