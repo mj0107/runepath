@@ -1,11 +1,67 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
 import wiki from "@/content/sources/wiki/akshan.json";
 import relicGuide from "@/content/sources/runeterra-relics/akshan.json";
 import regional from "@/content/sources/dcinside/680513.json";
+import { sources } from "@/content/sources";
 
-export default edition(
+const pickPower = (
+  id: string,
+  note: string,
+  core = false,
+): PowerPick => {
+  const entry = (powerGlossary as Record<string, { name: string; effect: string; rarity: string }>)[id];
+  return {
+    id,
+    name: entry?.name ?? id,
+    effect: entry?.effect ?? "",
+    rarity: (entry?.rarity ?? "Common") as PowerPick["rarity"],
+    note,
+    ...(core && { core }),
+  };
+};
+
+export const powers: readonly PowerPick[] = [
+  pickPower(
+    "P0113",
+    "아군을 대상으로 지정하는 주문 비용이 줄어 한 라운드에 여러 장을 연달아 쓸 수 있습니다. 군주의 궁전과 군주의 보물 초읽기를 가장 안정적으로 앞당깁니다.",
+    true,
+  ),
+  pickPower(
+    "P0111",
+    "매 라운드 주문 마나를 채워 주므로 아크샨을 전개하면서 면죄부 같은 아군 대상 주문을 바로 이어 쓰기 수월합니다.",
+    true,
+  ),
+  pickPower(
+    "P0223",
+    "직전에 쓴 핵심 주문을 다음 라운드에 일회용으로 다시 쓸 수 있어 드로우 운과 무관하게 초읽기 진행을 꾸준히 이어 갈 수 있습니다.",
+    true,
+  ),
+  pickPower(
+    "P0112",
+    "매 라운드 결집해 아크샨으로 더 자주 타격할 수 있습니다. 타격할 때마다 군주의 궁전과 군주의 보물 초읽기가 빠르게 줄어듭니다.",
+  ),
+  pickPower(
+    "P0074",
+    "매 턴 처음으로 사용하는 카드를 복사해 아군 대상 주문과 초읽기 진행 효율을 크게 끌어올립니다.",
+  ),
+  pickPower(
+    "P0324",
+    "저비용 주문을 자주 돌리는 아크샨 운영에서 모험 중 넥서스 체력을 안정적으로 유지해 줍니다.",
+  ),
+  pickPower(
+    "P0104",
+    "매 라운드 저비용 일회용 주문을 확보해 주문 연계를 돕습니다. 다만 3성 이상에서는 명소 보상을 받을 때 손패가 넘치지 않도록 미리 써 두세요.",
+  ),
+];
+
+export const powersNote =
+  "3성 이상에서는 명소 초읽기 완료 효과가 두 번 발동합니다. 생성 카드를 늘리는 능력을 여러 개 겹쳐 고르면 손패가 꽉 차 보상 카드가 사라질 수 있으니 저비용 카드를 미리 소모하세요.";
+
+const base = edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "타격과 아군 지정 주문을 같은 라운드에 쓰세요",
       intro:
@@ -57,3 +113,13 @@ export default edition(
     },
   },
 );
+
+export default {
+  ...base,
+  references: {
+    ...base.references,
+    powers: [sources.riotPowers, regional, relicGuide],
+  },
+  powers,
+  powersNote,
+};
