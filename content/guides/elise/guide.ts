@@ -1,11 +1,31 @@
 import { edition } from "../edition";
+import powerGlossary from "@/content/glossary/powers.generated.json";
+import type { PowerPick } from "../types";
+import { sources } from "@/content/sources";
 import wiki from "@/content/sources/wiki/elise.json";
 import relicGuide from "@/content/sources/runeterra-relics/elise.json";
 import regional from "@/content/sources/dcinside/652162.json";
 
+const powerEntries = powerGlossary as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function pickPower(id: string, note: string, core = false): PowerPick {
+  const entry = powerEntries[id];
+  return {
+    id,
+    name: entry?.name ?? id,
+    effect: entry?.effect ?? "",
+    rarity: entry?.rarity as PowerPick["rarity"],
+    note,
+    ...(core && { core: true }),
+  };
+}
+
 export default edition(
   {
-    revision: { version: "1.0.0", patch: "7.12", reviewedAt: "2026-12-17" },
+    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
     overview: {
       headline: "새끼거미를 공격에 계속 보내세요",
       intro:
@@ -46,6 +66,38 @@ export default edition(
         tip: "돌풍으로 덱에 돌아간 엘리스를 매 라운드 다시 내면서 수호자의 보주로 덱에 서사급 아이템을 쌓으세요. 트롤 왕의 왕관으로 아군 전체에 압도가 붙어 능력치가 오른 새끼거미들이 방어 유닛을 뚫고 넥서스까지 피해를 줍니다.",
       },
     ],
+    powers: [
+      pickPower(
+        "P0090",
+        "엘리스의 3성 효과로 새끼거미에게 여러 키워드가 몰리므로 키워드당 능력치 상승을 크게 받습니다.",
+        true,
+      ),
+      pickPower(
+        "P0115",
+        "소환한 새끼거미가 받은 키워드를 전장의 모든 아군과 나눠 필드 전체 화력이 빠르게 오릅니다.",
+        true,
+      ),
+      pickPower(
+        "P0116",
+        "새끼거미를 소환할 때마다 무작위 키워드가 붙어 진화나 나눔의 힘과 함께 쓰기 좋습니다.",
+        true,
+      ),
+      pickPower(
+        "P0074",
+        "매 턴 첫 카드를 복사해 엘리스나 거미 소환 주문을 한 번에 두 장씩 전개할 수 있습니다.",
+      ),
+      pickPower(
+        "P0101",
+        "게임 시작 시 2비용 유닛을 바로 불러 초반부터 공격 횟수와 거미 수를 빠르게 채웁니다.",
+      ),
+      pickPower(
+        "P0071",
+        "능력치가 커진 새끼거미가 방어 유닛에 막히지 않고 적 넥서스에 피해를 밀어 넣습니다.",
+      ),
+    ],
+    powersNote:
+      "방어할 때 새끼거미를 모두 소모하면 다음 공격 라운드 화력이 떨어지므로, 키워드를 공유하는 능력을 집었을 때는 소환한 거미를 아껴 두는 편이 유리합니다.",
+    powerRefs: [sources.riotPowers],
   },
   {
     wiki,
