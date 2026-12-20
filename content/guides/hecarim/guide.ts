@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
     overview: {
       headline: "하루살이가 사라지기 전에 공격하세요",
       intro:
@@ -52,13 +52,15 @@ export default edition(
     builds: [
       {
         title: "죽음의 항거 / 헤카림의 미늘창",
-        condition: "6성 / 유물 슬롯 3개",
+        condition: "6성 추천 / 유물 슬롯 3개",
+        stage: { star: 6, reason: "라운드 첫 유닛의 하루살이 복사본이 바로 공격합니다. 헤카림을 먼저 내면 복사본도 죽음의 항거 덕분에 공격 중에는 죽지 않습니다." },
         slots: ["R0059", "R0183", "R0080"],
         tip: "헤카림의 미늘창으로 게임 시작부터 소환되는 상어 전차와 하루살이 아군을 함께 공격에 보내세요. 내면의 야수의 아군 전체 압도와 죽음의 항거 덕분에 헤카림이 피해 없이 안전하게 적 넥서스를 뚫습니다.",
       },
       {
         title: "폭풍의 검 / 크라운가드 유산",
-        condition: "3성 / 유물 슬롯 3개",
+        condition: "3성 추천 / 유물 슬롯 3개",
+        stage: { star: 3, reason: "하루살이 아군을 타락한 별 조각으로 흡수해 헤카림을 키우고 레벨 업 직후 결집해 다시 공격하세요." },
         slots: ["R0031", "R0001", "R0045"],
         tip: "공격 중 레벨 업하면 폭풍의 검의 전체 기절과 크라운가드 유산의 결집이 바로 이어집니다. 타락한 별 조각으로 어차피 사라질 하루살이를 흡수해 헤카림의 능력치를 키우세요.",
       },
