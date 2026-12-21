@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Save your buffs until just before you attack",
+    "intro": "Cast non-Fleeting spells to create Twin Disciplines. Buff Master Yi's Power so he can kill blockers with Quick Attack.",
+    "win": "Once allied Master Yis have dealt 12 damage, he levels up. He then immediately strikes the weakest enemy each time he attacks."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Vastayan Disciple for its Nexus Strike spell and Disciple of Doran for Preparation. The 1-cost Burst spell Rush helps trigger Flow and generate Twin Disciplines as early as round one."
+    ],
+    [
+      "Game plan",
+      "If your opponent still has mana left, don't just boost Power with Twin Disciplines—keep the Health option ready too. Master Yi needs to survive enemy spells so you can keep triggering Flow next round."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Emai",
+      "With 1 extra starting mana, you can summon 2-cost Master Yi or Disciple of Doran right on round one. Triggering Flow grants your strongest ally Elusive at Round Start so you can safely pressure the enemy Nexus."
+    ],
+    [
+      "3★ Mind and Body II",
+      "In addition to your 1★ Twin Disciplines generation, every ally gains permanent +1|+1 at Round Start when Flow is active. Casting just two spells each round strengthens your whole board, taking pressure off Master Yi."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Direct buff spells like Twin Disciplines at Master Yi to trigger both Secret Technique and Chosen by the Stars' Fated effect. His Power quickly climbs past 10 to unlock Overwhelm and Regeneration, letting you aim for a level-up in a single attack."
+    },
+    {
+      "condition": "",
+      "tip": "Chain spells discounted by Searing Brilliance that also draw cards. Secret Technique doubles their stat buffs, so you can build up other allies and push through even when Master Yi isn't in hand."
+    }
+  ],
+  "notes": [
+    "Creates a Fleeting copy of each spell once per round, letting you cast Twin Disciplines and buff spells twice in one turn.",
+    "Reduces the cost of all spells by 1 so you can play Fleeting Twin Disciplines for 0 mana and easily trigger Flow each round.",
+    "Refills 1 spell mana each time you cast a spell, letting you chain cheap spells to pump Master Yi's Power quickly.",
+    "Copies the first card you play each turn, great for duplicating a key buff spell or an extra Master Yi.",
+    "Reduces the cost of your first spell each round by 10 so you can play expensive spells easily and trigger Flow right away.",
+    "Applies single-target buff spells to your strongest ally as well, doubling Master Yi's firepower."
+  ],
+  "powersNote": "You need non-Fleeting spells to generate Twin Disciplines. Avoid effects that set spell costs or increase the cost of created cards, such as Misbegotten Creation.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
