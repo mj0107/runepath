@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Leave a target for your Dragon to kill",
+    "intro": "Pick off weak enemies with strikes on summon. Attack with Dragons that have grown through Fury.",
+    "win": "Deal 16 damage with allied Dragons to level Shyvana. On attack she then gets +2|+2 for the round and creates a 2-cost Fleeting Strafing Strike in hand."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Playing Dragon Chow ahead of time lets your next Dragon immediately strike for damage and draw a card. When you need early board control, keep Dragonguard Lieutenant or Confront to take favorable Challenger trades."
+    ],
+    [
+      "Game plan",
+      "If the weakest enemy has Barrier, pop it before playing a Dragon—otherwise it will block the summon strike damage and deny Fury."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Fury of the Brood",
+      "Starting mana increases by 1 and all allied Dragons gain Fury. Bonus stats from Fury are shared with all allied Dragons in play and in hand, making every follow-up Dragon much stronger right away."
+    ],
+    [
+      "3★ Dragon Breath II",
+      "Instead of dealing a flat 3 damage, each Dragon you summon strikes the weakest enemy. Stronger Dragons now deal more damage toward Shyvana's level up and can trigger Fury on a kill."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Flood your deck with Shyvana via Echoing Spirit and summon her repeatedly. Each summon triggers both Guardian's Orbs' Epic items and your 3★ summon strike at once.",
+      "reason": "The dragon you draw when attacking will join the battle right away. Increase Shyvana in your deck with Echoing Spirit and activate Guardian's Orb often."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "If Stalker's Blade's summon strike is enough to level Shyvana immediately, spend your attack token first. Then play Shyvana afterward to get full value from Crownguard Inheritance's Rally.",
+      "reason": "When summoning, add Stalker's Blade to Strike to speed up leveling up and aim for additional attacks with Crownguard Inheritance."
+    }
+  ],
+  "notes": [
+    "Overlap with Dragon Breath II Summon Strike to clear the weakest enemies consecutively and quickly fill up the level-up damage.",
+    "Counts non-Dragon allies as Dragons so they benefit from Fury of the Brood's stat sharing and summon strikes.",
+    "Copy the first dragon or Shyvana in each round and summon them to double the Strike and board pressure.",
+    "Allied Dragons in play and in hand grow together each round, helping you keep up in mid-to-late-game combat.",
+    "Dragon allies' stats keep scaling as you repeat summon strikes and combat trades.",
+    "Give each Dragon a random keyword to make better use of the stats it gains from Fury."
+  ],
+  "powersNote": "An enemy Barrier can block a summon strike and deny Fury. Ephemeral or self-destructing tokens also take up space you need for Dragons.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Dragon Tooth\n+1|+1, Fury, and I am a Dragon."
+    ],
+    [
+      "Strafing Strike",
+      "Tear of the Goddess\n-2 cost"
+    ],
+    [
+      "Dragon followers found in adventures",
+      "Nomad's Medallion\n-2 cost"
+    ],
+    [
+      "Confront",
+      "Solid Spear\nGrant targeted allies +2|+2."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Demacia champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Demacia champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
