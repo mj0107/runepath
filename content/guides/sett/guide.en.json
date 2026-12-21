@@ -1,0 +1,82 @@
+{
+  "overview": {
+    "headline": "Use Coins to keep spending mana",
+    "intro": "Spend mana before using Coins to refill it. Aim to trigger both your team buff and Sett's spell.",
+    "win": "Spend 40 mana to level Sett. He can't take damage or die while attacking, and you get Show Stopper each round you spend 12 or more mana."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Attentive Accountant first and collect Coins with Elusive attacks. If you draw Dancing Droplet and Tag Out! together, you can draw cards via Recall while generating Coins."
+    ],
+    [
+      "Game plan",
+      "If you play Coins at full mana, the refilled mana goes to waste. Spend enough mana before playing Coins."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Bet on Sett",
+      "Starting mana increases by 1 and a Coin is created in hand at Round Start. Stacking Coins makes it much easier to hit your 6- and 12-mana thresholds in a single round."
+    ],
+    [
+      "3★ Knuckle Up II",
+      "After spending 6 mana, the buff granted to all allies increases from +1|+1 at 1★ to +2|+2. Spending 12+ mana also triggers Rally, letting you close out games with the Coins you save up."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Meet the Titanic condition with Luminous Orb and gain extra starting mana from Starforged Gauntlets to speed up early board development. Once you reach 6 mana gems, Chemtech Duplicator doubles your Coins and spells so you can trigger your 3★ 12-mana Rally in a single round."
+    }
+  ],
+  "notes": [
+    "Copy the first card you play each round to double the value of Coins and your key spells.",
+    "Gain an extra mana gem each round to reach your 6- and 12-mana thresholds and Sett's level-up much faster.",
+    "Creates a Fleeting copy on spell cast so you can chain Coins and spells multiple times.",
+    "Extra starting mana speeds up your early game and helps you hit the 6-mana threshold sooner.",
+    "Refill spell mana each round to smoothly hit your 6- and 12-mana thresholds with Coins.",
+    "Reduces the cost of created cards by 1 so you can play Coins and Show Stoppers more easily."
+  ],
+  "powersNote": "Spell discounts such as Spellslinger reduce the mana you spend each round. They can delay your 6- and 12-mana triggers.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Zephyr Sage",
+      "Dragon Egg\nPlay: Summon a random Dragon of my base cost or less."
+    ],
+    [
+      "Acquired 4+ cost spells",
+      "Cashback\nCreate 2 Coins in hand."
+    ],
+    [
+      "Coin",
+      "Stopwatch\nBurst"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Ionia champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Ionia champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
