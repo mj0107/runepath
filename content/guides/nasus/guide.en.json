@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Kill low-Health enemies yourself",
+    "intro": "Build up Nasus by slaying units. Enemies your opponent sacrifices don't count toward your Slays.",
+    "win": "Strike for at least 10 damage in a single hit to level Nasus and reduce enemy Power by 1. Restore the Sun Disc to reach level 3 and give all enemies -3|-0."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Baccai Reaper for early Slays and Defenders of the Sun Disc for its Daybreak effect. Exhaust is a 1-cost Burst spell that makes an enemy Vulnerable so you can force a favorable trade."
+    ],
+    [
+      "Game plan",
+      "Reduce an enemy's Power with Exhaust so your ally survives. Prioritize cheap units over a hand full of 6-cost copies of Nasus."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Shuriman Preservation",
+      "The extra starting mana lets you open with Defenders of the Sun Disc or combine Baccai Reaper with Exhaust. Enemies lose 1 Power, or 3 if they're Vulnerable."
+    ],
+    [
+      "3★ Boon of the Ascended II",
+      "The Round End buff for your strongest ally per Slain unit doubles from +1|+1 to +2|+2. The Slay count needed to restore the Sun Disc is also reduced from ten to eight, letting you reach level 3 Nasus much faster."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "When your board is full of allies, summon Nasus cheaply with Disciple of Shadows. The Play damage kills your allies to rack up Slays fast, and leveling Nasus with a 10-damage strike grants two 0-cost champion spells from your two The Deceiver's Crests."
+    },
+    {
+      "condition": "",
+      "tip": "Play Nasus when two Stalker's Blades can immediately kill enemies. His back-to-back strikes on summon stack Slays and stats right away, often chaining straight into his 10-damage level-up."
+    }
+  ],
+  "notes": [
+    "Summon Nasus or another ally buffed by Slays to strike the weakest enemy immediately. This adds another Slay and helps Nasus land a 10-damage strike.",
+    "Gain a mana gem each round to play 6-cost Nasus much earlier and start stacking Slays sooner.",
+    "Buff all allies at Round End to stabilize early combat alongside your 2★ and 3★ Slay buffs.",
+    "Grants stats per keyword, massively boosting Nasus's strike damage when you pick up keywords like Overwhelm or Fearsome.",
+    "Rally each round so your Slay-buffed Nasus can keep pressuring the enemy Nexus.",
+    "Lowers enemy Power by damage dealt, stacking with 2★ Shuriman Preservation for one-sided trades.",
+    "Lowers all enemy Power by 1, stacking with 2★ Shuriman Preservation so your allies can score early Slays more easily.",
+    "Pushes Nasus's massive Slay-boosted strike damage straight through to the enemy Nexus."
+  ],
+  "powersNote": "Enemies your opponent sacrifices don't count as your Slays. Prioritize effects that let you kill enemies directly or strike them.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Support champions",
+      "Immortal\nDeathless"
+    ],
+    [
+      "Siphoning Strike",
+      "Stopwatch\nBurst"
+    ],
+    [
+      "Acquired Shurima followers",
+      "Giant's Belt\n+0|+2"
+    ],
+    [
+      "Weight of Judgment",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shurima champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Shurima champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
