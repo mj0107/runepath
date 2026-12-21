@@ -1,0 +1,111 @@
+{
+  "overview": {
+    "headline": "Check the mark before trading",
+    "intro": "Trade cheap units to generate Beast's Frenzy. Use it once it's discounted to kill marked enemies.",
+    "win": "After five marked enemies die, trigger a Beast attack to level The Taker into Spirit Blossom Kindred. The new 20/20 attacks directly each time you use Beast's Frenzy."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Vengeful Imp is very useful early because it revives when it dies in a trade and leaves a mark on its killer. Use Death's Seer to hold off attacks or Dance of Arrows to set up marks ahead of time."
+    ],
+    [
+      "Game plan",
+      "The mark applied at Round Start is placed on a random enemy. Check where it lands first before deciding your combat and removal order."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Mounting Dread",
+      "Start with one more mana. Each marked enemy death grants Ephemeral allies and allied champions everywhere +1|+0, making The Taker and Beast attacks considerably stronger."
+    ],
+    [
+      "3★ Mark of the Kindred II",
+      "The trigger to create and discount Beast's Frenzy expands from allied deaths at 1★ to any unit dying. Enemy deaths now discount it too, letting you cast Beast's Frenzy much more often."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use cheap champion spells with The Grand General's Counterplan and Echoing Spirit to rack up mark kills each round. Combined with The Beast Within's Overwhelm, you can push big damage through to the enemy Nexus with your remaining allies."
+    },
+    {
+      "condition": "",
+      "tip": "Summon The Taker safely to the board with Frozen Tomb. When you collect more than 6 mana gems, it's good to use Beast's Frenzy, which costs less with a Chemtech Duplicator, and cast the spell twice to push your opponent."
+    }
+  ],
+  "notes": [
+    "Reduces the cost of each created Beast's Frenzy by 1, greatly speeding up your mark kills.",
+    "An Ephemeral copy of The Taker adds damage and lets you mark more enemies.",
+    "It is good to continue casting spells by recovering spell mana every time your champion or Ephemeral ally kills an enemy.",
+    "Grants all Ephemeral allies +3|+3, making early trades and Beast attacks much stronger.",
+    "Since your attacking Ephemeral allies can't take damage or die, you can swing safely.",
+    "Revive the first dead ally in each round to reduce the consumption burden and create additional exchanges.",
+    "Every time an ally dies, it accumulates 1 damage to the enemy Nexus, reducing the burden of finishing."
+  ],
+  "powersNote": "Allied deaths discount Beast's Frenzy. Keeping too many Ephemeral allies alive can slow down your next cast.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Rune star",
+      "Equip a rune to gain its power."
+    ],
+    [
+      "Starting bonus / Revive",
+      "Revive +1"
+    ],
+    [
+      "Spirit Blossom champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Spirit Blossom champions / Regen",
+      "Regen +2"
+    ],
+    [
+      "Support champions",
+      "Ravenous Hydra\nWhen I'm summoned, deal 1 to all enemies."
+    ],
+    [
+      "Dance of Arrows",
+      "Blasting Sigil\nDouble damage"
+    ],
+    [
+      "Damage spells found in adventures",
+      "Blasting Sigil\nDouble damage"
+    ],
+    [
+      "Acquired followers",
+      "Kindred's Mark\nWhen I target or damage an enemy, mark it."
+    ],
+    [
+      "The Beast",
+      "Phage\n+2|+2"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Spirit Blossom / Shadow Isles champions / Nexus Health",
+      "Nexus Health +10"
+    ],
+    [
+      "Spirit Blossom champions / XP",
+      "XP +200%"
+    ],
+    [
+      "Gifts From Beyond (10%)",
+      "Other Spirit Blossom champions have a 10% chance to create Unleashed Frenzy at Game Start."
+    ],
+    [
+      "Gifts From Beyond (20%)",
+      "Other Spirit Blossom champions have a 20% chance to create Unleashed Frenzy at Game Start."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
