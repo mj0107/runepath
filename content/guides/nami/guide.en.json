@@ -1,0 +1,50 @@
+{
+  "overview": {
+    "headline": "Plan your fourth spell in advance",
+    "intro": "Play Nami before chaining cheap spells to buff your other allies. Make sure the fourth spell will still have a target when it's copied.",
+    "win": "Cast five spells while Nami is in play to level her up. Each spell then grants your weakest other ally +2|+1 instead of +1|+0."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Otterpus and Coral Creatures for Attune spell mana and cheap Prank or 1-cost spells. The 1-cost Burst spell Ransom Riches is great for creating a follower to buff while advancing your spell count."
+    ],
+    [
+      "Game plan",
+      "Nami strengthens other allies, so set up units that will be strengthened on the board first. Don't save the mana left in the early game, and if you transfer it to spell mana, it will be easy to rush spells in the round when Nami comes out."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Call the Tide",
+      "Starting mana increases by 1, allowing you to play Coral Creatures from the first round or roll spells with Otterpus. At the start of the game, you can draw an additional spell card, making it easy to start spell linking from the early game."
+    ],
+    [
+      "3★ Embrace the Current II",
+      "In addition to your 1★ spell mana refill, your fourth spell each round casts an extra time. Spend three cheap spells first, then cast a key buff or champion spell as your fourth spell for massive value."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Double up Redoubled Valor and other buff spells from Hymn of Valor with Secret Technique. This stacks Chosen by the Stars' Fated and Augment rapidly so your Elusive allies can finish the game in one sweep."
+    },
+    {
+      "condition": "",
+      "tip": "Chain discounted champion spells every round with Echoing Spirit and The Grand General's Counterplan. When copying spells twice at 3★ or with Chemtech Duplicator, leave hand space open first so you don't burn cards on draws."
+    }
+  ],
+  "notes": [
+    "Creates a Fleeting copy of each spell cast, greatly speeding up your fourth spell and ally buffs.",
+    "With spell costs reduced by 1 alongside Nami's spell mana refill, you can keep chaining 1-cost spells without losing mana.",
+    "Refills spell mana each round so you can cast spells freely even before Nami hits the board.",
+    "Nami's buff spell on her weakest ally also hits another weakest ally at the same time, rapidly scaling your board.",
+    "Casting Slow spells an extra time helps Nami buff allies and level up faster.",
+    "Repeatedly casting cheap spells steadily chips down the enemy Nexus to close out games faster.",
+    "Discounting spells in hand each round makes it easier to line up your 3★ fourth-spell copy."
+  ],
+  "powersNote": "At 3★, copying your fourth spell alongside Echoing Spirit can fill your hand quickly. Make room before chaining draw spells so you don't lose key cards.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
