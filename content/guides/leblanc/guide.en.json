@@ -1,0 +1,45 @@
+{
+  "overview": {
+    "headline": "Strike with every copy",
+    "intro": "Use Quick Attack to build up damage, then finish off survivors with copies of LeBlanc.",
+    "win": "Deal 15 damage with LeBlanc in play to level her and create Mirror Image. Each additional 15 damage creates another copy or reduces its cost by 1."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Legion Saboteur for 1 Nexus damage on attack and 1-cost Thrashing Snapper, which reaches 5 Power when blocked. The 1-cost Fast spell Blade's Edge is also useful in early combat for finishing off low-Health enemies or breaking enemy shields."
+    ],
+    [
+      "Game plan",
+      "Use the spell that adds Power after the opponent sets up their defense."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Everywhere, Everyone",
+      "Starting mana increases by 1, letting you deploy multiple early units on round one and play LeBlanc on round two. After she levels up, whenever allies attack, an attacking Ephemeral LeBlanc is summoned with them, greatly multiplying summon effects and firepower."
+    ],
+    [
+      "3★ Deceptively Deadly II",
+      "The Fleeting Sharpened Resolve you get at Round Start drops in cost from 1 to 0. Boosting Power every round for free makes it much easier to reach LeBlanc's 15-damage level-up condition and win fights."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Play LeBlanc after your opponent deploys units so two Stalker's Blades strike weak enemies and immediately level her up. Once Chosen by the Stars pushes her to 10+ Power, she gains Overwhelm, Regeneration, and Challenger—letting your 2★ Ephemeral LeBlanc copies wipe the board on attack."
+    }
+  ],
+  "notes": [
+    "LeBlanc strikes the weakest enemy on summon, immediately advancing her level-up condition. At 2★, every attacking Ephemeral LeBlanc triggers this too and clears the board fast.",
+    "The Ephemeral copy repeats summon effects such as Stalker's Blade and helps you reach 15 damage.",
+    "Copies your first LeBlanc or key spell each round, doubling summons, Strikes, and damage.",
+    "Gaining the attack token every round lets you summon your 2★ Ephemeral LeBlanc and keep up the pressure.",
+    "High-Power LeBlanc and her Ephemeral copies push excess damage through blockers to the enemy Nexus.",
+    "Reducing the cost of created cards like Mirror Image and your 3★ Sharpened Resolve makes copy attacks and mana efficiency much smoother."
+  ],
+  "powersNote": "An Ephemeral LeBlanc can't enter a full board. Leave one or two slots open before attacking, especially with Trifarian Might or Stabilize.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
