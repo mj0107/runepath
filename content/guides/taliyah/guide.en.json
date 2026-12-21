@@ -1,0 +1,85 @@
+{
+  "overview": {
+    "headline": "Copy your landmark before its countdown ends",
+    "intro": "Copy a landmark just before its Countdown finishes. Push through with the units it summons.",
+    "win": "Summon five landmarks to level Taliyah. She then hits her blocker three times for 2 damage on attack. If the blocker is gone, the remaining shots hit the Nexus."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Rock Hopper summons Roiling Sands to advance your landmark count and early pressure at the same time. If you draw Clockwork Curator or Imagined Possibilities, you can advance Hibernating Rockbear's Countdown and expand your board quickly."
+    ],
+    [
+      "Game plan",
+      "If your board is full when you copy a landmark with Taliyah, the copy is Obliterated. Trade off an ally first if you need room for the copy."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Recycled Stone",
+      "Start with 1 more mana, and whenever an allied landmark is destroyed, all allies gain +1|+0. Each time a Countdown finishes, your board builds extra Power for steady early pressure."
+    ],
+    [
+      "3★ Good Morning, Grumpy II",
+      "On top of your 1★ Hibernating Rockbear summon, all allies always have +1|+1 and Overwhelm. Even without relics, your whole board can push through blockers for far more closing power."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Copy or advance the Stormcarved Spire created by Frozen Tomb to get two Taliyahs on board. When leveled Taliyah attacks, Luden's Tempest adds 2 damage to every Threaded Volley projectile."
+    },
+    {
+      "condition": "",
+      "tip": "When Swain's Raven Army triggers Plunder with starting Nexus damage, Packed Powder lets you play Taliyah for 3 mana. Copy Frozen Tomb or Countdown landmarks right before they finish to flood the board."
+    }
+  ],
+  "notes": [
+    "It greatly accelerates the development of landmarks and 5 cost Taliyah summoning speed.",
+    "The Ephemeral copy lets you duplicate the same landmark twice. Leave enough board space.",
+    "Increase your starting mana and quickly develop landmarks and Taliyah from the early game.",
+    "Greatly boosts the base stats of all allies benefiting from your 3★ Overwhelm.",
+    "Lets leveled Taliyah attack more often to fire Threaded Volley projectiles every round."
+  ],
+  "powersNote": "Automatic summons can fill the slot Taliyah needs to copy a landmark. Leave room so the copy won't be Obliterated.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Support champions",
+      "One of Studded Leather / Phage / Titan's Axe depending on the cost."
+    ],
+    [
+      "Grumpy Rockbear",
+      "Phage\n+2|+2"
+    ],
+    [
+      "Landmarks found in adventures",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Shaped Stone",
+      "Elixir of Sorcery\nCopy me onto the same targets."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shurima champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Shurima champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
