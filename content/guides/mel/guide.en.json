@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Finish off low-Health enemies with spells",
+    "intro": "Soften enemies up in combat and finish them with spells. Your kills can chain into damage to other enemies and the Nexus.",
+    "win": "Cast three different spells twice each to level Mel. She then creates two Radiant Volleys in hand when summoned and whenever allies attack."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Lest for spell mana, 2-cost Academy Prodigy for early combat, and the 3-cost Slow spell Howling Gale—playing another card first boosts its damage so it can take out key enemies."
+    ],
+    [
+      "Adventure rewards",
+      "During the adventure, look for cheap damage spells that soften multiple enemies at once or rewards that copy the same spell. Both pair well with Mel's level-up condition and your 2★ damage buff."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Strength & Strategy",
+      "With 1 extra starting mana, you can play Academy Prodigy on round one or line up Lest with banked spell mana. Each damage spell you cast permanently increases the damage of other copies by 1, making repeating spells like Radiant Volley stronger and stronger."
+    ],
+    [
+      "3★ Sacrifice for Progress II",
+      "When you kill a unit with a spell, the chain damage to all enemies and the enemy Nexus increases from 1 to 2. Killing one low-Health enemy can drop neighboring enemy units in a row and clear the board at once."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Use the Warning Shots from Dreadway Chase Gun to pressure the Nexus and stack your 2★ damage buff. Save your targeted spells to finish off enemy units and trigger your 3★ AoE damage.",
+      "reason": "You get a Fleeting copy of each spell once per round, and the copied Warning Shots from Dreadway Chase Gun also cost 0."
+    },
+    {
+      "condition": "",
+      "tip": "Fill your spell mana with Lost Chapter, then once you reach 6 mana gems, copy spells twice with Chemtech Duplicator. If the first cast kills the target immediately, the second copy can fizzle, so aim at enemies with enough Health."
+    }
+  ],
+  "notes": [
+    "Copy your first spell each turn to speed up Mel's level-up and double your 2★ damage stacks.",
+    "Reduces spell costs by 1 so you can cast multiple repeating spells like Radiant Volley in a single round.",
+    "Refills spell mana each round so you can steadily set up spell kills and chain damage from early on.",
+    "Casting Slow spells like Howling Gale twice makes it easier to take out key enemy units.",
+    "Pairs well with Mel's spell-heavy game plan to put heavy pressure on the enemy Nexus.",
+    "Use a Fleeting Blade's Edge each round to finish off low-Health enemies and trigger your 3★ chain damage."
+  ],
+  "powersNote": "Aim copied spells at high-Health enemies. If the first cast kills the target, the copy may fizzle.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Radiant Volley",
+      "Hand Censer\nGrant the top ally in your deck +1|+1."
+    ],
+    [
+      "Acquired 2+ cost spells",
+      "One of Mana Potion / Tear of the Goddess / Chalice of Harmony depending on the cost."
+    ],
+    [
+      "Solar Snare",
+      "Charging Sigil I\n+1 damage"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Noxus / Piltover & Zaun champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Your regions' champions / XP",
+      "XP +75%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
