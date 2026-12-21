@@ -1,8 +1,6 @@
 import { ui } from "@/app/ui";
-import { localizedUrls } from "@/app/site";
-import { roster } from "@/app/catalog";
-import { publishedGuides } from "@/app/published-guides";
-import { pageTitle } from "@/app/site";
+import { localizedDate, pageMetadata, siteOrigin } from "@/app/site";
+import { StructuredData } from "@/app/_components/structured-data";
 import { Contents } from "./navigation";
 import { CardPreview } from "./card-preview";
 import { Constellation } from "./constellation";
@@ -67,30 +65,17 @@ function References({ ids, en }: { en: boolean; ids: readonly Reference[] }) {
     </div>
   );
 }
-export function guideMetadata(name: string) {
-  const champion = roster.find((entry) => entry.name === name);
-  if (!champion) throw new Error("Missing champion " + name);
-  const slug = publishedGuides[champion.id];
-  if (!slug) throw new Error("Missing guide " + name);
-  return {
-    title: pageTitle(`${name} 공략`),
-    alternates: localizedUrls(`/champions/${slug}`),
-    openGraph: {
-      images: [
-        {
-          url: `/og/champions/${champion.id}.jpg`,
-          width: 1200,
-          height: 630,
-          alt: `${name} 공략 | Runepath`,
-        },
-      ],
-    },
-    description:
-      "챔피언의 길 " +
-      name +
-      "의 첫 손패와 운영 방법, 별자리 효과, 추천 유물 조합을 확인하세요.",
-  };
+export function guideMetadata(profile: ChampionProfile, guide: Guide, en = false) {
+  const { name, slug, preview } = profile;
+  return pageMetadata(
+    `/champions/${slug}`,
+    en ? `${name} Guide & Relic Builds` : `${name} 공략`,
+    guide.overview.intro,
+    en,
+    preview[0].id,
+  );
 }
+
 function Profile({ profile }: { profile: ChampionProfile }) {
   return (
     <div className="flex items-center gap-4 py-5 lg:flex-col lg:pb-8 lg:text-center">
@@ -210,12 +195,24 @@ export function ChampionGuide({
   } = guide;
   const hasPowers = Boolean(powers && powers.length > 0);
   const cardId = profile.preview[0].id;
+  const metadata = guideMetadata(profile, guide, en);
   return (
     <GuideProvider
       cards={profile.cards}
       aliases={profile.aliases}
       powers={sky.powers}
     >
+      <StructuredData
+        path={`/champions/${profile.slug}`}
+        name={profile.name}
+        en={en}
+        article={{
+          headline: metadata.title,
+          description: metadata.description,
+          dateModified: localizedDate(revision.reviewedAt, en),
+          image: siteOrigin + metadata.openGraph.images[0].url,
+        }}
+      />
       <div className="@container/guide min-h-dvh bg-[#12131d] text-[#ddd9d6] @max-[20rem]/guide:[&>header]:static">
         <a
           href="#main"

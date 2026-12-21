@@ -16,6 +16,7 @@ const notes: Record<string, [string, string[]]> = {
   "2026-12-21": [
     "English guides and in-game relic layouts",
     [
+      "Each guide now has a search description that highlights the champion’s game plan.",
       "Fixed Equip tooltips appearing when referring to relics or runes.",
       "Switching languages now keeps your scroll position.",
       "Use the language toggle in the menu to view any page in Korean or English. You can search for champions in either language.",

@@ -1,10 +1,19 @@
 import UpdatesPage from "@/app/updates/updates-page";
-import { englishMetadata } from "../i18n";
-export const metadata = englishMetadata(
+import { pageMetadata } from "@/app/site";
+import { StructuredData } from "@/app/_components/structured-data";
+
+export const metadata = pageMetadata(
   "/updates",
-  "Patch notes",
-  "See what’s new in the Runepath champion guides and relic directory.",
+  "Patch Notes",
+  "See what’s new in the runepath champion guides and relic directory.",
+  true,
 );
+
 export default function Page() {
-  return <UpdatesPage en />;
+  return (
+    <>
+      <StructuredData path="/updates" name="Patch Notes" en />
+      <UpdatesPage en />
+    </>
+  );
 }

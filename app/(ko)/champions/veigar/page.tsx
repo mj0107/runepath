@@ -2,7 +2,7 @@ import { ChampionGuide, guideMetadata } from "@/app/champions/_components/champi
 import { profile } from "@/content/guides/veigar/profile";
 import guide from "@/content/guides/veigar/guide";
 import { sky } from "@/content/guides/veigar/game-data";
-export const metadata = guideMetadata(profile.name);
+export const metadata = guideMetadata(profile, guide);
 export default function Page() {
   return <ChampionGuide profile={profile} guide={guide} sky={sky} />;
 }
