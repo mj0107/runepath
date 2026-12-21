@@ -2,6 +2,9 @@ import { Analytics } from "@vercel/analytics/next";
 import { Cinzel, IBM_Plex_Sans_KR } from "next/font/google";
 
 import "@/app/globals.css";
+import { LocaleProvider } from "./_components/locale";
+import ko from "@/messages/ko.json";
+import en from "@/messages/en.json";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
@@ -31,7 +34,9 @@ export default function RootLayout({
       className={`${cinzel.variable} ${ibmPlexSansKr.variable}`}
     >
       <body>
-        {children}
+        <LocaleProvider locale={lang} messages={lang === "en" ? en : ko}>
+          {children}
+        </LocaleProvider>
         <Analytics />
       </body>
     </html>

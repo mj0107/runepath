@@ -1,5 +1,5 @@
 import { ChampionChanges } from "@/app/updates/champion-changes";
-import { ui } from "@/app/ui";
+import { ui } from "@/app/translations";
 import Link from "next/link";
 import { updates as korean } from "@/content/updates";
 import { englishUpdates } from "@/content/updates.en";

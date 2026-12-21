@@ -1,3 +1,4 @@
+import { loadGuide as loadOriginal } from "@/app/champions/load-guide";
 import { regionName } from "@/app/ui";
 import previews from "@/content/glossary/en/previews.json";
 import type { Guide, Sky, Profile } from "@/content/guides/types";
@@ -39,18 +40,13 @@ export function champion(slug: string) {
 }
 export async function loadGuide(slug: string) {
   const hero = champion(slug);
-  const [guideModule, copyModule, { sky }, { profile }]: [
-    Guide | { default: Guide },
+  const [{ guide, sky, profile }, copyModule]: [
+    Awaited<ReturnType<typeof loadOriginal>>,
     Copy | { default: Copy },
-    { sky: Sky },
-    { profile: Profile },
   ] = await Promise.all([
-    import(`@/content/guides/${slug}/guide`),
+    loadOriginal(slug),
     import(`@/content/guides/${slug}/guide.en.json`),
-    import(`@/content/guides/${slug}/game-data`),
-    import(`@/content/guides/${slug}/profile`),
   ]);
-  const guide = "default" in guideModule ? guideModule.default : guideModule;
   const copy = "default" in copyModule ? copyModule.default : copyModule;
   if (
     copy.sourceVersion !== guide.revision.version ||

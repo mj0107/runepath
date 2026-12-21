@@ -1,4 +1,4 @@
-import { ui } from "@/app/ui";
+import { ui } from "@/app/translations";
 import { localizedDate, pageMetadata, siteOrigin } from "@/app/site";
 import { StructuredData } from "@/app/_components/structured-data";
 import { Contents } from "./navigation";
