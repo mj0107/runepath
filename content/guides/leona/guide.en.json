@@ -1,0 +1,91 @@
+{
+  "overview": {
+    "headline": "Use Daybreak to Stun blockers before attacking",
+    "intro": "With Leona in play, trigger Daybreak before attacking to Stun a strong blocker.",
+    "win": "Trigger Daybreak five times to level Leona. Each time another card activates Daybreak, she Stuns the strongest enemy and gains Barrier."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Solari Soldier (which turns on Daybreak right away) and 2-cost Solari Shieldbearer (which blocks early attacks with high Health). The 3-cost Slow spell Zenith Blade, which draws a card on Daybreak and grants Overwhelm, is also great early on."
+    ],
+    [
+      "Game plan",
+      "Watch out: casting a non-Daybreak spell as your first card of the round will prevent Daybreak from triggering."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Piety's Reward",
+      "Starting mana increases by 1, bringing out 5-cost Leona and Daybreak cards earlier. Whenever an allied champion levels up, you get a 0-cost Morning Light to keep your Daybreak chain going into the next round."
+    ],
+    [
+      "3★ Solar Power II",
+      "At 1★, each ally only gets +1|+1 when its own Daybreak triggers; at 3★, all allies get +1|+1 whenever any card triggers Daybreak. A single Daybreak card buffs your whole board, and the stat gap widens fast after midgame."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use Luminous Orb's extra Health to unlock Starforged Gauntlets' starting mana and summon Leona early. Draw a 0-cost card with an Epic item from Found Fortune and play it as your Daybreak opener to stack Stuns and board-wide growth."
+    },
+    {
+      "condition": "Recommended at 4★",
+      "tip": "Buy time with Daybreak Stuns. Buff allies with discounted champion spells from Echoing Spirit and Hex Core Upgrade. Found Fortune draws a free card with an Epic item to help you develop faster.",
+      "reason": "Target an ally each round with Perfect Hex Core to grant Barrier for free without spending mana."
+    },
+    {
+      "condition": "Recommended at 6★",
+      "tip": "If the card drawn by Found Fortune drops to 0 cost, play it first next round. After Stunning enemies with Daybreak, attack with your highest-Health allies first.",
+      "reason": "Triggering Daybreak twice lets Solari Shieldbearer and Shield of Daybreak push your allies' Health even higher. Pair that with Strength of Stone to convert Health into Formidable strike damage."
+    }
+  ],
+  "notes": [
+    "At Round Start, Stun the strongest enemy and keep locking down enemy blockers alongside Leona's Daybreak Stuns.",
+    "Single-target buff spells like Zenith Blade and Morning Light hit your weakest ally too, doubling your growth rate.",
+    "Refills mana on your first spell each round, making it easier to continue your Daybreak spell chain.",
+    "The moment Leona levels up, all allies get +2|+2, giving you a big midgame power spike.",
+    "An Ephemeral Leona gives you extra Stuns and team buffs when you trigger Daybreak."
+  ],
+  "powersNote": "Play a Daybreak card first each round. Opening with another spell can break your Daybreak chain.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Support champions",
+      "Solari Sunspear\nDaybreak: Give me +3|+3 this round."
+    ],
+    [
+      "Iula",
+      "Locket of the Iron Solari\nWhen I'm summoned, give me Barrier."
+    ],
+    [
+      "Acquired followers",
+      "Solari Sunspear\nDaybreak: Give me +3|+3 this round."
+    ],
+    [
+      "Zenith Blade",
+      "Battle Banner\nGive allies +1|+1 this round."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Targon champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Targon champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
