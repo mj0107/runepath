@@ -1,0 +1,103 @@
+{
+  "overview": {
+    "headline": "Empty the enemy deck and fill the board with Nightmares",
+    "intro": "Fiddlesticks starts buried in the enemy deck as a Nightmare. Mulligan for cheap attackers that can hit the Nexus instead of looking for your champion.",
+    "win": "Terrify to thin the enemy deck and summon allies from Nightmares. Fiddlesticks levels up at 15 or fewer cards in the enemy deck. Survive until your opponent has to draw from an empty deck."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Lurking Nightmare and early blockers, and mulligan away heavy spells. If you use Shock & Awe, secure several 1-cost units."
+    ],
+    [
+      "First attack",
+      "In 1~2★, you have to directly Strike the enemy Nexus with fewer allies. Prepare one more attack unit than the opponent can block. From 3★, even the damage dealt to the enemy Nexus with the attack skill counts."
+    ],
+    [
+      "When defending",
+      "Nightmares are unpredictable. If your opponent attacks first next round, save enough allies to block. Once Fiddlesticks appears, focus on enemies weakened by Gloom."
+    ],
+    [
+      "Adventure rewards",
+      "From 3★, the ability to deal damage to enemy Nexus when summoning units is good. If you use Shock & Awe, choose the ability to summon cheap units as well. In battles where enemy Nexus blocks 1 damage, trigger Terrify directly with Harmless Scarecrow."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Secure a Nightmare",
+      "Starting mana increases and copies of followers are added to the enemy deck. During the adventure, choose a helpful follower as soon as you are summoned from a Nightmare."
+    ],
+    [
+      "3★ Repeat damage more often",
+      "It is more advantageous to divide the damage over several times rather than giving a large amount of damage at once. Aim for the Shock & Awe attack effect and the actual Strike together in one round."
+    ],
+    [
+      "6★ Control the board",
+      "Terrify now applies Gloom to enemies and buffs allies. This upgrade helps if you struggle to hold the board while milling the enemy deck. Bring ways to deal damage repeatedly."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Any star level / Harmless Scarecrow",
+      "tip": "After having an early game defense, continue Terrify with a card costing 3 or more. The remaining two spaces are for increasing copies of Fiddlesticks. If there is no Echoing Spirit, use one more The Chameleon's Necklace and save enough mana for your spells."
+    },
+    {
+      "condition": "6★ recommended / Repeated damage works from 3★",
+      "tip": "Play multiple 1-cost allies to attack together. When attacking with Shock & Awe, target damage separately when striking due to the Impact of the generated allies. Use Z-Drive Prototype's rerolls to find a cheap unit that provides resources.",
+      "reason": "If you want to often damage Nexus with many low-cost allies, equip Shock & Awe. This combination can be used from 3★."
+    },
+    {
+      "condition": "3★ recommended / Two Z-Drive Prototypes",
+      "tip": "When summoning units or using spells using rerolls, look for abilities that deal damage to enemy Nexus. Focus on defense in the early game and turn the tide with area spells when you have more than 6 mana gems after Fiddlesticks appears on the board.",
+      "reason": "If there is no epic-level relic, increase your rerolls with two Z-Drive Prototypes and find the ability that damages Nexus."
+    }
+  ],
+  "notes": [
+    "In each round, you can summon a single Poro to set up a defensive line and stabilize Terrify every time you attack with a combination that uses Shock & Awe.",
+    "At the start of the game, Vanguard Lookout appears for both of you, reducing the defensive burden in the early game and leaving damage that the opponent can't block in the first attack.",
+    "With Fleeting Blade's Edge each round, you can deal repeated hits to the enemy Nexus, and after 3★, trigger Terrify frequently.",
+    "When your ally attacks, it deals 1 damage to the enemy in combat and the enemy Nexus, and connects your attack count directly to Terrify.",
+    "Every time the unit dies, it deals 1 damage to the enemy Nexus, and the deck destruction does not stop even in the flow of exchanging low-cost allies or clearing enemies."
+  ],
+  "powersNote": "When the enemy Nexus blocks 1 damage, daggers and other small hits lose much of their value. Use Harmless Scarecrow and cards that cost 3 or more to Terrify directly.",
+  "acquisition": "If you only have one Z-Drive Prototype, fill the remaining slot with The Chameleon's Necklace and save your rerolls for your first power choice. If you don't have Norra's Portal Accelerator, swap it for Harmless Scarecrow and draft 3+ cost cards alongside it.",
+  "bonus": [
+    [
+      "Rerolls and gold",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Corrupted Gatebreaker\nPlay: I strike the enemy Nexus."
+    ],
+    [
+      "Baleful Seeker",
+      "Corrupted Gatebreaker\nPlay: I strike the enemy Nexus."
+    ],
+    [
+      "Acquired followers",
+      "Dreams Of Yordles\nSpirit Impact"
+    ],
+    [
+      "Forgotten Terror",
+      "Immortal\nDeathless"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Runeterra champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Runeterra champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
