@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "headline": "Choose a target before playing Stance Swap",
+    "intro": "Strike with Udyr to create Stance Swap, then choose the stats you need for the next fight.",
+    "win": "Play three Stance Swaps to level Udyr. He then gets +1|+1 for each Stance you've played this game."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Buff allies in your deck first with Omen Hawk, hold the early board with Favored Artisan, and look for Time and Dedication. Keeping Inner Beast secures 1 Stance Swap early along with a Burst buff."
+    ],
+    [
+      "Game plan",
+      "If you need time to recover Health, pick the Regeneration stance; if you have enough Power, close the game with Overwhelm."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Focused Mind",
+      "Starting mana increases by 1, and Stance Swap becomes a Focus spell so you can buff before your opponent can respond. Whenever you gain the attack token, you also get a Stance Swap in hand, speeding up Udyr's level up."
+    ],
+    [
+      "3★ Stance Mastery II",
+      "Keep the +1|+1 bonus. The first ally you target with Stance Swap each round now strikes the weakest enemy immediately, so you can buff an ally and clear an enemy at once."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Start the game with Swain's Raven Army and damage the enemy Nexus from the start to reduce the cost of Plunder Packed Powder and get Udyr early. Then, use the Stance Swap with Secret Technique applied, which doubles your stats."
+    },
+    {
+      "condition": "",
+      "tip": "Strengthen your Health with Luminous Orb to get the starting mana effect of Starforged Gauntlets and deploy your strong allies first. If you give that ally Stance Swap, which is doubled by Secret Technique, you can easily take control of the board."
+    }
+  ],
+  "notes": [
+    "Every time you get an attack token, you get a 2★ effect that generates a Stance Swap in your hand, giving you both a Stance Swap and an attack opportunity at the same time in each round.",
+    "All spell costs, including Stance Swap, are reduced by 1, and the Udyr level-up speed and one-turn enhancement are greatly increased.",
+    "Keywords granted by Stance Swap like Regeneration, Overwhelm, and Tough also contribute directly to +1|+1 stat scaling.",
+    "The cost of Stance Swaps in your hand keeps dropping each round, so you can buff allies frequently without running out of mana.",
+    "Frostbiting the strongest enemy each round lets Udyr and your allies safely get through the early turns while stacking Stance Swaps.",
+    "Every time you target an ally with Stance Swap, it gains Barrier, letting it trade safely with enemies when combined with the 3★ strike effect."
+  ],
+  "powersNote": "Misbegotten Creation raises the cost of created cards, while Apprehensive Frostbites your allies. Both disrupt Stance Swap turns.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Freljord champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Freljord champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Flash Freeze",
+      "Elixir of Skill\nWhen I'm summoned, draw 1."
+    ],
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Units obtained during the adventure",
+      "Fae's Favor\nFated and becomes Fae"
+    ],
+    [
+      "Support champions",
+      "Everfrost\nWhen I'm summoned, Stun the strongest enemy."
+    ],
+    [
+      "Inner Beast",
+      "Mana Potion\n-1 cost"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
