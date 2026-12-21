@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Attack with multiple buffed units",
+    "intro": "Attack repeatedly with allies whose Power has been increased. This grows Kayle while she's still in hand.",
+    "win": "Start a round with Kayle at 11+ Power to level her. She gains Overwhelm and grants all allies +1|+1. At 16 Power she also gains Double Attack."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Gift Giver which creates a Gem on summon, and 2-cost Sacrificial Scholar which returns a buff spell. The Slow spell Shield Vault, which grants +1|+1 to an ally and Stuns an enemy, is also handy for early buffs and defense."
+    ],
+    [
+      "Adventure rewards",
+      "Choose cards that can increase stats with spells or effects rather than units with high basic Power."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Divine Intervention",
+      "Extra starting mana brings out buffed units and 5-cost Kayle a round sooner. At Round Start, Blessing of Targon enters your hand—or drops in cost by 1 if you already have one—so you never run out of buff tools."
+    ],
+    [
+      "3★ Shared Blessings II",
+      "When you grant stats to allies in play, the stats granted to an ally in hand change from a fixed +1|+0 to match what you granted. Health comes along too, so one big buff spell can power up both Kayle and your board at once."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Double your spell buffs with Secret Technique and spread them across multiple allies to grow Power fast. Combining The Beast Within's Overwhelm with Cease and Desist's free attacks lets you push through to the enemy Nexus.",
+      "reason": "When Kayle has 10+ Power, playing her strikes all enemies. Use Secret Technique to double your buff spells and build her Power first."
+    },
+    {
+      "condition": "",
+      "tip": "Once Kayle has grown enough, cast Redoubled Valor created by Hymn of Valor. Overlapping Secret Technique's double buffs with Chemtech Duplicator's spell copying sends Kayle's Power soaring at once."
+    }
+  ],
+  "notes": [
+    "Every time the round ends, both the board and the allies in your hand increase by +1|+1, making it easy to meet the Kayle level-up conditions.",
+    "Single-target buff spells also hit your weakest ally, doubling both board scaling and how fast Kayle grows in hand.",
+    "Rallying each round lets your buffed allies keep attacking and quickly lock down the win.",
+    "Spreads the Overwhelm Kayle gets on level up—along with any keywords she builds—to all allies.",
+    "Lowers the cost of key buff spells like Blessing of Targon and Shield Vault so you can start building your board early.",
+    "Reduces the cost of Blessing of Targon created by your 2★ power as well as created cards like Gems."
+  ],
+  "powersNote": "Raising base Power alone won't replace the buffs that help Kayle grow in hand. Keep enough buff spells in your deck.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "One of Studded Leather / Phage / Titan's Axe depending on the cost."
+    ],
+    [
+      "Gem",
+      "Hextech Fabricator II\nGrant your strongest ally a random Rare item this game."
+    ],
+    [
+      "Acquired 3+ cost spells",
+      "Battle Banner\nGive allies +1|+1 this round."
+    ],
+    [
+      "Blessing of Targon",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Targon champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Targon champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
