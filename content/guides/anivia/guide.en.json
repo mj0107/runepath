@@ -1,0 +1,83 @@
+{
+  "overview": {
+    "headline": "Use Elemental spells to reach Enlightened sooner",
+    "intro": "Use Elemental spells and Skills to gain mana gems quickly. Attack with Anivia to damage the entire enemy board.",
+    "win": "Anivia levels up when you're Enlightened. Her attack damage to all enemies and the enemy Nexus increases from 1 to 2."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 2-cost Bone Scryer for early defense and Feral Mystic, which becomes a 6/6 Overwhelm unit once Enlightened. Harsh Winds is heavy at 5 cost, so mulligan it away unless you need immediate defense."
+    ],
+    [
+      "Game plan",
+      "If Anivia dies, she turns into Eggnivia until next round. Keep blockers around so you don't get overrun before Eggnivia hatches."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Glacial Overflow",
+      "Starting mana increases by 1, making it much easier to deploy early game 2 cost units and use spells. Once Enlightened, instead of gaining additional mana gems, it grants +1|+1 to all allies, increasing the power of the late-game board."
+    ],
+    [
+      "3★ Winter's Boon II",
+      "At 1★, when you cast an Elemental spell or Skill, you only get one temporary mana gem for the next round, but at 3★, you get a permanent empty mana gem. Reaching Enlightened is greatly accelerated."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "If you collect more than 6 mana gems, use Chemtech Duplicator to cast spells twice and clear enemy units. Leave one board slot empty so Anivia can revive with Guardian Angel."
+    }
+  ],
+  "notes": [
+    "Since it fills spell mana in each round, it is good to use elemental spells consistently to reach Enlightened sooner and hold the early board.",
+    "The cost of elemental spells and removal spells has been reduced, allowing you to use multiple pieces in a row in one round. At 3★, the speed of obtaining empty mana gems is also greatly increased.",
+    "Anivia's attack skill and elemental spell damage increase by 2. When dealing with a 6★ enemy whose Power has been reduced to 0 from 6★ Crystallize, the increased damage is doubled.",
+    "From the start of the game, one mana gem increases, and you can advance the summoning and awakening time of Anivia by one round.",
+    "Frostbites the strongest enemy each round, buying time for Eggnivia to hatch. It also reliably meets the double damage condition of 6★.",
+    "Every time you use the elemental spell, you recover 2 Nexus health, so you can steadily recover the lost health while collecting mana.",
+    "You can use the key Elemental spell you just used once more in the next round to continue securing mana gems and clearing the board without additional draws."
+  ],
+  "powersNote": "Anivia and her Elemental spells are expensive. Prioritize extra mana gems, spell mana refills, spell discounts and Frostbite over raw Power.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Frost Armor\n+0|+1.\nI don't take damage from allied spells or Skills."
+    ],
+    [
+      "Bone Scryer",
+      "Bloodletter's Veil\nRound End: Deal 1 to me and grant me +2|+0."
+    ],
+    [
+      "Acquired 6+ cost followers",
+      "Iceborn\nPlay: Deal 2 to all enemies and the enemy Nexus."
+    ],
+    [
+      "Starting bonus / Revive",
+      "Revive +1"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Freljord champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Freljord champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
