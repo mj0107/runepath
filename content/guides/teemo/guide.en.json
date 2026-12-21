@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Plant Puffcaps on attack and multiply them on strike",
+    "intro": "Attack with cheap units to plant Poison Puffcaps even when Teemo isn't in play. Once he levels, aim for a Nexus strike.",
+    "win": "Plant 15 Poison Puffcaps in the enemy deck to level Teemo. Each Nexus strike then doubles the number of Puffcaps in that deck."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Puffcap Pup strikes safely with Quick Attack and plants more Poison Puffcaps, so keep it first. Conchologist is also a solid pick for cheap spells, and Stress Defense can drop high-Power enemies down to 1."
+    ],
+    [
+      "Game plan",
+      "If the enemy has Elusive units in play, they can block Teemo from striking the Nexus. Kill them or keep a removal spell ready before attacking."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Strike Swiftly",
+      "Starting mana increases by 1, and every time the opponent draws a card covered with Poison Puffcaps, a Fleeting Burst spell, Poison Dart, is created in your hand. The additional mana burden is low, so you can constantly increase the Poison Puffcaps in your opponent's deck."
+    ],
+    [
+      "3★ Armed and Ready II",
+      "When allies attack, the Poison Puffcaps planted in the enemy deck increase from 5 at 1★ to 10. A single first attack plus one Teemo strike immediately hits the 15-Puffcap level-up condition."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Attack twice starting Round 1 with Galeforce's Scout to rapidly multiply Poison Puffcaps in the enemy deck. Keep drawing Teemo with Echoing Spirit and mill the enemy deck with Harmless Scarecrow's Terrify to force those Puffcaps to trigger."
+    },
+    {
+      "condition": "",
+      "tip": "After playing 1-cost Teemo, Oath of the Guardians shuffles level 2 champions with double stats into your deck. Two Star Gems reduce champion costs by 4, letting you drop those level 2 champions immediately."
+    }
+  ],
+  "notes": [
+    "Copies 1-cost Teemo to double the Poison Puffcaps in the enemy deck from your first attack.",
+    "An Ephemeral Teemo gives you another Nexus strike to multiply Puffcaps.",
+    "You can continuously strike Nexus with Elusive Teemo by Rallying every round.",
+    "Fill up spell mana for each round and use the 2★ ability Poison Dart and low-cost spells more easily.",
+    "Not for Poison Puffcap damage, but for direct spells and strikes that drop enemy Power to protect Teemo and your Nexus.",
+    "Generates a Fleeting Blade's Edge each round to clear enemy Elusive blockers ahead of time."
+  ],
+  "powersNote": "Teemo has little Health. Pick up ways to remove Elusive blockers and protect him from enemy removal.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
