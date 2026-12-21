@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Use attack Skills to remove blockers",
+    "intro": "Put Annie first in your attack order. Check whether her Skill can kill her blocker before combat.",
+    "win": "Play six Fast spells, Slow spells or Skills with Annie in play to level her and create Tibbers in hand. Her attack Skill now deals 3 and Stuns her blocker."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Legion Saboteur to advance Annie's level up with its attack Skill and House Spider for two blockers. Disintegrate lets even 1 damage finish off a high-Health enemy."
+    ],
+    [
+      "Game plan",
+      "Finish off blockers that cannot be caught by Annie's attack skills first with additional damage spells or Guile. If the blocker falls at the skill stage, the damage will be reduced and go directly to the Nexus."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Playful Trick",
+      "Starting mana increases by 1, and a Fleeting Guile is created in your hand at the start of each round. Stun and damage sources are replenished in each round, making it much easier to level up Annie and control her attack angle."
+    ],
+    [
+      "3★ Pyromania II",
+      "The additional damage from spells and skills increases from 1 to 2. 1 cost Annie's attack skills and the damage of Guile increase significantly, so you can neatly organize enemy units with only low-cost cards."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Expand the board with Tibbers and spells created by Searing Brilliance, which are enhanced by Emotional Support Bear. If you send an ally with an attack skill along with a 6★ Dark Child, the damage will be doubled.",
+      "reason": "Weaken the enemy by using the spells you get from Deck of Destiny before attacking. When attacking, your ally's skills are activated twice."
+    },
+    {
+      "condition": "",
+      "tip": "If you increase your attack opportunities with Scout from Galeforce, Annie's skill will be activated twice in one round. In the second attack, the area damage of the Twin Drakehounds will also explode together."
+    }
+  ],
+  "notes": [
+    "Creates a Fleeting Blade's Edge each round to advance Annie's level up and clear cheap blockers alongside your star power's bonus damage.",
+    "The cost of new spells gained from Guile and spells picked up during your adventure has been reduced, allowing you to chain spells and skills multiple times in a round.",
+    "All spells and skill damage increase by 2, making it much easier to break enemy blockers with Annie's attack skills and low-cost damage spells.",
+    "Fill up spell mana in each round to deploy cheap units alongside Guile and damage spells.",
+    "It is good to clear high-Health blockers at once by raising the damage from small skills or Blade's Edge to at least 4.",
+    "It is good to continuously meet the level-up conditions because you can reuse the core damage spells or low-cost spells you played just before in the next round.",
+    "Annie, who often uses low-cost spells, provides stable replenishment of Nexus Health throughout the adventure."
+  ],
+  "powersNote": "Avoid effects that replace spell and Skill damage. Keep a slot free in hand for the Fleeting spell you create each round.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Luden's Tempest\nAll of your spells and skills deal 1 extra damage."
+    ],
+    [
+      "The Prefect",
+      "Ancient Coin\n-1 cost"
+    ],
+    [
+      "Acquired spells",
+      "Hextech Fabricator I\nGrant your strongest ally a random Common item this game."
+    ],
+    [
+      "Death's Hand",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Noxus champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Noxus champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
