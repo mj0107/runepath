@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "headline": "Give your first summon Overwhelm",
+    "intro": "Make a high-Power ally your first summon each round. Aim for 15 total attacking Power to earn another attack.",
+    "win": "Bring the enemy Nexus to half its starting Health or less with Darius in play. He becomes a 10/7 with Overwhelm, ready to finish the game."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Prioritize keeping 1-cost Affectionate Poro to pull annoying blockers with Challenger, and Crimson Disciple, whose Health lets it stick around while chipping the enemy Nexus. Death's Hand is useful when fulfilling the Plunder condition or defending because it cuts off enemy units and also damages Nexus."
+    ],
+    [
+      "Game plan",
+      "If you lose an enhanced high-Power ally used for defense, it will be difficult to meet the 15 Power total required for the Rally condition of 2★ Carve a Path. Leave defense to cheap units or allies with remaining health."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Carve a Path",
+      "Starting mana increases by 1 and you Rally the first time allies attack with 15+ total Power each round. It is good to quickly deploy allies with high Power and overwhelm them twice in one round."
+    ],
+    [
+      "3★ Noxian Might II",
+      "The first summon strengthening in each round is greatly strengthened from +2|+0 of 1★ to +4|+0 and Overwhelm. Even cheap units come out with high Power and Overwhelm from the early game and mercilessly cut down enemy Nexus."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "If you make Darius' Power 8 with The Hand of Noxus, the giant condition is met and you receive +1 starting mana from Starforged Gauntlets. With the increased mana, lay down units to attack from the early game and look for the Power enhancement ability with Loaded Dice."
+    },
+    {
+      "condition": "",
+      "tip": "In the early game, damage the enemy Nexus with cheap units, then get Darius out early with the reduced Plunder cost of Packed Powder and The Scourge's Stash. At the same time as summoning, Portal Pals will make both high-cost Noxus units cost-reduced, easily surpassing the total Power of 15."
+    }
+  ],
+  "notes": [
+    "With Darius's first summon enhancement (+2|+0, 3★ +4|+0), you can easily surpass the Power of 5 or more and quickly deal with the weakest enemy in each round. You can continue the attack tempo while reducing the defensive burden.",
+    "Every time the round starts, you can get Rally and pressure the enemy Nexus relentlessly with the total Power of 15 Rally of 2★ Carve a Path.",
+    "Copy the first unit you play every turn to quickly fill up the board. It's good to hit a total Power of 15 from the early game and double the 3★ Overwhelm Strike.",
+    "You can increase the survival rate of low-Health Noxus units each round, so you can maintain them until the next attack without losing your reinforced high-Power allies.",
+    "Frostbites the strongest enemy each round, protecting the high-Power allies in the defense-weak Darius deck and reducing the defense burden.",
+    "Consistently increase the Power and Health of your low-cost allies to strengthen the 2★ Rally conditions and defense stability together."
+  ],
+  "powersNote": "Low-Health attackers can die to area damage or Quick Attack before you reach the 15 Power needed to Rally at 2★. Add Health buffs or control effects to protect your board.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Support champions",
+      "Pickaxe / Colossal Hammer / Titan's Axe based on cost"
+    ],
+    [
+      "Death's Hand",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Acquired Noxus followers",
+      "Pickaxe\n+2|+0"
+    ],
+    [
+      "Legion Grenadier",
+      "Ancient Coin\n-1 cost"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Noxus champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Noxus champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
