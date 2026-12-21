@@ -1,0 +1,84 @@
+{
+  "overview": {
+    "headline": "Start collecting Sigils of the Storm with your first kill",
+    "intro": "Trade early units to build up Sigils of the Storm. Play a discounted Volibear to clear the enemy board.",
+    "win": "End a round having dealt 50 damage to level Volibear. He then plays Relentless Storm three times on attack as well as on play, and gives other allies Overwhelm."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Hold early combat with Unscarred Reaver to set up kills, and use Icevale Archer to Frostbite key enemies for safe trades. Flash Freeze is a 3-cost Burst spell, so only keep it when the opponent rushes big units early."
+    ],
+    [
+      "Game plan",
+      "If you play another Titanic unit before Volibear, it consumes the Sigils of the Storm you saved up. Check your play order before dropping other Titanic units."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Sky Splitter",
+      "Starting mana increases by 1 for smoother early trades, and whenever you summon a Titanic ally it strikes the weakest enemy right away. As soon as Volibear hits the board, he picks off enemies to stack Sigils of the Storm and work toward his 50-damage level up."
+    ],
+    [
+      "3★ Subterranean Thunder II",
+      "The Sigils of the Storm summoned when you slay a unit increases from 1 at 1★ to 2 at 3★. Clearing even one or two early units sharply discounts your big drops and brings Volibear out much sooner."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Summon Volibear early with the starting mana of Starforged Gauntlets and the cost reduction of Disciple of Shadows. It's good to protect the board with units that can withstand the 3 damage to all allies given by Disciple of Shadows or large units obtained with Portal Pals."
+    },
+    {
+      "condition": "",
+      "tip": "Use Starforged Gauntlets' starting mana to build Sigils of the Storm quickly and summon Volibear early. As soon as he drops, remove the strongest enemy with Cease and Desist's free attack and follow up with big units from Portal Pals."
+    }
+  ],
+  "notes": [
+    "Stacks with the 2★ effect so every Titanic unit you summon strikes the weakest enemy twice, rapidly filling Sigils of the Storm and your 50-damage level up.",
+    "Grants units with 8 Power, 8 Health, or 8 cost +8|+8, massively boosting Strike damage and board control the moment they land.",
+    "When you play Volibear or another large ally, combine area damage or Strikes across enemies to hit the 50-damage level-up condition quickly.",
+    "With Volibear's skills and summoning Strike, you can reduce the enemy's Power and make the early game combat and killing angles safe."
+  ],
+  "powersNote": "Playing another Titanic unit first consumes the Sigils of the Storm you saved for Volibear. Plan your summon order around your strike and buff effects.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "One of Studded Leather / Phage / Titan's Axe depending on the cost."
+    ],
+    [
+      "Valhir's Prophet",
+      "Shadow Totem\nPlay: Summon an exact Ephemeral copy of me."
+    ],
+    [
+      "Acquired 6+ cost followers",
+      "Hearty Rations\nRegeneration\nChain Vest\nTough"
+    ],
+    [
+      "Tarkaz the Tribeless",
+      "Hearty Rations\nRegeneration\nChain Vest\nTough"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Freljord champions / Nexus Health",
+      "Nexus Health +10"
+    ],
+    [
+      "Freljord Reward odds",
+      "Epic powers +5%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
