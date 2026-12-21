@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Deal small amounts of damage repeatedly",
+    "intro": "Use area damage to rack up several hits at once, then finish wounded enemies with Warwick.",
+    "win": "Deal damage 12 times to level Warwick. He gains Quick Attack and automatically strikes a random damaged enemy at Round End."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Chemtech Needlenose and Boomcrew Rookie first to steadily stack damage instances with every early attack. Get Excited! costs 3 and requires a discard, so you don't need to keep it in your opener."
+    ],
+    [
+      "Game plan",
+      "If you cast an area-of-effect damage spell when there is only one enemy on board, you'll rack up fewer damage instances and delay buffing your allies."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Primal Howl",
+      "Starting mana increases by 1, making it easy to deploy Warwick and cheap units together from the early game. Every time the round starts, you can get Blood Hunt or reduce the cost by 1 if you already have it, which can steadily increase the number of damage dealt."
+    ],
+    [
+      "3★ Eternal Hunger II",
+      "The threshold for granting allies +1|+0 drops from 7 instances of damage at 1★ to 5 at 3★. With a deck built around frequent small hits, your allies' Power climbs noticeably faster."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Fill up the number of damage quickly with the summon damage from Cruel Experiments and Disciple of Shadows to increase the Power of your allies. When Warwick's health recovers with the 6★ healing, the Rally of Celestial Staff can be activated, leading to additional attacks.",
+      "reason": "With Cruel Experiments, Warwick recovers health when he kills an enemy after taking 1 damage. If he recovers for the first time in that round without an attack token, he rallies with the Celestial Staff."
+    },
+    {
+      "condition": "",
+      "tip": "Clear low-Health enemies with Wicked Harvest's 3 AoE damage and the extra hits from Cruel Experiments. Adding the Husks created by Succubus's Brand and an Overwhelm ally makes Warwick's swings much stronger."
+    }
+  ],
+  "notes": [
+    "Due to the deck's characteristic of dealing small damage multiple times, it is good to quickly reduce the Power of the entire enemy.",
+    "Every time you deploy your unit, you deal damage to the enemy Nexus and accumulate Warwick level-up and ally strengthening stacks together.",
+    "Every time you cast a spell such as Blood Hunt, you can increase the number of damage dealt by one more time.",
+    "Free Fleeting Blades each round make it easy to trigger both your damage instance and damaged-enemy conditions.",
+    "Boosts the damage of area spells and Skills so you can clear enemies faster.",
+    "Copy the first card every turn to increase the number of damage and the speed of development at once."
+  ],
+  "powersNote": "Prioritize more damage instances over a single large hit.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Support champions",
+      "Ravenous Hydra\nWhen I'm summoned, deal 1 to all enemies."
+    ],
+    [
+      "Blood Hunt",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Acquired spells",
+      "Pyromantic Wake\nDeal 3 to the enemy Nexus."
+    ],
+    [
+      "Caustic Riff",
+      "Elixir of Sorcery\nCopy me onto the same targets."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Piltover & Zaun champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Piltover & Zaun champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
