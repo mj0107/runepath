@@ -1,0 +1,96 @@
+{
+  "overview": {
+    "headline": "Attach to an ally that can stay alive",
+    "intro": "Target the same ally every round to trigger Fated. Attach Yuumi to that ally to keep building its stats.",
+    "win": "Attack three times with Yuumi or the ally she's attached to. Once leveled, she grants +1|+1 and SpellShield at Round Start."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Take 1-cost Tiny Spear or Tiny Shield from Yordle Squire, while Mountain Goat generates Gems on strike to keep triggering Fated. Fae Sprout is a 1-cost Burst spell that finds Fae units to Attach Yuumi to while adding stats."
+    ],
+    [
+      "Game plan",
+      "Spending all your buff spells in one round can leave you without ways to trigger Fated next round. At 1★, it's more efficient to save one spell per round."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ So Many Friends",
+      "Starting mana increases by 1, and at Game Start you summon two random 1-cost Poros. On round 1, you already have allies on board to Attach Yuumi to or buff with Fated, speeding up your early game."
+    ],
+    [
+      "3★ We Got This II",
+      "All allies keep Fated. Each time you target a Fated ally, it gets another +1|+1. The first target each round gets +2|+2 from both effects, and later spells keep adding stats."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "2★ or higher",
+      "tip": "Trigger Fated every round by casting Hex Core Upgrade on the ally Yuumi is Attached to.",
+      "choices": [
+        {
+          "starGuide": {
+            "before": "Once the two Poros hit the board from your 2★ power, Yuumi's cost drops from 3 to 1. On round 1, Attach Yuumi and spend your remaining mana on a buff spell.",
+            "after": "With 3 starting mana, you can Attach Yuumi on round 1 without any discount. Pull weak enemies with Challenger and push damage with Overwhelm, repeating the same pattern on Scout attacks."
+          }
+        }
+      ]
+    },
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Play allies that cost 1 or less for Spirit of the Buhru and discount Yuumi with Disciple of Shadows. Husks from Succubus's Brand also benefit. If Yuumi returns to hand when her host dies, attach her to another ally."
+    }
+  ],
+  "notes": [
+    "Yuumi's Attach and level-up SpellShield combine with your Poros' base keywords to scale board stats quickly.",
+    "When casting a single-target spell like Gems, Tiny Spear, or Tiny Shield, it also copies onto your weakest ally to trigger Fated and your 3★ buff.",
+    "Summons a 1-cost Poro each round to serve as a host for Yuumi's Attach or Fated buffs.",
+    "Random keywords on Poros and other summoned allies work well with Evolution and Attach.",
+    "Refills spell mana every round so you can keep casting buff spells to trigger Fated without interruption.",
+    "Lowers the cost of buff spells, making it easier to target multiple allies in one round and stack 3★ stats.",
+    "Triggers Rally every round to quickly hit Yuumi or her Attached ally's three-attack level up.",
+    "Extra starting mana lets you Attach Yuumi and cast buff spells on round 1."
+  ],
+  "powersNote": "Single-target buffs are central to Yuumi. Random kills or replacements can cost you the ally she's attached to and all its accumulated stats.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Bonded Bucklers\nSupport: Grow my supported ally's stats to mine and give it my positive keywords this round."
+    ],
+    [
+      "Tiny Shield / Card",
+      "Hextech Fabricator I\nGrant your strongest ally a random Common item this game."
+    ],
+    [
+      "Acquired followers",
+      "Warmog's Armor\nRegeneration"
+    ],
+    [
+      "1-cost Poros",
+      "+1 item"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bandle City / Targon champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Your regions' champions / XP",
+      "XP +75%"
+    ]
+  ],
+  "sourceVersion": "1.1.3"
+}
