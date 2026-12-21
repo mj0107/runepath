@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Collect allies with different subtypes",
+    "intro": "Play allies with different subtypes to save mana. Send new subtypes into combat whenever you can.",
+    "win": "Attack with six different subtypes to level Neeko and give her Elusive. When she levels up and each time she attacks afterward, allies with a subtype everywhere get +1|+1."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 2-cost early units Frostcoat Cub and Tufted Webspinner. The 3-cost Fast spell Shapesplitter is useful for saving key allies from enemy spells or adding another subtype during an attack."
+    ],
+    [
+      "Game plan",
+      "To get your first-card discount each round, play a new subtype first. Save duplicate subtypes already on the board for early blocking rather than attacking."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Definitely Not Neeko",
+      "With 1 extra starting mana, you can play Neeko or 2-cost subtype units alongside your 1★ discount right on round one. All allies with a subtype gain Impact, and allies without one become Shapeshifters, speeding up both your level-up and Nexus pressure."
+    ],
+    [
+      "3★ Harmony of the Wild II",
+      "The cost of the first new subtype ally you play each round is reduced by 2 instead of 1. You can drop 2-cost followers for free and cheat out expensive units two rounds early to fill the board fast."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Add extra copies of Neeko to your deck with Echoing Spirit and keep cycling discounted Shapesplitters. Each new Neeko summon spreads Guardian's Orb's Epic items across your deck fast."
+    },
+    {
+      "condition": "",
+      "tip": "Spread out as many different subtypes as possible before attacking. Your 2★ Impact, The Beast Within's Overwhelm and subtype buff, and Fear-Cleaving Axe's Boost stack together for huge board damage."
+    }
+  ],
+  "notes": [
+    "Copy your first Neeko, new subtype unit, or Shapesplitter each turn to fill the board and stack Epic items rapidly.",
+    "In each round, you can summon free Poro subtypes to easily meet the conditions of different subtypes.",
+    "At the start of the game, summon the 2-cost subtype unit of the deck immediately to accelerate the level-up speed in the early game.",
+    "Rally each round so leveled Neeko triggers her subtype-wide attack buff over and over.",
+    "Buff allies with subtypes and several keywords, including the Impact granted by your 2★ power.",
+    "Spread the keywords held by your allies throughout the entire board and easily share Overwhelm or Elusive.",
+    "Drive multiple subtype units out in one round with additional mana to quickly take control of the early game board.",
+    "Push excess damage through to the enemy Nexus as Impact and subtype bonuses build up."
+  ],
+  "powersNote": "Favor extra attacks and ways to play allies with different subtypes quickly. Repeatedly summoning the same token takes up space you need for six subtypes.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Dragon Tooth\n+1|+1, Fury, and I am a Dragon."
+    ],
+    [
+      "Bonehide Tri-tail",
+      "Skirmisher's Sabre\nChallenger"
+    ],
+    [
+      "Bird, Cat, Dog, Elnuk, Fae, Reptile, and Spider followers found in adventures",
+      "Studded Leather\n+1|+1"
+    ],
+    [
+      "Thud",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Runeterra champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "All champions / XP",
+      "XP +10%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
