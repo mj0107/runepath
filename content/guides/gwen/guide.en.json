@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Put Gwen second in your attack order",
+    "intro": "At 2★, Gwen shares the Hallowed bonus of the first attacker when you put her second. Her attack Skill also restores Nexus Health.",
+    "win": "Gwen levels up once she's dealt 10 damage. After that, she Drains 1 from the enemy Nexus for every 2 Power she has when she attacks."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Boisterous Host and Phantom Butler to start building Hallowed stacks. Sapling Toss gives you a cheap attacker or blocker next round."
+    ],
+    [
+      "Combat",
+      "Trade your Hallowed units freely, but keep one ally to attack alongside Gwen."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Power",
+      "Start with one extra mana. The second attacker shares the Hallowed bonus of the first, so put Gwen second."
+    ],
+    [
+      "3★ Power",
+      "Summon a Ghastly Band every round instead of only on defending rounds. Each one that dies adds another Hallowed stack."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Use Disciple of Shadows to play Gwen cheaply and kill Hallowed allies. Galeforce lets Gwen attack twice, while Luden's Tempest boosts her Drain damage.",
+      "reason": "You start with four Ghastly Bands. They discount Gwen and give you Hallowed stacks when they die."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "Stalker's Blade helps Gwen level up early. Rally with Crownguard Inheritance and attack again to Drain more with Luden's Tempest.",
+      "reason": "The summon strike can let Gwen level up during her first attack and immediately Rally."
+    }
+  ],
+  "notes": [
+    "Attack every round to use Hallowed and Gwen's Drain more often.",
+    "The Ephemeral copy speeds up Gwen's level up and adds another Drain.",
+    "Copy your first unit or spell each turn to build Hallowed or double up on Gwen.",
+    "An extra mana gem each round helps you play Gwen and her allies sooner.",
+    "Spend the extra spell mana on early trades and protection for Gwen.",
+    "Giving every ally Hallowed lets you build stacks through early trades."
+  ],
+  "powersNote": "Leave enough space on the board for Gwen. Powers that summon units can crowd her out before you get to attack.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Heavy Hands\nDouble Attack"
+    ],
+    [
+      "Sapling Toss",
+      "Hextech Fabricator II\nGrant your strongest ally a random Rare item this game."
+    ],
+    [
+      "Acquired followers",
+      "Miraculous Melody\nHallowed"
+    ],
+    [
+      "Ghastly Band",
+      "Skirmisher's Sabre\nChallenger"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shadow Isles champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Shadow Isles champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
