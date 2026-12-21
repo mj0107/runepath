@@ -1,0 +1,93 @@
+{
+  "overview": {
+    "headline": "Draw the unit you just picked with Predict",
+    "intro": "Predict to find a unit to buff. Strike with Ekko to create Time Trick and Predict again.",
+    "win": "Predict four times to level Ekko and shuffle three Chronobreaks into your deck. His strikes now create a 0-cost Fleeting Time Trick."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Use 1-cost Fallen Feline to fill the early board, plant Hexite Crystal in your deck, and keep Iterative Improvement when you have followers to copy. Dropboarder is summoned for free when you discover it as a Predict if you send it back to your deck rather than leaving it in your hand."
+    ],
+    [
+      "Game plan",
+      "If you Predict again before drawing the card placed on top of the deck as a Predict, the deck will be shuffled and the deck order will change. After choosing the card you want, draw the card first and play your next Predict."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Z-Drive Resonance",
+      "Starting mana increases by 1 and the cost of all cards generated decreases by 1. You can cycle Time Trick and Iterative Improvement copies, and Chronobreak obtained with Ekko's Strike much more easily."
+    ],
+    [
+      "3★ Branching Possibilities II",
+      "The enhancement granted when you discover a unit in the Predict goes up from +1|+1 of 1★ to +2|+2 with one random keyword. Even if you only Predict a few times, the units in the entire deck will have strong stats and keywords."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Continue Predicting with spells that reduce costs with Searing Brilliance and have card draw attached, and with champion spells of Echoing Spirit. As created cards and ally-targeting spells continue, the power of Ekko rises rapidly with the Augment and Fated from Chosen by the Stars."
+    },
+    {
+      "condition": "Recommended at 4★",
+      "tip": "Recover spell mana every time you summon or level up Ekko with Hidden Tome. If you continue your Predict and ally targeting with Echoing Spirit's cheap champion spell, the Chosen by the Stars condition will be filled quickly.",
+      "reason": "4★ only fills spell mana at the beginning of the round. If you have a Hidden Tome, you can use spell mana first and then refill it when you play Ekko or level up."
+    },
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Play Ekko and find a level 2 champion with a Predict. If Ekko is on the board, the cost of other champions is reduced by 4 with two Star Gems.",
+      "reason": "The stats of the unit found in the Predict will be doubled. Look for champions who have already doubled their stats with Oath of the Guardians."
+    }
+  ],
+  "notes": [
+    "Copy the card you use for the first time every turn. Play Time Trick or Chronobreak twice to greatly increase the number of predictions and the speed of board deployment.",
+    "Get attack tokens by Rallying every round. You can secure Fleeting Time Tricks created by Ekko's Strike more often.",
+    "Spread the keywords of the summoned ally across the entire board. When summoning units that have randomly obtained keywords with 3★ Branching Possibilities II, the firepower increases significantly.",
+    "The cost of the created card is reduced by 1 more, overlapping with the 2★ Z-Drive Resonance. It allows you to play Iterative Improvement copies, Time Trick, and Chronobreak much more cheaply.",
+    "Recover spell mana every round. It's good to continue Predict spells and draws from the early game to quickly meet the Ekko level-up conditions.",
+    "By reducing the spell cost by 1, it becomes easier to use multiple copies of Predict spells and Time Trick in the deck in one round.",
+    "You can receive a copy of the last non-Fleeting card used just before, and continue the connection between Predict and Iterative Improvement without additional draws in the next round."
+  ],
+  "powersNote": "Draw the card you chose before using Predict again. A second Predict shuffles the deck and can move your chosen card away from the top.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +2"
+    ],
+    [
+      "Support champions",
+      "Guardian's Orb\nWhen I'm summoned, grant Epic items to 3 random cards in your deck."
+    ],
+    [
+      "Timewinder",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Acquired spells",
+      "Hand Censer\nGrant the top ally in your deck +1|+1."
+    ],
+    [
+      "Iterative Improvement",
+      "Oracle's Lens\nPredict"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Piltover & Zaun champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Piltover & Zaun champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
