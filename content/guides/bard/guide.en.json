@@ -1,0 +1,50 @@
+{
+  "overview": {
+    "headline": "Play units you've buffed in hand",
+    "intro": "Plant Chimes and draw them to buff allies in hand. Play those allies to gain additional keywords.",
+    "win": "Increase the stats of allies in hand or in play by a total of 20 to level Bard. He then plants six Chimes on attack and each Chime grants a random ally in play +1|+1."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Prioritize keeping 1-cost Byrd, The Bellringer, which plants a Chime on top of your deck, and Bandle Commando, which chips the Nexus with Elusive to generate Hungry Owlcat. Cosmic Binding is heavy for 5 cost, so it's safer to skip it in the early game."
+    ],
+    [
+      "Game plan",
+      "Chime gives stats to units in your hand, so leave at least one unit in your hand. If all your units are on the board, when Chimes trigger, the target to be strengthened will disappear."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Cosmic Presence",
+      "Starting mana increases by 1, and every time you draw a card with Chime attached, two Chimes are automatically planted back into the deck. From the early game, Chimes keep chaining without running dry, making Bard's level up much faster."
+    ],
+    [
+      "3★ Caretaker's Blessing II",
+      "Buffed allies now get two random keywords on summon instead of one. This improves your odds of landing Lifesteal or Elusive to stabilize the midgame."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "If you increase the number of Bard copies in your deck with Echoing Spirit, the number of Chimes that are planted each round will increase significantly. Before leveling up, set up your allies who can attack just before to stun the entire enemy with Tempest Blade."
+    },
+    {
+      "condition": "",
+      "tip": "Add The Chameleon's Necklace to your deck to increase the copies of Bard and add a Chime that grows with each round. With the spell mana recovered by Archangel's Staff, The Grand General's Counterplan allows you to constantly stack Chimes if you cast a champion spell."
+    }
+  ],
+  "notes": [
+    "Allies with random keywords attached by the power of the stars gain additional stats equal to the number of keywords, and the board quickly expands.",
+    "It's good to increase the number of enhanced allies and Chime together by copying the first unit or spell you play each turn.",
+    "With Chime, you can easily increase your Power to 5 or more in your hand, so you can immediately strike the weakest enemy every time you play an ally.",
+    "With additional draws per round, you can trigger Chime more often and increase the speed of Bard level up.",
+    "You will receive 2 extra cards in your opening hand, allowing you to securely hold the units that Chime will strengthen from the early game.",
+    "Immediately after summoning, their stats increase right on summon, allowing you to immediately meet the random keyword conditions of the power of the star.",
+    "Each spell buffs an ally in hand, helping Bard level up even on rounds when you draw few Chimes."
+  ],
+  "powersNote": "Keep an ally in hand for Chimes to buff. Avoid discard-heavy builds and resist playing every unit early.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
