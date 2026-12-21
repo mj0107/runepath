@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Play your Augment units before your created cards",
+    "intro": "Build a board of Augment units, then play cheap created cards to buff them all.",
+    "win": "Play seven created cards to level Viktor. Your created cards then cost 1 less, letting you play more each round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Ballistic Bot first to generate Ignition each round, and use Forge Chief for early combat and spell mana refills. Iterative Improvement is great for creating a buffed copy of an allied follower in hand to trigger Augment and advance your level up."
+    ],
+    [
+      "Game plan",
+      "Before casting Hex Core Upgrade, check whether you have any Augment units you plan to play this round first."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ March of the Machines",
+      "Starting mana increases by 1, and created units you summon automatically gain Augment. Created units from Iterative Improvement or adventure rewards also benefit, buffing your board together."
+    ],
+    [
+      "3★ Technological Leap II",
+      "On top of the 1★ +1|+1 bonus for Augment allies, they also gain +0|+1 whenever Augment triggers. Both Power and Health scale together, helping your units survive longer trades."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Flood the board with created cards using Echoing Spirit and Perfect Hex Core to scale Augment stats quickly. Once your Power is high enough, double it with the Redoubled Valor created by Hymn of Valor to finish.",
+      "reason": "Use the generated spell and unit one more time. Not only the upgrade of Perfect Hex Core, but also Viktor made with Echoing Spirit one more time."
+    },
+    {
+      "condition": "Recommended at 4★",
+      "tip": "First damage the enemy Nexus and summon Viktor cheaply by reducing the cost of Plunder Packed Powder. When you collect more than 6 mana gems, you can use the Hex Core Upgrade made by Perfect Hex Core twice with the Chemtech Duplicator.",
+      "reason": "Every time you cast a spell, it damages Nexus. Activate Plunder with Hex Core Upgrade and reduce costs with Packed Powder."
+    }
+  ],
+  "notes": [
+    "You can reduce the cost of the created card and run more Hex Core Upgrades and Iterative Improvements.",
+    "Copies the first card you play each round to trigger Augment and advance your level up faster.",
+    "Keywords gained through Augment and Hex Core Upgrade convert directly into extra stats.",
+    "It increases the number of spells that can be used in one round on the deck, which is mainly focused on low-cost spells.",
+    "It is good to recover spell mana in each round and continuously cast and generate spells.",
+    "Creates a Fleeting Blade each round to trigger Augment for free and speed up your level up."
+  ],
+  "powersNote": "Created cards can fill your hand quickly. Leave space for key draws before taking more card generators.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Tech Evolution\nAugment and becomes Tech"
+    ],
+    [
+      "Forge Chief",
+      "Bounty Board\nLast Breath: Summon a random 1 cost unit from your regions."
+    ],
+    [
+      "Acquired followers",
+      "Tech Evolution\nAugment and becomes Tech"
+    ],
+    [
+      "Hex Core Upgrade",
+      "Hand Censer\nGrant the top ally in your deck +1|+1."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Piltover & Zaun champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Piltover & Zaun champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
