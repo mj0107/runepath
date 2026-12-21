@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Distribute Equipment before attacking",
+    "intro": "Attack with several Equipped allies to trigger their attack bonuses and build toward Jax's level up.",
+    "win": "Attack with a total of 16 Power from Equipped allies to level Jax. He gains Overwhelm and gets +1|+1 for each Equipped ally when he attacks."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Bloodthirsty Marauder (for high early Power) and 2-cost Ionian Hookmaster (which lets you Improvise Equipment on summon). It also helps to keep the Burst spell Catch! to boost stats mid-combat or equip Equipment costing 2 or less."
+    ],
+    [
+      "Game plan",
+      "If an Equipped ally dies, move the Equipment to another ally before your next attack."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Relentless Assault",
+      "Extra starting mana lets you summon 2-cost Jax and attack on round one. Drawing a card whenever an Equipped ally dies means you won't run out of cards even in heavy trades."
+    ],
+    [
+      "3★ Last Light of Icathia II",
+      "Attacking buffs increase from +1|+0 to +1|+1, and the permanent Power boost on equipped Equipment doubles from +1|+0 to +2|+0. Extra Health keeps allies alive and reaches Jax's 16-Power level-up condition much faster."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Aim to level up on your first attack with Jax forged each round by Living Weapon. Combining Crownguard Inheritance's Rally with The Beast Within's Overwhelm lets you attack again and end the game in the same round."
+    },
+    {
+      "condition": "",
+      "tip": "Pull tough blockers aside with Laurent Bladerack's Challenger, then combine Troll King's Crown's Overwhelm and Crownguard Inheritance's Rally to push damage to the enemy Nexus."
+    }
+  ],
+  "notes": [
+    "Rallying every round doubles your star power's attack buffs and permanent Equipment Power gains, speeding up Jax's level up.",
+    "Your Equipped allies can push excess damage through to the Nexus without The Beast Within or Troll King's Crown.",
+    "Grants +2|+2 to Equipped allies for stronger early combat and faster progress toward Jax's 16-Power level-up condition.",
+    "Overlaps nicely with Jax's and Improvised Equipment's keywords, lifting your whole team's combat strength.",
+    "Spreads keywords like Overwhelm and Challenger gained from Improvising or relics to all allies on summon.",
+    "Equipped allies focused on Power gain Health to match their Power, helping them survive tough trades."
+  ],
+  "powersNote": "Jax wants to attack repeatedly with Equipped allies. Avoid powers that force sacrifices each round or clear your own board.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
