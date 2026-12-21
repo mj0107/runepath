@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Strike and target allies in the same round",
+    "intro": "Strike with Akshan and cast spells on allies in the same round to advance your landmarks faster.",
+    "win": "Complete Warlord's Palace to level Akshan and summon Warlord's Hoard. Each strike then advances the Hoard toward its reward."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Treasure Seeker to fill the board and generate Waking Sands, along with The Absolver to target allies and advance Countdowns. 3-cost Tomb-Raider Barbara creates a Lucky Find when an ally dies, which helps refill resources midgame."
+    ],
+    [
+      "Game plan",
+      "Play low-cost cards before the Countdown finishes so you don't lose rewards to a full hand."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Sentinel Business",
+      "Starting mana increases by 1, and Warlord's Palace is summoned to the board at the same time as the game starts. As soon as you play Akshan, the Countdown advances, and the level-up time is greatly accelerated."
+    ],
+    [
+      "3★ Going Rogue II",
+      "You keep the +1|+0 bonus from advancing a Countdown. Your landmarks' Countdown effects now trigger twice, doubling rewards from Warlord's Palace and Warlord's Hoard."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use the Hex Core Upgrade created each round by Perfect Hex Core to grow Akshan's Fated and Augment together. Since it targets an ally, your landmarks' Countdowns advance quickly too."
+    },
+    {
+      "condition": "",
+      "tip": "If you can end the Countdown with an additional Strike to level up, use the attack token before that. When leveling up, rally with Crownguard Inheritance and attack again."
+    }
+  ],
+  "notes": [
+    "The cost of spells that target allies is reduced, allowing you to use several cards consecutively in one round. It most reliably accelerates the Countdown of Warlord's Palace and Warlord's Hoard.",
+    "Since it fills up spell mana every round, it is easy to continue casting ally-targeting spells like The Absolver while deploying Akshan.",
+    "Get a Fleeting copy of your last spell next round. Reuse it to advance Countdowns even if you don't draw another targeting spell.",
+    "By Rallying every round, you can strike with Akshan more often. Every time you strike, the Countdown of Warlord's Palace and Warlord's Hoard decreases quickly.",
+    "Copy the first card you play each turn to get more value from spells that target allies and advance Countdowns.",
+    "Since Akshan cycles cheap spells frequently, this steadily tops up your Nexus Health throughout the adventure.",
+    "Gives you cheap Fleeting spells each round to chain casts. At 3★ or higher, spend them beforehand so your hand doesn't overflow when landmark rewards trigger."
+  ],
+  "powersNote": "At 3★, Countdown rewards trigger twice. Play cheap cards before the Countdown finishes so you don't lose rewards to a full hand.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Revive",
+      "Revive +1"
+    ],
+    [
+      "Support champions",
+      "Excavator's Charge\nWhen you play a card, give me +1|+1 this round."
+    ],
+    [
+      "Grappling Hook",
+      "Stopwatch\nBurst"
+    ],
+    [
+      "Units obtained during the adventure",
+      "Fae's Favor\nFated and becomes Fae"
+    ],
+    [
+      "Landmarks found in adventures",
+      "Symbol of Strength\nWhen I'm summoned or destroyed, grant your strongest ally +1|+1.\nMana Potion\n-1 cost"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shurima champions / Revive",
+      "Revive +1"
+    ],
+    [
+      "Shurima champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
