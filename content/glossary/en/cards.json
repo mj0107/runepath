@@ -1,0 +1,2042 @@
+{
+  "02BW020": {
+    "name": "Warning Shot",
+    "effect": "Deal 1 to the enemy Nexus."
+  },
+  "01PZ022": {
+    "name": "Poison Puffcap",
+    "effect": "Deal 1 to your Nexus."
+  },
+  "03PZ003T11": {
+    "name": "Hex Core Upgrade",
+    "effect": "Grant Viktor a random keyword."
+  },
+  "98BW003": {
+    "name": "Wild Card",
+    "effect": "Play a Destiny Card."
+  },
+  "01DE044": {
+    "name": "Redoubled Valor",
+    "effect": "Fully heal an ally, then double its Power and Health."
+  },
+  "01SI021": {
+    "name": "Shark Chariot",
+    "effect": "Last Breath: The next time an Ephemeral ally attacks, revive me attacking."
+  },
+  "05PZ008": {
+    "name": "Flashbomb Trap",
+    "effect": "Deal 1 damage to a random ally."
+  },
+  "98PZ013": {
+    "name": "Divine Grace",
+    "effect": "Updraft 2 to draw 2. Create a Divine Grace in the top 4 cards of your deck."
+  },
+  "06BW006T3": {
+    "name": "Tentacle",
+    "effect": ""
+  },
+  "06NX012T1": {
+    "name": "Tibbers",
+    "effect": "Play: Stun an enemy, then deal 2 to all Stunned or damaged enemies."
+  },
+  "02BW028T1": {
+    "name": "Cannon Barrage",
+    "effect": "Deal 2 to a unit. If it's dead or gone, deal 1 to the enemy Nexus instead."
+  },
+  "03NX018": {
+    "name": "Apprehend",
+    "effect": "Stun an enemy. If you have a Darius, Rally."
+  },
+  "09FR014T1": {
+    "name": "Stormcarved Spire",
+    "effect": "Countdown : Summon an exact copy of the unit stored inside."
+  },
+  "03MT043": {
+    "name": "Falling Comet",
+    "effect": "Obliterate a unit or landmark."
+  },
+  "06RU026T7": {
+    "name": "World Ender",
+    "effect": "I cost 1 less for each time an Equipped or Darkin ally has struck this game. Assimilate allied followers Equipped with Darkin."
+  },
+  "06RU026": {
+    "name": "Aatrox",
+    "effect": "Origin: The World Ender. Auto-Equip: The Darkin Blade. When I'm summoned or strike: Heal your Nexus 2 and create a World Ender in hand if you don't have one."
+  },
+  "06SH005": {
+    "name": "Forsaken Baccai",
+    "effect": "Play: Predict. If you pick a Darkin or an equipment, grant me +1|+1."
+  },
+  "06DE029": {
+    "name": "Steadfast Elkin",
+    "effect": "The first time an ally is Equipped, grant me Tough."
+  },
+  "06PZ037": {
+    "name": "The Violent Dischord",
+    "effect": "Deal 1 to a unit. If you've Equipped an ally this game, copy me with the same target."
+  },
+  "06IO004": {
+    "name": "The Maker",
+    "effect": "Play: Recall a unit with less Power than me."
+  },
+  "04IO015": {
+    "name": "Dancing Droplet",
+    "effect": "When I'm Recalled, draw 1."
+  },
+  "05IO004": {
+    "name": "Ahri",
+    "effect": "Attack: The first time I attack strike, swap me with the ally to my right, then Recall it."
+  },
+  "05IO023": {
+    "name": "Charm",
+    "effect": "Recall an ally to give an enemy Vulnerable this round."
+  },
+  "01IO042": {
+    "name": "Sparring Student",
+    "effect": "When you summon another ally, give me +1|+1 this round."
+  },
+  "04SH131": {
+    "name": "Grappling Hook",
+    "effect": "An ally you've targeted this round strikes an enemy."
+  },
+  "04SH130T1": {
+    "name": "Warlord's Palace",
+    "effect": "Countdown 8: Create a Relic of Power in hand. When you target allies advance me 1."
+  },
+  "04SH130T6": {
+    "name": "Warlord's Hoard",
+    "effect": "Countdown 8: Create a Sentinel's Hoard in hand. When you target allies advance me 1."
+  },
+  "04SH130": {
+    "name": "Akshan",
+    "effect": "When I'm summoned or strike: Summon a Warlord's Palace or advance it 1 round."
+  },
+  "04SH138": {
+    "name": "The Absolver",
+    "effect": "Give an ally +2|+1 this round. If you have leveled a champion this game, create a The Absolver's Return in hand."
+  },
+  "04SH054": {
+    "name": "Treasure Seeker",
+    "effect": "When I'm summoned, create a Waking Sands in hand."
+  },
+  "04SH118": {
+    "name": "Waking Sands",
+    "effect": "Summon a Sandstone Charger."
+  },
+  "08SH012": {
+    "name": "Tomb-Raider Barbara",
+    "effect": "Each round, the first time another ally dies, or Last Breath: Create a Lucky Find in hand."
+  },
+  "04SH098": {
+    "name": "Lucky Find",
+    "effect": "Pick a buff from among 3 to grant an ally."
+  },
+  "01NX024": {
+    "name": "Kato The Arm",
+    "effect": "Support: Give my supported ally +3|+0 and Overwhelm this round."
+  },
+  "98NX007": {
+    "name": "Conscription",
+    "effect": "Summon an exact copy of an allied follower."
+  },
+  "98NX003": {
+    "name": "Ambessa",
+    "effect": "Each round, the first time I kill an enemy, create a Midnight Raid in hand."
+  },
+  "98NX005": {
+    "name": "Cunning Sweep",
+    "effect": "Stun an enemy. Create a Sundering Slam in hand."
+  },
+  "98NX009": {
+    "name": "Maddie",
+    "effect": "Support: Deal 1 to my supported ally to give me +1|+0 and Elusive this round."
+  },
+  "01NX017": {
+    "name": "Legion Drummer",
+    "effect": "Support: Give my supported ally Quick Attack this round."
+  },
+  "98NX006": {
+    "name": "Sundering Slam",
+    "effect": "Stun an enemy. If it's already Stunned, deal 6 to it instead."
+  },
+  "05FR005": {
+    "name": "Bone Scryer",
+    "effect": "When I survive damage, deal 1 to the enemy Nexus."
+  },
+  "01FR024": {
+    "name": "Anivia",
+    "effect": "Attack: Deal 1 to all enemies and the enemy Nexus. Last Breath: Revive me transformed into Eggnivia."
+  },
+  "01FR024T4": {
+    "name": "Eggnivia",
+    "effect": ""
+  },
+  "01FR047": {
+    "name": "Feral Mystic",
+    "effect": "Enlightened: I have +4|+4."
+  },
+  "01FR042": {
+    "name": "Harsh Winds",
+    "effect": "Frostbite 2 enemies."
+  },
+  "06NX008": {
+    "name": "The Prefect",
+    "effect": "When you play a Fast spell, Slow spell, or Skill, grant me +1|+0."
+  },
+  "02NX008": {
+    "name": "Death's Hand",
+    "effect": "Deal 2 to an enemy and 1 to the enemy Nexus."
+  },
+  "06NX012": {
+    "name": "Annie",
+    "effect": "Attack: I deal 2 to my blocker. If it's dead or gone, I deal 2 to the enemy Nexus instead."
+  },
+  "01NX040": {
+    "name": "Legion Saboteur",
+    "effect": "Attack: Deal 1 to the enemy Nexus."
+  },
+  "01NX055": {
+    "name": "House Spider",
+    "effect": "When I'm summoned, summon a Spiderling."
+  },
+  "06NX014": {
+    "name": "Disintegrate",
+    "effect": "Pick a unit. The next time it takes 1 or more damage this round, kill it."
+  },
+  "01NX049": {
+    "name": "Guile",
+    "effect": "Stun an enemy."
+  },
+  "01FR028": {
+    "name": "Enraged Yeti",
+    "effect": ""
+  },
+  "01FR001": {
+    "name": "Flash Freeze",
+    "effect": "Frostbite an enemy."
+  },
+  "01FR038": {
+    "name": "Ashe",
+    "effect": "Attack: Frostbite the strongest enemy."
+  },
+  "01FR038T3": {
+    "name": "Crystal Arrow",
+    "effect": "Frostbite an enemy and all other enemies with 3 or less Health. Draw 1."
+  },
+  "01FR022": {
+    "name": "Omen Hawk",
+    "effect": "When I'm summoned, grant the top 2 allies in your deck +1|+1."
+  },
+  "01FR003": {
+    "name": "Avarosan Sentry",
+    "effect": "Last Breath: Draw 1."
+  },
+  "02FR010": {
+    "name": "Shared Spoils",
+    "effect": "Grant the top 3 units in your deck +1|+1. Plunder: Draw 1 of them."
+  },
+  "03MT087": {
+    "name": "Aurelion Sol",
+    "effect": "Play: Invoke a Celestial card that costs 7 or more. Round Start: Create a random Celestial card in hand."
+  },
+  "03MT086": {
+    "name": "Spacey Sketcher",
+    "effect": "Play: Discard 1 to Invoke a Celestial card that costs 3 or less."
+  },
+  "03MT092T1": {
+    "name": "Gem",
+    "effect": "Heal an ally 1 and grant it +1|+0."
+  },
+  "03MT092": {
+    "name": "Mountain Goat",
+    "effect": "Strike: Create a Gem in hand."
+  },
+  "03MT015": {
+    "name": "Behold the Infinite",
+    "effect": "Invoke."
+  },
+  "04SH109": {
+    "name": "Quicksand",
+    "effect": "Give an enemy -4|-0 or 2 enemies -1|-0 this round. Disable their positive keywords this round."
+  },
+  "04SH003T1": {
+    "name": "Sand Soldier",
+    "effect": "Nexus Strike: Deal 1 to the enemy Nexus."
+  },
+  "04SH003": {
+    "name": "Azir",
+    "effect": "When allies attack, summon an attacking Sand Soldier."
+  },
+  "04SH003T14": {
+    "name": "Sandstone Charger",
+    "effect": ""
+  },
+  "04SH026": {
+    "name": "Dunekeeper",
+    "effect": "When I'm summoned, summon a Sand Soldier."
+  },
+  "04SH006": {
+    "name": "Roiling Sands",
+    "effect": "When an enemy is summoned, destroy me to grant it Vulnerable."
+  },
+  "04SH038": {
+    "name": "Rock Hopper",
+    "effect": "When I'm summoned, summon a Roiling Sands."
+  },
+  "04SH062": {
+    "name": "Buried Sun Disc",
+    "effect": "Start of Game: Summon 1 of me from your deck if it's all Shuriman. Countdown 25: Restore the Sun Disc. I advance 9 rounds for each time an Ascended ally has leveled up this game."
+  },
+  "06RU001T3": {
+    "name": "Chime",
+    "effect": "Grant a random ally in hand +1|+1."
+  },
+  "06RU001": {
+    "name": "Bard",
+    "effect": "Origin: The Wandering Caretaker. Attack: Plant 3 Chimes in your deck."
+  },
+  "06BC026": {
+    "name": "Byrd, The Bellringer",
+    "effect": "When I'm summoned, plant a Chime on the top card of your deck."
+  },
+  "05BC167T1": {
+    "name": "Hungry Owlcat",
+    "effect": ""
+  },
+  "05BC167": {
+    "name": "Bandle Commando",
+    "effect": "Nexus Strike: Create a Hungry Owlcat in hand."
+  },
+  "06BC044": {
+    "name": "Cosmic Binding",
+    "effect": "Deal 2 to an enemy and Stun another. Plant 6 Chimes in your deck."
+  },
+  "05PZ010": {
+    "name": "Advanced Intel",
+    "effect": "Plant 2 Flashbomb Traps in the top 8 cards of the enemy deck. Draw 1."
+  },
+  "05PZ006": {
+    "name": "Caitlyn",
+    "effect": "Strike: Plant 2 Flashbomb Traps in the top 8 cards of the enemy deck."
+  },
+  "07PZ017": {
+    "name": "Flashbomb Peddler",
+    "effect": "When you play a spell, plant 1 Flashbomb Trap in the top 8 cards of the enemy deck."
+  },
+  "05PZ009": {
+    "name": "Sting Officer",
+    "effect": "Nexus Strike: Plant 2 Flashbomb Traps in the top 8 cards of the enemy deck."
+  },
+  "01NX037": {
+    "name": "Legion Grenadier",
+    "effect": "Last Breath: Deal 1 to the enemy Nexus."
+  },
+  "01NX038": {
+    "name": "Darius",
+    "effect": ""
+  },
+  "01NX034": {
+    "name": "Affectionate Poro",
+    "effect": ""
+  },
+  "01NX030": {
+    "name": "Crimson Disciple",
+    "effect": "When I survive damage, deal 1 to the enemy Nexus."
+  },
+  "03MT056": {
+    "name": "Diana",
+    "effect": "Nightfall or when you activate another Nightfall: Give me Challenger this round."
+  },
+  "03MT073T1": {
+    "name": "Duskpetal Dust",
+    "effect": "The next card with Nightfall you play this round costs 1 less."
+  },
+  "03MT073": {
+    "name": "Lunari Duskbringer",
+    "effect": "When I'm summoned, create a Duskpetal Dust in hand."
+  },
+  "04MT015": {
+    "name": "Heavens Aligned",
+    "effect": "Daybreak: Create a random Nightfall card in hand. Nightfall: Create a random Daybreak card in hand."
+  },
+  "03MT094": {
+    "name": "Lunari Shadestalker",
+    "effect": "Nightfall: Grant me Elusive."
+  },
+  "04PZ003": {
+    "name": "Timewinder",
+    "effect": "To play, discard 1. Deal 1 to an enemy or the enemy Nexus, and 1 to another."
+  },
+  "03PZ013": {
+    "name": "Iterative Improvement",
+    "effect": "Pick a follower. Create a copy of it in hand with +1|+1."
+  },
+  "04PZ001": {
+    "name": "Ekko",
+    "effect": "Strike: Create a Fleeting Time Trick in hand."
+  },
+  "04PZ007": {
+    "name": "Time Trick",
+    "effect": "Predict, then draw 1."
+  },
+  "04PZ001T4": {
+    "name": "Chronobreak",
+    "effect": "Revive all allies that died this round, then Rally."
+  },
+  "04PZ002": {
+    "name": "Fallen Feline",
+    "effect": "When I'm summoned, create a Hexite Crystal in the bottom 10 cards of your deck."
+  },
+  "04PZ002T1": {
+    "name": "Hexite Crystal",
+    "effect": "If you see me in a Prediction, draw me. Deal 2 to enemies and the enemy Nexus."
+  },
+  "04PZ004": {
+    "name": "Dropboarder",
+    "effect": "If you see me in a Prediction, summon me."
+  },
+  "03DE013": {
+    "name": "Stalking Broodmother",
+    "effect": ""
+  },
+  "04DE016": {
+    "name": "Kadregrin the Ruined",
+    "effect": "Play: Grant an ally Challenger and +1|+1."
+  },
+  "08RU014": {
+    "name": "Elder Dragon",
+    "effect": "Origin: Aspect of the Dragon. I cost 1 less for each different Dragon Boon you've played this game. Play: Play every Dragon Boon on me."
+  },
+  "04MT004T1": {
+    "name": "Crest of Insight",
+    "effect": "Countdown 1: Get an extra mana gem this round."
+  },
+  "04MT004": {
+    "name": "Blue Sentinel",
+    "effect": "Last Breath: Summon a Crest of Insight."
+  },
+  "08MT024": {
+    "name": "Ruby-Eyed Conjurer",
+    "effect": "Play: Grant SpellShield or Overwhelm to an ally in hand."
+  },
+  "03DE014": {
+    "name": "Sharpsight",
+    "effect": "Give an ally +1|+2 and Sharpsight this round."
+  },
+  "01SI050": {
+    "name": "Brood Awakening",
+    "effect": "Summon 3 Spiderlings, then grant Spider allies +1|+0."
+  },
+  "01SI002": {
+    "name": "Spiderling",
+    "effect": ""
+  },
+  "01SI053": {
+    "name": "Elise",
+    "effect": "Attack: Summon an attacking Spiderling."
+  },
+  "01SI053T2": {
+    "name": "Spider Queen Elise",
+    "effect": "Other Spider allies have Challenger and Fearsome."
+  },
+  "06NX013": {
+    "name": "Spell Slinger",
+    "effect": "Play: Stun an enemy or if it's already Stunned deal 2 to it instead."
+  },
+  "06SI037": {
+    "name": "Shadow Isles Tellstones",
+    "effect": "Create a Fleeting Mark of the Isles, Spirit Journey, or Crumble in hand."
+  },
+  "01SI022": {
+    "name": "Mark of the Isles",
+    "effect": "Grant an ally +2|+2 and Ephemeral."
+  },
+  "04SI002": {
+    "name": "Spirit Journey",
+    "effect": "Kill a unit, then revive it."
+  },
+  "06RU044": {
+    "name": "Last Caress",
+    "effect": "Stop all enemy spells and skills targeting Evelynn and she strikes an enemy."
+  },
+  "06SI020": {
+    "name": "Hate Spike",
+    "effect": "Kill an ally to deal 3 to a unit and if Evelynn started in your deck, summon a random Husk."
+  },
+  "06RU025": {
+    "name": "Evelynn",
+    "effect": "Origin: Agony's Embrace. When I'm summoned, summon a random Husk."
+  },
+  "01SI026": {
+    "name": "Warden's Prey",
+    "effect": "Last Breath: Create in hand another random Last Breath follower that costs 3 or less."
+  },
+  "06SI046": {
+    "name": "Ceaseless Sentry",
+    "effect": "Last Breath: Draw 1."
+  },
+  "98DE001": {
+    "name": "Baleful Seeker",
+    "effect": "Strike: Plant a copy of me in the enemy deck as a Nightmare."
+  },
+  "98SH001T1": {
+    "name": "Forgotten Terror",
+    "effect": ""
+  },
+  "98RU004T3": {
+    "name": "Nightmare",
+    "effect": "Your enemy summons a unit from your Nightmares. If it’s a champion they have or their board is full, they create a copy of it in hand instead."
+  },
+  "98RU004": {
+    "name": "Fiddlesticks",
+    "effect": "Game Start: Plant me as a Nightmare deep in the enemy deck. When I'm summoned, grant enemies 2 Gloom."
+  },
+  "98SH001": {
+    "name": "Lurking Nightmare",
+    "effect": "Last Breath: Plant a Forgotten Terror in the enemy deck as a Nightmare."
+  },
+  "01NX043": {
+    "name": "Blade's Edge",
+    "effect": "Deal 1 to anything."
+  },
+  "01DE011": {
+    "name": "Laurent Protege",
+    "effect": ""
+  },
+  "01DE012": {
+    "name": "Garen",
+    "effect": "When I'm summoned, give other allies +1|+1 this round."
+  },
+  "01DE029": {
+    "name": "Fleetfeather Tracker",
+    "effect": "When you summon another ally, grant me Challenger."
+  },
+  "01DE009": {
+    "name": "Brightsteel Protector",
+    "effect": "Play: Give an ally Barrier this round."
+  },
+  "01DE026": {
+    "name": "Single Combat",
+    "effect": "An ally and an enemy strike each other."
+  },
+  "01DE033": {
+    "name": "Remembrance",
+    "effect": "I cost 1 less for each ally that died this round. Summon a random 5 cost follower from Demacia."
+  },
+  "05BC161": {
+    "name": "Gnar",
+    "effect": "Strike: Create a Pokey Stick in hand or, if you have one, reduce its cost by 2."
+  },
+  "05BC161T1": {
+    "name": "Mega Gnar",
+    "effect": "When I level up, grant the strongest enemy Vulnerable. Round End: If I've seen you start the round with the attack token, transform me back into Gnar."
+  },
+  "05BC160": {
+    "name": "Proto Poro",
+    "effect": ""
+  },
+  "05BC015": {
+    "name": "Bitsy Lizard",
+    "effect": "Round End: If you've damaged the enemy Nexus this round, transform me into Lava Lizard."
+  },
+  "05BC166": {
+    "name": "Pokey Stick",
+    "effect": "Deal 1 to anything. Draw 1."
+  },
+  "05BC213": {
+    "name": "Wallop",
+    "effect": "Deal 1 to an enemy and Stun it."
+  },
+  "02SI009": {
+    "name": "Sapling Toss",
+    "effect": "Summon a Sapling at the next Round Start."
+  },
+  "06SI009": {
+    "name": "Ghastly Band",
+    "effect": ""
+  },
+  "06SI012": {
+    "name": "Gwen",
+    "effect": "Attack: When another ally gains Power from Hallowed, so do I. Drain 2 from the enemy Nexus."
+  },
+  "06SI016": {
+    "name": "Boisterous Host",
+    "effect": ""
+  },
+  "06SI028": {
+    "name": "Phantom Butler",
+    "effect": ""
+  },
+  "03SI008": {
+    "name": "Crumble",
+    "effect": "Kill an ally to kill a unit or destroy a landmark."
+  },
+  "01SI024": {
+    "name": "Spectral Rider",
+    "effect": ""
+  },
+  "01SI042": {
+    "name": "Hecarim",
+    "effect": "Attack: Summon 2 attacking Spectral Riders."
+  },
+  "02SI006": {
+    "name": "Barkbeast",
+    "effect": "The first time an ally dies, grant me +2|+2."
+  },
+  "01SI012": {
+    "name": "Oblivious Islander",
+    "effect": "Play: Grant an ally in hand Ephemeral and reduce its cost by 1."
+  },
+  "01SI049": {
+    "name": "Glimpse Beyond",
+    "effect": "Kill an ally to draw 2."
+  },
+  "01SI010": {
+    "name": "Onslaught of Shadows",
+    "effect": "Summon 2 Spectral Riders."
+  },
+  "06PZ034": {
+    "name": "Hexbliterator",
+    "effect": "Deal 6 to a unit. If it would die, Obliterate it instead."
+  },
+  "05BC049": {
+    "name": "Conchologist",
+    "effect": "Play: Manifest a spell from your regions that costs 3 or less."
+  },
+  "01PZ056": {
+    "name": "Heimerdinger",
+    "effect": "When you play a spell, create a Fleeting Turret in hand with equal cost. It costs 0."
+  },
+  "01PZ056T4": {
+    "name": "Mk1: Wrenchbot",
+    "effect": ""
+  },
+  "07PZ015": {
+    "name": "Epic Scraptraption",
+    "effect": "To play, spend all your mana. Summon a Runaway Scraptrap and grow its stats to that amount."
+  },
+  "06BW016": {
+    "name": "Buhru Lookout",
+    "effect": "When I'm summoned, Spawn 3."
+  },
+  "06BW028": {
+    "name": "Tentacle Smash",
+    "effect": "Spawn 2, then your strongest Tentacle and an enemy strike each other."
+  },
+  "06BW006": {
+    "name": "Illaoi",
+    "effect": "Attack: Spawn 1, then I gain Power equal to your strongest Tentacle's Power this round."
+  },
+  "06BW007": {
+    "name": "Watchful Idol",
+    "effect": "Round Start: Deal 2 to me and Spawn 1."
+  },
+  "05BC106": {
+    "name": "Grumbleslug",
+    "effect": ""
+  },
+  "06BW015": {
+    "name": "Answered Prayer",
+    "effect": "Spawn 2, or spend 5 mana to Spawn 4 instead."
+  },
+  "07IO011T5": {
+    "name": "Coin",
+    "effect": "Coins stack. Refill 1 mana."
+  },
+  "07BW002": {
+    "name": "Jack",
+    "effect": "Strike: Create a Coin in hand. When you refill mana, heal me 1 for each mana refilled."
+  },
+  "07BW003": {
+    "name": "Pocket Picker",
+    "effect": "Last Breath: Create a Coin in hand."
+  },
+  "07BW018": {
+    "name": "Mad Ol' Babs",
+    "effect": "When you refill mana, grant me +1|+0 for each mana refilled."
+  },
+  "02BW018": {
+    "name": "Parrrley",
+    "effect": "Deal 1 to anything. If this kills it, deal 1 to the enemy Nexus."
+  },
+  "07BW008": {
+    "name": "Prize Fight",
+    "effect": "An ally and an enemy strike each other. They can't drop below 1 Health from this strike."
+  },
+  "08PZ020": {
+    "name": "Exalted Cloudwinder",
+    "effect": "If you've drawn 3+ cards this round, I cost 2 less. When I'm summoned, draw 2 at the next Round Start."
+  },
+  "01PZ038": {
+    "name": "Sump Dredger",
+    "effect": "Play: Discard a card to draw 1."
+  },
+  "08PZ002": {
+    "name": "Howling Gale",
+    "effect": "Deal 2 to a unit. Increase my damage by 1 for each other card you've played this round, up to 3 times."
+  },
+  "08PZ001": {
+    "name": "Janna",
+    "effect": "Play: Updraft 2 to draw 2 at the next Round Start. Each round, the first 3 times you draw a card, reduce its cost by 1 this round."
+  },
+  "05PZ025": {
+    "name": "Forge Chief",
+    "effect": "Strike: Refill 1 spell mana."
+  },
+  "03PZ016": {
+    "name": "Ignition",
+    "effect": "Deal 1 to the enemy Nexus."
+  },
+  "03PZ005": {
+    "name": "Ballistic Bot",
+    "effect": "Round Start: Create an Ignition in hand."
+  },
+  "08PZ019": {
+    "name": "Divine Whirlwind",
+    "effect": "If you've drawn 3+ cards this round, I cost 2 less. Deal 3 to a unit and 2 to the enemy Nexus."
+  },
+  "06RU008": {
+    "name": "Jax",
+    "effect": "Origin: Grandmaster at Arms. Auto-Equip: The Light of Icathia."
+  },
+  "04SH005": {
+    "name": "Bloodthirsty Marauder",
+    "effect": ""
+  },
+  "06NX023": {
+    "name": "Ionian Hookmaster",
+    "effect": "When I'm summoned, I Improvise."
+  },
+  "06DE024": {
+    "name": "Catch!",
+    "effect": "Give an ally +1|+1 this round or equip it with an equipment in hand that costs 2 or less."
+  },
+  "05PZ023": {
+    "name": "Forge Worker",
+    "effect": ""
+  },
+  "05PZ024": {
+    "name": "Ferros Financier",
+    "effect": "Play: Manifest a 6+ cost spell from your regions."
+  },
+  "05PZ022": {
+    "name": "Jayce",
+    "effect": "Play: Grant me Quick Attack or Challenger."
+  },
+  "05PZ022T3": {
+    "name": "Acceleration Gate",
+    "effect": "Give allies +2|+0 and Quick Attack this round. If they already have it or Double Attack, give them a random keyword instead."
+  },
+  "05PZ026": {
+    "name": "Assembly Line",
+    "effect": "Summon 2 Forge Workers."
+  },
+  "05PZ030": {
+    "name": "Hextech Anomaly",
+    "effect": "When you draw or create me in hand or each Round Start: while I'm in hand, transform me into a random 6+ cost spell."
+  },
+  "06IO003": {
+    "name": "The Stagehand",
+    "effect": "Play: Stun an enemy."
+  },
+  "01PZ052": {
+    "name": "Mystic Shot",
+    "effect": "Deal 2 to anything."
+  },
+  "06RU002": {
+    "name": "Jhin",
+    "effect": "Origin: The Virtuoso. Attack: Deal 2 to all Stunned enemies."
+  },
+  "02BW060": {
+    "name": "Crackshot Corsair",
+    "effect": "When allies attack, deal 1 to the enemy Nexus."
+  },
+  "01PZ054": {
+    "name": "Boomcrew Rookie",
+    "effect": "Attack: Deal 2 to the enemy Nexus."
+  },
+  "01PZ027": {
+    "name": "Thermogenic Beam",
+    "effect": "To play, spend all your mana. Deal that much to a unit."
+  },
+  "01PZ040": {
+    "name": "Jinx",
+    "effect": ""
+  },
+  "01PZ040T2": {
+    "name": "Super Mega Death Rocket!",
+    "effect": "Deal 3 to the enemy Nexus and 1 to all enemies."
+  },
+  "01PZ045": {
+    "name": "Zaunite Urchin",
+    "effect": "Play: Discard a card to draw 1."
+  },
+  "01PZ032": {
+    "name": "Scrap Scuttler",
+    "effect": ""
+  },
+  "01PZ028": {
+    "name": "Jury-Rig",
+    "effect": "When played or discarded, summon a Scrap Scuttler."
+  },
+  "06SH008": {
+    "name": "Belvethi Elder",
+    "effect": ""
+  },
+  "06SH009T3": {
+    "name": "Second Skin",
+    "effect": "Grant allied Kai'Sas everywhere another ally's positive keywords."
+  },
+  "06SH009": {
+    "name": "Kai'Sa",
+    "effect": "When I'm summoned or Round Start: If you have the attack token, create a Second Skin in hand."
+  },
+  "06SH007": {
+    "name": "Voidling",
+    "effect": "While in hand, I have a random keyword that changes each round. When I'm summoned, grant me this keyword."
+  },
+  "04SH001": {
+    "name": "Aspiring Chronomancer",
+    "effect": "Play: Predict."
+  },
+  "04SH045": {
+    "name": "Exhaust",
+    "effect": "Give an enemy -2|-0 and Vulnerable this round."
+  },
+  "03MT036": {
+    "name": "Blessing of Targon",
+    "effect": "Grant an ally +3|+3."
+  },
+  "06MT008": {
+    "name": "Kayle",
+    "effect": "I have +1|+0 for each time an ally attacked with increased Power. When I'm summoned, grant allies +1|+0. Empowered 6: Quick Attack."
+  },
+  "03MT048": {
+    "name": "Gift Giver",
+    "effect": "When I'm summoned, create a Gem in hand."
+  },
+  "07MT007": {
+    "name": "Sacrificial Scholar",
+    "effect": "Last Breath: Create in hand copies of the first 3 spells you played on me."
+  },
+  "05MT008": {
+    "name": "Shield Vault",
+    "effect": "Grant an ally +1|+1 and Stun an enemy."
+  },
+  "06RU005": {
+    "name": "Kayn",
+    "effect": "Origin: The Shadow Reaper. Auto-Equip: The Darkin Scythe. When I kill an enemy, heal me 2."
+  },
+  "06RU005T2": {
+    "name": "Rhaast",
+    "effect": "Auto-Equip: Corrupted Scythe. When I kill an enemy, fully heal me and heal your Nexus 2."
+  },
+  "06RU005T1": {
+    "name": "The Shadow Assassin",
+    "effect": "Auto-Equip: Shadow Scythe."
+  },
+  "05MT005": {
+    "name": "Saga Seeker",
+    "effect": ""
+  },
+  "03MT016": {
+    "name": "Startled Stomper",
+    "effect": ""
+  },
+  "06IO034": {
+    "name": "Momentous Choice",
+    "effect": "If you've Equipped an ally this game, I cost 1 less. Give an ally +2|+0 or +0|+2 this round."
+  },
+  "04SI013": {
+    "name": "Mask Mother",
+    "effect": "Play: Kill an ally to grant me its stats and keywords."
+  },
+  "01SI034": {
+    "name": "Black Spear",
+    "effect": "If an ally died this round, deal 4 to a unit."
+  },
+  "04SI014": {
+    "name": "Prey",
+    "effect": ""
+  },
+  "04SI005": {
+    "name": "Kindred",
+    "effect": "Each round, the first time you slay a unit, I mark the weakest enemy. Round End: Kill units with my mark."
+  },
+  "04SI004T2": {
+    "name": "First Wave",
+    "effect": "When I'm summoned, summon a Prey."
+  },
+  "04SI004T1": {
+    "name": "Last Wind",
+    "effect": "To play me, kill an ally."
+  },
+  "04SI004": {
+    "name": "The Wings and The Wave",
+    "effect": "Play: Play me as First Wave or Last Wind."
+  },
+  "04SI003": {
+    "name": "Fading Icon",
+    "effect": "When I'm summoned, summon a Prey."
+  },
+  "04NX004": {
+    "name": "LeBlanc",
+    "effect": ""
+  },
+  "04NX005": {
+    "name": "Mirror Image",
+    "effect": "Pick an ally. Summon an exact Ephemeral copy of it."
+  },
+  "04NX019": {
+    "name": "Thrashing Snapper",
+    "effect": "When an enemy blocks me, give me +3|+0 this round."
+  },
+  "03NX014": {
+    "name": "Sharpened Resolve",
+    "effect": "Give an ally +3|+2 this round."
+  },
+  "02IO006": {
+    "name": "Lee Sin",
+    "effect": "When you play a spell, give me Challenger this round. If you play another, give me Barrier this round."
+  },
+  "02IO006T3": {
+    "name": "Dragon's Rage",
+    "effect": "An ally kicks an enemy into the enemy Nexus, striking both. If the enemy survives, Recall it."
+  },
+  "01IO026": {
+    "name": "Inspiring Mentor",
+    "effect": "Play: Grant an ally in hand +1|+0."
+  },
+  "01IO036": {
+    "name": "Greenglade Lookout",
+    "effect": "Strike: Reduce the cost of the most expensive unit in hand by 1."
+  },
+  "02IO008T1": {
+    "name": "Resonating Strike",
+    "effect": "Give an ally +2|+0 this round."
+  },
+  "02IO008": {
+    "name": "Sonic Wave",
+    "effect": "Give an ally Challenger this round. Create a Fleeting Resonating Strike in hand."
+  },
+  "01IO012": {
+    "name": "Twin Disciplines",
+    "effect": "Give an ally +3|+0 or +0|+3 this round."
+  },
+  "05MT013": {
+    "name": "Iula",
+    "effect": "Play: Grant an ally Spellshield or Overwhelm. If you don't, grant it to me."
+  },
+  "03MT027": {
+    "name": "Zenith Blade",
+    "effect": "Grant an ally +1|+2. Give it Overwhelm this round. Daybreak: Draw a Zenith Blade."
+  },
+  "03MT054": {
+    "name": "Leona",
+    "effect": "Daybreak: Stun the strongest enemy."
+  },
+  "03MT088": {
+    "name": "Solari Soldier",
+    "effect": "Daybreak: Give me +1|+1 this round."
+  },
+  "03MT028": {
+    "name": "Solari Shieldbearer",
+    "effect": "Daybreak: Give me +0|+4 this round."
+  },
+  "03MT082": {
+    "name": "Morning Light",
+    "effect": "Give allies +1|+1 this round. Activate an ally's Daybreak effect."
+  },
+  "09DE045": {
+    "name": "Dreamlight Alina",
+    "effect": "When I'm summoned, summon 5 Spritelings. For each one there isn't space for, grant the Weakest ally 2 Spirit instead."
+  },
+  "09IO052T3": {
+    "name": "Dream-Laden Bough",
+    "effect": "Sleep an ally."
+  },
+  "09IO052": {
+    "name": "Lillia",
+    "effect": "When I'm summoned or Strike: Create a Dream-Laden Bough in hand or, if you have one, reduce its cost by 1."
+  },
+  "09DE033": {
+    "name": "Spritelings",
+    "effect": ""
+  },
+  "02IO005": {
+    "name": "Concussive Palm",
+    "effect": "Stun an enemy to summon a Tail of the Dragon."
+  },
+  "02IO005T1": {
+    "name": "Tail of the Dragon",
+    "effect": "When I'm Recalled, transform me into Concussive Palm."
+  },
+  "09IO045": {
+    "name": "Blooming Bud",
+    "effect": "Sleep a unit."
+  },
+  "04FR001T1": {
+    "name": "Frostguard Thrall",
+    "effect": ""
+  },
+  "01FR055": {
+    "name": "Shatter",
+    "effect": "Deal 4 to an enemy if it has 0 Power. Otherwise, Frostbite it."
+  },
+  "04FR005": {
+    "name": "Lissandra",
+    "effect": "When I'm summoned, summon a Frozen Thrall and advance it 2."
+  },
+  "04FR005T4": {
+    "name": "Watcher",
+    "effect": "I cost 0 if you've summoned 5+ allies that cost 8+ this game. Attack: Obliterate the enemy deck, leaving 3 non-champions."
+  },
+  "04FR009": {
+    "name": "Ice Shard",
+    "effect": "Deal 1 to EVERYTHING."
+  },
+  "04FR001": {
+    "name": "Frozen Thrall",
+    "effect": "Countdown 9: Summon a Frostguard Thrall."
+  },
+  "06FR030": {
+    "name": "Harbinger of Thralls",
+    "effect": "Play: Summon a Frozen Thrall or advance all your Frozen Thralls 1 round."
+  },
+  "06FR037": {
+    "name": "Cracking Ice",
+    "effect": "Grant an enemy \"Frostbite me at the next Round Start.\""
+  },
+  "07FR005": {
+    "name": "Thrall Bulwark",
+    "effect": "I don't take damage from allied spells or Skills."
+  },
+  "04FR011": {
+    "name": "Succumb to the Cold",
+    "effect": "Frostbite an enemy. Summon a Frozen Thrall."
+  },
+  "01DE042T3": {
+    "name": "Final Spark",
+    "effect": "Deal 4 to an enemy. If there are no enemies, deal 4 to the enemy Nexus instead."
+  },
+  "01DE042": {
+    "name": "Lux",
+    "effect": ""
+  },
+  "01DE024": {
+    "name": "Mageseeker Conservator",
+    "effect": "Last Breath: Create in hand a random 6+ cost spell from a region other than Demacia."
+  },
+  "01DE047": {
+    "name": "Succession",
+    "effect": "Summon a Dauntless Vanguard."
+  },
+  "01DE016": {
+    "name": "Dauntless Vanguard",
+    "effect": ""
+  },
+  "04DE002": {
+    "name": "Golden Aegis",
+    "effect": "Give an ally Barrier this round. Rally."
+  },
+  "01DE032": {
+    "name": "Prismatic Barrier",
+    "effect": "Give an ally Barrier this round."
+  },
+  "09DE046": {
+    "name": "Smoldering Smirk",
+    "effect": "Boost 2 allies, then they Strike an enemy one after another."
+  },
+  "09DE031": {
+    "name": "Jarro Lightfeather",
+    "effect": "Play: Grant an ally in hand Spirit."
+  },
+  "09DE029": {
+    "name": "Luminosprite",
+    "effect": "Support: Give my supported ally all of my positive keywords and their stacks this round."
+  },
+  "07DE005": {
+    "name": "Form Up!",
+    "effect": "Give an ally +2|+2 this round."
+  },
+  "09DE034": {
+    "name": "Lux: Illuminated",
+    "effect": "Support: Grant my supported ally Spirit and give me Barrier this round."
+  },
+  "06IO008": {
+    "name": "Master Yi",
+    "effect": "Round Start: Reduce the cost of a spell in your hand by 1 and Flow: Grant all allied Master Yis Everywhere +2|+0."
+  },
+  "06IO014": {
+    "name": "Vastayan Disciple",
+    "effect": "Nexus Strike: Recall me and transform me into Shimon Wind"
+  },
+  "06IO001T1": {
+    "name": "Preparation",
+    "effect": "Reduce the cost of a spell in your hand by 1."
+  },
+  "06IO001": {
+    "name": "Disciple of Doran",
+    "effect": "When I'm summoned, create a Preparation in hand."
+  },
+  "01IO018": {
+    "name": "Rush",
+    "effect": "Give an ally +1|+0 and Quick Attack this round."
+  },
+  "98PZ006T2": {
+    "name": "Radiant Volley",
+    "effect": "Deal 1 to a unit."
+  },
+  "98PZ008": {
+    "name": "Solar Snare",
+    "effect": "Deal 1 to a unit or the enemy Nexus, and another, and another."
+  },
+  "98PZ006": {
+    "name": "Mel",
+    "effect": "Your spells targeting enemies have Overwhelm. When I'm summoned or allies attack, create a Radiant Volley in hand."
+  },
+  "98PZ009": {
+    "name": "Lest",
+    "effect": "Last Breath: Refill 2 spell mana."
+  },
+  "01PZ018": {
+    "name": "Academy Prodigy",
+    "effect": ""
+  },
+  "02BW045": {
+    "name": "Make it Rain",
+    "effect": "Deal 1 to three different randomly targeted enemies or the enemy Nexus."
+  },
+  "02BW034T1": {
+    "name": "Powder Monkey",
+    "effect": "Last Breath: Deal 1 to the enemy Nexus."
+  },
+  "02BW022": {
+    "name": "Miss Fortune",
+    "effect": "When allies attack, deal 1 to all battling enemies and the enemy Nexus."
+  },
+  "02BW058": {
+    "name": "Jagged Butcher",
+    "effect": "Plunder: Grant me +1|+1."
+  },
+  "08NX028": {
+    "name": "Indestructible",
+    "effect": "Grant an ally Deathless."
+  },
+  "08SI042": {
+    "name": "Mordekaiser",
+    "effect": "Play: Kill up to 2 allies. When you slay another ally, revive it."
+  },
+  "08SI003": {
+    "name": "Shackled Ghasts",
+    "effect": "Last Breath: The next time you revive an ally, create a copy of me in hand."
+  },
+  "01SI040": {
+    "name": "Vile Feast",
+    "effect": "Drain 1 from a unit to summon a Spiderling."
+  },
+  "08MT005": {
+    "name": "Mihira, Aspect Ascendant",
+    "effect": "Play: Curse 2 enemies with Shackles twice."
+  },
+  "08MT003T11": {
+    "name": "Shackles",
+    "effect": "While I'm in hand, the cursed unit is Immobile."
+  },
+  "08MT003": {
+    "name": "Morgana",
+    "effect": "Play: Curse an enemy with Shackles twice."
+  },
+  "03MT085": {
+    "name": "Hush",
+    "effect": "Silence a unit this round."
+  },
+  "05BW005": {
+    "name": "Nami",
+    "effect": "When you play a spell, grant +1|+0 to the weakest other ally that isn't Immobile."
+  },
+  "05BC195": {
+    "name": "Prank",
+    "effect": "Pick 1 of 2 non-champion cards from the enemy hand or deck and Prank it."
+  },
+  "05BC004": {
+    "name": "Otterpus",
+    "effect": "When I'm summoned, create a Prank in hand."
+  },
+  "02BW014": {
+    "name": "Coral Creatures",
+    "effect": "When I'm summoned, create in hand a random 1 cost spell from your regions."
+  },
+  "06BW037": {
+    "name": "Ransom Riches",
+    "effect": "Manifest a follower you can afford."
+  },
+  "04SH016": {
+    "name": "Siphoning Strike",
+    "effect": "An ally strikes a unit. If it dies, grant allied champions everywhere +2|+2."
+  },
+  "04SH004": {
+    "name": "Weight of Judgment",
+    "effect": "Deal 2 to a champion or 4 to a follower."
+  },
+  "04SH047": {
+    "name": "Nasus",
+    "effect": "I have +1|+1 for each unit you've slain this game."
+  },
+  "04SH002": {
+    "name": "Baccai Reaper",
+    "effect": "When you slay a unit, grant me +1|+0."
+  },
+  "08SH005": {
+    "name": "Defenders of the Sun Disc",
+    "effect": "Daybreak: Draw a Defenders of the Sun Disc."
+  },
+  "06BW034": {
+    "name": "Heavy Metal",
+    "effect": "Destroy a unit's equipment and deal 2 to it."
+  },
+  "02BW054": {
+    "name": "Riptide",
+    "effect": "Stun an enemy. Place that unit into the enemy deck if you have a Nautilus."
+  },
+  "02BW053": {
+    "name": "Nautilus",
+    "effect": ""
+  },
+  "02BW047": {
+    "name": "Dreg Dredgers",
+    "effect": "When I'm summoned, Toss 3."
+  },
+  "07NX033": {
+    "name": "Bonehide Tri-tail",
+    "effect": "When I'm summoned, grant me +1|+1 for each different subtype other allies have."
+  },
+  "07RU012": {
+    "name": "Neeko",
+    "effect": "Origin: Many-Shaped Jungle Friends! Play: You may disguise me as 1 of 3 two cost followers from my Origin."
+  },
+  "07FR008": {
+    "name": "Frostcoat Cub",
+    "effect": "Spend 6 mana to play me as Frostcoat Mother instead."
+  },
+  "07SI012": {
+    "name": "Tufted Webspinner",
+    "effect": "Play: If an ally has a different subtype than me, give an enemy -2|-0 this round."
+  },
+  "07RU017": {
+    "name": "Shapesplitter",
+    "effect": "Summon an exact Ephemeral copy of an ally, then swap them."
+  },
+  "07SH013": {
+    "name": "Nidalee",
+    "effect": "Ambush 2"
+  },
+  "07SH013T4": {
+    "name": "Packmother Nidalee",
+    "effect": "Ambush 2 Nexus Strike: Transform me back into Nidalee and create a Javelin Toss in hand."
+  },
+  "07SH013T2": {
+    "name": "Javelin Toss",
+    "effect": "Deal 4 to an enemy. If there are no enemies when I'm played, I target the enemy Nexus instead."
+  },
+  "07SH040": {
+    "name": "Bristlehog",
+    "effect": "The first time an ally transforms, grant me +2|+1."
+  },
+  "07SH039": {
+    "name": "All-Terrain Trooper",
+    "effect": "Ambush 0 When I'm summoned or transform, grant the weakest enemy Vulnerable."
+  },
+  "05SH022": {
+    "name": "Desert Duel",
+    "effect": "Give an enemy -2|-0 this round. An ally and that enemy strike each other."
+  },
+  "08BW008": {
+    "name": "Nilah",
+    "effect": "Attack: Create a Slipstream in the top 6 cards of your deck."
+  },
+  "08BW008T3": {
+    "name": "Slipstream",
+    "effect": "Draw 2 and grant them Fleeting."
+  },
+  "02BW009": {
+    "name": "Pool Shark",
+    "effect": "When I'm summoned, draw 1 at the next Round Start and grant it Fleeting."
+  },
+  "02BW005": {
+    "name": "Hired Gun",
+    "effect": "When I'm summoned, grant the strongest enemy Vulnerable."
+  },
+  "04BW006": {
+    "name": "The List",
+    "effect": "Grant an enemy Vulnerable. If it's already Vulnerable, the strongest ally starts a free attack Challenging it."
+  },
+  "05BC120": {
+    "name": "Yordle Captain",
+    "effect": "When you summon another ally with equal or less Power than me, grant it +1|+1."
+  },
+  "06BC015": {
+    "name": "Norra",
+    "effect": "Nexus Strike: Plant a Mysterious Portal in the top 4 cards of your deck."
+  },
+  "06BC015T3": {
+    "name": "Mysterious Portal",
+    "effect": "Summon a random 2 or 3 cost follower. If your board is full, create a 0 cost Fleeting copy in hand instead."
+  },
+  "06BC021": {
+    "name": "Junk Construct",
+    "effect": "Last Breath: Plant a Mysterious Portal in the top 4 cards of your deck."
+  },
+  "05BC175": {
+    "name": "Loping Telescope",
+    "effect": "Play: Manifest a Celestial that costs 3 or less, Epic, or multi-region follower."
+  },
+  "06BC030": {
+    "name": "Proximity Puffcap",
+    "effect": "Deal 1 to a unit. If one of your traps or boons activated this round, deal 3 to it instead."
+  },
+  "98FR024": {
+    "name": "Blizzard",
+    "effect": "Frostbite an enemy. Snowshape."
+  },
+  "98FR020": {
+    "name": "Snowball Barrage",
+    "effect": "Deal 1 to a unit. Repeat this for each Yeti ally you have."
+  },
+  "98FR025": {
+    "name": "Snowball",
+    "effect": "When I'm summoned, draw 1."
+  },
+  "98FR021": {
+    "name": "Nunu & Willump",
+    "effect": "Attack: Snowshape. When you play a Snowball, grant me +1|+1."
+  },
+  "98FR023": {
+    "name": "Snownu & Ballump",
+    "effect": "Last Breath: Snowshape."
+  },
+  "98FR019": {
+    "name": "Freljordian Lorekeeper",
+    "effect": "Play: Updraft 1 to draw a card of the same type (unit, spell, landmark or equipment)."
+  },
+  "06FR012T1": {
+    "name": "Time and Dedication",
+    "effect": "Forge an ally."
+  },
+  "06FR011": {
+    "name": "Ornn",
+    "effect": "Play: Equip me with an exact copy of an ally's equipment or the strongest equipment from hand. Attack: Forge me twice."
+  },
+  "06FR011T4": {
+    "name": "Spirit of the Ram",
+    "effect": ""
+  },
+  "06FR004": {
+    "name": "Weaponsmith's Apprentice",
+    "effect": "The first time you equip an ally, Forge it."
+  },
+  "06FR012": {
+    "name": "Favored Artisan",
+    "effect": "When I'm summoned, create a Time and Dedication in hand."
+  },
+  "04SH065": {
+    "name": "Xerxa'Reth, The Undertitan",
+    "effect": "Attack: If I have 8+ Power, give me Fearsome, Overwhelm, and SpellShield this round."
+  },
+  "04BW003": {
+    "name": "Snapjaw Swarm",
+    "effect": "Play: I start a free attack."
+  },
+  "04BW005": {
+    "name": "Pyke",
+    "effect": "When I Lurk, transform me into Death From Below."
+  },
+  "04BW015": {
+    "name": "Sharkling",
+    "effect": ""
+  },
+  "04BW001": {
+    "name": "Redfin Hammersnout",
+    "effect": "Play: Grant an enemy Vulnerable."
+  },
+  "04BW004": {
+    "name": "Bloodbait",
+    "effect": "Create a Snapjaw Swarm on top of your deck."
+  },
+  "07NX009": {
+    "name": "Stylish Shot",
+    "effect": "Deal 1 to the enemy Nexus. The next time an ally strikes the Nexus this round, create a Stylish Shot in hand."
+  },
+  "07NX007T5": {
+    "name": "Flair",
+    "effect": "Give an allied Samira Challenger this round."
+  },
+  "07NX007": {
+    "name": "Samira",
+    "effect": "Plunder or strike: Create a Flair in hand if you don't already have one."
+  },
+  "07NX001": {
+    "name": "Daring Demolisher",
+    "effect": "Play: Deal 1 to the enemy Nexus or activate an ally's Plunder effect."
+  },
+  "07NX008": {
+    "name": "Elegant Edge",
+    "effect": "Plunder: Grant me +2|+0."
+  },
+  "01IO016": {
+    "name": "Zephyr Sage",
+    "effect": "Play: Create an exact copy of a card in hand other than Zephyr Sage."
+  },
+  "07IO011": {
+    "name": "Sett",
+    "effect": "The first time I would drop below 1 Health while attacking, give me Barrier instead."
+  },
+  "07IO011T4": {
+    "name": "Show Stopper",
+    "effect": "Obliterate an enemy. Deal 1 to all other enemies and the enemy Nexus."
+  },
+  "07IO009": {
+    "name": "Attentive Accountant",
+    "effect": "Nexus Strike: Create a Coin in hand."
+  },
+  "07IO020": {
+    "name": "Tag Out!",
+    "effect": "Recall an ally and create a Coin in hand, or spend 5 mana to Recall an enemy and create a Coin in hand."
+  },
+  "01IO055": {
+    "name": "Ki Guardian",
+    "effect": "Grant Barrier to an ally in hand. Draw 1."
+  },
+  "01IO032": {
+    "name": "Shen",
+    "effect": "Support: Give my supported ally Barrier this round."
+  },
+  "06IO035": {
+    "name": "Kinkou Student",
+    "effect": "When another ally gets Barrier, give me Barrier this round if I don't have it."
+  },
+  "06IO038": {
+    "name": "Moral Support",
+    "effect": "I cost 2 less if you've supported an ally this game. Give an ally Barrier this round."
+  },
+  "03DE002": {
+    "name": "Strafing Strike",
+    "effect": "An ally and an enemy strike each other. Then, if the ally is a Dragon, heal it 5."
+  },
+  "03DE001": {
+    "name": "Confront",
+    "effect": "Grant an ally Challenger. If it's a Dragon, draw 1."
+  },
+  "03DE011T1": {
+    "name": "Dragon Shyvana",
+    "effect": "Attack: Give me +2|+2 this round and create a Fleeting 2 cost Strafing Strike in hand."
+  },
+  "04DE014": {
+    "name": "Dragon Chow",
+    "effect": "When you play a Dragon, it strikes me and you draw 1."
+  },
+  "03DE008": {
+    "name": "Dragonguard Lieutenant",
+    "effect": "When I'm summoned, if you Behold a Dragon, grant me Challenger."
+  },
+  "03DE011": {
+    "name": "Shyvana",
+    "effect": "Attack: Give me +1|+1 this round."
+  },
+  "98MT009": {
+    "name": "Astral Diffusion",
+    "effect": "Deal 2 to an ally to Stun an enemy."
+  },
+  "03MT055": {
+    "name": "Soraka",
+    "effect": "Support: Heal me and my supported ally 4."
+  },
+  "03MT029": {
+    "name": "Star Shepherd",
+    "effect": "When you heal a damaged ally, grant me +2|+0."
+  },
+  "98SB010": {
+    "name": "Petals of Fate",
+    "effect": "Draw 1 and grant it a random Common item, or spend 3 mana to draw 1 and grant it a random Epic item."
+  },
+  "98SB011": {
+    "name": "Essence Thief",
+    "effect": "When I'm summoned, summon a Fox-Fire. When another ally dies, grant me +1|+0."
+  },
+  "98SB007": {
+    "name": "Fox-Fire",
+    "effect": ""
+  },
+  "98SB020T2": {
+    "name": "The Fox Spirit",
+    "effect": "Attack: Summon an attacking Fox-Fire with stats equal to the cost of the most expensive spell you've played this game. When you're attacked, summon one to defend."
+  },
+  "98SB020": {
+    "name": "Spirit Blossom Ahri",
+    "effect": "Attack: Summon an attacking Fox-Fire with stats equal to the cost of the most expensive spell you've played this game."
+  },
+  "98SB015": {
+    "name": "Beckoning Gaze",
+    "effect": "Charm an enemy follower."
+  },
+  "98SB018": {
+    "name": "Bewitch",
+    "effect": "Stun an enemy follower. Charm it at the next Round Start."
+  },
+  "98SB013T2": {
+    "name": "The Sorrow Eater",
+    "effect": "When I Challenge an enemy with less Health than me, remove me from combat and Charm it, attacking. Stolen allies have Impact 4."
+  },
+  "98SB001": {
+    "name": "Shadow Swindler",
+    "effect": "Stolen allies have +1|+1. Ephemeral allies have +1|+1."
+  },
+  "98SB017": {
+    "name": "Fated Supplicant",
+    "effect": "Play: Kill an ally to Charm an enemy follower."
+  },
+  "98SB013": {
+    "name": "Spirit Blossom Evelynn",
+    "effect": "When I Challenge an enemy with less Health than me, remove me from combat and Charm it, attacking."
+  },
+  "98SB040": {
+    "name": "Dance of Arrows",
+    "effect": "Mark a random enemy, or spend 4 mana to deal 3 to all marked enemies."
+  },
+  "98SB041": {
+    "name": "The Beast",
+    "effect": ""
+  },
+  "98SB021": {
+    "name": "Unleashed Frenzy",
+    "effect": "Summon a The Beast Challenging an enemy."
+  },
+  "98SB047": {
+    "name": "Beast's Frenzy",
+    "effect": "Summon a The Beast Challenging a marked enemy."
+  },
+  "98SB044": {
+    "name": "The Taker",
+    "effect": "I can't take damage or die. When I damage an enemy, mark it."
+  },
+  "98SB044T1": {
+    "name": "Spirit Blossom Kindred",
+    "effect": "I can't take damage or die. Enemies are marked. Beast's Frenzy makes me attack instead."
+  },
+  "98SB045": {
+    "name": "Vengeful Imp",
+    "effect": "Last Breath: Mark the enemy that killed me."
+  },
+  "98SB042": {
+    "name": "Death's Seer",
+    "effect": "When you target an enemy, mark it."
+  },
+  "01IO022": {
+    "name": "Ghost",
+    "effect": "Give an ally Elusive this round."
+  },
+  "98SB030T3": {
+    "name": "Blademaster's Phantom",
+    "effect": ""
+  },
+  "98SB025T2": {
+    "name": "Grief's Lesson",
+    "effect": "Give an ally (+0|+0) this round. The buff is equal to the highest attack and health among allies that died this game."
+  },
+  "98SB030": {
+    "name": "Spirit Blossom Master Yi",
+    "effect": "Play: For each spell you played targeting only allies this game, animate it. The animated spells start a free attack."
+  },
+  "98SB030T2": {
+    "name": "The Lonely Master",
+    "effect": "Play: For each spell you played targeting only allies this game, animate it. The animated spells start a free attack. Attack: If there are enemies, I strike them and Recall."
+  },
+  "98SB024": {
+    "name": "Spirit Aspirant",
+    "effect": "When you play a spell, give me +1|+1 this round."
+  },
+  "98SB025": {
+    "name": "Fallen Student",
+    "effect": "Last Breath: Create a Grief's Lesson in hand."
+  },
+  "05BC209": {
+    "name": "Stress Defense",
+    "effect": "Set a unit's stats to 1|6 this round."
+  },
+  "05BC100": {
+    "name": "Puffcap Pup",
+    "effect": "Strike: Plant 3 Poison Puffcaps in the enemy deck."
+  },
+  "98SB003": {
+    "name": "Yoink!",
+    "effect": "Pick 1 of 3 non-champion cards from the enemy hand to draw. They draw 1."
+  },
+  "98SB031T2": {
+    "name": "The Prankster King",
+    "effect": "Play or Nexus Strike: Plant 3 Poison Puffcaps in the top 5 cards of the enemy deck. When the opponent draws a trapped card, deal 3 to all enemies."
+  },
+  "98SB031": {
+    "name": "Spirit Blossom Teemo",
+    "effect": "Play: Plant 3 Poison Puffcaps in the top 5 cards of the enemy deck. When the opponent draws a trapped card, deal 1 to all enemies."
+  },
+  "98SB033": {
+    "name": "Shades of Battles Past",
+    "effect": "Strike: Gather Storm."
+  },
+  "98SB036": {
+    "name": "Commune With Spirits",
+    "effect": "Manifest a 6+ cost follower and make it a Storm Conduit."
+  },
+  "98SB032": {
+    "name": "Unleash the Storm",
+    "effect": "Recall an enemy to reduce the cost of a random card in your hand by 3."
+  },
+  "98SB037T1": {
+    "name": "The Younger Brother",
+    "effect": "I can't be a Storm Conduit. I cost 1 less for each time you've Gathered Storm this game. When I'm summoned or Attack: Obliterate the strongest enemy."
+  },
+  "98SB037": {
+    "name": "Spirit Blossom Yasuo",
+    "effect": "I can't be a Storm Conduit. I cost 1 less for each time you've Gathered Storm this game. When I'm summoned, Obliterate the strongest enemy."
+  },
+  "98SB038": {
+    "name": "Arisen Soul",
+    "effect": "When you play another cost reduced card, grant me +1|+1."
+  },
+  "08NX003": {
+    "name": "Enraged Firespitter",
+    "effect": "Play: Deal 2 to an enemy and 2 to the enemy Nexus."
+  },
+  "07NX014": {
+    "name": "Pirouette",
+    "effect": "Plunder: I cost 2 less. Deal 1 to anything and Stun an enemy."
+  },
+  "02NX007": {
+    "name": "Swain",
+    "effect": "Nexus Strike: Deal 3 to the enemy Nexus."
+  },
+  "01IO015": {
+    "name": "Yasuo",
+    "effect": "When you Stun or Recall an enemy, I deal 2 to it."
+  },
+  "01NX046": {
+    "name": "Arachnoid Sentry",
+    "effect": "Play: Stun an enemy."
+  },
+  "03MT009": {
+    "name": "Zoe",
+    "effect": "Nexus Strike: Create a Supercool Starchart in hand or, if you have one, reduce its cost by 1."
+  },
+  "09BC001": {
+    "name": "Vex",
+    "effect": "Attack: Grant the Strongest enemy Gloom."
+  },
+  "03BW004": {
+    "name": "Tahm Kench",
+    "effect": "When I'm summoned or Round Start: Create an An Acquired Taste in hand."
+  },
+  "03BW015": {
+    "name": "Crusty Codger",
+    "effect": "Play: Deal 2 to me."
+  },
+  "03BW007": {
+    "name": "Boxtopus",
+    "effect": "Play: Deal 3 to me."
+  },
+  "01IO004": {
+    "name": "Health Potion",
+    "effect": "Heal an ally or your Nexus 3."
+  },
+  "03BW004T2": {
+    "name": "An Acquired Taste",
+    "effect": "Tahm Kench swallows an enemy unit. It strikes him, then he Captures it."
+  },
+  "04SH090": {
+    "name": "Grumpy Rockbear",
+    "effect": ""
+  },
+  "04SH093": {
+    "name": "Shaped Stone",
+    "effect": "Give an ally +1|+1 this round. If you've summoned a landmark this game, give it +2|+1 instead."
+  },
+  "04SH073": {
+    "name": "Taliyah",
+    "effect": "Play: Summon an exact copy of an allied landmark."
+  },
+  "04SH044": {
+    "name": "Clockwork Curator",
+    "effect": "Play: Advance an allied landmark 2 rounds."
+  },
+  "04SH120": {
+    "name": "Imagined Possibilities",
+    "effect": "Create a random landmark with Countdown in hand, or advance your landmarks 1 round."
+  },
+  "04SH042": {
+    "name": "Hibernating Rockbear",
+    "effect": "Countdown 3: Summon a Grumpy Rockbear."
+  },
+  "01PZ008": {
+    "name": "Teemo",
+    "effect": "Nexus Strike: Plant 5 Poison Puffcaps on random cards in the enemy deck."
+  },
+  "05BC164": {
+    "name": "Poison Dart",
+    "effect": "Deal 1 to anything and plant 3 Poison Puffcaps in the enemy deck."
+  },
+  "09FR010": {
+    "name": "Ultrasoft Poro",
+    "effect": "Play: Heal your Nexus 1 for each ally with a subtype."
+  },
+  "07RU015": {
+    "name": "The Poro King",
+    "effect": "Origin: The Poro King's Decree. Each round, the first time you summon another Poro, create a Poro Snax in hand."
+  },
+  "01FR008": {
+    "name": "Lonely Poro",
+    "effect": "When I'm summoned, create another random 1 cost Poro in hand."
+  },
+  "06BC043": {
+    "name": "Poro Stories",
+    "effect": "Create 3 random 1 cost Poros in hand."
+  },
+  "06FR021": {
+    "name": "Pouty Poro",
+    "effect": "Empowered 3: Overwhelm, Regeneration, and Tough."
+  },
+  "01SI052": {
+    "name": "Thresh",
+    "effect": ""
+  },
+  "01FR004": {
+    "name": "Elixir of Iron",
+    "effect": "Give an ally +0|+2 this round."
+  },
+  "01FR041": {
+    "name": "Avarosan Hearthguard",
+    "effect": "When I'm summoned, grant allies in your deck +1|+1."
+  },
+  "98FR003": {
+    "name": "Call to Arms",
+    "effect": "Updraft 1 to summon the top ally from your deck."
+  },
+  "01FR039": {
+    "name": "Tryndamere",
+    "effect": ""
+  },
+  "08FR024": {
+    "name": "Yadulski Snowdog",
+    "effect": "Attack: Grant the top 2 allies in your deck +1|+1."
+  },
+  "02BW016": {
+    "name": "Slotbot",
+    "effect": "When I'm summoned or Round Start: Grant me +0|+1 for each card you drew last round, then shuffle my stats."
+  },
+  "04BW016": {
+    "name": "Ruined Rex",
+    "effect": "Play: Play Cannon Barrage on randomly targeted enemies for each card you've drawn this round, up to 6 times."
+  },
+  "02BW026": {
+    "name": "Twisted Fate",
+    "effect": "Play: Play a Destiny Card."
+  },
+  "02BW033": {
+    "name": "Black Market Merchant",
+    "effect": "When you draw an enemy card, reduce its cost by 1. Plunder: Nab 1."
+  },
+  "05FR017": {
+    "name": "Inner Beast",
+    "effect": "Give an ally +1|+1 this round. Create a Stance Swap in hand."
+  },
+  "05FR010": {
+    "name": "Stance Swap",
+    "effect": "Grant a Stance to an ally."
+  },
+  "05FR013": {
+    "name": "Udyr",
+    "effect": "When I'm summoned or strike: Create a Stance Swap in hand or, if you have one, reduce its cost to 0."
+  },
+  "06RU009": {
+    "name": "Varus",
+    "effect": "Origin: The Arrow of Retribution. Auto-Equip The Darkin Bow."
+  },
+  "06RU009T7": {
+    "name": "The Darkin Bow",
+    "effect": "When you play a spell or equip an ally, give me +1|+0 (max +5|+0) until the next time my bearer strikes."
+  },
+  "06MT032": {
+    "name": "Lunari Cultist",
+    "effect": "When I'm summoned or once you've Equipped an ally this game, create a Gem in hand."
+  },
+  "06DE017": {
+    "name": "Fish Fight",
+    "effect": "An ally and an enemy strike each other, or an Equipped ally strikes an enemy, then is unequipped."
+  },
+  "06DE021T3": {
+    "name": "Tumble",
+    "effect": "Equip an ally with an equipment in hand that costs 2 or less. It starts a free attack."
+  },
+  "06DE021": {
+    "name": "Vayne",
+    "effect": "When I'm summoned or Round Start: Create a Tumble in hand or if you have one, reduce its cost by 1."
+  },
+  "06DE026T3": {
+    "name": "Golden Spatula",
+    "effect": ""
+  },
+  "06DE027": {
+    "name": "Zealous Ranger-Knight",
+    "effect": "Attack: Give Equipped allies +1|+1 this round."
+  },
+  "05BC098": {
+    "name": "Twisted Catalyzer",
+    "effect": "Strike: Grant your Darkness everywhere 1 extra damage."
+  },
+  "05BC096": {
+    "name": "Tenor of Terror",
+    "effect": "When I'm summoned, if you've played a created card or killed a unit with a spell this game, summon a Bass of Burden."
+  },
+  "05BC096T1": {
+    "name": "Bass of Burden",
+    "effect": ""
+  },
+  "05SI029": {
+    "name": "Darkness",
+    "effect": "Deal 2 to an enemy."
+  },
+  "05BC093": {
+    "name": "Veigar",
+    "effect": "When I'm summoned, create a Darkness in hand if you don't have one. Round Start: Grant your Darkness everywhere 1 extra damage."
+  },
+  "05BC094": {
+    "name": "Darkbulb Acolyte",
+    "effect": "When I'm summoned, create a Darkness in hand if you don't have one."
+  },
+  "07BC009": {
+    "name": "Pie Toss",
+    "effect": "Deal 1 to a unit. Create a Perilous Pastry in hand."
+  },
+  "09BC012": {
+    "name": "The Family Reunion",
+    "effect": "I: Grant a unit Gloom. II: Grant an ally Impact. III: Boost 2 units."
+  },
+  "09BC011": {
+    "name": "Gloomsprites",
+    "effect": "Strike: Grant me Impact."
+  },
+  "09BC003": {
+    "name": "Grotesque Gift",
+    "effect": "The first time an enemy is summoned, grant it Gloom."
+  },
+  "07BC009T1": {
+    "name": "Perilous Pastry",
+    "effect": "Deal 1 to anything."
+  },
+  "02PZ006": {
+    "name": "Gotcha!",
+    "effect": "When drawn, I cost 2 less this round. Deal 3 to a unit."
+  },
+  "01PZ010": {
+    "name": "Mushroom Cloud",
+    "effect": "Plant 5 Poison Puffcaps in the enemy deck."
+  },
+  "02PZ008": {
+    "name": "Vi",
+    "effect": "While I'm in play or in hand, grant me +1|+0 when you play another card (max +8|+0)."
+  },
+  "01PZ019": {
+    "name": "Eager Apprentice",
+    "effect": "When I'm summoned, refill 2 spell mana."
+  },
+  "02PZ010": {
+    "name": "Veteran Investigator",
+    "effect": "When I'm summoned, ALL players draw 1."
+  },
+  "03PZ018": {
+    "name": "Poro Cannon",
+    "effect": "To play, discard 1. Create 2 Daring Poros in hand."
+  },
+  "01PZ020": {
+    "name": "Daring Poro",
+    "effect": ""
+  },
+  "06SI039": {
+    "name": "Shape of Fear",
+    "effect": "Kill an ally to summon an Encroaching Mist."
+  },
+  "04SI045": {
+    "name": "Encroaching Mist",
+    "effect": "When I'm summoned, grant all allied Viegos and other Encroaching Mists everywhere +1|+1."
+  },
+  "04SI055": {
+    "name": "Viego",
+    "effect": "Each round, the first time another ally dies, summon an Encroaching Mist."
+  },
+  "01SI043": {
+    "name": "Hapless Aristocrat",
+    "effect": "Last Breath: Summon a Spiderling."
+  },
+  "03PZ003": {
+    "name": "Viktor",
+    "effect": "When I'm summoned or Round Start: Create a Hex Core Upgrade in hand."
+  },
+  "01NX052": {
+    "name": "Blood for Blood",
+    "effect": "Deal 1 to an allied follower. If it survives, create a copy of it in hand."
+  },
+  "01NX006": {
+    "name": "Vladimir",
+    "effect": "Play: Deal 1 to any number of allies to deal that much to an enemy."
+  },
+  "01NX005": {
+    "name": "Crimson Aristocrat",
+    "effect": "Play: Deal 1 to an ally and grant it +1|+0 and Overwhelm"
+  },
+  "01NX015": {
+    "name": "Precious Pet",
+    "effect": ""
+  },
+  "98NX011": {
+    "name": "Hemomancy",
+    "effect": "Play Tides of Blood, Sanguine Pool or Crimson Deal."
+  },
+  "06NX039": {
+    "name": "Reveler's Feast",
+    "effect": "Deal 2 to an ally to give allies +2|+0 this round."
+  },
+  "08NX024": {
+    "name": "Iron Legionary",
+    "effect": "Play: Deal 3 to an ally to deal 3 to an enemy."
+  },
+  "08FR002": {
+    "name": "Valhir's Prophet",
+    "effect": "When I'm summoned, summon an Sigil of the Storm."
+  },
+  "01FR021": {
+    "name": "Tarkaz the Tribeless",
+    "effect": "Attack: Deal 1 to ALL battling units."
+  },
+  "08FR002T1": {
+    "name": "Sigil of the Storm",
+    "effect": "Sigils of the Storm stack. Titanic allies cost 1 less. Destroy me when you play a Titanic ally."
+  },
+  "08FR001": {
+    "name": "Volibear",
+    "effect": "Play: Play Relentless Storm 3 times. Each one targets a different random enemy or the enemy Nexus if none."
+  },
+  "08FR001T3": {
+    "name": "Relentless Storm",
+    "effect": "Deal 4 to a unit. If it's dead or gone, deal 2 to the enemy Nexus instead."
+  },
+  "01FR035": {
+    "name": "Unscarred Reaver",
+    "effect": "When I survive damage, grant me +3|+0."
+  },
+  "01FR011": {
+    "name": "Icevale Archer",
+    "effect": "Play: Frostbite an enemy."
+  },
+  "98PZ001T4": {
+    "name": "Blood Hunt",
+    "effect": "Deal 1 to a unit or Nexus, and 1 to another. Then, grant all damaged enemies Vulnerable."
+  },
+  "06PZ009": {
+    "name": "Caustic Riff",
+    "effect": "Flow: I cost 2 less. Deal 1 to all enemies."
+  },
+  "98PZ001": {
+    "name": "Warwick",
+    "effect": "Play: I strike a damaged enemy."
+  },
+  "98PZ014": {
+    "name": "Chemtech Needlenose",
+    "effect": "Attack: Deal 1 to a random enemy to grant me +1|+1"
+  },
+  "01PZ039": {
+    "name": "Get Excited!",
+    "effect": "To play, discard 1. Deal 3 to anything."
+  },
+  "05SH007": {
+    "name": "Rite of the Arcane",
+    "effect": "Destroy an allied landmark or one of your mana gems to deal 4 to a unit."
+  },
+  "04SH037": {
+    "name": "Unraveled Earth",
+    "effect": "Summon 2 Roiling Sands. Draw 1."
+  },
+  "05SH014": {
+    "name": "Xerath",
+    "effect": "When you destroy an allied landmark, deal 1 to the weakest enemy."
+  },
+  "05SH016": {
+    "name": "Ruinous Acolyte",
+    "effect": "Play: Destroy an allied landmark to grant allied Ruinous Acolytes everywhere +1|+1."
+  },
+  "05SH002": {
+    "name": "Waste Walker",
+    "effect": "When you destroy an allied landmark, grant me +1|+1."
+  },
+  "98SH005": {
+    "name": "Magus Codex",
+    "effect": "Destroy a landmark to Manifest a Rite. It costs 0, is Fleeting and accelerated to Burst."
+  },
+  "01IO002": {
+    "name": "Will of Ionia",
+    "effect": "Recall a unit."
+  },
+  "01IO008": {
+    "name": "Fae Bladetwirler",
+    "effect": "When you Stun or Recall a unit, grant me +2|+0."
+  },
+  "01IO017": {
+    "name": "Navori Bladescout",
+    "effect": "When I'm summoned, give me Elusive this round."
+  },
+  "05BC112": {
+    "name": "Blastcone Seedling",
+    "effect": "Play: Give me Barrier this round or grant me Impact."
+  },
+  "01IO046": {
+    "name": "Steel Tempest",
+    "effect": "Stun an attacking enemy."
+  },
+  "05BC145T2": {
+    "name": "Tiny Shield",
+    "effect": "Grant an ally +0|+1."
+  },
+  "05BC029": {
+    "name": "Yuumi",
+    "effect": "Round Start: Grant the unit I'm Attached to +1|+1. Otherwise, grant me +1|+1 instead."
+  },
+  "05BC145": {
+    "name": "Yordle Squire",
+    "effect": "Play: Create a Tiny Spear or a Tiny Shield in hand."
+  },
+  "05BC145T1": {
+    "name": "Tiny Spear",
+    "effect": "Grant an ally +1|+0."
+  },
+  "05BC217": {
+    "name": "Fae Sprout",
+    "effect": "Manifest a Fae and grant it +1|+1."
+  },
+  "03MT049": {
+    "name": "Meteor Shower",
+    "effect": "Deal 4 to an enemy and 1 to another."
+  },
+  "03MT093": {
+    "name": "Paddle Star",
+    "effect": "Deal 5 to an enemy that attacked this round or is Stunned."
+  },
+  "03MT091": {
+    "name": "Supercool Starchart",
+    "effect": "Invoke a Celestial card that costs 3 or less."
+  },
+  "03MT079": {
+    "name": "Starry Scamp",
+    "effect": "If you Behold a Celestial card, I cost 2 less."
+  },
+  "03MT074": {
+    "name": "Sleepy Trouble Bubble",
+    "effect": "Stun an enemy. Create a Fleeting Paddle Star in hand."
+  }
+}

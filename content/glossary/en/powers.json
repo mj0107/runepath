@@ -1,0 +1,2262 @@
+{
+  "P0000": {
+    "name": "Pyromania",
+    "effect": "Your spells and Skills deal 1 extra damage.",
+    "rarity": "Rare"
+  },
+  "P0001": {
+    "name": "Pyromania II",
+    "effect": "Your spells and Skills deal 2 extra damage.",
+    "rarity": "Epic"
+  },
+  "P0002": {
+    "name": "Playful Trick",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Fleeting Guile in hand.",
+    "rarity": "Epic"
+  },
+  "P0003": {
+    "name": "Caretaker's Blessing",
+    "effect": "When you summon an ally with buffed stats, grant it a random keyword.",
+    "rarity": "Rare"
+  },
+  "P0004": {
+    "name": "Caretaker's Blessing II",
+    "effect": "When you summon an ally with buffed stats, grant it two random keywords.",
+    "rarity": "Epic"
+  },
+  "P0005": {
+    "name": "Cosmic Presence",
+    "effect": "+1 Starting Mana.\nWhen you draw a card with chimes on it, plant two Chimes in your deck.",
+    "rarity": "Epic"
+  },
+  "P0006": {
+    "name": "Carve a Path",
+    "effect": "+1 Starting Mana.\nEach round, the first time you attack with 15+ total Power, Rally.",
+    "rarity": "Epic"
+  },
+  "P0007": {
+    "name": "Noxian Might",
+    "effect": "Each round, the first time you play an ally, grant it +2|+0.",
+    "rarity": "Rare"
+  },
+  "P0008": {
+    "name": "Demacian Might",
+    "effect": "When an ally strikes, grant it +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0009": {
+    "name": "Noxian Might II",
+    "effect": "Each round, the first time you play an ally, grant it +4|+0 and Overwhelm.",
+    "rarity": "Epic"
+  },
+  "P0010": {
+    "name": "Justice",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Single Combat in hand if you don't have one.",
+    "rarity": "Epic"
+  },
+  "P0011": {
+    "name": "Prophet of an Elder God",
+    "effect": "When allies attack, Spawn 1.",
+    "rarity": "Rare"
+  },
+  "P0012": {
+    "name": "Demacian Might II",
+    "effect": "When an ally strikes, grant it +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0013": {
+    "name": "Prophet of an Elder God II",
+    "effect": "When allies attack, Spawn 3.",
+    "rarity": "Epic"
+  },
+  "P0014": {
+    "name": "Test of Spirit",
+    "effect": "+1 Starting Mana.\nRound Start: Grant the weakest enemy Vulnerable.",
+    "rarity": "Epic"
+  },
+  "P0015": {
+    "name": "Setting the Stage",
+    "effect": "+1 Starting Mana.\nWhen an ally plays a skill, grant them +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0016": {
+    "name": "Beauty in Death",
+    "effect": "For every 4th Fast spell, Slow spell, or Skill you play, create a Captive Audience in hand.",
+    "rarity": "Rare"
+  },
+  "P0017": {
+    "name": "Wreak Havoc",
+    "effect": "+1 Starting Mana.\nWhen you level up a champion, create a Super Mega Death Rocket! in hand.",
+    "rarity": "Epic"
+  },
+  "P0018": {
+    "name": "What's the Worst that Could Happen?",
+    "effect": "When you play or discard a card, deal 1 to enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "P0019": {
+    "name": "Beauty in Death II",
+    "effect": "For every 4th Fast spell, Slow spell, or Skill you play, create a 0 cost Captive Audience in hand.",
+    "rarity": "Epic"
+  },
+  "P0020": {
+    "name": "Dragon's Spirit",
+    "effect": "When you play your second spell in a round, give your strongest ally +4|+4 this round.",
+    "rarity": "Rare"
+  },
+  "P0021": {
+    "name": "What's the Worst that Could Happen? II",
+    "effect": "When you play or discard a card, deal 1 to enemy Nexus and 1 to a random enemy.",
+    "rarity": "Epic"
+  },
+  "P0022": {
+    "name": "Dragon's Spirit II",
+    "effect": "When you play your second spell in a round, give your strongest ally +8|+8 this round.",
+    "rarity": "Epic"
+  },
+  "P0023": {
+    "name": "Extend your Senses",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Fleeting Twin Disciplines in hand.",
+    "rarity": "Epic"
+  },
+  "P0024": {
+    "name": "Lighting the Way II",
+    "effect": "Each round, the first time you spend mana to play a spell, refill mana equal to its cost.",
+    "rarity": "Epic"
+  },
+  "P0025": {
+    "name": "Pushing my Limits",
+    "effect": "+1 Starting Mana.\nWhen you play 6+ mana of spells, create a 0 cost Golden Aegis in hand.",
+    "rarity": "Epic"
+  },
+  "P0026": {
+    "name": "Lighting the Way",
+    "effect": "Each round, the first time you spend mana to play a spell, refill spell mana up to its cost.",
+    "rarity": "Rare"
+  },
+  "P0027": {
+    "name": "Nothing but Powder Monkeys",
+    "effect": "Round Start: If you have the attack token, summon a Powder Monkey.",
+    "rarity": "Rare"
+  },
+  "P0028": {
+    "name": "Nothing but Powder Monkeys II",
+    "effect": "Round Start: Summon a Powder Monkey.",
+    "rarity": "Epic"
+  },
+  "P0029": {
+    "name": "Most Wanted",
+    "effect": "+1 Starting Mana.\nWhen allies attack, draw a unit.",
+    "rarity": "Epic"
+  },
+  "P0030": {
+    "name": "Piltover's Finest",
+    "effect": "+1 Starting Mana.\nGame Start: Draw 2 cards that cost 2 or less.",
+    "rarity": "Epic"
+  },
+  "P0031": {
+    "name": "Relentless Force",
+    "effect": "When you draw a card, grant your strongest ally +0|+1 and Impact.",
+    "rarity": "Rare"
+  },
+  "P0032": {
+    "name": "Never Dull",
+    "effect": "+1 Starting Mana.\nWhen an ally strikes, grant it +1|+0.",
+    "rarity": "Epic"
+  },
+  "P0033": {
+    "name": "Follow the Wind",
+    "effect": "Round Start: If you have the attack token, Stun the strongest enemy.",
+    "rarity": "Rare"
+  },
+  "P0034": {
+    "name": "Relentless Force II",
+    "effect": "When you draw a card, grant your strongest ally +0|+2 and 2 Impact.",
+    "rarity": "Epic"
+  },
+  "P0035": {
+    "name": "Frenzied Fighting",
+    "effect": "Allies have +2|+2.\nRound End: Deal 2 to all allies.",
+    "rarity": "Epic"
+  },
+  "P0036": {
+    "name": "Follow the Wind II",
+    "effect": "Round Start: Stun the strongest enemy.",
+    "rarity": "Epic"
+  },
+  "P0041": {
+    "name": "Natural Magic",
+    "effect": "ALL cards cost 2 less.",
+    "rarity": "Epic"
+  },
+  "P0053": {
+    "name": "Gearing Up",
+    "effect": "Game Start: Summon 2 Armed Gearhead.",
+    "rarity": "Rare"
+  },
+  "P0054": {
+    "name": "Reunited",
+    "effect": "Allies have +1|+0.",
+    "rarity": "Common"
+  },
+  "P0055": {
+    "name": "Disarmed",
+    "effect": "Enemies have -1|-0.",
+    "rarity": "Common"
+  },
+  "P0056": {
+    "name": "Quick Draw",
+    "effect": "Cards you draw cost 1 less this round.",
+    "rarity": "Rare"
+  },
+  "P0059": {
+    "name": "Spell Burn",
+    "effect": "When you play a spell, deal 1 to the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "P0061": {
+    "name": "Officer Backup",
+    "effect": "Game Start: Summon Sting Officer.",
+    "rarity": "Rare"
+  },
+  "P0062": {
+    "name": "Stabilize",
+    "effect": "When you play a champion, summon an exact Ephemeral copy of it.",
+    "rarity": "Rare"
+  },
+  "P0063": {
+    "name": "Explosive Entrance",
+    "effect": "When you summon an ally, deal 1 to the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "P0064": {
+    "name": "Hold It!",
+    "effect": "Round Start: Stun the strongest enemy.",
+    "rarity": "Epic"
+  },
+  "P0065": {
+    "name": "In My Sights",
+    "effect": "Round Start: Grant the weakest enemy Vulnerable.",
+    "rarity": "Rare"
+  },
+  "P0067": {
+    "name": "Manaflow",
+    "effect": "Game Start: Get a mana gem.",
+    "rarity": "Epic"
+  },
+  "P0068": {
+    "name": "Yipp's Genius",
+    "effect": "When you summon a 1 cost ally, grant it +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0069": {
+    "name": "Trifarian Might",
+    "effect": "When you summon a 5+ Power ally, it strikes the weakest enemy.",
+    "rarity": "Rare"
+  },
+  "P0071": {
+    "name": "Crush",
+    "effect": "Allies have Overwhelm.",
+    "rarity": "Common"
+  },
+  "P0072": {
+    "name": "Lie in Wait",
+    "effect": "Allies everywhere that cost 3 or less are Lurkers and have Lurk.",
+    "rarity": "Rare"
+  },
+  "P0074": {
+    "name": "Duplicate",
+    "effect": "Copy the first card you play each turn.",
+    "rarity": "Legendary"
+  },
+  "P0075": {
+    "name": "Perfected Manaflow",
+    "effect": "Round Start: Get a mana gem.",
+    "rarity": "Legendary"
+  },
+  "P0078": {
+    "name": "Power Overwhelming",
+    "effect": "Round End: Grant allies everywhere +1|+1.",
+    "rarity": "Legendary"
+  },
+  "P0081": {
+    "name": "Duelist",
+    "effect": "When you summon an ally, give it Challenger this round.",
+    "rarity": "Common"
+  },
+  "P0082": {
+    "name": "Grit",
+    "effect": "Allies have \"Attack: Grow my Power to match my Health'.\"",
+    "rarity": "Common"
+  },
+  "P0083": {
+    "name": "Enfeebling Strike",
+    "effect": "When you damage an enemy, reduce its Power by the damage dealt.",
+    "rarity": "Rare"
+  },
+  "P0084": {
+    "name": "Wild Inspiration",
+    "effect": "Your created cards cost 1 less.",
+    "rarity": "Rare"
+  },
+  "P0085": {
+    "name": "Raiding Party",
+    "effect": "When you damage the enemy Nexus, grant the top ally in your deck +1|+1.",
+    "rarity": "Common"
+  },
+  "P0086": {
+    "name": "The Best Defense...",
+    "effect": "Allies have \"Attack: Grow my Health to match my Power.\"",
+    "rarity": "Rare"
+  },
+  "P0087": {
+    "name": "Higher Education",
+    "effect": "When you draw a card, give allies +1|+0 this round.",
+    "rarity": "Rare"
+  },
+  "P0089": {
+    "name": "Endurance",
+    "effect": "When an ally survives damage, grant it +1|+1.",
+    "rarity": "Common"
+  },
+  "P0090": {
+    "name": "Evolution",
+    "effect": "Allies have +1|+1 for each keyword.",
+    "rarity": "Legendary"
+  },
+  "P0091": {
+    "name": "Dragon's Rage",
+    "effect": "When you summon an ally, grant it Fury. It is a Dragon.",
+    "rarity": "Common"
+  },
+  "P0093": {
+    "name": "Can't Stop; Won't Stop",
+    "effect": "Allied \"this round\" buffs (except Barrier) are permanent.",
+    "rarity": "Epic"
+  },
+  "P0097": {
+    "name": "Flexible Gameplan",
+    "effect": "Game Start: Draw 2.",
+    "rarity": "Common"
+  },
+  "P0100": {
+    "name": "Vanguard Lookout",
+    "effect": "Game Start: Summon 2 Vanguard Lookouts.",
+    "rarity": "Rare"
+  },
+  "P0101": {
+    "name": "Out the Gates",
+    "effect": "Game Start: Summon a 2 cost unit from your deck.",
+    "rarity": "Epic"
+  },
+  "P0104": {
+    "name": "Bouncing Blades",
+    "effect": "Round Start: Create a Fleeting Blade's Edge in hand.",
+    "rarity": "Common"
+  },
+  "P0105": {
+    "name": "Fast Deal",
+    "effect": "Round Start: Draw 1 and give it Fleeting.\nWhen you discard a card, create a copy of it into your deck.",
+    "rarity": "Rare"
+  },
+  "P0106": {
+    "name": "Counterfeit Production",
+    "effect": "Round Start: Create a Fleeting 0 cost Counterfeit Copies in hand.",
+    "rarity": "Common"
+  },
+  "P0107": {
+    "name": "Hold Them Off",
+    "effect": "Round Start: Frostbite the strongest enemy this round.",
+    "rarity": "Rare"
+  },
+  "P0109": {
+    "name": "Lil' Buddies",
+    "effect": "Round Start: Summon a random 1 cost Poro.",
+    "rarity": "Epic"
+  },
+  "P0110": {
+    "name": "Battlefield Training",
+    "effect": "Round Start: Grant the weakest ally +1|+1.",
+    "rarity": "Common"
+  },
+  "P0111": {
+    "name": "Sorcery",
+    "effect": "Round Start: Refill your spell mana.",
+    "rarity": "Rare"
+  },
+  "P0112": {
+    "name": "Domination",
+    "effect": "Round Start: Rally",
+    "rarity": "Epic"
+  },
+  "P0113": {
+    "name": "Spellslinger",
+    "effect": "Your spells cost 1 less.",
+    "rarity": "Rare"
+  },
+  "P0114": {
+    "name": "Slow But Steady",
+    "effect": "When you play a slow spell, copy it onto the same targets.",
+    "rarity": "Rare"
+  },
+  "P0115": {
+    "name": "Sharing is Caring",
+    "effect": "When you summon an ally, grant its keywords to all allies.",
+    "rarity": "Epic"
+  },
+  "P0116": {
+    "name": "Welcome Gifts",
+    "effect": "When you summon an ally, grant it a random keyword.",
+    "rarity": "Rare"
+  },
+  "P0117": {
+    "name": "Rush Them Down",
+    "effect": "When you summon an ally, give it +1|+1 this round.",
+    "rarity": "Common"
+  },
+  "P0118": {
+    "name": "Share the Bounty",
+    "effect": "When you target an ally with a single-target spell, copy it on your weakest ally.",
+    "rarity": "Epic"
+  },
+  "P0120": {
+    "name": "Snippets of Song",
+    "effect": "Round Start: If you don't have the attack token, summon a Ghastly Band.",
+    "rarity": "Rare"
+  },
+  "P0121": {
+    "name": "Needlework",
+    "effect": "+1 Starting Mana.\nWhen your leftmost attacker gains Power from Hallowed, so does the attacker to its right.",
+    "rarity": "Epic"
+  },
+  "P0122": {
+    "name": "Snippets of Song II",
+    "effect": "Round Start: Summon a Ghastly Band.",
+    "rarity": "Epic"
+  },
+  "P0123": {
+    "name": "Peak of Ecstasy",
+    "effect": "When you level up an ally champion, grant allies everywhere +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0124": {
+    "name": "Love Eternal",
+    "effect": "+1 Starting Mana. The first time you kill an allied follower each round, create a Fleeting copy of it in hand.",
+    "rarity": "Epic"
+  },
+  "P0125": {
+    "name": "Peak of Ecstasy II",
+    "effect": "When you level up an ally champion, grant allies everywhere +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0126": {
+    "name": "From Prey to Predator",
+    "effect": "Round Start: If you have the attack token, grant your strongest ally a random positive keyword.",
+    "rarity": "Rare"
+  },
+  "P0127": {
+    "name": "Voidtouched",
+    "effect": "+1 Starting Mana. Allies with 3+ positive keywords have +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0128": {
+    "name": "From Prey to Predator II",
+    "effect": "Round Start: Grant your strongest ally a random positive keyword.",
+    "rarity": "Epic"
+  },
+  "P0129": {
+    "name": "Good Morning, Grumpy",
+    "effect": "Game Start: Summon a Hibernating Rockbear.",
+    "rarity": "Rare"
+  },
+  "P0130": {
+    "name": "Recycled Stone",
+    "effect": "+1 Starting Mana.\nWhen an allied landmark is destroyed, grant allies +1|+0.",
+    "rarity": "Epic"
+  },
+  "P0131": {
+    "name": "Good Morning, Grumpy II",
+    "effect": "Game Start: Summon a Hibernating Rockbear. Allies have +1|+1 and Overwhelm.",
+    "rarity": "Epic"
+  },
+  "P0132": {
+    "name": "We Got This",
+    "effect": "Allies have Fated.",
+    "rarity": "Rare"
+  },
+  "P0133": {
+    "name": "So Many Friends",
+    "effect": "+1 Starting Mana.\nGame Start: Summon two random 1 cost Poros.",
+    "rarity": "Epic"
+  },
+  "P0134": {
+    "name": "We Got This II",
+    "effect": "Allies have Fated. When you target a Fated ally, grant it an additional +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0135": {
+    "name": "Frost Shot",
+    "effect": "Round Start: If you have the attack token, Frostbite the strongest enemy and give it Vulnerable this round.",
+    "rarity": "Rare"
+  },
+  "P0136": {
+    "name": "Avarosan Spirit",
+    "effect": "+1 Starting Mana.\nWhen an ally kills a unit with 0 power, grant your ally +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0137": {
+    "name": "Frost Shot II",
+    "effect": "Round Start: Frostbite the strongest enemy and give it Vulnerable this round.",
+    "rarity": "Epic"
+  },
+  "P0138": {
+    "name": "Outcast's Edge",
+    "effect": "Allies have \"Nightfall: Grant me +2|+0.\"",
+    "rarity": "Rare"
+  },
+  "P0139": {
+    "name": "Twilight Offering",
+    "effect": "+1 Starting Mana. \n When you play your first card each round, refill 1 mana.",
+    "rarity": "Epic"
+  },
+  "P0140": {
+    "name": "Outcast's Edge II",
+    "effect": "Allies have \"Nightfall: Grant me +2|+0 and Quick Attack. If I already have Quick Attack grant me Double Attack instead.\"",
+    "rarity": "Epic"
+  },
+  "P0141": {
+    "name": "Last Light of Icathia",
+    "effect": "Allies have \"Attack: Grant me +1|+0. If I am equipped, also grant my equipment +1|+0.\"",
+    "rarity": "Rare"
+  },
+  "P0142": {
+    "name": "Relentless Assault",
+    "effect": "+1 Starting Mana.\nWhen an equipped ally dies, draw 1.",
+    "rarity": "Epic"
+  },
+  "P0143": {
+    "name": "Last Light of Icathia II",
+    "effect": "Allies have \"Attack: Grant me +1|+1. If I am equipped, also grant my equipment +2|+0.\"",
+    "rarity": "Epic"
+  },
+  "P0144": {
+    "name": "Reap Essence",
+    "effect": "When an allied unit kills another unit, give that ally +1|+1 and heal it 2.",
+    "rarity": "Rare"
+  },
+  "P0145": {
+    "name": "Suitable Host",
+    "effect": "+1 Starting Mana.\n Game Start: Create a random Darkin Equipment in hand. It costs 2 less.",
+    "rarity": "Epic"
+  },
+  "P0146": {
+    "name": "Reap Essence II",
+    "effect": "When an allied unit kills another unit, give that ally +2|+2 and heal it to full.",
+    "rarity": "Epic"
+  },
+  "P0147": {
+    "name": "Solar Power",
+    "effect": "Allies have \"Daybreak: Grant me +1|+1.\"",
+    "rarity": "Rare"
+  },
+  "P0148": {
+    "name": "Piety's Reward",
+    "effect": "+1 Starting Mana.\nWhen you level up an ally champion, create a Morning Light in hand. It costs 0.",
+    "rarity": "Epic"
+  },
+  "P0149": {
+    "name": "Solar Power II",
+    "effect": "Allies have \"Daybreak or when you activate another Daybreak: Grant me +1|+1.\"",
+    "rarity": "Epic"
+  },
+  "P0150": {
+    "name": "Glutton for Punishment",
+    "effect": "When an ally survives damage, grant it +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0151": {
+    "name": "Long-Term Contract",
+    "effect": "+1 Starting Mana.\nWhen you Capture a unit, create a copy of it in hand. It costs 1 less.",
+    "rarity": "Epic"
+  },
+  "P0152": {
+    "name": "Glutton for Punishment II",
+    "effect": "When an ally survives damage, grant it +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0153": {
+    "name": "Armed and Ready",
+    "effect": "When allies attack, plant 5 Poison Puffcaps in the enemy deck.",
+    "rarity": "Rare"
+  },
+  "P0154": {
+    "name": "Strike Swiftly",
+    "effect": "+1 Starting Mana.\n When your opponent draws a card with one or more Poison Puffcaps on it, create a fleeting Poison Dart in hand. It is Burst speed.",
+    "rarity": "Epic"
+  },
+  "P0155": {
+    "name": "Armed and Ready II",
+    "effect": "When allies attack, plant 10 Poison Puffcaps in the enemy deck.",
+    "rarity": "Epic"
+  },
+  "P0156": {
+    "name": "Infernal Chains",
+    "effect": "When an Equipped ally Strikes, reduce the cost of a random card in hand by 1.",
+    "rarity": "Rare"
+  },
+  "P0157": {
+    "name": "Corrupted Weapon",
+    "effect": "+1 Starting Mana.\nGame Start: Create in hand 2 random Darkin equipment.",
+    "rarity": "Epic"
+  },
+  "P0158": {
+    "name": "Infernal Chains II",
+    "effect": "When an Equipped ally Strikes, reduce the cost of a random card in hand by 2.",
+    "rarity": "Epic"
+  },
+  "P0159": {
+    "name": "Branching Possibilities",
+    "effect": "When you see a unit in a Prediction, grant it +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0160": {
+    "name": "Z-Drive Resonance",
+    "effect": "+1 Starting Mana.\nYour created cards cost 1 less.",
+    "rarity": "Epic"
+  },
+  "P0161": {
+    "name": "Branching Possibilities II",
+    "effect": "When you see a unit in a Prediction, grant it +2|+2 and a random keyword.",
+    "rarity": "Epic"
+  },
+  "P0162": {
+    "name": "Spider Queen",
+    "effect": "When allies attack, grant allied Spiderlings everywhere +1|+0.",
+    "rarity": "Common"
+  },
+  "P0163": {
+    "name": "Caught In The Webs",
+    "effect": "+1 Starting Mana.\nRound End: If an ally died this round, summon a Spiderling.",
+    "rarity": "Epic"
+  },
+  "P0164": {
+    "name": "Spider Queen II",
+    "effect": "When allies attack, grant allied Spiderlings everywhere +1|+0 and the positive keywords of allied champions.",
+    "rarity": "Epic"
+  },
+  "P0165": {
+    "name": "Outrage",
+    "effect": "Round End: If you've damaged the enemy Nexus this round, grant your allies Impact.",
+    "rarity": "Rare"
+  },
+  "P0166": {
+    "name": "Beast Within",
+    "effect": "+1 Starting Mana.\nRound Start: Create a 2 cost Wallop in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0167": {
+    "name": "Outrage II",
+    "effect": "Round End: If you've damaged the enemy Nexus this round, grant your allies Impact twice.",
+    "rarity": "Epic"
+  },
+  "P0168": {
+    "name": "Tip the Scales",
+    "effect": "When you refill mana, give allies +1|+0 this round.",
+    "rarity": "Rare"
+  },
+  "P0169": {
+    "name": "Sleepin with the Fishes",
+    "effect": "+1 Starting Mana.\nWhen you gain the attack token, create a Fleeting Prize Fight in hand.",
+    "rarity": "Epic"
+  },
+  "P0170": {
+    "name": "Tip the Scales II",
+    "effect": "When you refill mana, give allies +1|+0 this round and deal 1 to all enemies.",
+    "rarity": "Epic"
+  },
+  "P0171": {
+    "name": "Ashes to Ashes",
+    "effect": "Round Start: Summon a Prey if you don't have one.\nWhen you slay allied or marked units, deal 1 to the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "P0172": {
+    "name": "Circle of Death",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Spirit Journey in hand. If you already have one, reduce its cost by 2.",
+    "rarity": "Epic"
+  },
+  "P0173": {
+    "name": "Ashes to Ashes II",
+    "effect": "Round Start: Summon a Prey if you don't have one.\nWhen you slay allied or marked units, deal 2 to the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "P0174": {
+    "name": "Deceptively Deadly",
+    "effect": "Round Start: Create a Fleeting Sharpened Resolve in hand. It costs 1 less.",
+    "rarity": "Rare"
+  },
+  "P0175": {
+    "name": "Everywhere, Everyone",
+    "effect": "+1 Starting Mana.\nIf you've leveled a champion this game, when allies attack, summon an attacking, Ephemeral LeBlanc.",
+    "rarity": "Epic"
+  },
+  "P0176": {
+    "name": "Deceptively Deadly II",
+    "effect": "Round Start: Create a Fleeting Sharpened Resolve in hand. It costs 0.",
+    "rarity": "Epic"
+  },
+  "P0177": {
+    "name": "Mind and Body",
+    "effect": "When you play a non-Fleeting spell or Skill, create a 1 cost Fleeting Twin Disciplines in hand.",
+    "rarity": "Rare"
+  },
+  "P0178": {
+    "name": "Emai",
+    "effect": "+1 Starting Mana.\nRound Start: Flow: Give your strongest ally Elusive this round.",
+    "rarity": "Epic"
+  },
+  "P0179": {
+    "name": "Mind and Body II",
+    "effect": "When you play a non-Fleeting spell or Skill, create a 1 cost Fleeting Twin Disciplines in hand.\nRound Start: Flow: Grant allies +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0180": {
+    "name": "Embrace the Current",
+    "effect": "When you play a spell, gain 1 spell mana.",
+    "rarity": "Rare"
+  },
+  "P0181": {
+    "name": "Call the Tide",
+    "effect": "+1 Starting Mana.\nGame Start: Draw a spell.",
+    "rarity": "Epic"
+  },
+  "P0182": {
+    "name": "Embrace the Current II",
+    "effect": "When you play a spell, gain 1 spell mana. If it's your 4th spell this round, copy it with the same targets.",
+    "rarity": "Epic"
+  },
+  "P0183": {
+    "name": "Boon of the Ascended",
+    "effect": "Round End: Grant your strongest ally +1|+1 for each unit you've slain this round. Once you've slain 10+ units, Restore the Sun Disc.",
+    "rarity": "Rare"
+  },
+  "P0184": {
+    "name": "Shuriman Preservation",
+    "effect": "+1 Starting Mana.\nEnemies have -1|-0. Vulnerable enemies have -3|-0 instead.",
+    "rarity": "Epic"
+  },
+  "P0185": {
+    "name": "Boon of the Ascended II",
+    "effect": "Round End: Grant your strongest ally +2|+2 for each unit you've slain this round. Once you've slain 8+ units, Restore the Sun Disc.",
+    "rarity": "Epic"
+  },
+  "P0186": {
+    "name": "Harmony of the Wild",
+    "effect": "Each round, the first ally you play with a different subtype than other allies costs 1 less.",
+    "rarity": "Rare"
+  },
+  "P0187": {
+    "name": "Definitely Not Neeko",
+    "effect": "+1 Starting Mana.\nGame Start: For each ally in your deck, if it has a subtype, grant it Impact. Otherwise, it becomes a Shapeshifter.",
+    "rarity": "Epic"
+  },
+  "P0188": {
+    "name": "Harmony of the Wild II",
+    "effect": "Each round, the first ally you play with a different subtype than other allies costs 2 less.",
+    "rarity": "Epic"
+  },
+  "P0189": {
+    "name": "Survival of the Fittest",
+    "effect": "When an ally transforms, grant it +1|+1 and Impact.",
+    "rarity": "Rare"
+  },
+  "P0190": {
+    "name": "Most Dangerous Game",
+    "effect": "+1 Starting Mana.\nWhen you gain the attack token, create a Clever Camouflage in hand.",
+    "rarity": "Epic"
+  },
+  "P0191": {
+    "name": "Survival of the Fittest II",
+    "effect": "When an ally transforms, grant it +1|+1 and Impact. If it's the first time this round, summon an exact Ephemeral copy of it.",
+    "rarity": "Epic"
+  },
+  "P0192": {
+    "name": "Sweet Solitude",
+    "effect": "Round Start: Create a 0 cost Fleeting Time and Dedication in hand.",
+    "rarity": "Rare"
+  },
+  "P0193": {
+    "name": "I Made This",
+    "effect": "+1 Starting Mana.\nThe first time you play an ally or equipment that costs 4+ mana, Manifest an equipment and reduce its cost by 2.",
+    "rarity": "Epic"
+  },
+  "P0194": {
+    "name": "Sweet Solitude II",
+    "effect": "Round Start: Create a 0 cost Fleeting Time and Dedication in hand.\nThe first time you Forge each round, Forge again.",
+    "rarity": "Epic"
+  },
+  "P0195": {
+    "name": "Stronger Together",
+    "effect": "Round Start: If allies have 4+ unique keywords, grant allies +1|+1.",
+    "rarity": "Common"
+  },
+  "P0196": {
+    "name": "For the King!",
+    "effect": "+1 Starting Mana.\nRound End: If an ally died this round, grant your weakest ally +1|+1 and a random keyword that allies don't have.",
+    "rarity": "Epic"
+  },
+  "P0197": {
+    "name": "Stronger Together II",
+    "effect": "Round Start: If allies have 4+ unique keywords, grant allies +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0198": {
+    "name": "Abyssal Might",
+    "effect": "Lurking grants an extra +0|+1.",
+    "rarity": "Rare"
+  },
+  "P0199": {
+    "name": "Phantom Haul",
+    "effect": "+1 Starting Mana.\nRound Start: If you have the attack token, summon an Ephemeral Sharkling.",
+    "rarity": "Epic"
+  },
+  "P0200": {
+    "name": "Abyssal Might II",
+    "effect": "Lurking grants an extra +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0201": {
+    "name": "Collect Your Bounty",
+    "effect": "The first time you damage the enemy Nexus each round, the next card you play costs 1 less.",
+    "rarity": "Rare"
+  },
+  "P0202": {
+    "name": "Style On 'Em",
+    "effect": "+1 Starting Mana.\nWhen you play your third card each round, grant allies +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0203": {
+    "name": "Collect Your Bounty II",
+    "effect": "The first time you damage the enemy Nexus each round, the next card you play costs 3 less.",
+    "rarity": "Epic"
+  },
+  "P0204": {
+    "name": "Knuckle Up",
+    "effect": "After you spend 6+ mana each round, grant allies +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0205": {
+    "name": "Bet on Sett",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Coin in hand.",
+    "rarity": "Epic"
+  },
+  "P0206": {
+    "name": "Knuckle Up II",
+    "effect": "After you spend 6+ mana each round, grant allies +2|+2. \nAfter you spend 12+ mana each round, Rally.",
+    "rarity": "Epic"
+  },
+  "P0207": {
+    "name": "Savor the Screams",
+    "effect": "Round Start: Grant a random ally +1|+1 for each ally that died last round, as well as all their keywords.",
+    "rarity": "Rare"
+  },
+  "P0208": {
+    "name": "Come Out and Play",
+    "effect": "+1 Starting Mana.\nThresh costs 1 less for each ally that has died this game.",
+    "rarity": "Epic"
+  },
+  "P0209": {
+    "name": "Savor the Screams II",
+    "effect": "Round Start: Grant a random ally +1|+1 for each unit that died last round, as well as all their keywords.",
+    "rarity": "Epic"
+  },
+  "P0210": {
+    "name": "Blighted Blessing",
+    "effect": "The first time each round you target an ally with a single-target spell, copy it on your strongest ally.",
+    "rarity": "Rare"
+  },
+  "P0211": {
+    "name": "Gift of Corruption",
+    "effect": "+1 Starting Mana.\nRound Start: Reduce the cost of a spell in your deck by 1, then create an exact Fleeting copy of it in hand.",
+    "rarity": "Epic"
+  },
+  "P0212": {
+    "name": "Blighted Blessing II",
+    "effect": "When you target an ally with a single-target spell, copy it on your strongest ally.",
+    "rarity": "Epic"
+  },
+  "P0213": {
+    "name": "It must do something...",
+    "effect": "Round Start: If you have the attack token and fewer than 2 equipment in hand, create a Golden Spatula.",
+    "rarity": "Rare"
+  },
+  "P0214": {
+    "name": "Night Hunter",
+    "effect": "+1 Starting Mana.\n When an ally is equipped, give it Scout this round.",
+    "rarity": "Epic"
+  },
+  "P0215": {
+    "name": "It must do something... II",
+    "effect": "Round Start: If you have the attack token and fewer than 2 equipment in hand, create a Golden Spatula. Grant it a random keyword.",
+    "rarity": "Epic"
+  },
+  "P0216": {
+    "name": "I am Evil!",
+    "effect": "Round Start: Create a Darkness in hand or, if you have one, reduce its cost by 1 instead.",
+    "rarity": "Common"
+  },
+  "P0217": {
+    "name": "All Powerful!",
+    "effect": "+1 Starting Mana.\nYour Darkness accelerates to Burst.",
+    "rarity": "Epic"
+  },
+  "P0218": {
+    "name": "I am Evil! II",
+    "effect": "Round Start: Create a Darkness that costs 0 in hand.",
+    "rarity": "Epic"
+  },
+  "P0220": {
+    "name": "Overprepared",
+    "effect": "Game Start: Create a random equipment in hand. It costs 2 less.",
+    "rarity": "Common"
+  },
+  "P0221": {
+    "name": "Chilling Prophecy",
+    "effect": "Game Start: Summon a Frozen Thrall. Set its Countdown to 5.",
+    "rarity": "Rare"
+  },
+  "P0223": {
+    "name": "Memory Game",
+    "effect": "Round Start: Create in hand a Fleeting copy of the last non-fleeting card you played.",
+    "rarity": "Rare"
+  },
+  "P0224": {
+    "name": "The Craftsman's Favor",
+    "effect": "Round Start: Create a Fleeting Time and Dedication in hand.",
+    "rarity": "Rare"
+  },
+  "P0232": {
+    "name": "Ascendant Indignation",
+    "effect": "Round Start: Create a random Fleeting Countdown landmark in hand. When you summon a landmark with Countdown, advance it 2 rounds.",
+    "rarity": "Epic"
+  },
+  "P0234": {
+    "name": "Vestige of Helia",
+    "effect": "ALL spells cost 1 less. ALL units have SpellShield.",
+    "rarity": "Epic"
+  },
+  "P0315": {
+    "name": "What's Updraft?",
+    "effect": "When you play a cost reduced card, reduce the cost of the top card of your deck by 1.",
+    "rarity": "Common"
+  },
+  "P0316": {
+    "name": "Eye of the Storm",
+    "effect": "+1 Starting Mana.\nWhen you play a cost reduced card, grant the weakest ally +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0317": {
+    "name": "What's Updraft? II",
+    "effect": "When you play a cost reduced card, reduce the cost of the top 2 cards of your deck by 1.",
+    "rarity": "Epic"
+  },
+  "P0318": {
+    "name": "Joy Unbound",
+    "effect": "Each round, copy the first Fleeting unit or spell you play.",
+    "rarity": "Rare"
+  },
+  "P0319": {
+    "name": "Water Recycler",
+    "effect": "+1 Starting Mana.\nWhen you discard a card, create a copy of it in your deck and draw 1 Fleeting at next Round Start.",
+    "rarity": "Epic"
+  },
+  "P0320": {
+    "name": "Joy Unbound II",
+    "effect": "Each round, copy the first 2 Fleeting units or spells you play.",
+    "rarity": "Epic"
+  },
+  "P0321": {
+    "name": "Subterranean Thunder",
+    "effect": "When you slay a unit, summon a Sigil of the Storm.",
+    "rarity": "Rare"
+  },
+  "P0322": {
+    "name": "Sky Splitter",
+    "effect": "+1 Starting Mana.\nWhen you summon a Titanic ally, it strikes the weakest enemy.",
+    "rarity": "Epic"
+  },
+  "P0323": {
+    "name": "Subterranean Thunder II",
+    "effect": "When you slay a unit, summon 2 Sigil of the Storm.",
+    "rarity": "Epic"
+  },
+  "P0324": {
+    "name": "Urumi Shield",
+    "effect": "When you play a spell, heal your Nexus 1. If it was elemental, heal it 2 instead.",
+    "rarity": "Common"
+  },
+  "P0325": {
+    "name": "Mystic Meditation",
+    "effect": "Round Start: Reduce the cost of spells in hand by 1.",
+    "rarity": "Rare"
+  },
+  "P0326": {
+    "name": "Elemental Winds",
+    "effect": "Your spells and skills deal 2 extra damage.",
+    "rarity": "Epic"
+  },
+  "P0327": {
+    "name": "Titanic Wake",
+    "effect": "When you summon a unit with 8 attack, health, or cost, grant it +8|+8.",
+    "rarity": "Rare"
+  },
+  "P0329": {
+    "name": "Astral Radiance",
+    "effect": "When you play a created card, reduce the cost of allied champions everywhere by 1. When you play a champion, level them up. You're welcome.",
+    "rarity": "Epic"
+  },
+  "P0330": {
+    "name": "Cosmic Creator",
+    "effect": "+1 Starting Mana.\nI graciously bestow a Rare or Epic item upon all your created cards.",
+    "rarity": "Epic"
+  },
+  "P0331": {
+    "name": "Astral Radiance II",
+    "effect": "When you play a created card, reduce the cost of allied champions everywhere by 2. When you play a champion, level them up. You're welcome.",
+    "rarity": "Legendary"
+  },
+  "P0332": {
+    "name": "Breath of Light",
+    "effect": "When you play a unit, double its stats. If it's Aurelion Sol, The Skies Descend upon all your pathetic enemies.",
+    "rarity": "Legendary"
+  },
+  "P0345": {
+    "name": "Shared Blessings",
+    "effect": "When you give or grant stats to an ally in play, grant a random ally in hand +1|+0 (or the top ally of your deck if there is none).",
+    "rarity": "Rare"
+  },
+  "P0346": {
+    "name": "Divine Intervention",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Blessing of Targon in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0347": {
+    "name": "Shared Blessings II",
+    "effect": "When you give or grant stats to an ally in play, grant a random ally in hand the same amount of stats (or the top ally of your deck if there is none).",
+    "rarity": "Epic"
+  },
+  "P0348": {
+    "name": "Three Sugars",
+    "effect": "When you summon a created ally, grant it +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0349": {
+    "name": "Found Friends",
+    "effect": "+1 Starting Mana.\nGame Start and when you play a card with base cost 4+: Plant a Mysterious Portal in the top 4 cards of your deck.",
+    "rarity": "Epic"
+  },
+  "P0350": {
+    "name": "Six Sugars",
+    "effect": "When you summon a created ally, grant it +3|+1.",
+    "rarity": "Epic"
+  },
+  "P0354": {
+    "name": "Dragon Breath",
+    "effect": "When you summon a Dragon, it deals 3 to the weakest enemy.",
+    "rarity": "Rare"
+  },
+  "P0355": {
+    "name": "Fury of the Brood",
+    "effect": "+1 Starting Mana.\nAll allied Dragons have Fury.\nYour Fury buffs are granted to all Dragon allies in play and in hand.",
+    "rarity": "Epic"
+  },
+  "P0356": {
+    "name": "Dragon Breath II",
+    "effect": "When you summon a Dragon, it strikes the weakest enemy.",
+    "rarity": "Epic"
+  },
+  "P0360": {
+    "name": "Dragonsire",
+    "effect": "Allies with base cost 6+ cost 1 less.",
+    "rarity": "Rare"
+  },
+  "P0361": {
+    "name": "Aspect of the Dragon",
+    "effect": "+1 Starting Mana.\nWhen you play a base 6+ cost ally play a random Dragon Boon on it.",
+    "rarity": "Epic"
+  },
+  "P0362": {
+    "name": "Dragonsire II",
+    "effect": "Allies with base cost 6+ cost 2 less.",
+    "rarity": "Epic"
+  },
+  "P0363": {
+    "name": "Twice Slain",
+    "effect": "Round Start: If you have the attack token, create a 2 cost Indestructible in hand or if you have one, reduce its cost by 1.",
+    "rarity": "Rare"
+  },
+  "P0364": {
+    "name": "Thrice Born",
+    "effect": "+1 Starting Mana.\nWhen you revive an ally, grant it +2|+0 and Overwhelm.",
+    "rarity": "Epic"
+  },
+  "P0365": {
+    "name": "Twice Slain II",
+    "effect": "Round Start: Create a 2 cost Indestructible in hand or if you have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0366": {
+    "name": "Bound Wings",
+    "effect": "When you target an enemy, Curse it with Shackles.",
+    "rarity": "Rare"
+  },
+  "P0367": {
+    "name": "Crushing Guilt",
+    "effect": "+1 Starting Mana.\nRound End: Deal 2 to Cursed enemies and 1 to the enemy Nexus for each Curse in their hand.",
+    "rarity": "Epic"
+  },
+  "P0368": {
+    "name": "Bound Wings II",
+    "effect": "Increase the cost of enemy Curses everywhere by 1.\nWhen you target an enemy, Curse it with Shackles.",
+    "rarity": "Epic"
+  },
+  "P0376": {
+    "name": "Undying Legion",
+    "effect": "The first time an ally dies each round, revive it.",
+    "rarity": "Legendary"
+  },
+  "P0377": {
+    "name": "Phantom Pranks",
+    "effect": "When an ally dies, deal 1 to the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "P0381": {
+    "name": "Unlimited Power",
+    "effect": "Your first spell each round costs 10 less.",
+    "rarity": "Legendary"
+  },
+  "P0383": {
+    "name": "Woosh!",
+    "effect": "Game Start: Summon a Vastayan Disciple.",
+    "rarity": "Common"
+  },
+  "P0384": {
+    "name": "Supple Stone",
+    "effect": "Each round, the first time you play a landmark, refill mana equal to its cost.",
+    "rarity": "Rare"
+  },
+  "P0386": {
+    "name": "Phalanx",
+    "effect": "When you target an ally, give it Barrier this round.",
+    "rarity": "Rare"
+  },
+  "P0387": {
+    "name": "Survey Corp",
+    "effect": "Game Start: Summon a Greenglade Lookout.",
+    "rarity": "Rare"
+  },
+  "P0388": {
+    "name": "Haunting Hall",
+    "effect": "Allies have Hallowed.",
+    "rarity": "Common"
+  },
+  "P0389": {
+    "name": "Armed To The Teeth",
+    "effect": "Allies with Equipment or attachments have +2|+2.",
+    "rarity": "Rare"
+  },
+  "P0398": {
+    "name": "Glory of the Sands II",
+    "effect": "Game Start: Summon a Buried Sun Disc. Advance it 1 round whenever you summon a unit or landmark.\nWhen you Restore the Sun Disc, refill your mana.",
+    "rarity": "Epic"
+  },
+  "P0399": {
+    "name": "Glory of the Sands",
+    "effect": "Game Start: Summon a Buried Sun Disc. Advance it 1 round whenever you summon a unit.",
+    "rarity": "Common"
+  },
+  "P0400": {
+    "name": "Emperor's Assault",
+    "effect": "+1 Starting Mana.\nEach round, when you summon your second unit, grant allies +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0401": {
+    "name": "Technological Leap II",
+    "effect": "Allies with Augment have +1|+1. Your Augments grant an additional +0|+1.",
+    "rarity": "Epic"
+  },
+  "P0402": {
+    "name": "Technological Leap",
+    "effect": "Allies with Augment have +1|+1.",
+    "rarity": "Rare"
+  },
+  "P0403": {
+    "name": "March of the Machines",
+    "effect": "+1 Starting Mana.\nWhen you summon a created unit, grant it Augment.",
+    "rarity": "Epic"
+  },
+  "P0404": {
+    "name": "Beyond the Mists",
+    "effect": "Each round, the first time you slay an ally, summon an Encroaching Mist.",
+    "rarity": "Rare"
+  },
+  "P0405": {
+    "name": "Harrowed Path",
+    "effect": "+1 Starting mana. \nWhen an ally with 4+ power dies, reduce the cost of all 4+ power allies in hand by 1.",
+    "rarity": "Epic"
+  },
+  "P0406": {
+    "name": "Beyond the Mists II",
+    "effect": "Each round, the first time you slay an ally, and the first time you slay an enemy, summon an Encroaching Mist.",
+    "rarity": "Epic"
+  },
+  "P0407": {
+    "name": "Hyper Charge II",
+    "effect": "When you play a 6+ cost spell, reduce the cost of non-spells in your hand by 1, then give allies +1|+0 and a random keyword this round.",
+    "rarity": "Epic"
+  },
+  "P0408": {
+    "name": "Hyper Charge",
+    "effect": "When you play a 6+ cost spell, reduce the cost of non-spells in your hand by 1.",
+    "rarity": "Rare"
+  },
+  "P0409": {
+    "name": "Unstable State",
+    "effect": "+1 Starting Mana. Round Start: Create a Hextech Anomaly in hand if you don't already have one you created this way.",
+    "rarity": "Epic"
+  },
+  "P0410": {
+    "name": "Crush the Weak II",
+    "effect": "Your first three spells or Skills each round deal 1 extra damage for each 5 Health the enemy Nexus is missing.",
+    "rarity": "Epic"
+  },
+  "P0411": {
+    "name": "Collateral Damage",
+    "effect": "+1 Starting Mana.\nWhen a unit dies, deal 1 to the enemy nexus.",
+    "rarity": "Epic"
+  },
+  "P0412": {
+    "name": "Crush the Weak",
+    "effect": "Your first spell or Skill each round deals 1 extra damage for each 5 Health the enemy Nexus is missing.",
+    "rarity": "Rare"
+  },
+  "P0413": {
+    "name": "Caught In My Trap II",
+    "effect": "Your traps deal triple damage.",
+    "rarity": "Epic"
+  },
+  "P0414": {
+    "name": "On the Case",
+    "effect": "+1 Starting Mana.\nWhen an ally is summoned or attacks, plant a Flashbomb Trap in the top 8 cards of the enemy deck.",
+    "rarity": "Epic"
+  },
+  "P0415": {
+    "name": "Caught In My Trap",
+    "effect": "Your traps deal double damage.",
+    "rarity": "Rare"
+  },
+  "P0416": {
+    "name": "Light Guides Us II",
+    "effect": "When an ally is targeted or supported, grant it Spirit and Impact.",
+    "rarity": "Epic"
+  },
+  "P0417": {
+    "name": "Sweet Dreams",
+    "effect": "When you summon a unit without playing it, grant it Spirit.",
+    "rarity": "Rare"
+  },
+  "P0418": {
+    "name": "Psychological Warfare",
+    "effect": "+1 Starting Mana.\nYour spells and Skills damage enemies in the form of Gloom.",
+    "rarity": "Epic"
+  },
+  "P0419": {
+    "name": "Sweet Dreams II",
+    "effect": "When you summon a unit without playing it, grant it Spirit twice.",
+    "rarity": "Epic"
+  },
+  "P0420": {
+    "name": "Looming Darkness",
+    "effect": "Round Start: If you have the attack token, Boost all enemies.",
+    "rarity": "Rare"
+  },
+  "P0421": {
+    "name": "Inspiring Presence",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Prismatic Barrier in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0422": {
+    "name": "Looming Darkness II",
+    "effect": "Round Start: Boost all enemies.",
+    "rarity": "Epic"
+  },
+  "P0423": {
+    "name": "Too Sleepy",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Blooming Bud in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0424": {
+    "name": "Light Guides Us",
+    "effect": "When an ally is targeted or supported, grant it Spirit.",
+    "rarity": "Rare"
+  },
+  "P0432": {
+    "name": "Share My Torment",
+    "effect": "When you Curse an enemy, grant allies +1|+0.",
+    "rarity": "Legendary"
+  },
+  "P0434": {
+    "name": "Guns Blazing",
+    "effect": "While in combat, your spells and Skills deal 4 extra damage.",
+    "rarity": "Legendary"
+  },
+  "P0435": {
+    "name": "Military Training",
+    "effect": "When an ally attacks, grant allies with the same name everywhere +1|+0.",
+    "rarity": "Rare"
+  },
+  "P0436": {
+    "name": "Reinforce the Formation",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Conscription in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0438": {
+    "name": "Military Training II",
+    "effect": "When an ally attacks, grant allies with the same name everywhere +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0439": {
+    "name": "The Hand of Noxus",
+    "effect": "When allies attack, summon a random Noxian ally with cost equal to your mana gems.",
+    "rarity": "Legendary"
+  },
+  "P0440": {
+    "name": "Throw Another Rock!",
+    "effect": "When an ally attacks, it plays Threaded Volley. Your spells and Skills deal 1 extra damage for each allied Landmark.",
+    "rarity": "Legendary"
+  },
+  "P0441": {
+    "name": "SCIENCE!!! II",
+    "effect": "Tech allies in hand and in play have a random upgrade from an improved pool of upgrades for each time you've spent 6+ mana on spells.",
+    "rarity": "Epic"
+  },
+  "P0442": {
+    "name": "Pursuit of Progress",
+    "effect": "+1 Starting Mana. When you summon a unit, refill one spell mana.",
+    "rarity": "Epic"
+  },
+  "P0443": {
+    "name": "SCIENCE!",
+    "effect": "Tech allies in hand and in play have a random upgrade for each time you've spent 6+ mana on spells.",
+    "rarity": "Rare"
+  },
+  "P0444": {
+    "name": "Get Jinxed!",
+    "effect": "Your spells and Skills deal double damage.",
+    "rarity": "Legendary"
+  },
+  "P0445": {
+    "name": "Purge With Silver",
+    "effect": "When an ally attacks, give it +4|+0 this round.",
+    "rarity": "Legendary"
+  },
+  "P0446": {
+    "name": "Eternal Hunger II",
+    "effect": "Allies have +1|+0 for every 5 times you've dealt damage this game.",
+    "rarity": "Epic"
+  },
+  "P0447": {
+    "name": "Eternal Hunger",
+    "effect": "Allies have +1|+0 for every 7 times you've dealt damage this game.",
+    "rarity": "Rare"
+  },
+  "P0448": {
+    "name": "Primal Howl",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Blood Hunt in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0449": {
+    "name": "Gift of Avarosa",
+    "effect": "When you decrease an enemy's power, randomly distribute that much power among allies in hand.",
+    "rarity": "Legendary"
+  },
+  "P0450": {
+    "name": "Last Dance",
+    "effect": "Game Start: Summon 4 Ghastly Bands and Rally.",
+    "rarity": "Legendary"
+  },
+  "P0452": {
+    "name": "Surprise Summoning",
+    "effect": "Your portals summon level 2 champions.",
+    "rarity": "Legendary"
+  },
+  "P0453": {
+    "name": "Future Firepower",
+    "effect": "When you see a unit in a Prediction, double its stats.",
+    "rarity": "Legendary"
+  },
+  "P0454": {
+    "name": "Wield The abyss",
+    "effect": "Round Start: Create a Second Skin in hand. When you target an ally with Second Skin, give it Kai'Sa's keywords this round.",
+    "rarity": "Legendary"
+  },
+  "P0455": {
+    "name": "Darkin Awakened",
+    "effect": "When you summon or transform a Darkin, double its stats.",
+    "rarity": "Legendary"
+  },
+  "P0456": {
+    "name": "Doom of All",
+    "effect": "When you summon a Titanic ally, grant it +2|+2 for each stack of Sigil of the Storm.",
+    "rarity": "Legendary"
+  },
+  "P0457": {
+    "name": "The Power Of Friendship!",
+    "effect": "Round Start: Grow all allies to the Strongest ally's stats this round.",
+    "rarity": "Legendary"
+  },
+  "P0460": {
+    "name": "Beautiful and Brutal",
+    "effect": "When you gain the attack token, give allies +4|+0 this round.",
+    "rarity": "Legendary"
+  },
+  "P0461": {
+    "name": "Pop Blossom!",
+    "effect": "When allies attack, deal 1 to all enemies and the enemy Nexus. Increased by 1 for each attacking subtyped ally.",
+    "rarity": "Legendary"
+  },
+  "P0465": {
+    "name": "Everything is Misery",
+    "effect": "When an enemy dies outside of combat, grant other enemies Gloom.",
+    "rarity": "Legendary"
+  },
+  "P0466": {
+    "name": "Explosive Finale",
+    "effect": "When an enemy dies outside of combat, deal 4 to the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "P0467": {
+    "name": "Lady of Light",
+    "effect": "Each round, the first time you attack, refill 1 mana for each attacking ally and draw a spell.",
+    "rarity": "Legendary"
+  },
+  "P0468": {
+    "name": "Dreamwoven Spirits",
+    "effect": "Each round, the first time you play a unit, summon an Ephemeral copy of it attacking.",
+    "rarity": "Legendary"
+  },
+  "P0470": {
+    "name": "All Will Serve",
+    "effect": "When you summon an Encroaching Mist, grant allies Everywhere +1|+0.",
+    "rarity": "Legendary"
+  },
+  "P0471": {
+    "name": "Demonic Ascension",
+    "effect": "When you damage an enemy with a spell or Skill, deal the same amount to all other enemies as well.",
+    "rarity": "Legendary"
+  },
+  "P0473": {
+    "name": "Typhoon",
+    "effect": "Round End: Recall Stunned enemies.",
+    "rarity": "Legendary"
+  },
+  "P0474": {
+    "name": "Voidtouched II",
+    "effect": "+2 Starting Mana. Allies with 3+ positive keywords have +2|+2, and allies with 6+ positive keywords have +4|+4.",
+    "rarity": "Epic"
+  },
+  "P0475": {
+    "name": "Treacherous Terrain",
+    "effect": "Each round, the first time the Foe summons a unit, Frostbite it.",
+    "rarity": "Rare"
+  },
+  "P0479": {
+    "name": "Death From Everywhere",
+    "effect": "Your spells everywhere have Lurk.\nWhen a card Lurks, if it's a follower, summon it attacking; otherwise, draw it.",
+    "rarity": "Legendary"
+  },
+  "P0485": {
+    "name": "Misbegotten Creation",
+    "effect": "The player's created cards cost 3 more.",
+    "rarity": "Legendary"
+  },
+  "P0494": {
+    "name": "Hextech Infusion",
+    "effect": "After you play a 6+ cost spell, deal 10 to a random enemy or the enemy Nexus if there is none.",
+    "rarity": "Legendary"
+  },
+  "P0509": {
+    "name": "Perfect Aim",
+    "effect": "Round Start: Create an Ace in the Hole in hand if you don't have one. When one of your traps activates, reduce its cost by 1.",
+    "rarity": "Legendary"
+  },
+  "P0510": {
+    "name": "We run these streets",
+    "effect": "When you play a card, grant allies in hand +1|+0.",
+    "rarity": "Legendary"
+  },
+  "P0529": {
+    "name": "Night's Kiss",
+    "effect": "When an allied Husk grants stats to an ally, it grants double the amount.",
+    "rarity": "Legendary"
+  },
+  "P0530": {
+    "name": "Spirit's Blessing II",
+    "effect": "When you summon or Recall an ally, grant it Spirit.",
+    "rarity": "Epic"
+  },
+  "P0531": {
+    "name": "Whispers From Past Lives",
+    "effect": "+1 Starting Mana.\nUnits keep permanent stat buffs and keywords when recalled.\nWhen you Recall an ally, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0532": {
+    "name": "Spirit's Blessing",
+    "effect": "When you Recall an ally, grant it Spirit.",
+    "rarity": "Rare"
+  },
+  "P0535": {
+    "name": "Eureka!!!!",
+    "effect": "Tech allies in hand and in play start the game with 3 random improved upgrades.\nGame Start: Summon a Mk0: Windup Shredder.",
+    "rarity": "Legendary"
+  },
+  "P0540": {
+    "name": "Biggledust Sprinkle",
+    "effect": "When you summon a created ally, grant it +1|+1.",
+    "rarity": "Common"
+  },
+  "P0547": {
+    "name": "Parting Gift",
+    "effect": "When you Recall an ally, it Strikes the enemy Nexus.",
+    "rarity": "Legendary"
+  },
+  "P0559": {
+    "name": "Nowhere Is Safe II",
+    "effect": "Round End: Terrify 1 for each time you've damaged the enemy Nexus this round.",
+    "rarity": "Epic"
+  },
+  "P0560": {
+    "name": "They Are Close",
+    "effect": "+1 Starting Mana.\nGame Start: Plant 3 copies of random followers from your deck in the enemy deck as Nightmares.",
+    "rarity": "Epic"
+  },
+  "P0561": {
+    "name": "Nowhere Is Safe",
+    "effect": "Round End: Terrify 1 for each time an ally struck the enemy Nexus this round.",
+    "rarity": "Rare"
+  },
+  "P0562": {
+    "name": "Power Surge",
+    "effect": "When you play a created spell or unit, copy it.",
+    "rarity": "Legendary"
+  },
+  "P0563": {
+    "name": "Bountiful Harvest",
+    "effect": "When you Terrify, grant enemies Gloom and grant a random ally 2 Spirit.",
+    "rarity": "Legendary"
+  },
+  "P0568": {
+    "name": "Out of my way!",
+    "effect": "When you attack with 10+ total Power, kill the strongest backrow enemy.",
+    "rarity": "Legendary"
+  },
+  "P0570": {
+    "name": "Wounded Prey",
+    "effect": "When an enemy with 2+ Health is summoned, deal 1 to it.",
+    "rarity": "Common"
+  },
+  "P0571": {
+    "name": "Eternal Hunger III",
+    "effect": "Allies have +1|+0 for every 3 times you've dealt damage this game. \nWhen an ally kills a unit, heal it fully and grant it +0|+3 and Impact.",
+    "rarity": "Legendary"
+  },
+  "P0584": {
+    "name": "Sacrifice for Progress",
+    "effect": "When you kill a unit with a spell, deal 1 to all enemies and the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "P0585": {
+    "name": "Sacrifice for Progress II",
+    "effect": "When you kill a unit with a spell, deal 2 to all enemies and the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "P0586": {
+    "name": "Strength & Strategy",
+    "effect": "+1 Starting Mana.\nWhen you play a damaging spell, increase the damage dealt by other copies of it everywhere by 1.",
+    "rarity": "Epic"
+  },
+  "P0599": {
+    "name": "Soul's Reflection",
+    "effect": "When you play a spell, create a Fleeting copy of it in hand, once per spell each round.",
+    "rarity": "Legendary"
+  },
+  "P0601": {
+    "name": "Day of Judgment",
+    "effect": "When you play a 5+ power ally, it deals 3 to all enemies. If it's a 10+ power Champion, it strikes all enemies instead.",
+    "rarity": "Legendary"
+  },
+  "P0603": {
+    "name": "Souls of Dragons",
+    "effect": "Your Dragon Boons are replaced with Dragon Souls.",
+    "rarity": "Legendary"
+  },
+  "P0604": {
+    "name": "Early Bird",
+    "effect": "Game Start: Summon the weakest follower from your deck.",
+    "rarity": "Rare"
+  },
+  "P0617": {
+    "name": "Soul Reclamation",
+    "effect": "When you slay a unit, reduce the cost of every card in your hand by 1 (to a minimum cost of 1).\nWhen you Restore the Sun Disc, grant allies everywhere +5|+5.",
+    "rarity": "Legendary"
+  },
+  "P0618": {
+    "name": "Aspect of the Sun",
+    "effect": "Whenever an ally's Daybreak is activated, activate it again.",
+    "rarity": "Legendary"
+  },
+  "P0620": {
+    "name": "The Endless March",
+    "effect": "+1 Starting Mana\nUntil you're Deep, when you draw a card, Toss 1.\nGame Start: Toss until your deck has 40 cards.",
+    "rarity": "Epic"
+  },
+  "P0621": {
+    "name": "Echoes From the Deep II",
+    "effect": "Deep gives an additional +1|+1 for every 5 cards you've drawn or Tossed.",
+    "rarity": "Epic"
+  },
+  "P0622": {
+    "name": "Echoes From the Deep",
+    "effect": "Deep gives an additional +1|+1 for every 10 cards you've drawn or Tossed.",
+    "rarity": "Rare"
+  },
+  "P0624": {
+    "name": "Rising Tides",
+    "effect": "Each round, the first time you draw or Toss a unit with cost less than or equal to your mana gems, create a copy in play.",
+    "rarity": "Legendary"
+  },
+  "P0625": {
+    "name": "Fortifications",
+    "effect": "Your Nexus is Tough.",
+    "rarity": "Rare"
+  },
+  "P0639": {
+    "name": "Eternal Radiance",
+    "effect": "When allies attack, create a Final Spark in hand.\nYour damaging spells and Skills deal 1 extra damage for each 6 mana you've spent on spells this game.",
+    "rarity": "Legendary"
+  },
+  "P0641": {
+    "name": "Hehehe",
+    "effect": "+1 Starting Mana.\nWhen you play a Stolen card, or a Stolen ally strikes the enemy Nexus, plant 3 Poison Puffcaps in the enemy deck.",
+    "rarity": "Epic"
+  },
+  "P0642": {
+    "name": "I'll Take That Too",
+    "effect": "When one of your traps activates, create an exact Fleeting copy of the trapped card in hand and reduce its cost by twice the number of traps on it.",
+    "rarity": "Epic"
+  },
+  "P0643": {
+    "name": "I'll Take That",
+    "effect": "When one of your traps activates, create an exact Fleeting copy of the trapped card in hand and reduce its cost by 2.",
+    "rarity": "Rare"
+  },
+  "P0656": {
+    "name": "Bloodsworn Pact",
+    "effect": "When you summon an ally, double its stats this round.\nWhen you play Call to Arms, Rally.",
+    "rarity": "Legendary"
+  },
+  "P0657": {
+    "name": "Warlord's Pledge",
+    "effect": "Round Start: If you have the attack token, create a Call to Arms in hand. If you already have one, reduce its cost by 2.",
+    "rarity": "Rare"
+  },
+  "P0658": {
+    "name": "Bloodlust",
+    "effect": "+1 Starting Mana\nWhen allies attack, grant allies in your deck +1|+1.",
+    "rarity": "Epic"
+  },
+  "P0659": {
+    "name": "Warlord's Pledge II",
+    "effect": "Round Start: Create a Call to Arms in hand. If you already have one, reduce its cost by 2.",
+    "rarity": "Epic"
+  },
+  "P0666": {
+    "name": "Going Rogue II",
+    "effect": "Your Countdown completion effects activate twice.\nWhen an allied landmark counts down, give allies +1|+0 this round.",
+    "rarity": "Epic"
+  },
+  "P0667": {
+    "name": "Sentinel Business",
+    "effect": "+1 Starting Mana.\nGame Start: Summon a Warlord's Palace.",
+    "rarity": "Epic"
+  },
+  "P0668": {
+    "name": "Absolution",
+    "effect": "When an allied Warlord's Palace is destroyed, steal a mana gem.\nWhen an allied CardRef is destroyed, revive the strongest dead non-Ephemeral ally.",
+    "rarity": "Legendary"
+  },
+  "P0669": {
+    "name": "Going Rogue",
+    "effect": "When an allied landmark counts down, give allies +1|+0 this round.",
+    "rarity": "Rare"
+  },
+  "P0682": {
+    "name": "Gemcrafting",
+    "effect": "When you play a spell, grant a random ally in hand +1|+1.",
+    "rarity": "Common"
+  },
+  "P0683": {
+    "name": "Perfection",
+    "effect": "When you damage an enemy or the enemy Nexus, grow that damage to 4.",
+    "rarity": "Epic"
+  },
+  "P0688": {
+    "name": "Boarding Party",
+    "effect": "When allies attack,  deal 1 to battling enemies and the enemy Nexus.",
+    "rarity": "Common"
+  },
+  "P0689": {
+    "name": "Get Swole",
+    "effect": "When you increase an ally's stats with a spell, increase them by 2 more.",
+    "rarity": "Rare"
+  },
+  "P0690": {
+    "name": "Wild Card",
+    "effect": "When you play your third card each round, create a Wild Card in hand.",
+    "rarity": "Rare"
+  },
+  "P0691": {
+    "name": "Wild Card II",
+    "effect": "When you play your third card each round, create a 1 cost Wild Card in hand.",
+    "rarity": "Epic"
+  },
+  "P0692": {
+    "name": "Luck of the Draw",
+    "effect": "+1 Starting Mana.\nCards you draw after the first each round cost 1 less this round.",
+    "rarity": "Epic"
+  },
+  "P0693": {
+    "name": "Destiny",
+    "effect": "Your Destiny Cards are replaced with improved versions: CardRef, CardRef, and CardRef.",
+    "rarity": "Legendary"
+  },
+  "P0695": {
+    "name": "Pilfered Plans",
+    "effect": "Game Start: Draw a random card from the enemy hand and reduce its cost to 0.",
+    "rarity": "Rare"
+  },
+  "P0696": {
+    "name": "Hohohoho",
+    "effect": "When the Foe draws a card with 5+ traps on it, grant allies +1|+1 and the Foe discards a random card and draws 1.",
+    "rarity": "Legendary"
+  },
+  "P0697": {
+    "name": "Hired Muscle",
+    "effect": "When you play a Coin with 5+ stacks, summon CardRef. If you already have a CardRef, create a CardRef in hand instead.",
+    "rarity": "Legendary"
+  },
+  "P0705": {
+    "name": "Death in 4 Acts",
+    "effect": "Your Skills and Spells deal 2 extra damage. Stunned enemies take quadruple damage.",
+    "rarity": "Legendary"
+  },
+  "P0724": {
+    "name": "Lingering Essence II",
+    "effect": "When you play a spell that costs 1 or more, summon a Fox-Fire with stats equal to the cost of the spell.",
+    "rarity": "Epic"
+  },
+  "P0725": {
+    "name": "Guided Spirits",
+    "effect": "+1 Starting Mana\nEphemeral allies have Challenger.",
+    "rarity": "Epic"
+  },
+  "P0726": {
+    "name": "Lingering Essence",
+    "effect": "When you play a spell that costs 1 or more, summon a Fox-Fire.",
+    "rarity": "Rare"
+  },
+  "P0727": {
+    "name": "Circle of Life",
+    "effect": "When an ally dies, refill 1 mana.",
+    "rarity": "Legendary"
+  },
+  "P0728": {
+    "name": "Throes of Passion",
+    "effect": "When you steal an enemy, give it Overwhelm and double its Power this round.",
+    "rarity": "Legendary"
+  },
+  "P0729": {
+    "name": "Be Mine II",
+    "effect": "When an ally strikes, create a 6 cost Beckoning Gaze in hand, or reduce its cost by 1 if you already have one.",
+    "rarity": "Epic"
+  },
+  "P0730": {
+    "name": "Temptation",
+    "effect": "+1 Starting Mana.\nStolen allies have +2|+0.",
+    "rarity": "Epic"
+  },
+  "P0731": {
+    "name": "Be Mine",
+    "effect": "When an ally strikes, create a Beckoning Gaze in hand, or reduce its cost by 1 if you already have one.",
+    "rarity": "Rare"
+  },
+  "P0732": {
+    "name": "Bathe in Blood",
+    "effect": "When an ally dies, grant allies in hand +0|+1.",
+    "rarity": "Rare"
+  },
+  "P0736": {
+    "name": "Spiritual Awakening",
+    "effect": "Ephemeral allies have +3|+3.",
+    "rarity": "Legendary"
+  },
+  "P0738": {
+    "name": "Dark Passage",
+    "effect": "When an ally dies, grant allied champions everywhere +1|+1.",
+    "rarity": "Legendary"
+  },
+  "P0740": {
+    "name": "Calm Before The Storm",
+    "effect": "Round Start: A random card in your hand becomes a Storm Conduit if you don't already have one. \nWhen you play a card, Gather Storm.",
+    "rarity": "Rare"
+  },
+  "P0741": {
+    "name": "Winds of Reflection",
+    "effect": "+1 Starting Mana.\nWhen you play a Champion, draw 1 and make it a Storm Conduit.",
+    "rarity": "Epic"
+  },
+  "P0742": {
+    "name": "Anointed by the Storm",
+    "effect": "When a card becomes a Storm Conduit, grant it a random Epic item.",
+    "rarity": "Legendary"
+  },
+  "P0743": {
+    "name": "Calm Before The Storm II",
+    "effect": "Round Start and when you play a Storm Conduit: A random card in your hand becomes a Storm Conduit if you don't already have one. \nWhen you play a card, Gather Storm.",
+    "rarity": "Epic"
+  },
+  "P0744": {
+    "name": "Mark of the Kindred I",
+    "effect": "Round Start: Mark a random enemy.\nWhen an ally dies, create a Beast's Frenzy in hand or, if you have one, reduce its cost by 1.",
+    "rarity": "Rare"
+  },
+  "P0745": {
+    "name": "Mark of the Kindred II",
+    "effect": "Round Start: Mark a random enemy.\nWhen ANY unit dies, create a Beast's Frenzy in hand or, if you have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P0746": {
+    "name": "Death's Approach",
+    "effect": "Round End: Reduce marked enemies' Health to 1.",
+    "rarity": "Legendary"
+  },
+  "P0747": {
+    "name": "Mounting Dread",
+    "effect": "+1 Starting Mana\nWhen a marked enemy dies, grant Ephemeral and champion allies everywhere +1|+0.",
+    "rarity": "Epic"
+  },
+  "P0763": {
+    "name": "Overkill",
+    "effect": "When one of your units or spells deals excess damage to an enemy, deal that much to another random backrow enemy.",
+    "rarity": "Rare"
+  },
+  "P0764": {
+    "name": "Crystallize",
+    "effect": "When enemies attack, Frostbite the strongest attacker.\nEnemies with 0 power take double damage.",
+    "rarity": "Legendary"
+  },
+  "P0765": {
+    "name": "Winter's Boon",
+    "effect": "When you play an Elemental spell or Skill, gain a temporary mana gem next round.",
+    "rarity": "Common"
+  },
+  "P0766": {
+    "name": "Glacial Overflow",
+    "effect": "+1 Starting Mana. If you're Enlightened, when you'd gain a mana gem, grant allies +1|+1 instead.",
+    "rarity": "Epic"
+  },
+  "P0767": {
+    "name": "Winter's Boon II",
+    "effect": "When you play an Elemental spell or Skill, gain an empty mana gem.",
+    "rarity": "Epic"
+  },
+  "P0788": {
+    "name": "Soul Hunt",
+    "effect": "Game Start: Summon a Warden's Prey.",
+    "rarity": "Rare"
+  },
+  "P0819": {
+    "name": "Complete the Cycle",
+    "effect": "When a champion or Ephemeral ally kills an enemy, refill your spell mana.",
+    "rarity": "Epic"
+  },
+  "P0821": {
+    "name": "Never Dull",
+    "effect": "When an ally strikes, grant it +1|+0.",
+    "rarity": "Common"
+  },
+  "P0830": {
+    "name": "Bet on Sett",
+    "effect": "Round Start: Create a Coin in hand.",
+    "rarity": "Common"
+  },
+  "P0840": {
+    "name": "Collateral Damage",
+    "effect": "When a unit dies, deal 1 to the enemy nexus.",
+    "rarity": "Rare"
+  },
+  "P0842": {
+    "name": "On the Case",
+    "effect": "When an ally is summoned or attacks, plant a Flashbomb Trap in the top 8 cards of the enemy deck.",
+    "rarity": "Common"
+  },
+  "P0846": {
+    "name": "Dark Child",
+    "effect": "Allied Skills activate an additional time.",
+    "rarity": "Legendary"
+  },
+  "P0857": {
+    "name": "Spirit Armor",
+    "effect": "When you summon an ally, grant it +0|+3.",
+    "rarity": "Rare"
+  },
+  "P0860": {
+    "name": "Puffcap Proliferation",
+    "effect": "When you damage the enemy Nexus, plant that many Poison Puffcaps in the enemy deck.",
+    "rarity": "Rare"
+  },
+  "P0862": {
+    "name": "The Taker's Bow",
+    "effect": "Attacking Ephemeral allies can't take damage or die.",
+    "rarity": "Epic"
+  },
+  "P0874": {
+    "name": "Apprehensive",
+    "effect": "When you summon an ally, Frostbite it.",
+    "rarity": "Common"
+  },
+  "P0887": {
+    "name": "Final Lesson",
+    "effect": "When you target an ally with a card, grant it stats equal to that card's cost.",
+    "rarity": "Legendary"
+  },
+  "P0888": {
+    "name": "Lesson Two",
+    "effect": "When you play a spell targeting only allies, animate it.",
+    "rarity": "Epic"
+  },
+  "P0889": {
+    "name": "Lesson One",
+    "effect": "Each round, the first time you play a spell targeting only allies, animate it.",
+    "rarity": "Rare"
+  },
+  "P0890": {
+    "name": "Fruits of Wisdom",
+    "effect": "+1 Starting Mana.\nEach round, the first time you play a spell, refill 1 spell mana.",
+    "rarity": "Epic"
+  },
+  "P0891": {
+    "name": "Secrets of the Spirits",
+    "effect": "When an Ephemeral ally gains stats, it gains twice that many instead.",
+    "rarity": "Legendary"
+  },
+  "P0896": {
+    "name": "Shurima's Legacy",
+    "effect": "Game Start: Create a Renekton and a CardRef in your deck, then grant all of CardRef's items to other champions in your deck and hand.",
+    "rarity": "Legendary"
+  },
+  "P0899": {
+    "name": "Emperor's Assault II",
+    "effect": "+2 Starting Mana.\nEach round, when you summon your second unit, grant allies +2|+2.",
+    "rarity": "Epic"
+  },
+  "P0900": {
+    "name": "Sandstone Scout",
+    "effect": "Game Start: Summon a Rock Hopper.",
+    "rarity": "Common"
+  },
+  "P0901": {
+    "name": "Call of the Brood",
+    "effect": "When allies attack, draw a unit. If it's a Dragon, summon it attacking.",
+    "rarity": "Legendary"
+  },
+  "P0907": {
+    "name": "Recurring Nightmare",
+    "effect": "Game Start: Plant 3 Vilemaws as CardRef in the enemy deck.\nWhen a Spider ally dies, plant a copy of it as a CardRef in the enemy deck.\nWhen you play a Spider, Terrify 1.",
+    "rarity": "Legendary"
+  },
+  "P0908": {
+    "name": "Adaptation",
+    "effect": "When you summon a champion, grant it two random keywords allies don't have.",
+    "rarity": "Common"
+  },
+  "P0910": {
+    "name": "Snaxplosion",
+    "effect": "When you play a Poro, create a random Special Snax in hand or reduce its cost by 1 if you already have one.\nEach game, when you play your tenth Snax, transform all enemies into random Poros.",
+    "rarity": "Legendary"
+  },
+  "P0931": {
+    "name": "Flourish",
+    "effect": "When you heal a damaged ally, grant it +1|+1.",
+    "rarity": "Common"
+  },
+  "P0932": {
+    "name": "Flourish II",
+    "effect": "When you heal a damaged ally, grant it +1|+1 for each point of healing (up to a max of +3|+3).",
+    "rarity": "Epic"
+  },
+  "P0933": {
+    "name": "The Stars Answer",
+    "effect": "Round Start: Create an Astral Diffusion in hand or reduce its cost by 2 if you already have one.",
+    "rarity": "Epic"
+  },
+  "P0935": {
+    "name": "Last Second Save",
+    "effect": "When an ally survives damage with exactly 1 health, fully heal it.",
+    "rarity": "Rare"
+  },
+  "P0943": {
+    "name": "Flourish III",
+    "effect": "When you heal a damaged ally, grant it +1|+1 for each point of healing.\nAfter every 6 points of healing, create a 0 cost Fleeting Falling Comet in hand.",
+    "rarity": "Legendary"
+  },
+  "P0950": {
+    "name": "Stance Mastery II",
+    "effect": "When you target an ally with Stance Swap grant them +1|+1. Each round, the first time you play a Stance Swap on an ally, it strikes the weakest enemy.",
+    "rarity": "Epic"
+  },
+  "P0951": {
+    "name": "Stance Mastery I",
+    "effect": "When you target an ally with Stance Swap, grant it +1|+1.",
+    "rarity": "Common"
+  },
+  "P0952": {
+    "name": "Focused Mind",
+    "effect": "+1 Starting Mana. Your Stance Swaps accelerate to Focus. \nWhen you gain the attack token, create a Stance Swap in hand.",
+    "rarity": "Epic"
+  },
+  "P0953": {
+    "name": "Yeti Magic",
+    "effect": "+1 Starting Mana.\nGame Start: Shuffle 5 Snowballs into your deck.",
+    "rarity": "Epic"
+  },
+  "P0954": {
+    "name": "Call of the Freljord",
+    "effect": "When you play a unit, grant allies in your deck +1|+0. If it's a Yeti or costs 5+, grant allies in your deck +1|+1 instead (if it's both, grant +2|+2).",
+    "rarity": "Common"
+  },
+  "P0955": {
+    "name": "Call of the Freljord II",
+    "effect": "When you play a unit, grant allies in your deck +1|+1. If it's a Yeti or costs 5+, grant allies in your deck +2|+2 instead (if it's both, grant +3|+3).",
+    "rarity": "Epic"
+  },
+  "P0956": {
+    "name": "Biggest Snowball Ever!",
+    "effect": "When an ally dies, grant stats equal to its Power to the top unit in your deck.\nEach round, the first time an allied Snowball dies while attacking, Rally.",
+    "rarity": "Legendary"
+  },
+  "P0995": {
+    "name": "Stance Mastery III",
+    "effect": "Your CardRef are replaced with Mastered Stance Swap. Your Mastered Stance Swap accelerate to Burst",
+    "rarity": "Legendary"
+  },
+  "P1018": {
+    "name": "Winds of Change",
+    "effect": "Round Start: If you don't have a Galesong Swallow, create a 1 cost Fleeting CardRef in hand.\nAllied Champions and Birds with 15+ Power have \"Attack: Updraft the strongest enemy.\"",
+    "rarity": "Legendary"
+  },
+  "P1019": {
+    "name": "Leap of Faith",
+    "effect": "Each round, the first time you Spawn, summon a Nagakabouros' Tentacle. This has a 3% chance to summon CardRef instead, increased each round.",
+    "rarity": "Legendary"
+  },
+  "P1020": {
+    "name": "Celestial Herald",
+    "effect": "+1 Starting Mana.\nWhen you Invoke or Manifest, grant allies +1|+0.",
+    "rarity": "Epic"
+  },
+  "P1021": {
+    "name": "More Sparkles! II",
+    "effect": "Adventure Start: Grant each Celestial card 2 random items for this adventure.",
+    "rarity": "Epic"
+  },
+  "P1022": {
+    "name": "Whoa, Cool Star Power!",
+    "effect": "Cards you Invoke or Manifest have their cost reduced by half their base cost, rounded up.",
+    "rarity": "Legendary"
+  },
+  "P1023": {
+    "name": "More Sparkles!",
+    "effect": "Adventure Start: Grant each Celestial card a random item for this adventure.",
+    "rarity": "Common"
+  },
+  "P1035": {
+    "name": "Devastating Charge",
+    "effect": "When Ephemeral allies attack, give attacking Ephemeral allies +1|+0 this round.",
+    "rarity": "Rare"
+  },
+  "P1036": {
+    "name": "Devastating Charge II",
+    "effect": "When Ephemeral allies attack, grant Ephemeral allies everywhere +1|+0.",
+    "rarity": "Epic"
+  },
+  "P1037": {
+    "name": "Onslaught of Shadows",
+    "effect": "+1 Starting Mana.\nRound Start: Create an Onslaught of Shadows in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P1038": {
+    "name": "Portal Jump",
+    "effect": "Your Slow Celestial spells accelerate to Fast.",
+    "rarity": "Rare"
+  },
+  "P1039": {
+    "name": "Celestial Herald II",
+    "effect": "+2 Starting Mana.\nWhen you Invoke or Manifest, grant allies +1|+1.",
+    "rarity": "Epic"
+  },
+  "P1040": {
+    "name": "Test of Spirit II",
+    "effect": "+2 Starting Mana.\nRound Start: Grant the weakest enemy Vulnerable and grant allied Tentacles everywhere +1|+1.",
+    "rarity": "Epic"
+  },
+  "P1041": {
+    "name": "Rampage",
+    "effect": "Each round, the first time you play a unit, summon an Ephemeral copy of it attacking.",
+    "rarity": "Legendary"
+  },
+  "P1051": {
+    "name": "Kinkou Tutelage II",
+    "effect": "When an ally gets Barrier, grant allies with Barrier +1|+0. \nWhen an ally is supported, grant it +0|+2. If it has Barrier, grant +2|+2 instead.",
+    "rarity": "Epic"
+  },
+  "P1052": {
+    "name": "Kinkou Tutelage",
+    "effect": "When an ally gets Barrier, grant allies with Barrier +1|+0.",
+    "rarity": "Rare"
+  },
+  "P1053": {
+    "name": "Watchful Eye",
+    "effect": "+1 Starting Mana.\nGame Start and when you play a non-Moral Support spell: Create a Moral Support in hand if you don't have one.",
+    "rarity": "Epic"
+  },
+  "P1054": {
+    "name": "Twilight Assault",
+    "effect": "Round Start: Create a Shadow Dash in hand if you don't have one.\nWhen an ally with Barrier strikes while blocking, it strikes the enemy Nexus.",
+    "rarity": "Legendary"
+  },
+  "P1055": {
+    "name": "Striking Lessons",
+    "effect": "Each round, the first time you target or support a non-Ephemeral ally, it strikes the weakest enemy.",
+    "rarity": "Rare"
+  },
+  "P1056": {
+    "name": "Elite Succession",
+    "effect": "Each round, the first time an ally dies, create a random Elite follower in hand. It costs 3 less.",
+    "rarity": "Rare"
+  },
+  "P1057": {
+    "name": "Decisive Strike",
+    "effect": "When you play a 5+ Power ally, it strikes the strongest enemy. If it was an Elite, give it +2|+0 this round. If it was a Champion, Silence the enemy this round.",
+    "rarity": "Legendary"
+  },
+  "P1059": {
+    "name": "Justice II",
+    "effect": "+2 Starting Mana.\nRound Start: Create a Single Combat in hand if you don't have one.\nWhen you play a Single Combat, grant allied Elites everywhere +1|+0.",
+    "rarity": "Epic"
+  },
+  "P1060": {
+    "name": "Eye of the Storm II",
+    "effect": "+2 Starting Mana.\nWhen you play a cost reduced card, grant the weakest ally +1|+1. If it’s a spell, grant +2|+2 instead.",
+    "rarity": "Epic"
+  },
+  "P1062": {
+    "name": "The Hunt Begins",
+    "effect": "Round Start: Mark a random enemy this round.\nWhen you slay a marked unit, grant allied champions everywhere +1|+1.",
+    "rarity": "Rare"
+  },
+  "P1063": {
+    "name": "Yet Always in the Shadow, the Hunter Lies",
+    "effect": "When you summon an ally, if it's the first one this round or you've slain 6+ marked units this game, it strikes the weakest marked enemy.",
+    "rarity": "Legendary"
+  },
+  "P1064": {
+    "name": "Hemomancy",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Hemomancy in hand if you don't have one.",
+    "rarity": "Epic"
+  },
+  "P1065": {
+    "name": "Crimson Rush II",
+    "effect": "When you play an ally, drain 1 from it.\nWhen an ally survives damage dealt by you, give it +2|+0 this round.",
+    "rarity": "Epic"
+  },
+  "P1066": {
+    "name": "Crimson Rush",
+    "effect": "When an ally survives damage dealt by you, give it +2|+0 this round.",
+    "rarity": "Rare"
+  },
+  "P1079": {
+    "name": "Hemoplague",
+    "effect": "When you deal damage to your Nexus, deal that much damage to the weakest enemy.\nWhen you attack, drain 1 from the enemy Nexus for each attacking ally.",
+    "rarity": "Legendary"
+  },
+  "P1080": {
+    "name": "I'M NOT TINY, YOU ARE!!!",
+    "effect": "Your Darkness have Overwhelm.\nWhen you slay an enemy unit with Darkness, grant your Darkness everywhere 1 extra damage and allied CardRef everywhere +1|+1.",
+    "rarity": "Legendary"
+  },
+  "P1081": {
+    "name": "Pocket Materializer",
+    "effect": "Round Start: If you've slain an enemy unit with a spell this game, summon an Ephemeral copy of a random Yordle follower from your deck.",
+    "rarity": "Rare"
+  },
+  "P1082": {
+    "name": "Endless Pain",
+    "effect": "Your Nexus and allies can't drop below 1 health from damage dealt by you.",
+    "rarity": "Rare"
+  },
+  "P1090": {
+    "name": "Terraformation",
+    "effect": "Round Start: If you don't have a landmark, summon a random landmark from your regions that costs less than or equal to your mana gems.",
+    "rarity": "Rare"
+  },
+  "P1091": {
+    "name": "Arcane Mastery",
+    "effect": "+1 Starting Mana. \nWhen you summon a landmark, create a Magus Codex in hand if you don't have one.",
+    "rarity": "Epic"
+  },
+  "P1092": {
+    "name": "Upstart Ascendent",
+    "effect": "When you destroy an allied landmark or mana gem, deal 3 to the strongest enemy or the enemy Nexus if there are none.",
+    "rarity": "Common"
+  },
+  "P1093": {
+    "name": "Rite of Ascension",
+    "effect": "Your Rites are replaced with Ascended Rites.\nWhen you Restore the Sun Disc, gain 10 mana gems and refill your mana.",
+    "rarity": "Legendary"
+  },
+  "P1094": {
+    "name": "Upstart Ascendent II",
+    "effect": "When you destroy an allied landmark or mana gem, deal 3 to the strongest enemy or the enemy Nexus if there are none. Once you've destroyed 8 of either, Restore the Sun Disc.",
+    "rarity": "Epic"
+  },
+  "P1105": {
+    "name": "Iceborn Subjugation II",
+    "effect": "When you play a spell or Skill, advance your lowest Countdown landmark 2 rounds.\nWhen you summon a Titanic unit, grant it a random keyword.",
+    "rarity": "Epic"
+  },
+  "P1106": {
+    "name": "Iceborn Subjugation",
+    "effect": "When you play a spell or Skill, advance your lowest Countdown landmark 2 rounds.",
+    "rarity": "Rare"
+  },
+  "P1107": {
+    "name": "Frost Gathers",
+    "effect": "+1 Starting Mana.\nRound Start: Create a Succumb to the Cold in hand. If you already have one, reduce its cost by 1.",
+    "rarity": "Epic"
+  },
+  "P1108": {
+    "name": "Winter is Coming",
+    "effect": "The first time you level up a Champion, summon CardRef.\nGame Start: Grant Frostguard Thralls two random Rare or Epic items.",
+    "rarity": "Legendary"
+  }
+}

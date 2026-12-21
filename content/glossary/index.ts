@@ -1,3 +1,7 @@
+import englishCards from "./en/cards.json";
+import englishKeywords from "./en/keywords.json";
+import englishItems from "./en/items.json";
+import englishRelics from "./en/relics.json";
 import items from "./items.generated.json";
 import generatedKeywords from "./keywords.generated.json";
 import { relics, relicThumbnail } from "./relics";
@@ -21,6 +25,18 @@ const manualItems: Record<string, { name: string; effect: string }> = {
     name: "필트오버의 보안관",
     effect:
       "소환 시 손에 필트오버의 보안관 1장을 생성합니다.\n생성 주문(비용 2 / 즉발 주문): 적 덱의 각 카드에 섬광탄 함정 하나를 설치합니다.",
+  },
+};
+
+const englishManualItems: Record<string, { name: string; effect: string }> = {
+  I0150: {
+    name: "Horrific Visage",
+    effect: "Play: Plant 2 copies of me as Nightmares in the enemy deck.",
+  },
+  The_Sheriff_of_Piltover: {
+    name: "The Sheriff of Piltover",
+    effect:
+      "When I'm summoned, create a The Sheriff of Piltover in hand.\nCreated spell (2 cost / Burst): Plant a Flashbomb Trap on each card in the enemy deck.",
   },
 };
 
@@ -93,10 +109,34 @@ const commonCards: Cards = {
   },
 };
 
+const englishCommonCardData: Record<string, { name: string; effect: string }> =
+  englishCards;
+const englishCommonCards: Cards = {
+  "Pow-Pow": { description: "2 cost / Burst\nDeal 3 to a unit." },
+  "Pow-Pows": { description: "2 cost / Burst\nDeal 3 to a unit." },
+};
+for (const entry of Object.values(commonCards)) {
+  const card = entry.id ? englishCommonCardData[entry.id] : undefined;
+  if (entry.id && card) {
+    englishCommonCards[card.name] = { id: entry.id, description: card.effect };
+  }
+}
+for (const plural of [
+  "Poison Puffcap",
+  "Flashbomb Trap",
+  "Hex Core Upgrade",
+  "Tentacle",
+]) {
+  if (englishCommonCards[plural]) {
+    englishCommonCards[plural + "s"] = englishCommonCards[plural];
+  }
+}
+
 export function createGlossary(
   cards: Cards = {},
   aliases: Record<string, string> = {},
   powers: readonly Power[] = [],
+  english = false,
 ) {
   const entries = new Map<string, Entry>();
   // 별자리 능력은 가장 먼저 넣어 이름이 겹치는 키워드·아이템·유물·카드가 우선하도록 한다.
@@ -110,13 +150,22 @@ export function createGlossary(
       src: "/lor/powers/" + id + ".webp",
     });
   }
-  for (const [name, description] of Object.entries(generatedKeywords)) {
+  for (const [name, description] of Object.entries(
+    english ? englishKeywords : generatedKeywords,
+  )) {
     entries.set(name, { kind: "keyword", name, description });
   }
-  for (const [id, { name, effect }] of Object.entries({
-    ...manualItems,
-    ...items,
-  })) {
+  for (const [id, { name, effect }] of Object.entries(
+    english
+      ? {
+          ...englishManualItems,
+          ...englishItems,
+        }
+      : {
+          ...manualItems,
+          ...items,
+        },
+  )) {
     entries.set(name, {
       kind: "item",
       name,
@@ -124,7 +173,9 @@ export function createGlossary(
       src: "/lor/items/" + id + ".png",
     });
   }
-  for (const [id, { name, effect }] of Object.entries(relics)) {
+  for (const [id, { name, effect }] of Object.entries(
+    english ? englishRelics : relics,
+  )) {
     entries.set(name, {
       kind: "relic",
       id,
@@ -134,7 +185,7 @@ export function createGlossary(
     });
   }
   for (const [name, { id, description }] of Object.entries({
-    ...commonCards,
+    ...(english ? englishCommonCards : commonCards),
     ...cards,
   })) {
     entries.set(
@@ -144,7 +195,7 @@ export function createGlossary(
             kind: "card",
             name,
             description,
-            src: "/lor/cards/" + id + ".webp",
+            src: "/lor/cards/" + (english ? "en/" : "") + id + ".webp",
           }
         : { kind: "keyword", name, description },
     );
@@ -154,30 +205,37 @@ export function createGlossary(
     if (!entry) throw new Error("알 수 없는 용어 " + name);
     entries.set(alias, entry);
   }
+  if (english) {
+    for (const [key, entry] of [...entries]) {
+      if (key.includes("'")) entries.set(key.replaceAll("'", "’"), entry);
+    }
+  }
   // 긴 이름부터 찾아 '넥서스 타격' 안의 '타격'이 따로 분리되지 않게 한다.
   // 키워드와 겹치는 고유명사/복합어는 먼저 소비해 일반 텍스트로 남긴다.
-  const ignoredTerms = [
-    "마나 보석",
-    "영혼의 꽃",
-    "용의 은혜",
-    "/ 재생",
-    "재생 +",
-    "재생한",
-    "룬을 장착",
-    "오른쪽",
-    "상승량",
-    "예언자",
-    "신성한",
-    "약탈자",
-    "거대괴수",
-  ];
+  const ignoredTerms = english
+    ? ["Mana Gem", "Mana Gems", "Spirit Blossom"]
+    : [
+        "마나 보석",
+        "영혼의 꽃",
+        "용의 은혜",
+        "/ 재생",
+        "재생 +",
+        "재생한",
+        "룬을 장착",
+        "오른쪽",
+        "상승량",
+        "예언자",
+        "신성한",
+        "약탈자",
+        "거대괴수",
+      ];
   const terms = new RegExp(
     "(?<![가-힣a-zA-Z0-9])(" +
       [...entries.keys(), ...ignoredTerms]
         .sort((a, b) => b.length - a.length)
         .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
         .join("|") +
-      ")",
+      (english ? ")(?![a-zA-Z0-9])" : ")"),
     "g",
   );
 

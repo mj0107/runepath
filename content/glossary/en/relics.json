@@ -1,0 +1,542 @@
+{
+  "R0001": {
+    "name": "Crownguard Inheritance",
+    "effect": "When I level up, Rally.",
+    "rarity": "Rare"
+  },
+  "R0002": {
+    "name": "The Troll King's Crusher",
+    "effect": "Overwhelm",
+    "rarity": "Common"
+  },
+  "R0003": {
+    "name": "Caulfield's Warhammer",
+    "effect": "+2|+1",
+    "rarity": "Rare"
+  },
+  "R0006": {
+    "name": "Warmog's Armor",
+    "effect": "Regeneration",
+    "rarity": "Common"
+  },
+  "R0007": {
+    "name": "Guardian Angel",
+    "effect": "+0|+2 and Deathless.\nStart adventures with +2 Revives.",
+    "rarity": "Rare"
+  },
+  "R0008": {
+    "name": "Z-Drive Prototype",
+    "effect": "Start adventures with +2 Rerolls",
+    "rarity": "Common"
+  },
+  "R0011": {
+    "name": "The Deceiver's Crest",
+    "effect": "When I level up, create a copy of my champion spell in hand. It costs 0 this round.",
+    "rarity": "Rare"
+  },
+  "R0012": {
+    "name": "The Scourge's Stash",
+    "effect": "Plunder: I cost 2 less.",
+    "rarity": "Rare"
+  },
+  "R0013": {
+    "name": "Archangel's Staff",
+    "effect": "Round Start: Refill your spell mana.",
+    "rarity": "Rare"
+  },
+  "R0014": {
+    "name": "The Gravedigger's Spade",
+    "effect": "Round Start: Draw 1 and give it Fleeting.",
+    "rarity": "Rare"
+  },
+  "R0015": {
+    "name": "Lost Chapter",
+    "effect": "Play: Refill your spell mana.",
+    "rarity": "Common"
+  },
+  "R0016": {
+    "name": "Ravenous Hydra",
+    "effect": "When I'm summoned, deal 1 to all enemies.",
+    "rarity": "Common"
+  },
+  "R0017": {
+    "name": "Luden's Tempest",
+    "effect": "All of your spells and skills deal 1 extra damage.",
+    "rarity": "Rare"
+  },
+  "R0018": {
+    "name": "Everfrost",
+    "effect": "When I'm summoned, Stun the strongest enemy.",
+    "rarity": "Common"
+  },
+  "R0019": {
+    "name": "The Berserker's Buckle",
+    "effect": "When I survive damage, grant me +2|+2.",
+    "rarity": "Rare"
+  },
+  "R0020": {
+    "name": "The Grand General's Counterplan",
+    "effect": "Round Start: Create a Fleeting copy of me in hand.",
+    "rarity": "Rare"
+  },
+  "R0021": {
+    "name": "Dreadway Chase Gun",
+    "effect": "When I'm summoned, create 2 Warning Shots in hand.",
+    "rarity": "Rare"
+  },
+  "R0023": {
+    "name": "Laurent Bladerack",
+    "effect": "Allies have Challenger.",
+    "rarity": "Rare"
+  },
+  "R0024": {
+    "name": "Guinsoo's Rageblade",
+    "effect": "Attack: Grant me +1|+1.",
+    "rarity": "Common"
+  },
+  "R0025": {
+    "name": "Troll King's Crown",
+    "effect": "Allies have Overwhelm.",
+    "rarity": "Rare"
+  },
+  "R0026": {
+    "name": "Luminous Orb",
+    "effect": "+0|+3 and Sharpsight.",
+    "rarity": "Rare"
+  },
+  "R0027": {
+    "name": "The Bounty Hunter's Renown",
+    "effect": "I have +1|+1 for every 200 gold you have.",
+    "rarity": "Rare"
+  },
+  "R0028": {
+    "name": "The Chameleon's Necklace",
+    "effect": "Game Start: Create 2 copies of me in your deck.",
+    "rarity": "Common"
+  },
+  "R0031": {
+    "name": "Tempest Blade",
+    "effect": "When I level up, Stun all enemies.",
+    "rarity": "Rare"
+  },
+  "R0034": {
+    "name": "Riptide Battery",
+    "effect": "Plunder: Play Cannon Barrage a number of times equal to my cost.",
+    "rarity": "Rare"
+  },
+  "R0036": {
+    "name": "The Loose Cannon's Payload",
+    "effect": "When I'm summoned, discard your hand then create that many Pow-Pows in hand.",
+    "rarity": "Rare"
+  },
+  "R0037": {
+    "name": "Hymn of Valor",
+    "effect": "When I'm summoned, create a Redoubled Valor in hand. It costs 3.",
+    "rarity": "Rare"
+  },
+  "R0038": {
+    "name": "The Curator's Gatebreaker",
+    "effect": "-1|-0\nPlay: I strike the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "R0040": {
+    "name": "Stalker's Blade",
+    "effect": "When I'm summoned, I strike the weakest enemy.",
+    "rarity": "Rare"
+  },
+  "R0043": {
+    "name": "Star Gem",
+    "effect": "Allied champions have +1|+1 and cost 2 less.",
+    "rarity": "Rare"
+  },
+  "R0045": {
+    "name": "Corrupted Star Fragment",
+    "effect": "Support: Kill my supported ally and grant me its keywords and stats.",
+    "rarity": "Rare"
+  },
+  "R0046": {
+    "name": "Arcane Comet",
+    "effect": "Round Start: Create a Fleeting Falling Comet in hand.",
+    "rarity": "Rare"
+  },
+  "R0048": {
+    "name": "Chemtech Duplicator",
+    "effect": "When you play a spell, if you have 6+ mana gems, copy it with the same targets.",
+    "rarity": "Rare"
+  },
+  "R0049": {
+    "name": "Voidborne Carapace",
+    "effect": "Evolve\nWhen ANY follower dies, grant me its keywords.",
+    "rarity": "Rare"
+  },
+  "R0050": {
+    "name": "Galeforce",
+    "effect": "Scout\nRound End: Shuffle me into your deck.",
+    "rarity": "Rare"
+  },
+  "R0052": {
+    "name": "Guardian's Orb",
+    "effect": "When I'm summoned, grant Epic items to 3 random cards in your deck.",
+    "rarity": "Rare"
+  },
+  "R0053": {
+    "name": "Succubus's Brand",
+    "effect": "+1|+1 and when I kill a unit, summon a random husk.",
+    "rarity": "Rare"
+  },
+  "R0054": {
+    "name": "Wriggle's Lantern",
+    "effect": "Round End: Grant me Impact twice if I'm in hand (max Impact 10).",
+    "rarity": "Rare"
+  },
+  "R0058": {
+    "name": "Chosen by the Stars",
+    "effect": "Fated, Augment\nEmpowered 10: Overwhelm, Regeneration, and Challenger.",
+    "rarity": "Epic"
+  },
+  "R0059": {
+    "name": "Death's Foil",
+    "effect": "+1|+0\nWhile I'm attacking, I can't take damage or die.",
+    "rarity": "Epic"
+  },
+  "R0060": {
+    "name": "Disciple of Shadows",
+    "effect": "I cost 1 less for each ally in play.\nPlay: Deal 3 to all other allies.",
+    "rarity": "Epic"
+  },
+  "R0061": {
+    "name": "Echoing Spirit",
+    "effect": "Game Start: Create 7 copies of me in deck. Champion Spells cost 1 less.",
+    "rarity": "Epic"
+  },
+  "R0062": {
+    "name": "Found Fortune",
+    "effect": "Play: Draw the highest cost card that costs less than my base cost, grant it an Epic item, and reduce its cost to 0.",
+    "rarity": "Epic"
+  },
+  "R0064": {
+    "name": "Oath of the Guardians",
+    "effect": "Play: Shuffle 5 level 2 champions into your deck and double their stats, then draw one of them.",
+    "rarity": "Epic"
+  },
+  "R0065": {
+    "name": "Packed Powder",
+    "effect": "Plunder: I cost 2 less.\nI have +1|+1 for each different round you've damaged the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "R0066": {
+    "name": "Portal Pals",
+    "effect": "When I'm summoned, create 2 random 7+ cost units from your regions and reduce their cost by my base cost.",
+    "rarity": "Epic"
+  },
+  "R0075": {
+    "name": "Condenser",
+    "effect": "Support: Create a 1 cost 1|1 copy of my supported ally in hand.",
+    "rarity": "Rare"
+  },
+  "R0079": {
+    "name": "Spirit of the Buhru",
+    "effect": "Power: Allies that cost 1 or less have Overwhelm, Quick Attack, and Fury.",
+    "rarity": "Epic"
+  },
+  "R0080": {
+    "name": "The Beast Within",
+    "effect": "Power: Allies have Overwhelm, and if they have a subtype, +1|+1.",
+    "rarity": "Epic"
+  },
+  "R0081": {
+    "name": "Transmogulator",
+    "effect": "Support: Transform my supported ally into a random follower that costs 3 more.",
+    "rarity": "Rare"
+  },
+  "R0082": {
+    "name": "Starforged Gauntlets",
+    "effect": "Power: Game Start: If I'm in deck or hand and Titanic, +1 Starting Mana. You can find Level 2 Champions when you Invoke or Manifest.",
+    "rarity": "Epic"
+  },
+  "R0085": {
+    "name": "Secret Technique",
+    "effect": "Power: When an ally gains stats from a spell, it gains twice that many instead.",
+    "rarity": "Epic"
+  },
+  "R0086": {
+    "name": "Spellweaver's Symphony",
+    "effect": "Power: When you gain the attack token, create a random spell that costs 2 from your regions in hand. It costs 0 and is Fleeting.",
+    "rarity": "Epic"
+  },
+  "R0089": {
+    "name": "Full Build",
+    "effect": "Challenger, Tough, and Overwhelm",
+    "rarity": "Epic"
+  },
+  "R0090": {
+    "name": "Wicked Harvest",
+    "effect": "Play: Deal 3 to all other units.",
+    "rarity": "Rare"
+  },
+  "R0091": {
+    "name": "Strength of Stone",
+    "effect": "+0|+2\nPower: When you summon an ally, grant it +0|+1 and Formidable",
+    "rarity": "Epic"
+  },
+  "R0092": {
+    "name": "Spectral Scissors",
+    "effect": "+2|+0\nSupport: If my supported ally is a follower, grant it Ephemeral and summon an exact copy of it attacking.",
+    "rarity": "Epic"
+  },
+  "R0094": {
+    "name": "Norra's Portal Accelerator",
+    "effect": "Power: Game Start: If I'm Norra, +1 starting mana.\nWhen you summon a created ally, grant it Impact.",
+    "rarity": "Epic"
+  },
+  "R0095": {
+    "name": "Utmost Despair",
+    "effect": "Play: Grant enemies Gloom.",
+    "rarity": "Rare"
+  },
+  "R0096": {
+    "name": "Dreams Of Yordles",
+    "effect": "Spirit Impact",
+    "rarity": "Common"
+  },
+  "R0097": {
+    "name": "Fear-Cleaving Axe",
+    "effect": "Spirit\nAttack: Boost all units.",
+    "rarity": "Epic"
+  },
+  "R0098": {
+    "name": "Lux's Incandescent Baton",
+    "effect": "Power: If I'm Lux, +1 starting mana.\nGame Start: Draw a follower that costs 2 or less and grant it Targon's Brace.",
+    "rarity": "Epic"
+  },
+  "R0100": {
+    "name": "Shock & Awe",
+    "effect": "Power: When an ally that costs 1 or less attacks,  deal 1 to the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "R0103": {
+    "name": "Yasuo's Windblade",
+    "effect": "Power: If I'm Yasuo, +1 starting mana. When you Recall an enemy, increase its cost by 2.",
+    "rarity": "Epic"
+  },
+  "R0104": {
+    "name": "Swain's Raven Army",
+    "effect": "Power: Game Start: Drain 5 from the enemy Nexus.\nPlay: If I'm Swain, refill your spell mana.",
+    "rarity": "Epic"
+  },
+  "R0105": {
+    "name": "Jayce's Hextech Battery",
+    "effect": "+1|+2.\nWhen I level up, refill 3 mana. If I'm Jayce, refill 6 mana instead.",
+    "rarity": "Epic"
+  },
+  "R0107": {
+    "name": "Hextech Rifle",
+    "effect": "Power: Game Start: Plant 6 Flashbomb Traps in the top 8 cards of the enemy deck. When a trap misses, replant it in the top 8 cards of the enemy deck.",
+    "rarity": "Epic"
+  },
+  "R0108": {
+    "name": "Cease and Desist",
+    "effect": "3 Impact\nPlay: If I have 10+ Power, give me Barrier and start a free attack Challenging the strongest enemy.",
+    "rarity": "Epic"
+  },
+  "R0109": {
+    "name": "Frozen Tomb",
+    "effect": "Game Start: If I'm in deck or hand, summon a Stormcarved Spire with Countdown 4: Summon me.",
+    "rarity": "Epic"
+  },
+  "R0111": {
+    "name": "Big Guns",
+    "effect": "Power: Your spells and skills deal 1 extra damage.",
+    "rarity": "Epic"
+  },
+  "R0112": {
+    "name": "Living Weapon",
+    "effect": "Play, Attack, and Round Start: Forge me.",
+    "rarity": "Epic"
+  },
+  "R0113": {
+    "name": "Hidden Tome",
+    "effect": "Power: When you play or level up a champion, refill your spell mana.",
+    "rarity": "Epic"
+  },
+  "R0114": {
+    "name": "Black Shield",
+    "effect": "Power: When you summon an ally, grant it SpellShield.",
+    "rarity": "Epic"
+  },
+  "R0115": {
+    "name": "Loaded Dice",
+    "effect": "+3 Rerolls\n+10% to find Epic powers and items.",
+    "rarity": "Epic"
+  },
+  "R0116": {
+    "name": "Stacked Deck",
+    "effect": "+200 Starting Gold.\nPower: Allies have +1|+1 for every 12 cards in your deck past 18 at game start.",
+    "rarity": "Epic"
+  },
+  "R0117": {
+    "name": "Siren's Call",
+    "effect": "Power: Game Start: Create an Evelynn in hand. When you summon a Husk, it loses Immobile.",
+    "rarity": "Epic"
+  },
+  "R0118": {
+    "name": "Defense Spending",
+    "effect": "Power: Your Nexus has Tough. \nI am Tech.",
+    "rarity": "Epic"
+  },
+  "R0120": {
+    "name": "Twin Drakehounds",
+    "effect": "Overwhelm\nAttack: Deal 2 to the enemy Nexus. If I've already attacked this round, deal 2 to all enemies as well.",
+    "rarity": "Epic"
+  },
+  "R0121": {
+    "name": "Harmless Scarecrow",
+    "effect": "Power: When you play a card that costs 3+ mana, Terrify 1. While the enemy deck has 15 or fewer cards, allies have +2|+2 and Overwhelm.",
+    "rarity": "Epic"
+  },
+  "R0122": {
+    "name": "Cruel Experiments",
+    "effect": "Power: When you play an ally with 2+ Health, deal 1 to it and grant it Overwhelm and Impact.",
+    "rarity": "Epic"
+  },
+  "R0123": {
+    "name": "Searing Brilliance",
+    "effect": "Power: Game Start: Grant a random spell from your deck an item with \"-1 cost and draw 1\". Create 4 copies of it in your deck.",
+    "rarity": "Epic"
+  },
+  "R0125": {
+    "name": "Perfect Hex Core",
+    "effect": "Power: Round Start: Create a Hex Core Upgrade in hand. Your Hex Core Upgrades have Stopwatch and can upgrade any ally.",
+    "rarity": "Epic"
+  },
+  "R0127": {
+    "name": "Scales of Judgment",
+    "effect": "Power: When you play a champion, it strikes the weakest enemy. If it's Nasus, it also strikes the strongest enemy.",
+    "rarity": "Epic"
+  },
+  "R0130": {
+    "name": "Protectors of Demacia",
+    "effect": "Power: When you level up an allied champion, summon Lux. If you already have Lux, summon Garen instead. If you have both and not Galio, summon Galio.",
+    "rarity": "Epic"
+  },
+  "R0133": {
+    "name": "Shield of Daybreak",
+    "effect": "Power: Allies with Daybreak have Tough. When an ally activates Daybreak, grant allies +0|+1.",
+    "rarity": "Epic"
+  },
+  "R0134": {
+    "name": "Deck of Destiny",
+    "effect": "+1|+1\nPower: Game Start: Create a 1 cost Wild Card in your deck for every 7 cards in your deck.",
+    "rarity": "Epic"
+  },
+  "R0136": {
+    "name": "Mischiefmaker's Flute",
+    "effect": "Spellshield\nWhen I deal damage, plant that many Poison Puffcaps in the enemy deck.",
+    "rarity": "Epic"
+  },
+  "R0138": {
+    "name": "Siphoned Sorrow",
+    "effect": "When I'm summoned or Round Start: I steal up to 3 Health from a random enemy unit. It can't drop below 1 health.",
+    "rarity": "Epic"
+  },
+  "R0139": {
+    "name": "Soul Lantern",
+    "effect": "Tough SpellShield\nAttack: If I'm Thresh, summon an attacking Ephemeral copy of a champion in your deck with less Power.",
+    "rarity": "Epic"
+  },
+  "R0144": {
+    "name": "Emotional Support Bear",
+    "effect": "Power: Game Start: Shuffle 3 Tibbers into your deck.\nYour Tibbers cost 2 less and have +5|+5.",
+    "rarity": "Epic"
+  },
+  "R0146": {
+    "name": "The Hand of Noxus",
+    "effect": "+2|+0 and Challenger.\nPlay: Play Apprehend on the strongest enemy.",
+    "rarity": "Epic"
+  },
+  "R0147": {
+    "name": "The Darkin Blade",
+    "effect": "+0|+3 \nPower: When you play or transform a Darkin, it strikes the weakest enemy.",
+    "rarity": "Epic"
+  },
+  "R0150": {
+    "name": "Queen's Embrace",
+    "effect": "Spirit, Impact, Evolve.\nPower: Fearsome allies can only be blocked by units with 5+ Power.",
+    "rarity": "Epic"
+  },
+  "R0151": {
+    "name": "Royal Nibbles",
+    "effect": "+1|+1, Regeneration\nI cost 1 less for each Poro ally in play.",
+    "rarity": "Epic"
+  },
+  "R0153": {
+    "name": "Celestial Staff",
+    "effect": "Spellshield, Challenger\nEach round, the first time damage is healed from me while you don't have the attack token, Rally.",
+    "rarity": "Epic"
+  },
+  "R0159": {
+    "name": "Sentinel's Plate",
+    "effect": "Barrier\nWhen I survive damage, grant me +3|+3 and a random keyword.",
+    "rarity": "Epic"
+  },
+  "R0160": {
+    "name": "Whirling Blade",
+    "effect": "When I'm summoned or Attack: Deal 1 to all enemies and the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "R0161": {
+    "name": "Renewing Power",
+    "effect": "Power: Each round, the first time you play a 6+ cost spell, refill mana equal to its cost.",
+    "rarity": "Epic"
+  },
+  "R0164": {
+    "name": "Ranger's Command",
+    "effect": "+1|+0 and Quick Attack.\nPower: Round Start: If you have the attack token, grant a random ally Scout.",
+    "rarity": "Epic"
+  },
+  "R0166": {
+    "name": "Price of Retribution",
+    "effect": "+2|+0 and Deathless.\nPower: When an ally dies, deal 1 to the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "R0180": {
+    "name": "Space Puppy!!!",
+    "effect": "SpellShield\nPlay: Invoke a Celestial card that costs 7 or more. You can find Aurelion Sol in this Invoke.",
+    "rarity": "Epic"
+  },
+  "R0181": {
+    "name": "Harsh Lesson",
+    "effect": "Regeneration\nWhen I'm blocked, your strongest Tentacle strikes my blocker.\nPlay: Spawn 2.",
+    "rarity": "Epic"
+  },
+  "R0182": {
+    "name": "Gale Gauntlet",
+    "effect": "+1|+1 and Attune.\nPower: Game Start: If I'm Janna, create a Divine Grace in your hand.",
+    "rarity": "Epic"
+  },
+  "R0183": {
+    "name": "Hecarim's Glaive",
+    "effect": "Quick Attack\nIf I'm Hecarim, +1 starting mana.\nPower: Game Start: Summon a Shark Chariot.",
+    "rarity": "Epic"
+  },
+  "R0184": {
+    "name": "Demacia's Will",
+    "effect": "SpellShield, Sharpsight\nIf I'm Garen, my non-combat strikes deal excess damage to the enemy Nexus.",
+    "rarity": "Epic"
+  },
+  "R0185": {
+    "name": "Mark of the Kindred",
+    "effect": "Deathless\nWhen I'm summoned, mark the weakest enemy and shrink its health to 1.",
+    "rarity": "Epic"
+  },
+  "R0186": {
+    "name": "Kinkou Tradition",
+    "effect": "Elusive\nWhen an ally gets Barrier, grant them a random keyword and refill 1 mana.",
+    "rarity": "Epic"
+  },
+  "R0190": {
+    "name": "Watcher's Idol",
+    "effect": "When an ally survives damage, grant it Tough. If it already has it, grant it +1|+1 and advance your landmarks 1 round instead.",
+    "rarity": "Epic"
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "I0000": {
+    "name": "Ardent Censer",
+    "effect": "Grant the top ally in your deck +3|+3.",
+    "rarity": "Rare"
+  },
+  "I0006": {
+    "name": "Farsight Alteration",
+    "effect": "Game Start: Draw me if I'm not in your hand.",
+    "rarity": "Rare"
+  },
+  "I0007": {
+    "name": "Skirmisher's Sabre",
+    "effect": "Challenger",
+    "rarity": "Common"
+  },
+  "I0008": {
+    "name": "Locket of the Iron Solari",
+    "effect": "When I'm summoned, give me Barrier.",
+    "rarity": "Common"
+  },
+  "I0010": {
+    "name": "Diving Helmet",
+    "effect": "Deep and I am a Sea Monster.",
+    "rarity": "Rare"
+  },
+  "I0012": {
+    "name": "Shadow Totem",
+    "effect": "Play: Summon an exact Ephemeral copy of me.",
+    "rarity": "Rare"
+  },
+  "I0014": {
+    "name": "Black Cleaver",
+    "effect": "When I'm summoned, double my Power and Health.",
+    "rarity": "Epic"
+  },
+  "I0016": {
+    "name": "Flashbomb Satchel",
+    "effect": "When I'm summoned, plant 4 Flashbomb Traps in the top 8 cards of the enemy deck.",
+    "rarity": "Rare"
+  },
+  "I0018": {
+    "name": "Stopwatch",
+    "effect": "When I'm summoned, advance me 1.",
+    "rarity": "Common"
+  },
+  "I0019": {
+    "name": "Dragon Tooth",
+    "effect": "+1|+1, Fury, and I am a Dragon.",
+    "rarity": "Rare"
+  },
+  "I0024": {
+    "name": "Elixir of Skill",
+    "effect": "When I'm summoned, draw 1.",
+    "rarity": "Common"
+  },
+  "I0026": {
+    "name": "Alchemist's Incendiary",
+    "effect": "When I'm summoned or destroyed, deal damage to the enemy Nexus equal to my cost.",
+    "rarity": "Rare"
+  },
+  "I0030": {
+    "name": "Symbol of Strength",
+    "effect": "When I'm summoned or destroyed, grant your strongest ally +1|+1.",
+    "rarity": "Common"
+  },
+  "I0031": {
+    "name": "Equinox Crystal",
+    "effect": "Round Start: Get an extra mana gem this round.",
+    "rarity": "Rare"
+  },
+  "I0034": {
+    "name": "Special Delivery",
+    "effect": "Attack: Plant 5 Poison Puffcaps in the enemy deck.",
+    "rarity": "Rare"
+  },
+  "I0035": {
+    "name": "Mariner's Ruse",
+    "effect": "+1|+1, Lurk, and I am a Lurker.",
+    "rarity": "Rare"
+  },
+  "I0037": {
+    "name": "Studded Leather",
+    "effect": "+1|+1",
+    "rarity": "Common"
+  },
+  "I0038": {
+    "name": "Giant's Belt",
+    "effect": "+0|+2",
+    "rarity": "Common"
+  },
+  "I0039": {
+    "name": "Greatclub",
+    "effect": "Overwhelm",
+    "rarity": "Common"
+  },
+  "I0040": {
+    "name": "Phage",
+    "effect": "+2|+2",
+    "rarity": "Rare"
+  },
+  "I0041": {
+    "name": "Pickaxe",
+    "effect": "+2|+0",
+    "rarity": "Common"
+  },
+  "I0042": {
+    "name": "Savage Shield",
+    "effect": "+1|+3",
+    "rarity": "Rare"
+  },
+  "I0044": {
+    "name": "Titan's Axe",
+    "effect": "+3|+3",
+    "rarity": "Epic"
+  },
+  "I0045": {
+    "name": "Colossal Hammer",
+    "effect": "+3|+1",
+    "rarity": "Rare"
+  },
+  "I0046": {
+    "name": "Hearty Rations",
+    "effect": "Regeneration",
+    "rarity": "Rare"
+  },
+  "I0047": {
+    "name": "Speed Wraps",
+    "effect": "Quick Attack",
+    "rarity": "Common"
+  },
+  "I0049": {
+    "name": "Mage's Handbook",
+    "effect": "When you play a spell, reduce my cost by 1.",
+    "rarity": "Epic"
+  },
+  "I0050": {
+    "name": "Hunter's Machete",
+    "effect": "Scout",
+    "rarity": "Epic"
+  },
+  "I0051": {
+    "name": "Elixir of Sorcery",
+    "effect": "Copy me onto the same targets.",
+    "rarity": "Epic"
+  },
+  "I0053": {
+    "name": "Hero's Horn",
+    "effect": "Draw a champion.",
+    "rarity": "Rare"
+  },
+  "I0055": {
+    "name": "Mana Potion",
+    "effect": "-1 cost",
+    "rarity": "Common"
+  },
+  "I0056": {
+    "name": "Chalice of Harmony",
+    "effect": "-3 cost",
+    "rarity": "Epic"
+  },
+  "I0057": {
+    "name": "Tear of the Goddess",
+    "effect": "-2 cost",
+    "rarity": "Rare"
+  },
+  "I0059": {
+    "name": "Standard Starchart",
+    "effect": "Invoke",
+    "rarity": "Common"
+  },
+  "I0060": {
+    "name": "Summoning Beacon",
+    "effect": "Summon a follower with my cost from your regions.",
+    "rarity": "Rare"
+  },
+  "I0061": {
+    "name": "Forbidden Idol",
+    "effect": "Plunder: I cost 3 less.",
+    "rarity": "Common"
+  },
+  "I0063": {
+    "name": "Yordle Portal",
+    "effect": "Manifest a card from my regions.",
+    "rarity": "Common"
+  },
+  "I0064": {
+    "name": "Grifter's Deck",
+    "effect": "Shuffle 2 copies of me into your deck. They cost 1.",
+    "rarity": "Rare"
+  },
+  "I0065": {
+    "name": "Oracle's Lens",
+    "effect": "Predict",
+    "rarity": "Common"
+  },
+  "I0066": {
+    "name": "Poro Snax",
+    "effect": "Summon a random 1 cost Poro.",
+    "rarity": "Common"
+  },
+  "I0067": {
+    "name": "Focusing Crystal",
+    "effect": "When you play a spell, grant me +1|+1.",
+    "rarity": "Epic"
+  },
+  "I0068": {
+    "name": "Iceborn Gauntlet",
+    "effect": "When I'm summoned, I Capture the strongest enemy.",
+    "rarity": "Epic"
+  },
+  "I0069": {
+    "name": "Quickstrike Blade",
+    "effect": "Play: I start a free attack.",
+    "rarity": "Rare"
+  },
+  "I0070": {
+    "name": "Warding Charm",
+    "effect": "SpellShield",
+    "rarity": "Common"
+  },
+  "I0071": {
+    "name": "Targon's Brace",
+    "effect": "Support: Grant my supported ally +1|+1.",
+    "rarity": "Common"
+  },
+  "I0072": {
+    "name": "Bonded Bucklers",
+    "effect": "Support: Grow my supported ally's stats to mine and give it my positive keywords this round.",
+    "rarity": "Epic"
+  },
+  "I0074": {
+    "name": "Vampiric Scepter",
+    "effect": "When I'm summoned, heal your Nexus equal to my cost.",
+    "rarity": "Rare"
+  },
+  "I0075": {
+    "name": "Ancient Coin",
+    "effect": "-1 cost",
+    "rarity": "Common"
+  },
+  "I0076": {
+    "name": "Chain Vest",
+    "effect": "Tough",
+    "rarity": "Common"
+  },
+  "I0078": {
+    "name": "Philosopher's Stone",
+    "effect": "When I'm summoned, draw 1.",
+    "rarity": "Common"
+  },
+  "I0079": {
+    "name": "Nomad's Medallion",
+    "effect": "-2 cost",
+    "rarity": "Rare"
+  },
+  "I0080": {
+    "name": "Bloodletter's Veil",
+    "effect": "Round End: Deal 1 to me and grant me +2|+0.",
+    "rarity": "Rare"
+  },
+  "I0081": {
+    "name": "Double Time Watch",
+    "effect": "Round End: Reduce my cost by 1.",
+    "rarity": "Rare"
+  },
+  "I0082": {
+    "name": "Crystal Carrier",
+    "effect": "Round Start: Get an extra mana gem this round.",
+    "rarity": "Rare"
+  },
+  "I0083": {
+    "name": "Hextech Fabricator I",
+    "effect": "Grant your strongest ally a random Common item this game.",
+    "rarity": "Common"
+  },
+  "I0084": {
+    "name": "Battle Banner",
+    "effect": "Give allies +1|+1 this round.",
+    "rarity": "Common"
+  },
+  "I0085": {
+    "name": "Hand Censer",
+    "effect": "Grant the top ally in your deck +1|+1.",
+    "rarity": "Common"
+  },
+  "I0086": {
+    "name": "Hextech Fabricator II",
+    "effect": "Grant your strongest ally a random Rare item this game.",
+    "rarity": "Rare"
+  },
+  "I0088": {
+    "name": "Charging Sigil I",
+    "effect": "+1 damage",
+    "rarity": "Common"
+  },
+  "I0090": {
+    "name": "Charging Sigil III",
+    "effect": "+4 damage",
+    "rarity": "Epic"
+  },
+  "I0091": {
+    "name": "Charging Sigil II",
+    "effect": "+2 damage",
+    "rarity": "Rare"
+  },
+  "I0092": {
+    "name": "Mighty Moustache",
+    "effect": "Summon a Mighty Poro.",
+    "rarity": "Common"
+  },
+  "I0094": {
+    "name": "Sapphire Crystal",
+    "effect": "Get an empty mana gem.",
+    "rarity": "Rare"
+  },
+  "I0108": {
+    "name": "Stopwatch",
+    "effect": "Burst",
+    "rarity": "Special"
+  },
+  "I0109": {
+    "name": "Emperor's Favor",
+    "effect": "Create a random card from the Emperor's Deck in hand.",
+    "rarity": "Rare"
+  },
+  "I0111": {
+    "name": "Entrancing Lure",
+    "effect": "Strike: Draw 1",
+    "rarity": "Common"
+  },
+  "I0112": {
+    "name": "Tech Evolution",
+    "effect": "Augment and becomes Tech",
+    "rarity": "Common"
+  },
+  "I0116": {
+    "name": "Pyromantic Wake",
+    "effect": "Deal 3 to the enemy Nexus.",
+    "rarity": "Common"
+  },
+  "I0118": {
+    "name": "Power Riff",
+    "effect": "Costs 1 less for each card you've drawn this round.",
+    "rarity": "Epic"
+  },
+  "I0120": {
+    "name": "Heroes Call",
+    "effect": "Draw a unit.",
+    "rarity": "Common"
+  },
+  "I0123": {
+    "name": "Immortal",
+    "effect": "Deathless",
+    "rarity": "Rare"
+  },
+  "I0124": {
+    "name": "Excavator's Charge",
+    "effect": "When you play a card, give me +1|+1 this round.",
+    "rarity": "Rare"
+  },
+  "I0125": {
+    "name": "Arcane Knowledge",
+    "effect": "When I'm summoned, draw a spell.",
+    "rarity": "Common"
+  },
+  "I0126": {
+    "name": "Fae's Favor",
+    "effect": "Fated and becomes Fae",
+    "rarity": "Common"
+  },
+  "I0130": {
+    "name": "Heavy Hands",
+    "effect": "Double Attack",
+    "rarity": "Epic"
+  },
+  "I0135": {
+    "name": "The Mist",
+    "effect": "When I'm summoned and Round Start: Summon an Encroaching Mist.",
+    "rarity": "Rare"
+  },
+  "I0138": {
+    "name": "Home Turf",
+    "effect": "Game Start: Summon one of me from deck.",
+    "rarity": "Epic"
+  },
+  "I0144": {
+    "name": "Bright Staff",
+    "effect": "Spirit",
+    "rarity": "Common"
+  },
+  "I0146": {
+    "name": "Miraculous Melody",
+    "effect": "Hallowed",
+    "rarity": "Common"
+  },
+  "I0147": {
+    "name": "Bounty Board",
+    "effect": "Last Breath: Summon a random 1 cost unit from your regions.",
+    "rarity": "Common"
+  },
+  "I0151": {
+    "name": "Corrupted Gatebreaker",
+    "effect": "Play: I strike the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "I0154": {
+    "name": "Flame-Wreathed Soul",
+    "effect": "Play: Play two random Dragon Boons on me.",
+    "rarity": "Rare"
+  },
+  "I0157": {
+    "name": "Iceborn",
+    "effect": "Play: Deal 2 to all enemies and the enemy Nexus.",
+    "rarity": "Rare"
+  },
+  "I0158": {
+    "name": "Progressive Growth",
+    "effect": "Round Start: Grant me +1|+1 if I'm in play or in hand.",
+    "rarity": "Common"
+  },
+  "I0161": {
+    "name": "Blasting Sigil",
+    "effect": "Double damage",
+    "rarity": "Epic"
+  },
+  "I0163": {
+    "name": "Dragon Egg",
+    "effect": "Play: Summon a random Dragon of my base cost or less.",
+    "rarity": "Rare"
+  },
+  "I0172": {
+    "name": "Unstable Formula",
+    "effect": "Deal 8 to a random enemy or the enemy Nexus if there is none.",
+    "rarity": "Common"
+  },
+  "I0174": {
+    "name": "Spark of Brilliance",
+    "effect": "Refill your spell mana.",
+    "rarity": "Common"
+  },
+  "I0176": {
+    "name": "Solari Sunspear",
+    "effect": "Daybreak: Give me +3|+3 this round.",
+    "rarity": "Common"
+  },
+  "I0180": {
+    "name": "Evil Eye",
+    "effect": "Terrify 1",
+    "rarity": "Rare"
+  },
+  "I0181": {
+    "name": "Cashback",
+    "effect": "Create 2 Coins in hand.",
+    "rarity": "Common"
+  },
+  "I0183": {
+    "name": "Kindred's Mark",
+    "effect": "When I target or damage an enemy, mark it.",
+    "rarity": "Rare"
+  },
+  "I0186": {
+    "name": "Busted Stopwatch",
+    "effect": "Fast",
+    "rarity": "Special"
+  },
+  "I0187": {
+    "name": "Storm Channeler",
+    "effect": "Gather Storm",
+    "rarity": "Rare"
+  },
+  "I0188": {
+    "name": "Frost Armor",
+    "effect": "+0|+1.\nI don't take damage from allied spells or Skills.",
+    "rarity": "Common"
+  },
+  "I0194": {
+    "name": "Solid Spear",
+    "effect": "Grant targeted allies +2|+2.",
+    "rarity": "Common"
+  },
+  "I0195": {
+    "name": "Stout Shield",
+    "effect": "Give targeted allies Barrier this round.",
+    "rarity": "Rare"
+  },
+  "I0197": {
+    "name": "Ascendant's Token",
+    "effect": "+2|+2\nIf I'm a champion, I'm Ascended.",
+    "rarity": "Rare"
+  },
+  "I0198": {
+    "name": "Free Spirit",
+    "effect": "For each allied target, summon a 1|1 Ephemeral unit. Copy me onto them.",
+    "rarity": "Rare"
+  },
+  "I0201": {
+    "name": "Spider Fang",
+    "effect": "+1|+1, Fearsome and I'm a Spider.",
+    "rarity": "Rare"
+  },
+  "I0203": {
+    "name": "Porify",
+    "effect": "+1|+1 and I'm a Poro.",
+    "rarity": "Rare"
+  },
+  "I0205": {
+    "name": "Golden Spatula",
+    "effect": "When I'm summoned, grant other allies that share a subtype with me +2|+2.",
+    "rarity": "Rare"
+  },
+  "I0207": {
+    "name": "Jeweled Gauntlets",
+    "effect": "Overwhelm and 50% chance to Critical Strike",
+    "rarity": "Rare"
+  },
+  "I0211": {
+    "name": "Infinity Edge",
+    "effect": "+2|+0, Overwhelm.\nWhen I'm summoned, there is a 50% chance to double this buff.",
+    "rarity": "Rare"
+  },
+  "I0214": {
+    "name": "The Sea's Command",
+    "effect": "Attune.\nWhen I'm summoned, Spawn equal to my cost.",
+    "rarity": "Rare"
+  },
+  "I0216": {
+    "name": "Unstable Replicator",
+    "effect": "All of your spells and Skills deal 1 extra damage.",
+    "rarity": "Rare"
+  },
+  "I0218": {
+    "name": "Elite's Crest",
+    "effect": "+1|+1, Tough and I am an Elite.",
+    "rarity": "Rare"
+  },
+  "I0220": {
+    "name": "Shadow Technique",
+    "effect": "Support: Summon an attacking exact Ephemeral copy of my supported ally.",
+    "rarity": "Rare"
+  },
+  "I0222": {
+    "name": "Otherworldly Armaments",
+    "effect": "Grant targeted allies a Rare item.",
+    "rarity": "Rare"
+  },
+  "I0225": {
+    "name": "Borrowed Hourglass",
+    "effect": "When I'm summoned, advance allied landmarks equal to my cost.",
+    "rarity": "Rare"
+  }
+}
