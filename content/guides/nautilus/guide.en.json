@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Toss and draw cards to go Deep sooner",
+    "intro": "Get down to 15 cards or fewer to go Deep. Your Sea Monsters grow stronger and Nautilus makes them much cheaper.",
+    "win": "When you go Deep, Nautilus levels up and copies Tossed allies that cost 4 or more back into your deck. Your Sea Monsters cost 4 less, so you can fill the board quickly."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Dreg Dredgers which Tosses 3 on summon and 2-cost Grumbleslug for Attune mana and early defense. The 2-cost Slow spell Heavy Metal is handy for clearing early units or destroying equipment."
+    ],
+    [
+      "Game plan",
+      "Before going Deep, play cheap followers to block early attacks instead of saving expensive Sea Monsters. When Nautilus levels up, Tossed followers costing 4 or more shuffle back into your deck, so don't worry about Tossing early."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ The Endless March",
+      "With 1 extra starting mana, you can play Grumbleslug on round one or pair Dreg Dredgers with spells. At game start you Toss cards past 40, and until you go Deep, every card draw Tosses an extra card to reach Deep much faster."
+    ],
+    [
+      "3★ Echoes From the Deep II",
+      "The threshold for gaining extra +1|+1 while Deep is cut in half from every 10 cards drawn or Tossed to every 5. Even when you go Deep at the same timing, your Sea Monsters get nearly double the bonus stats."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use the starting mana from Starforged Gauntlets and the buffs from Stacked Deck to survive until you go Deep. The Beast Within gives your Sea Monsters Overwhelm and extra stats to break through blockers."
+    },
+    {
+      "condition": "",
+      "tip": "Speed up your tempo with Starforged Gauntlets' starting mana and go Deep fast by cycling cheap draw spells with Searing Brilliance. Pair that with The Beast Within's Overwhelm and subtype buff so your Sea Monsters smash right through blockers."
+    }
+  ],
+  "notes": [
+    "Helps you survive early before Deep and deploy Nautilus and expensive Sea Monsters much faster.",
+    "Copy Toss and draw spells once more to go Deep faster or double your Sea Monsters afterward.",
+    "Extra starting mana lets you play cheap followers alongside Toss spells right from round one.",
+    "Most Sea Monsters have 5+ Power once you're Deep, so each summon helps clear an enemy.",
+    "Builds +1|+1 across all allies each round so both early blockers and Sea Monsters scale up.",
+    "Lock down the strongest enemy's attacks each round to buy time until you go Deep.",
+    "Lowers the cost of drawn cards so you can keep cycling Toss and draw spells, then flood the board with Sea Monsters.",
+    "Lowers the cost of Toss and draw spells so you can thin your deck faster and hit Deep sooner."
+  ],
+  "powersNote": "Avoid powers that add cards or repeatedly shuffle copies into your deck. They delay Deep.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Diving Helmet\nDeep and I am a Sea Monster."
+    ],
+    [
+      "Heavy Metal",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Acquired followers",
+      "Sea Monsters / Greatclub\nOther 4+ cost followers / Diving Helmet"
+    ],
+    [
+      "Riptide",
+      "Summoning Beacon\nSummon a follower with my cost from your regions."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bilgewater champions / Nexus Health",
+      "Nexus Health +10"
+    ],
+    [
+      "Bilgewater champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
