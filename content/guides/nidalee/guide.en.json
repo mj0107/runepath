@@ -1,0 +1,48 @@
+{
+  "overview": {
+    "headline": "Save enough mana for Ambush",
+    "intro": "Play allies as Brush, then transform them after your opponent commits blockers to build stats and Impact.",
+    "win": "Summon or transform four other allies while Nidalee is in play. Use Overwhelm and Quick Attack to strike the Nexus, transform back and create a Javelin Toss."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Bristlehog, which grows to 3/3 on your first ally transformation, and All-Terrain Trooper, which can transform immediately with 0-cost Ambush. The 3-cost Slow spell Desert Duel is useful for dropping an enemy's Power by 2 and clearing tough units."
+    ],
+    [
+      "Game plan",
+      "If you don't leave mana to transform, allies hidden in Brush stay stuck with weak stats and are easy to remove. Always factor in the mana or spell mana needed to transform when playing Ambush units."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Most Dangerous Game",
+      "With 1 extra starting mana, you can play Nidalee in Brush on round one or pair Bristlehog with an Ambush unit. You also get Clever Camouflage whenever you gain the attack token, making it easy to transform allies whenever you want."
+    ],
+    [
+      "3★ Survival of the Fittest II",
+      "In addition to your 1★ +1|+1 and Impact buff, you summon an exact Ephemeral copy on your first transformation each round. As soon as you transform Nidalee, your board widens to hit both your level-up condition and lethal damage at once."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Lost Chapter pays for Ambush and transformations. Put a follower to Nidalee's right so Transmogulator and Spectral Scissors trigger together, producing more copies and Impact damage at 3★."
+    },
+    {
+      "condition": "",
+      "tip": "Get extra mana for transformations with Lost Chapter, use your attack token first, and then level up. Once Tempest Blade stuns all enemies, Crownguard Inheritance's Rally lets you swing back immediately for a free finish."
+    }
+  ],
+  "notes": [
+    "Copy the first card you play each turn to double up on Brush summons, transformations, and spells.",
+    "Refill spell mana each round so you never run short for Ambush and Clever Camouflage.",
+    "An extra Ephemeral Nidalee helps meet her level-up condition and adds another attacker.",
+    "Allies gain +1|+1 per keyword, scaling huge alongside Impact, Overwhelm, and Quick Attack.",
+    "All card costs drop by 2, making it easy to summon units in Brush and transform them in the same round."
+  ],
+  "powersNote": "Avoid powers that turn allies Ephemeral or force random transformations. They interfere with Brush and can disrupt Nidalee's level up.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
