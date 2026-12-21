@@ -1,0 +1,48 @@
+{
+  "overview": {
+    "headline": "Capture enemies Tahm Kench can survive",
+    "intro": "Start by Capturing enemies whose Power is lower than Tahm Kench's remaining Health so he can survive and grow.",
+    "win": "Capture three units to level Tahm Kench. He Obliterates captured enemies and releases captured allies on level up and whenever he attacks afterward."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Crusty Codger and Boxtopus damage themselves on play and survive, so they gain stats right away even at 1★. If you also keep a Health Potion, you can heal off early self-damage and combat damage to keep your allies alive."
+    ],
+    [
+      "Game plan",
+      "When you try to Capture with An Acquired Taste, your opponent can answer with a Power buff spell. Keep healing or protection spells ready so Tahm Kench isn't interrupted."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Long-Term Contract",
+      "Start with 1 more mana, and whenever you Capture a unit, create a copy of it in hand that costs 1 less. You can Capture strong enemy followers and play them as your own."
+    ],
+    [
+      "3★ Glutton for Punishment II",
+      "The buff when allies survive damage doubles from +1|+1 at 1★ to +2|+2. Self-damaging units and Tahm Kench quickly grow to overwhelming stats after just a few combat rounds."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Survive the 1 damage from Cruel Experiments and take small trades. Stack the +2|+2 from your 3★ power with the +3|+3 and keywords from Sentinel's Plate. Chosen by the Stars adds Regeneration and Challenger as Tahm Kench grows."
+    },
+    {
+      "condition": "",
+      "tip": "Use Strength of Stone to meet the Health requirement for Starforged Gauntlets. Regenerate with Warmog's Armor between fights. Avoid Capturing high-Power enemies when Tahm Kench is low on Health."
+    }
+  ],
+  "notes": [
+    "At the end of each round, it deals 2 damage to all allies and automatically activates Tahm Kench's survival enhancement effect.",
+    "Surviving damage grants extra stats that stack directly with your 1★ and 3★ constellation effects.",
+    "Turn the high Health of Tahm Kench and his allies into additional Power on attack.",
+    "Lowers the Power of damaged enemies, expanding the list of targets Tahm Kench can safely Capture.",
+    "Your mana increases quickly, allowing you to use Tahm Kench and An Acquired Taste freely every round."
+  ],
+  "powersNote": "Too much Barrier can prevent allies from taking the damage needed for survival buffs. Instant kills also leave fewer enemies for Tahm Kench to Capture.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
