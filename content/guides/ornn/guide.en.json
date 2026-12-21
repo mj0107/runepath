@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Forge the same Equipped ally each round",
+    "intro": "Use Time and Dedication on the same Equipped ally, then have Ornn copy your strongest Equipment.",
+    "win": "An ally striking for at least 8 damage in one hit levels Ornn. Each attack then Forges twice and summons an attacking Spirit of the Ram with his stats."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Weaponsmith's Apprentice, which Forges your first equipped ally, and 2-cost Favored Artisan, which creates Time and Dedication in hand. Get an equipped unit on board early so you don't waste your free Time and Dedication each round."
+    ],
+    [
+      "Game plan",
+      "When an equipped ally dies, its Equipment returns to hand, but re-equipping it costs extra mana. Avoid unfavorable trades early so you can keep your equipped ally on the board."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ I Made This",
+      "With 1 extra starting mana, you can play Favored Artisan on round one or pair Weaponsmith's Apprentice with Equipment. Manifest an Equipment costing 2 less the first time you play a 4+ cost ally or Equipment, making mid-game gear easy to find."
+    ],
+    [
+      "3★ Sweet Solitude II",
+      "In addition to your 1★ power's free 0-cost Time and Dedication each round, your first Forge each round triggers an extra time. Each free Time and Dedication gives +2|+2 to your Equipment, hitting Ornn's 8-damage level-up much faster."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Secret Technique doubles the Forge stat bonus from Time and Dedication, pushing Ornn past 10 Power quickly. Free-attack the strongest enemy with Cease and Desist, and put a large follower to Ornn's right on your main attack to push through a Spectral Scissors copy too."
+    },
+    {
+      "condition": "",
+      "tip": "Use the starting mana of Starforged Gauntlets to advance the early game equipment development and protect Ornn from falling during his attack with Death's Foil. When Ornn attacks, leave a lot of space in the board so that copies of Spirit of the Ram and Spectral Scissors can all appear."
+    }
+  ],
+  "notes": [
+    "Gain an extra mana gem each round to summon 7-cost Ornn and Forge your Equipment much earlier.",
+    "Copy your first Equipment, Ornn, or Time and Dedication each turn to double your Forging speed and board presence.",
+    "Start with an extra mana gem so you can deploy Weaponsmith's Apprentice or Favored Artisan alongside Equipment on round one.",
+    "The single-target spell Time and Dedication also applies to your weakest ally, growing your early board evenly.",
+    "Grant +2|+2 to equipped allies for better early trades and an easier 8-damage level-up for Ornn.",
+    "Refill spell mana each round so you can equip gear and cast Forge spells comfortably every turn."
+  ],
+  "powersNote": "Ornn needs space to summon Spirit of the Ram and a Spectral Scissors copy on attack. Be careful with automatic summons at Round Start.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
