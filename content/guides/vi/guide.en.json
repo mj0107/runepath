@@ -1,0 +1,93 @@
+{
+  "overview": {
+    "headline": "Keep Vi in hand and play cheap cards first",
+    "intro": "Build Vi's Power in hand, then use Challenger to pull in a weak enemy and level her safely.",
+    "win": "Strike for at least 10 damage in one hit to level Vi. Whenever she strikes an enemy while attacking, she also deals 5 to the enemy Nexus."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Build spell mana with Eager Apprentice and draw with Veteran Investigator to develop and buff early. Poro Cannon creates two 0-cost Daring Poros, making it great for quickly pumping Power while Vi is in hand."
+    ],
+    [
+      "Game plan",
+      "If you draw cards while other units are out before Vi, the 3★ buff will go to one of them instead. Time your draws carefully if you want to buff Vi and level her up."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Piltover's Finest",
+      "Starting mana increases by 1, and 2 additional cards with a cost of 2 or less are drawn when the game starts. From the first round, you can use several low-cost cards to increase the Power of Vi in your hand and immediately receive the reinforcement of 1★ drawing."
+    ],
+    [
+      "3★ Relentless Force II",
+      "Whenever you draw a card, the buff granted to your strongest ally is doubled from +0|+1 and Impact 1 at 1★ to +0|+2 and Impact 2 at 3★. Simply drawing consistently makes your strongest ally bulkier and boosts its Power fast."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Use several cards from your hand to increase Vi's Power to 10 or more with the 6★ effect. When summoned in that state, The Curator's Gatebreaker will have two Nexus Strikes and free attacks of Cease and Desist in a row.",
+      "reason": "If the Power of Vi in your hand has increased enough, strike Nexus twice with two The Curator's Gatebreakers."
+    },
+    {
+      "condition": "",
+      "tip": "Cycle through cheap spells from Searing Brilliance and lead with high-Health allies boosted by Strength of Stone. Starforged Gauntlets lets you play Vi earlier and challenge dangerous enemies."
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "Boosting Vi's Health with Luminous Orb and Strength of Stone helps her meet Starforged Gauntlets' Titanic condition. With high Health, pull weak enemies in with Challenger.",
+      "reason": "Instead of waiting for her Power to scale, Strength of Stone lets her grant Formidable and strike with her Health."
+    }
+  ],
+  "notes": [
+    "Every time you draw a card, the Power of all allies increases, which matches Vi's star power the best.",
+    "Draw one more Fleeting card in each round and continuously activate star power enhancement.",
+    "0-cost Fleeting Counterfeit Copies each round make it easy to buff Vi while she is in your hand.",
+    "When the game starts, draw 2 more cards to strengthen the star power and increase the development speed from the early game.",
+    "Even when Vi challenges a weak enemy, her excess damage reaches the Nexus.",
+    "It's good to recover spell mana in each round and use low-cost spells more often to increase the Vi you have in your hand.",
+    "Make Fleeting daggers in each round and steadily increase the Power of Vi in your hand."
+  ],
+  "powersNote": "Summoning many allies can send your 3★ draw buff to another unit. Time your draws so Vi gets the bonus.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +20"
+    ],
+    [
+      "Support champions",
+      "Wriggle's Lantern\nRound End: Grant me Impact twice if I'm in hand (max Impact 10)."
+    ],
+    [
+      "Gotcha!",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Acquired 4+ cost followers",
+      "Ancient Coin\n-1 cost"
+    ],
+    [
+      "Mushroom Cloud",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Piltover & Zaun champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Piltover & Zaun champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
