@@ -1,6 +1,6 @@
 # runepath
 
-레전드 오브 룬테라의 **챔피언의 길** 한국어 팬 가이드입니다. 챔피언별 공략, 추천 능력, 유물 조합, 별자리 지도를 한곳에서 찾아볼 수 있도록 정리했습니다.
+레전드 오브 룬테라의 **챔피언의 길**을 한국어와 영어로 읽을 수 있는 팬 가이드입니다. 챔피언별 공략, 추천 능력, 유물 조합, 별자리 지도를 한곳에서 찾아볼 수 있도록 정리했습니다.
 
 ## 주요 기능
 
@@ -41,6 +41,8 @@ pnpm exec tsc --noEmit  # 타입 검사
 게임 공식 문구와 이미지는 빌드 시점에 내려받지 않고 아래 스크립트로 로컬에 저장한 뒤 버전 관리합니다.
 
 ```bash
+pnpm sync:en               # 영어 공식 명칭, 효과, 카드 이미지 동기화
+pnpm check:i18n            # 번역 누락과 공략 버전 확인
 pnpm sync:lor              # 한국어 Data Dragon 데이터 및 에셋 동기화
 pnpm sync:lor -- --offline # 기존 캐시(.cache/lor)와 이미지만 사용
 pnpm sync:constellations   # 위키 별자리 좌표·비용 수집 후 Data Dragon 동기화
@@ -63,3 +65,12 @@ scripts/    # Data Dragon·위키·썸네일·OG 이미지 생성 스크립트
 - [content/README.md](content/README.md): 공략 편집 순서, Data Dragon 및 별자리 동기화 규칙
 - [CHANGELOG.md](CHANGELOG.md): 버전별 변경 내역
 - [AGENTS.md](AGENTS.md): 작업 규칙 및 검증 기준
+
+
+## 영어 공략 관리
+
+한국어 페이지는 기존 주소를 그대로 쓰고 영어 페이지는 앞에 `/en`만 붙이므로 상단 메뉴에서 언어를 전환해도 보고 있던 챔피언이나 검색·필터 상태가 그대로 이어집니다.
+
+두 언어는 같은 컴포넌트를 공유하며 공통 UI 문구는 `messages/ko.json`과 `messages/en.json`에서 같은 키로 관리합니다. 한국어 공략을 수정할 때는 같은 폴더의 `guide.en.json`도 원문 순서에 맞춰 갱신한 뒤 `sourceVersion`을 한국어 공략 버전과 맞추세요.
+
+게임 패치를 반영할 때는 `pnpm sync:lor`를 먼저 실행한 다음 `pnpm sync:en`으로 같은 버전의 Data Dragon 영문 명칭·효과·카드 이미지를 가져옵니다. 로컬 캐시가 이미 있다면 `pnpm sync:en -- --offline`으로도 갱신할 수 있습니다.

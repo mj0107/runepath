@@ -76,3 +76,9 @@ Before the final response, run one reporting pass. If candidates remain, run `np
   - 사용자에게 보여 줄 변경 사항이 있으면 `content/updates.ts`(업데이트 내역 페이지)도 함께 갱신한다.
   - 단순 메모 수정(`AGENTS.md` 단독), 리팩토링, 중간 작업 커밋에는 태그나 버전을 올리지 않는다.
 - 작업 단위가 끝나고 커밋할 때 위 기준으로 버전 갱신·`CHANGELOG.md` 기록·annotated tag(`vX.Y.Z`) 생성 여부를 스스로 판단해 처리하고 보고한다. 원격 푸시(`git push --tags`)는 사용자가 요청할 때만 실행한다.
+
+## 다국어 관리
+
+- 한국어와 영어는 같은 컴포넌트를 사용한다. 언어에 따라 문구, 공식 카드 이미지, 링크만 바꾼다.
+- 한국어 공략을 수정하면 같은 폴더의 `guide.en.json`에서 해당 문구를 고친다. 유물 조합, 별자리 보너스, 추천 능력의 순서를 확인한 뒤 `sourceVersion`을 `revision.version`에 맞춘다.
+- 공식 영문 명칭과 효과는 `pnpm sync:en`으로 동기화한다. 번역을 마치면 `pnpm check:i18n`을 실행하고 두 언어에서 같은 페이지를 열어 비교한다.
