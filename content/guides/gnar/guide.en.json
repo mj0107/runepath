@@ -1,0 +1,47 @@
+{
+  "overview": {
+    "headline": "Hit the Nexus even when you're defending",
+    "intro": "Save a way to deal direct Nexus damage on defending rounds so you can trigger both Impact and Gnar's transformation at Round End.",
+    "win": "If you damaged the enemy Nexus this round, Gnar transforms into Mega Gnar at Round End. He makes the strongest enemy Vulnerable so you can pick it off next attack."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "With Impact, keep Proto Poro, which can scratch enemy Nexus, and Bitsy Lizard, which has transformation conditions like Gnar, as the priority. It's also good to have a Fast spell Pokey Stick that can deal damage to enemy Nexus in the defending round."
+    ],
+    [
+      "Game plan",
+      "If you spend all your direct damage tools in one round, it's hard to trigger Impact in the next round."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Beast Within",
+      "Starting mana increases by 1, making it easier to deploy units and spells together from the early game. At Round Start, you get a 2-cost Wallop in your hand, and if you already have one, its cost decreases by 1, which is good for immobilizing the enemy's movements."
+    ],
+    [
+      "3★ Outrage II",
+      "The Impact effect granted to allies at the end of the round that causes damage to the enemy Nexus increases from 1 to 2. Every time you attack, the additional damage inflicted on the enemy Nexus doubles, making it much easier to continue the round-end condition."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "The Plunder condition is immediately fulfilled from the first round due to the starting damage of Swain's Raven Army. Play Gnar, which costs 2 less with Packed Powder, from the first round, and continue with the Protectors of Demacia effect after leveling up."
+    },
+    {
+      "condition": "",
+      "tip": "Use The Grand General's Counterplan champion spell with spell mana recovered by Archangel's Staff in each round. Z-Drive Prototype's rerolls are good for finding low-cost Nexus damage abilities."
+    }
+  ],
+  "notes": [
+    "You can easily meet the damage conditions for Nexus in the defending round by getting Fleeting Blade's Edge in each round.",
+    "Just summoning the unit will cause damage to the enemy Nexus, and the activation of transformation and Outrage will continue steadily.",
+    "Just use Wallop that comes into your hand in each round, and you will meet the Nexus damage conditions.",
+    "It is good to keep maintaining the round ending condition by continuously adding damage to the enemy Nexus every time you attack."
+  ],
+  "powersNote": "Prioritize ways to damage the enemy Nexus on defending rounds over raw Power buffs.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
