@@ -1,0 +1,89 @@
+{
+  "overview": {
+    "headline": "Count your keywords at Round End",
+    "intro": "Keep Poros with different keywords in play so your whole board grows at the start of each round.",
+    "win": "Summon six different Poros to level The Poro King and get a random Special Snax. Your first Poro summon each round then gives you Special Snax instead of Poro Snax."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Lonely Poro and Poro Stories give you a mix of 1-cost Poros to stack keywords early. Pouty Poro becomes a core unit that's hard to remove once Poro Snax activates Empowered 3 for Overwhelm, Regeneration, and Tough."
+    ],
+    [
+      "Game plan",
+      "Avoid trading away a Poro that carries a unique keyword none of your other allies share. Dropping below 4 keywords costs you the full-board buff at the start of the next round."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ For the King!",
+      "Start with 1 more mana, and at Round End, if an ally died this round, grant the weakest ally +1|+1 and a new random keyword. This makes keeping 4 keywords much easier even after losing Poros in trades."
+    ],
+    [
+      "3★ Stronger Together II",
+      "When your ally has more than 4 keywords, the reinforcement you receive at Round Start is doubled from +1|+1 to +2|+2. Even if you spread out the Poros a little, the board will expand greatly in just a few rounds."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Spirit of the Buhru grants 1-cost Poros Overwhelm, Quick Attack, and Fury, making it easy to hit 4 keywords starting Round 1. Protect The Poro King with Black Shield's SpellShield while expanding your board with spells boosted by Searing Brilliance.",
+      "reason": "You get Special Snax every time you play a Poro, even without playing The Poro King. Buff your small Poros with Spirit of the Buhru."
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "Play 1-cost Poros buffed by Spirit of the Buhru first, then play The Poro King cheaply with Poro Nip. Once you reach 6 mana gems, Chemtech Duplicator doubles your Poro Snax to scale your whole board rapidly.",
+      "reason": "If you want consistent Snax, The Poro King needs to be on board. Reduce his summoning cost with Poro Nip."
+    }
+  ],
+  "notes": [
+    "Every time you summon an ally, share the keyword with all allies on the board, and instantly complete the 4 keyword conditions and full reinforcement.",
+    "Each summoned Poro has a random keyword attached, quickly filling up different numbers of keywords and speeding up the leveling up of The Poro King.",
+    "In each round, 1 Poro is automatically summoned, increasing both board durability and The Poro King's level-up speed at the same time.",
+    "With so many overlapping keywords in a Poro deck, the +1|+1 per keyword adds up fast across your whole board.",
+    "Casts Poro Snax or Special Snax an extra time, doubling the stats and keywords granted to your whole board.",
+    "Refill spell mana each round to cast Poro Snax and Poro Stories more easily.",
+    "Reduces spell costs so you can cycle Snax and board-building spells faster."
+  ],
+  "powersNote": "Prioritize powers that keep four different keywords on the board, summon more Poros or let you cast Snax more often.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Runeterra champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Runeterra champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Poro Nip",
+      "Battle Banner\nGive allies +1|+1 this round."
+    ],
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Acquired 3+ cost spells",
+      "Poro Snax\nSummon a random 1 cost Poro."
+    ],
+    [
+      "Support champions",
+      "Porify\n+1|+1 and I'm a Poro."
+    ],
+    [
+      "Ultrasoft Poro",
+      "Flame-Wreathed Soul\nPlay: Play two random Dragon Boons on me."
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
