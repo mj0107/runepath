@@ -1,0 +1,93 @@
+{
+  "overview": {
+    "headline": "Leave room for Sand Soldiers",
+    "intro": "Play landmarks and cheap units to build your summon count. Attack often to keep summoning Sand Soldiers.",
+    "win": "Summon 12 allies or landmarks to level Azir. Restore the Sun Disc to reach level 3, get the Emperor's Deck and summon a Sandstone Charger whenever you attack."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Prioritize keeping 1-cost Dunekeeper, which summons two units with one card, and Rock Hopper, which summons Roiling Sands alongside it. Quicksand is useful when the enemy's attack is strong because it prevents high-damage enemies and difficult keywords."
+    ],
+    [
+      "Game plan",
+      "Buried Sun Disc occupies one board slot, so don't fill the remaining slots with followers. Leave one slot empty for the Sand Soldier, which will be summoned by Azir's attack effect, so that Power is not wasted."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Emperor's Assault",
+      "Starting mana increases by 1, and every time you summon the second unit in each round, all your allies gain +1|+1. Cards that summon both at once like Dunekeeper or Sand Soldier that appear when attacking can easily meet the condition."
+    ],
+    [
+      "3★ Glory of the Sands II",
+      "At 1★ only units advance the Sun Disc. At 3★ landmarks count too. Restoring it also refills all your mana so you can immediately play cards from the Emperor's Deck."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Deploy Level 2 champions mixed into your deck with Oath of the Guardians at a low cost with two Star Gem cost reductions. If you keep Azir on the board, the cost reduction and +2|+2 buffs remain intact.",
+      "reason": "Get champions you put in your deck with Oath of the Guardians for a cheap price with two Star Gems. Champions that enter your deck when you start the game with a 6★ ability also cost less."
+    },
+    {
+      "condition": "Recommended at 6★",
+      "tip": "If you summon Azir cheaply with Disciple of Shadows, you can deal damage to your allies and even increase the number of times you can summon Husks with Succubus's Brand. If you level up in the first attack, rally with Crownguard Inheritance and summon Sand Soldier one more time."
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "Order your summoned Sand Soldier's attacks to receive Azir's support. You can protect Azir, who is attacking with Death's Foil, and deal damage to Nexus with The Beast Within's Overwhelm.",
+      "reason": "Until you draw the Emperor's Deck, absorb Sand Soldier with Corrupted Star Fragment to grow Azir."
+    }
+  ],
+  "notes": [
+    "Attacking every round summons more Sand Soldiers, speeding up Azir's level up and the restoration of the Sun Disc.",
+    "Gain an extra mana gem each round to play Azir and chain cheap units and landmarks a beat faster.",
+    "Get your mana back on the first landmark you play each round. At 3★ this lets you advance the Sun Disc while developing your board.",
+    "The stat buff received by the Ephemeral Sand Soldier is doubled, greatly increasing the efficiency of the 2★ Emperor's Assault.",
+    "Every time you attack, the Power of Ephemeral allies Everywhere permanently increases, and the pressure of each Sand Soldier accumulates.",
+    "When several Ephemeral allies attack together, their Power is immediately increased, allowing them to deal significant damage even in tight windows.",
+    "Each round, refills spell mana, allowing you to use mana generously for units and landmarks while casting counter-spells like Quicksand."
+  ],
+  "powersNote": "Buried Sun Disc already occupies a slot. Stacking powers that automatically summon Poros or other units can leave no room for Sand Soldiers.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Shurima champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shurima champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Quicksand",
+      "Emperor's Favor\nCreate a random card from the Emperor's Deck in hand."
+    ],
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Acquired 3+ cost spells",
+      "Battle Banner\nGive allies +1|+1 this round."
+    ],
+    [
+      "Support champions",
+      "Ascendant's Token\n+2|+2\nIf I'm a champion, I'm Ascended."
+    ],
+    [
+      "Sand Soldier",
+      "Studded Leather\n+1|+1"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
