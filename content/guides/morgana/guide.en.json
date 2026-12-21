@@ -1,0 +1,91 @@
+{
+  "overview": {
+    "headline": "Stack Shackles on the most dangerous enemy",
+    "intro": "Target the same enemy repeatedly to make Shackles harder to remove. Use Morgana's Lifesteal to stay healthy.",
+    "win": "Target units ten times to level Morgana. Each attack then Shackles the strongest uncursed enemy, deals 3 to Cursed enemies and deals 2 to the enemy Nexus."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Solari Soldier and 2-cost Overwhelm unit Startled Stomper. The 2-cost Burst spell Hush silences tricky enemy effects while also applying Shackles from your 1★ power."
+    ],
+    [
+      "Game plan",
+      "Instead of spreading Shackles evenly across weak enemies, focus your targeting on the most dangerous enemy for the next attack. The more Shackles stack on one unit, the more mana your opponent has to spend to remove them."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Crushing Guilt",
+      "With 1 extra starting mana, you can comfortably play Startled Stomper or Hush on round one. At Round End, you deal 2 damage to Cursed enemies and 1 to the enemy Nexus for each Curse card in their hand, chipping down both the board and Nexus just by locking enemies down."
+    ],
+    [
+      "3★ Bound Wings II",
+      "In addition to Shackling targeted enemies, enemy Curses everywhere cost 1 more. Your opponent has to burn tons of mana just to clear Shackles, making it much easier to control the board."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Lower your champion spell's cost with Echoing Spirit and refill it each round with The Grand General's Counterplan. Once you hit 6 mana gems, Chemtech Duplicator copies your spells twice to jack up the cost of the Shackles your opponent has to break."
+    },
+    {
+      "condition": "",
+      "tip": "Bank spell mana with Archangel's Staff and generate champion spells each round with The Grand General's Counterplan. After wiping the board with Wicked Harvest, lock down any newly summoned enemies with Shackles to hold steady."
+    },
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Use Loaded Dice's extra Rerolls to find a low-cost support champion. After playing your support champion, spend the spell mana refilled by Hidden Tome to Curse enemies.",
+      "reason": "Every time you Curse an enemy, all allies gain Power. Recommended once you unlock the star that grants Focusing Crystal to your support champion."
+    }
+  ],
+  "notes": [
+    "Refill spell mana each round so you can cast Hush and champion spells smoothly from early on and stack Shackles.",
+    "Use the Fleeting Blade's Edge you get each round to target enemies cheaply and apply 1★ Shackles.",
+    "Copy the first card you play each turn to multiply your targeting triggers and stack Shackles much faster.",
+    "Stun the strongest enemy each round while locking them down with Shackles to cut incoming damage reliably.",
+    "Reduces enemy Power whenever you damage them with your 2★ power or spells, making it much easier to stabilize.",
+    "Setting the strongest enemy's Power to 0 lets you survive early combat safely even before Shackles stack up."
+  ],
+  "powersNote": "Prioritize cheap ways to target enemies each round and refill spell mana. Stun or Frostbite can buy time while you stack Shackles.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Mihira, Aspect Ascendant",
+      "Double Time Watch\nRound End: Reduce my cost by 1."
+    ],
+    [
+      "Acquired spells",
+      "Hand Censer\nGrant the top ally in your deck +1|+1."
+    ],
+    [
+      "Startled Stomper",
+      "Bonded Bucklers\nSupport: Grow my supported ally's stats to mine and give it my positive keywords this round."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Targon / Demacia champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Your regions' champions / XP",
+      "XP +75%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
