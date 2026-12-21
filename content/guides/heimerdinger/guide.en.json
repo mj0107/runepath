@@ -1,0 +1,91 @@
+{
+  "overview": {
+    "headline": "Make room for Turrets",
+    "intro": "Play Heimerdinger before spending mana on spells. Keep generating Turrets and use your upgraded Tech units to take control of the board.",
+    "win": "Summon Tech allies with a combined 12 Power while Heimerdinger is in play. Once leveled, he grants each 0-cost Turret he creates +1|+1."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Mk1: Wrenchbot and Conchologist (which Manifests a 3-or-less-cost spell) early to fill the board. The Slow spell Epic Scraptraption, which spends all remaining mana to summon a large Tech unit, is also useful for early defense and hitting the 6-mana spell threshold."
+    ],
+    [
+      "Game plan",
+      "Check both your hand and board space before casting an expensive spell."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Pursuit of Progress",
+      "Starting mana increases by 1, and you refill 1 spell mana each time you summon a unit. Deploying units early naturally builds enough mana to cast 6+ cost spells, letting you trigger your 1★ power much more often."
+    ],
+    [
+      "3★ SCIENCE!!! II",
+      "When you spend 6+ mana on a spell, the upgrade granted to your Tech allies moves from the basic pool to the enhanced pool. For the same mana cost, they gain stronger keywords and stats, greatly boosting your combat power in the mid to late game."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Use Disciple of Shadows to reduce Heimerdinger's cost by damaging your allies. After securing Tough for your Nexus with Defense Spending, spend your remaining mana on Falling Comet from Arcane Comet to summon your first Turret.",
+      "reason": "A Tech unit starts on the board; it also counts toward Disciple of Shadows' cost reduction."
+    },
+    {
+      "condition": "",
+      "tip": "At six mana gems, Chemtech Duplicator copies spells such as Falling Comet so you can make two Turrets per spell. Absorb the Turret to Heimerdinger's right with Corrupted Star Fragment to gain stats and free up a slot."
+    },
+    {
+      "condition": "Before 5★",
+      "tip": "Swain's Raven Army Drains the enemy Nexus at Game Start to trigger Plunder. Play Heimerdinger on round one, then cast cheap spells to make Turrets.",
+      "reason": "Two copies of The Scourge's Stash reduce Heimerdinger's cost by 4 even when starting mana is limited."
+    }
+  ],
+  "notes": [
+    "Play Heimerdinger or a spell first to copy it and make Turrets faster.",
+    "Refill spell mana every round to help reach 6 mana spent and generate more Turrets.",
+    "Cheaper spells let you play multiple Tech units in one round.",
+    "Casting Slow spells twice gives you more Turrets and upgrades for the same mana.",
+    "Each Turret gets a random keyword to help you survive until your upgrades stack up."
+  ],
+  "powersNote": "Your 1★ and 3★ upgrades count 6 mana actually spent on spells. Discounts can delay them. Check your board space before casting so there's room for the next Turret.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "3+ cost followers",
+      "Tech Evolution\nAugment and becomes Tech"
+    ],
+    [
+      "Support champions",
+      "Tech Evolution\nAugment and becomes Tech"
+    ],
+    [
+      "Hexbliterator",
+      "Charging Sigil III\n+4 damage"
+    ],
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Conchologist",
+      "Tech Evolution\nAugment and becomes Tech"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bandle City / Piltover & Zaun champions / Starting gold",
+      "Starting gold +25"
+    ],
+    [
+      "Your regions' champions / XP",
+      "XP +75%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
