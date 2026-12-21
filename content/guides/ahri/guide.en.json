@@ -1,0 +1,93 @@
+{
+  "overview": {
+    "headline": "Put the ally you want to replay to Ahri's right",
+    "intro": "Replay Recalled allies to stack Spirit. Arrange your attackers so Ahri can move down the line.",
+    "win": "Recall five units to level Ahri. She gains Elusive, swaps with the ally to her right on each attack strike and reduces the cost of Recalled allies by 1."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Dancing Droplet, which draws cards every time you Recall, and Sparring Student, which increases stats every time your ally is summoned, as your priority. Charm Recalls an ally and grants an enemy Vulnerable, helping with early trades and Ahri's level-up condition."
+    ],
+    [
+      "Game plan",
+      "If you don't have enough mana to replay the Recalled ally, the blocking unit will be empty in the next defending round. Calculate the mana needed to replay them before attacking."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Whispers From Past Lives",
+      "Starting mana increases by 1, the permanent stats and keywords of Recalled allies are maintained, and the cost is reduced by 1. It becomes easier to maintain the board by bringing out the cheap units with accumulated Spirit at 0 cost again."
+    ],
+    [
+      "3★ Spirit's Blessing II",
+      "At 1★, you grant Spirit only when Recalled, but at 3★ you grant Spirit on summon as well. Playing and Recalling an ally stacks Spirit twice as fast in a single cycle."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "First damage Nexus with 6★ Parting Gift or Elusive unit. If the cost decreases due to Plunder, you can repeat Found Fortune by bringing Ahri back with Packed Powder for 0 cost.",
+      "reason": "Since the enemy Nexus is struck every time an ally returns, it is easy to fill in Packed Powder's Plunder condition again."
+    },
+    {
+      "condition": "",
+      "tip": "First, increase Ahri's Power by using the Redoubled Valor of Hymn of Valor with the spell mana recovered with Hidden Tome. If you meet the condition Chosen by the Stars, you will deal great damage with Overwhelm and Regeneration every time you swap positions."
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "When you summon Ahri, you fill your spell mana with Lost Chapter and receive Redoubled Valor with Hymn of Valor. Double Ahri's Power, Recall her, then replay her.",
+      "reason": "Recalling alone doesn't strike the Nexus. If you equip The Curator's Gatebreaker, you will Strike Nexus every time you summon Ahri again."
+    }
+  ],
+  "notes": [
+    "With mana gems increasing with each round, you have more room to summon the allies you Recalled. It's easy to maintain both attack and defense tempo.",
+    "The first ally or spell used every turn is copied. The cheap unit cycle and Spirit accumulation speed are accelerated at once.",
+    "2★ Whispers From Past Lives keeps the keyword even after being Recalled, so the more keywords you accumulate, the more their stats grow rapidly as your allies are summoned again.",
+    "With 1 more starting mana, it is easy to deploy Ahri and cheap units together from the first round or to use Recall spells right away.",
+    "The Ephemeral copy gives you more opportunities to swap positions, Recall allies and strike after leveling.",
+    "Charm and Recall spells found during your adventure cost less, making it easy to Recall and replay allies multiple times in one round to stack Spirit.",
+    "Each round, spell mana is filled, making it easier to separate the mana to use Recall spells and the mana to summon units again."
+  ],
+  "powersNote": "Too many Ephemeral copies and random summons can disrupt Ahri's swaps or fill your hand. Check your mana and board space before Recalling an ally you want to replay.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +2"
+    ],
+    [
+      "Support champions",
+      "Stalker's Blade\nWhen I'm summoned, I strike the weakest enemy."
+    ],
+    [
+      "The Maker",
+      "Locket of the Iron Solari\nWhen I'm summoned, give me Barrier."
+    ],
+    [
+      "Acquired spells",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Dancing Droplet",
+      "Flashbomb Satchel\nWhen I'm summoned, plant 4 Flashbomb Traps in the top 8 cards of the enemy deck."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Ionia champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Ionia champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
