@@ -1,8 +1,0 @@
-import { ChampionGuide, guideMetadata } from "../_components/champion-guide";
-import { profile } from "@/content/guides/spirit-blossom-ahri/profile";
-import guide from "@/content/guides/spirit-blossom-ahri/guide";
-import { sky } from "@/content/guides/spirit-blossom-ahri/game-data";
-export const metadata = guideMetadata(profile.name);
-export default function Page() {
-  return <ChampionGuide profile={profile} guide={guide} sky={sky} />;
-}

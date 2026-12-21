@@ -1,3 +1,4 @@
+import { useUi } from "@/app/_components/locale";
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import Image from "next/image";
 import { relicThumbnail } from "@/content/glossary/relics";
@@ -14,6 +15,7 @@ export function RelicDetailContent({
   relicNames: Record<string, string>;
   hideTitle?: boolean;
 }) {
+  const { en, t } = useUi();
   return (
     <div className="space-y-4">
       <div className="flex items-start gap-3.5">
@@ -33,12 +35,14 @@ export function RelicDetailContent({
           )}
           <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.8125rem]">
             <span className={`font-semibold ${rarityTextColors[relic.rarity]}`}>
-              {rarityLabels[relic.rarity]}
+              {en ? relic.rarity : rarityLabels[relic.rarity]}
             </span>
             <span className="text-[#edbc64] tabular-nums">
               {relic.champions.length > 0
-                ? `추천 챔피언 ${relic.champions.length}명`
-                : "추천 조합 없음"}
+                ? en
+                  ? `${relic.champions.length} champions`
+                  : `추천 챔피언 ${relic.champions.length}명`
+                : t("noBuilds")}
             </span>
           </div>
           <p className="mt-2.5 text-[0.9375rem] leading-relaxed whitespace-pre-line text-pretty break-keep text-[#ddd9d6]">
@@ -49,11 +53,11 @@ export function RelicDetailContent({
 
       <div className="border-t border-[#d6ad6633] pt-4">
         <h3 className="mb-3 text-base font-bold text-heading">
-          이 유물을 쓰는 챔피언
+          {t("relicUsers")}
         </h3>
         {relic.champions.length === 0 ? (
           <p className="rounded-[2px] border border-[#b9995c33] bg-[#10192599] px-4 py-5 text-center text-sm text-pretty break-keep text-muted">
-            현재 등록된 추천 조합에 포함된 챔피언이 없습니다.
+            {t("unused")}
           </p>
         ) : (
           <ul className="space-y-2.5">
@@ -63,7 +67,7 @@ export function RelicDetailContent({
                 className="[contain-intrinsic-block-size:auto_140px] [content-visibility:auto]"
               >
                 <Link
-                  href={`/champions/${champ.slug}#relics`}
+                  href={`${en ? "/en" : ""}/champions/${champ.slug}#relics`}
                   className="@container block rounded-[2px] border border-[#b9995c99] bg-[#131e30b3] p-3 transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#1a2942cc]"
                 >
                   <div className="flex flex-col items-start gap-3 @[13rem]:flex-row @[13rem]:items-center">
@@ -106,8 +110,8 @@ export function RelicDetailContent({
                               {build.choice && (
                                 <span className="rounded-[2px] border border-[#d3af6e66] bg-[#19394f66] px-1.5 py-0.5 text-xs font-medium text-[#e6c78c]">
                                   {build.choice.repeatable
-                                    ? "선택 / 중복 가능"
-                                    : "선택"}
+                                    ? t("repeat")
+                                    : t("optional")}
                                 </span>
                               )}
                             </div>

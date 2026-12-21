@@ -1,4 +1,5 @@
 "use client";
+import { useUi } from "@/app/_components/locale";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -20,6 +21,7 @@ export function Term({
   showIcon: boolean;
   onSelectPower?: (index: number) => void;
 }) {
+  const { en, t } = useUi();
   const id = useId();
   const containerRef = useRef<HTMLSpanElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -105,7 +107,10 @@ export function Term({
       if (!containerRef.current?.contains(e.target as Node)) close();
     };
     const onScrollOrResize = (e: Event) => {
-      if (e.type === "scroll" && containerRef.current?.contains(e.target as Node))
+      if (
+        e.type === "scroll" &&
+        containerRef.current?.contains(e.target as Node)
+      )
         return;
       close();
     };
@@ -166,7 +171,9 @@ export function Term({
           }
         }}
       >
-        {showIcon && entry.kind === "keyword" && <KeywordIcon name={entry.name} />}
+        {showIcon && entry.kind === "keyword" && (
+          <KeywordIcon name={entry.name} />
+        )}
         {label}
       </button>
       {position && (
@@ -221,7 +228,8 @@ export function Term({
             <>
               {isPower && (
                 <span className="mt-1 block text-xs font-semibold text-ornament">
-                  {entry.star}성 별자리 능력
+                  {entry.star}
+                  {t("starPower")}
                 </span>
               )}
               <strong className="block text-heading">
@@ -239,11 +247,11 @@ export function Term({
           )}
           {isRelic && (
             <Link
-              href={`/relics?relic=${entry.id}`}
+              href={`${en ? "/en" : ""}/relics?relic=${entry.id}`}
               onClick={close}
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
-              <span>이 유물을 쓰는 챔피언 보기</span>
+              <span>{t("users")}</span>
               <span aria-hidden="true">→</span>
             </Link>
           )}
@@ -257,7 +265,7 @@ export function Term({
               }}
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
-              <span>별자리에서 보기</span>
+              <span>{t("viewStars")}</span>
               <span aria-hidden="true">→</span>
             </a>
           )}

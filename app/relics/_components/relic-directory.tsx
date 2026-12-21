@@ -1,4 +1,5 @@
 "use client";
+import { useUi } from "@/app/_components/locale";
 
 import { useEffect, useMemo, useRef } from "react";
 import { SiteHeader } from "@/app/_components/site-header";
@@ -33,6 +34,7 @@ function RelicDirectoryView({
   onSelectRelic,
   onReset,
 }: ViewProps) {
+  const { en, t } = useUi();
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -63,7 +65,7 @@ function RelicDirectoryView({
         href="#main"
         className="sr-only game-button px-4 py-2 text-sm text-title focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
       >
-        본문으로 건너뛰기
+        {t("skip")}
       </a>
       <SiteHeader active="relics" onReset={onReset} />
 
@@ -71,10 +73,10 @@ function RelicDirectoryView({
         <main id="main" className="catalog-width shrink-0 py-5 desktop:py-6">
           <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
             <h1 className="text-xl font-bold tracking-tight text-title desktop:text-2xl">
-              유물 도감
+              {t("directory")}
             </h1>
             <p className="text-[0.8125rem] font-medium text-muted desktop:text-sm">
-              이 유물을 쓰는 챔피언 찾기 / 패치 {currentPatch}
+              {t("directoryTag")} {currentPatch}
             </p>
           </div>
 
@@ -100,12 +102,14 @@ function RelicDirectoryView({
             />
 
             <aside
-              aria-label="유물 상세 및 추천 챔피언"
+              aria-label={t("relicDetails")}
               className="hidden lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:block"
             >
               <span role="status" className="sr-only">
                 {activeRelic
-                  ? `${activeRelic.name} 선택됨, 추천 챔피언 ${activeRelic.champions.length}명`
+                  ? en
+                    ? `${activeRelic.name} selected, ${activeRelic.champions.length} champions`
+                    : `${activeRelic.name} 선택됨, 추천 챔피언 ${activeRelic.champions.length}명`
                   : ""}
               </span>
               {hasSidebar && activeRelic && (

@@ -1,4 +1,6 @@
 "use client";
+import { useUi } from "@/app/_components/locale";
+
 import {
   createContext,
   useCallback,
@@ -30,9 +32,10 @@ export function GuideProvider({
   powers: Sky["powers"];
   children: ReactNode;
 }) {
+  const { en } = useUi();
   const glossary = useMemo(
-    () => createGlossary(cards, aliases, powers),
-    [cards, aliases, powers],
+    () => createGlossary(cards, aliases, powers, en),
+    [cards, aliases, powers, en],
   );
   const [selected, select] = useState(0);
   const value = useMemo(
@@ -50,6 +53,7 @@ export function useSelectedStar() {
 }
 
 export function StarPowerLink({ star }: { star: number }) {
+  const { t } = useUi();
   const ctx = useContext(Dictionary);
   const power = ctx?.powers[star - 1];
   if (!ctx || !power) return null;
@@ -59,13 +63,16 @@ export function StarPowerLink({ star }: { star: number }) {
       onClick={() => {
         ctx.select(star - 1);
         requestAnimationFrame(() => {
-          document.getElementById(`star-power-${star}`)?.focus({ preventScroll: true });
+          document
+            .getElementById(`star-power-${star}`)
+            ?.focus({ preventScroll: true });
         });
       }}
       className="inline-flex min-h-9 items-center font-semibold text-accent underline decoration-ornament underline-offset-4 hover:text-title"
     >
-      {star}성 {power[1]}
-      <span className="sr-only"> 별자리 지도에서 보기</span>
+      {star}
+      {t("star")} {power[1]}
+      <span className="sr-only"> {t("showMap")}</span>
     </a>
   );
 }

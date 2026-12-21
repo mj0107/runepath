@@ -1,3 +1,4 @@
+import { useUi } from "@/app/_components/locale";
 import { useMemo } from "react";
 import { CatalogControls } from "@/app/_components/catalog-controls";
 import {
@@ -41,6 +42,7 @@ export function RelicControls({
   onReset,
   resultCount,
 }: RelicControlsProps & { resultCount: number }) {
+  const { en, t } = useUi();
   const rarityCounts = useMemo(() => {
     const counts: Record<RelicRarity, number> = {
       Epic: 0,
@@ -57,17 +59,17 @@ export function RelicControls({
   return (
     <>
       <section
-        aria-label="유물 검색 및 필터"
+        aria-label={t("relicFilters")}
         className="rounded-[3px] border border-[#b9995c66] bg-[#0b1420cc] p-4 shadow-[inset_0_1px_0_#fff1be14,0_8px_20px_#0004] desktop:p-5"
       >
         <CatalogControls
           query={query}
           onQuery={(value) => onUpdateFilters(value, rarity, sort)}
           onSearchBlur={onSearchBlur}
-          placeholder="이름 또는 효과 검색"
-          label="유물 이름, 효과 검색"
+          placeholder={t("relicSearch")}
+          label={t("relicSearchLabel")}
           sort={sort}
-          sortLabels={sortLabels}
+          sortLabels={en ? { popular: "Most used", name: "Name" } : sortLabels}
           onSort={(value) => onUpdateFilters(query, rarity, value)}
         />
         <div className="mt-4">
@@ -75,7 +77,7 @@ export function RelicControls({
             id="filter-rarity-label"
             className="mb-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm"
           >
-            등급
+            {t("rarity")}
           </p>
           <div
             role="group"
@@ -88,7 +90,7 @@ export function RelicControls({
               onClick={() => onUpdateFilters(query, "", sort)}
               className={chipBase}
             >
-              <span>전체</span>
+              <span>{t("all")}</span>
               <span
                 className={`text-[0.8125rem] tabular-nums ${
                   !rarity ? "text-accent" : "text-muted"
@@ -110,7 +112,7 @@ export function RelicControls({
                   className={chipBase}
                 >
                   <span className={selected ? "" : rarityTextColors[key]}>
-                    {rarityLabels[key]}
+                    {en ? key : rarityLabels[key]}
                   </span>
                   <span
                     className={`text-[0.8125rem] tabular-nums ${
@@ -132,7 +134,9 @@ export function RelicControls({
           aria-live="polite"
           className="text-sm font-medium text-muted tabular-nums"
         >
-          유물 <span className="font-bold text-accent">{resultCount}</span>개
+          {t("relics")}{" "}
+          <span className="font-bold text-accent">{resultCount}</span>
+          {t("count")}
         </p>
         {hasFilter ? (
           <button
@@ -140,7 +144,7 @@ export function RelicControls({
             onClick={onReset}
             className="inline-flex min-h-9 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-3 py-1 text-[0.8125rem] font-semibold text-parchment transition-colors hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title desktop:text-sm"
           >
-            필터 초기화
+            {t("reset")}
           </button>
         ) : null}
       </div>

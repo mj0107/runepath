@@ -1,3 +1,4 @@
+import { useUi } from "@/app/_components/locale";
 import type { ReactNode } from "react";
 
 export function CatalogControls<T extends string>({
@@ -21,6 +22,7 @@ export function CatalogControls<T extends string>({
   onSort: (value: T) => void;
   children?: ReactNode;
 }) {
+  const { t } = useUi();
   return (
     <div className="grid gap-2.5 sm:flex sm:items-center">
       <div className="relative min-w-0 flex-1">
@@ -61,7 +63,7 @@ export function CatalogControls<T extends string>({
         {query ? (
           <button
             type="button"
-            aria-label="검색어 지우기"
+            aria-label={t("clear")}
             onClick={() => onQuery("")}
             className="absolute end-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-[2px] text-muted transition-colors hover:text-title"
           >
@@ -86,7 +88,7 @@ export function CatalogControls<T extends string>({
         {children}
         <div className="relative min-w-0 flex-1 sm:w-44 sm:flex-none">
           <select
-            aria-label="정렬 기준"
+            aria-label={t("sort")}
             value={sort}
             onChange={(e) => onSort(e.target.value as T)}
             className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight desktop:min-h-10 desktop:py-1.5 desktop:text-sm"
@@ -130,12 +132,11 @@ export function EmptyResults({
   action: string;
   onReset: () => void;
 }) {
+  const { t } = useUi();
   return (
     <div className="col-span-full rounded-[2px] border border-[#b9995c44] bg-[#0e1624aa] px-4 py-8 text-center text-base">
       <p className="break-keep [overflow-wrap:anywhere]">{message}</p>
-      <p className="mt-1.5 text-sm text-muted">
-        검색어를 바꾸거나 필터를 초기화해 보세요.
-      </p>
+      <p className="mt-1.5 text-sm text-muted">{t("filterHint")}</p>
       <button
         type="button"
         className="game-button mx-auto mt-4 block px-4 py-3"

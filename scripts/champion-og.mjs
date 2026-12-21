@@ -7,24 +7,36 @@ process.env.FONTCONFIG_FILE = resolve("scripts/fonts/fonts.conf");
 const sharp = createRequire(import.meta.resolve("next"))("sharp");
 const champions = JSON.parse(readFileSync("app/champions.json", "utf8"));
 const fontfile = resolve("scripts/fonts/IBMPlexSansKR-Bold.ttf");
-const output = "public/og/champions";
+const english = process.argv.includes("--en");
+const names = JSON.parse(
+  readFileSync("content/glossary/en/champions.json", "utf8"),
+);
+const output = english ? "public/og/en" : "public/og/champions";
 mkdirSync(output, { recursive: true });
 
 async function label(text, size, color, maxWidth = 520) {
   return sharp({
     text: {
-      text: `<span foreground="${color}">${text}</span>`,
+      text: `<span foreground="${color}">${text.replaceAll("&", "&amp;").replaceAll("<", "&lt;")}</span>`,
       font: `IBM Plex Sans KR Bold ${size}`,
       fontfile,
       rgba: true,
     },
-  }).resize({ width: maxWidth, withoutEnlargement: true }).png().toBuffer();
+  })
+    .resize({ width: maxWidth, withoutEnlargement: true })
+    .png()
+    .toBuffer();
 }
 
 const logo = await sharp("public/runepath.svg").resize(60).png().toBuffer();
 const brand = await label("RUNEPATH", 36, "#efcb85");
-const subtitle = await label("챔피언의 길 공략", 40, "#f2d599");
-const frame = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+const subtitle = await label(
+  english ? "The Path of Champions" : "챔피언의 길 공략",
+  40,
+  "#f2d599",
+);
+const frame =
+  Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
   <linearGradient id="shade">
     <stop offset=".34" stop-color="#081222"/>
     <stop offset=".48" stop-color="#081222" stop-opacity=".88"/>
@@ -35,15 +47,21 @@ const frame = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.o
   <path d="M80 374H460" stroke="#ba9354" stroke-width="2"/>
 </svg>`);
 
-for (const { id, name, focus } of champions) {
+if (english) champions.push({ ...champions[0], index: true });
+for (const { id, name, focus, index } of champions) {
   const art = sharp(`public/lor/champions/${id}.webp`);
   const { width, height } = await art.metadata();
   // 챔피언 목록과 같은 5:4 구도와 초점을 유지한다.
   const crop = Math.round(height * 1.25);
-  const left = Math.round((width - crop) * focus / 100);
-  const title = await label(name, 100, "#fff4d7");
+  const left = Math.round(((width - crop) * focus) / 100);
+  const title = await label(
+    index ? "Guides" : english ? names[id] : name,
+    100,
+    "#fff4d7",
+  );
   const { height: titleHeight } = await sharp(title).metadata();
-  await art.extract({ left, top: 0, width: crop, height })
+  await art
+    .extract({ left, top: 0, width: crop, height })
     .resize(788, 630)
     .extend({ left: 412, background: "#081222" })
     .composite([
@@ -54,5 +72,5 @@ for (const { id, name, focus } of champions) {
       { input: subtitle, left: 80, top: 418 },
     ])
     .jpeg({ quality: 90 })
-    .toFile(`${output}/${id}.jpg`);
+    .toFile(`${output}/${index ? "index" : id}.jpg`);
 }

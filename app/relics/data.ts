@@ -1,26 +1,25 @@
+import english from "@/content/glossary/en/relics.json";
+import { championNames } from "@/app/en/i18n";
+import { regionName } from "@/app/ui";
 import { roster } from "@/app/catalog";
 import { publishedGuides } from "@/app/published-guides";
 import { relics } from "@/content/glossary/relics";
 import type { Build } from "@/content/guides/types";
-import type {
-  RelicBuildSummary,
-  RelicEntry,
-  RelicRarity,
-} from "./helpers";
+import type { RelicBuildSummary, RelicEntry, RelicRarity } from "./helpers";
 
 type GuideModule = {
   builds?: readonly Build[];
   default?: { builds: readonly Build[] };
 };
 
-export async function getRelicDirectory(): Promise<{
+export async function getRelicDirectory(en = false): Promise<{
   items: RelicEntry[];
   relicNames: Record<string, string>;
 }> {
   const map = new Map<string, RelicEntry>();
   const relicNames: Record<string, string> = {};
 
-  for (const [id, data] of Object.entries(relics)) {
+  for (const [id, data] of Object.entries(en ? english : relics)) {
     relicNames[id] = data.name;
     map.set(id, {
       id,
@@ -40,7 +39,20 @@ export async function getRelicDirectory(): Promise<{
         `../../content/guides/${slug}/guide`
       );
       const builds = mod.builds ?? mod.default?.builds ?? [];
-      return { champion, slug, builds };
+      if (!en) return { champion, slug, builds };
+      const {
+        default: copy,
+      }: { default: { builds: { condition: string }[] } } = await import(
+        `../../content/guides/${slug}/guide.en.json`
+      );
+      return {
+        champion,
+        slug,
+        builds: builds.map((build, i) => ({
+          ...build,
+          condition: copy.builds[i].condition,
+        })),
+      };
     }),
   );
 
@@ -50,8 +62,8 @@ export async function getRelicDirectory(): Promise<{
     const profile = {
       id: champion.id,
       slug,
-      name: champion.name,
-      region: champion.region,
+      name: en ? championNames[champion.id] : champion.name,
+      region: en ? regionName(champion.region) : champion.region,
       focus: champion.focus,
     };
     const perRelicBuilds = new Map<string, RelicBuildSummary[]>();
@@ -65,7 +77,11 @@ export async function getRelicDirectory(): Promise<{
         ...build.slots,
         ...choices.flatMap(({ options, pick }) => {
           const defaults = options.slice(0, pick);
-          if (selected && options.includes(selected) && !defaults.includes(selected)) {
+          if (
+            selected &&
+            options.includes(selected) &&
+            !defaults.includes(selected)
+          ) {
             defaults[pick - 1] = selected;
           }
           return defaults;

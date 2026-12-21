@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   devIndicators: false,
   experimental: {
     agentFeedback: true,
+    globalNotFound: true,
   },
   cacheComponents: true,
   partialPrefetching: true,

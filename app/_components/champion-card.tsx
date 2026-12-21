@@ -1,3 +1,5 @@
+import { regionName } from "@/app/ui";
+import { useUi } from "@/app/_components/locale";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -42,18 +44,29 @@ type Props = {
 };
 
 export function ChampionCard({ champion, eager, onSelect }: Props) {
-  const { id, name, focus, region: primaryRegion, icons, releasePatch } = champion;
+  const { en, t } = useUi();
+  const {
+    id,
+    name,
+    focus,
+    region: primaryRegion,
+    icons,
+    releasePatch,
+  } = champion;
   const regions = [
     primaryRegion,
     ...Object.keys(regionIcons).filter(
       (name) => name !== primaryRegion && icons.includes(regionIcons[name]),
     ),
   ];
-  const region = regions.join(" / ");
+  const region = regions.map((n) => (en ? regionName(n) : n)).join(" / ");
   const className =
     "group card-frame relative isolate block aspect-[5/4] w-full min-w-0 overflow-clip border border-transparent bg-linear-to-b from-[#ffe2a7] via-[#815d20] via-70% to-[#503500] focus-visible:outline-none @container";
   const label =
-    name + " 공략, " + region + (releasePatch === currentPatch ? ", 신규" : "");
+    name +
+    t("guideSuffix") +
+    region +
+    (releasePatch === currentPatch ? t("newSuffix") : "");
   const content = (
     <>
       <picture className="absolute inset-0 -z-10">
@@ -79,7 +92,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
         <span className="text-[0.8125rem] leading-tight font-semibold">
           {regions.map((name, index) => (
             <span key={name} className="inline-block">
-              {name}
+              {en ? regionName(name) : name}
               {index < regions.length - 1 && " /\u00a0"}
             </span>
           ))}
@@ -99,7 +112,11 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
   );
   const slug = publishedGuides[id];
   return slug ? (
-    <Link href={`/champions/${slug}`} className={className} aria-label={label}>
+    <Link
+      href={`${en ? "/en" : ""}/champions/${slug}`}
+      className={className}
+      aria-label={label}
+    >
       {content}
     </Link>
   ) : (

@@ -1,9 +1,13 @@
+import { useUi } from "@/app/_components/locale";
 import Image from "next/image";
 import { useLayoutEffect, useRef, useState } from "react";
 import type { Profile, Sky } from "@/content/guides/types";
 
 // 정사각형 버튼이 겹치지 않도록 두 축 중 더 멀리 떨어진 거리를 사용한다.
-function nodeSpacing(nodes: Pick<Sky["nodes"][number], "position">[], width: number) {
+function nodeSpacing(
+  nodes: Pick<Sky["nodes"][number], "position">[],
+  width: number,
+) {
   let gap = width;
   for (const [i, { position: a }] of nodes.entries()) {
     if (!a) continue;
@@ -31,6 +35,7 @@ export function ConstellationMap({
   selected: number;
   select: (index: number) => void;
 }) {
+  const { en: english } = useUi();
   const { nodes, powers } = sky;
   // 이미지와 노드를 같은 좌표계에 두고 바깥쪽 버튼의 선택 테두리까지 확보한다.
   const landmarks = sky.reference?.landmarks ?? [];
@@ -60,7 +65,8 @@ export function ConstellationMap({
   const spacing = nodeSpacing(points, width);
   const mapped = nodes.filter((n) => n.position).length;
   const hasMap =
-    spacing > 0 && (sky.reference ? mapped + landmarks.length > 0 : mapped === nodes.length);
+    spacing > 0 &&
+    (sky.reference ? mapped + landmarks.length > 0 : mapped === nodes.length);
 
   const minWidth = Math.ceil(28 / spacing);
   const panel = useRef<HTMLDivElement>(null);
@@ -96,12 +102,16 @@ export function ConstellationMap({
   return (
     <div className="min-w-0">
       {hasMap && overflow && (
-        <p className="mb-2 text-sm text-muted">지도를 끌어서 이동하세요.</p>
+        <p className="mb-2 text-sm text-muted">
+          {english ? "Drag to move the map." : "지도를 끌어서 이동하세요."}
+        </p>
       )}
       <div
         ref={panel}
         role={hasMap ? "region" : undefined}
-        aria-label={hasMap ? "별자리 지도" : undefined}
+        aria-label={
+          hasMap ? (english ? "Constellation map" : "별자리 지도") : undefined
+        }
         tabIndex={overflow ? 0 : undefined}
         className={[
           "thin-scrollbar overflow-auto focus-visible:outline-2 focus-visible:outline-title",
@@ -109,7 +119,9 @@ export function ConstellationMap({
           overflowX && "overscroll-x-contain",
           overflowY && "overscroll-y-contain",
           overflow && "cursor-grab active:cursor-grabbing",
-        ].filter(Boolean).join(" ")}
+        ]
+          .filter(Boolean)
+          .join(" ")}
         onPointerDown={(e) => {
           if (
             !overflow ||
@@ -145,10 +157,12 @@ export function ConstellationMap({
           {!hasMap && (
             <div className="grid h-full place-content-center justify-items-center px-4 py-5 text-center text-balance">
               <p className="text-lg font-bold text-heading">
-                별자리 지도 준비 중
+                {english ? "Map coming soon" : "별자리 지도 준비 중"}
               </p>
               <p className="mt-2 text-sm text-muted">
-                목록에서 별 능력과 해금 비용을 확인하세요.
+                {english
+                  ? "Select a star below to see its effect and unlock cost."
+                  : "목록에서 별 능력과 해금 비용을 확인하세요."}
               </p>
             </div>
           )}
@@ -160,25 +174,42 @@ export function ConstellationMap({
                   viewBox={sky.reference.artViewBox ?? "0 0 2048 1024"}
                   preserveAspectRatio="xMidYMid slice"
                   className="pointer-events-none absolute inset-0 size-full opacity-80"
-                  style={sky.reference.dimArt ? { filter: "brightness(0.6)" } : undefined}
+                  style={
+                    sky.reference.dimArt
+                      ? { filter: "brightness(0.6)" }
+                      : undefined
+                  }
                 >
                   <image
                     href={sky.reference.art}
                     width="2048"
                     height="1024"
-                    clipPath={sky.reference.overlayPath ? `url(#${slug}-art-base)` : undefined}
+                    clipPath={
+                      sky.reference.overlayPath
+                        ? `url(#${slug}-art-base)`
+                        : undefined
+                    }
                   />
                   {sky.reference.overlayPath && (
                     <>
                       {/* 반투명 원화에서도 이전 연결선이 비치지 않도록 먼저 잘라낸다. */}
                       <clipPath id={`${slug}-art-base`}>
-                        <path clipRule="evenodd" d={`M0 0H2048V1024H0Z ${sky.reference.overlayPath}`} />
+                        <path
+                          clipRule="evenodd"
+                          d={`M0 0H2048V1024H0Z ${sky.reference.overlayPath}`}
+                        />
                       </clipPath>
                       <clipPath id={`${slug}-art-overlay`}>
                         <path d={sky.reference.overlayPath} />
                       </clipPath>
                       <g clipPath={`url(#${slug}-art-overlay)`}>
-                        <image href={sky.reference.art} x={slug === "kindred" ? -12 : 0} y="12" width="2048" height="1024" />
+                        <image
+                          href={sky.reference.art}
+                          x={slug === "kindred" ? -12 : 0}
+                          y="12"
+                          width="2048"
+                          height="1024"
+                        />
                       </g>
                     </>
                   )}
@@ -245,7 +276,11 @@ export function ConstellationMap({
                       width: `min(44px, ${100 * Math.min(0.09, spacing * 0.88)}%)`,
                     }}
                     id={i < powers.length ? `star-power-${i + 1}` : undefined}
-                    aria-label={(i < powers.length ? i + 1 + "성 " : "") + name}
+                    aria-label={
+                      (i < powers.length
+                        ? i + 1 + (english ? "-star " : "성 ")
+                        : "") + name
+                    }
                     aria-pressed={i === selected}
                     onClick={() => select(i)}
                     className="group absolute grid aspect-square -translate-1/2 place-items-center rounded-full min-h-6 min-w-6"

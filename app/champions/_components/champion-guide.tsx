@@ -1,3 +1,5 @@
+import { ui } from "@/app/ui";
+import { localizedUrls } from "@/app/site";
 import { roster } from "@/app/catalog";
 import { publishedGuides } from "@/app/published-guides";
 import { pageTitle } from "@/app/site";
@@ -31,7 +33,18 @@ const powerRarityRank = {
   Common: 3,
 } as const;
 
-function References({ ids }: { ids: readonly Reference[] }) {
+function englishSourceTitle(title: string, url: string) {
+  const star = /\((\d+)성( 이전)?\)$/.exec(title);
+  if (title.startsWith("RuneterraRelics"))
+    return star
+      ? `RuneterraRelics (${star[2] ? "before " : ""}${star[1]}★)`
+      : "RuneterraRelics";
+  if (title.startsWith("LoR 위키")) return "LoR Wiki";
+  return new URL(url).hostname.replace(/^www\./, "");
+}
+
+function References({ ids, en }: { en: boolean; ids: readonly Reference[] }) {
+  const t = ui(en);
   const visible = ids
     .map((id) => (typeof id === "string" ? sources[id] : id))
     .filter(({ url }) => !url.includes("dd.b.pvp.net"));
@@ -39,17 +52,18 @@ function References({ ids }: { ids: readonly Reference[] }) {
   return (
     <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted">
       {visible.map(({ url, title }) => (
-          <a
-            key={url}
-            className="inline-flex min-h-10 items-center underline decoration-ornament/60 underline-offset-4 hover:text-title"
-            href={url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {title} <span aria-hidden="true">↗</span>
-            <span className="sr-only"> (새 탭)</span>
-          </a>
-        ))}
+        <a
+          key={url}
+          className="inline-flex min-h-10 items-center underline decoration-ornament/60 underline-offset-4 hover:text-title"
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {en && /[가-힣]/.test(title) ? englishSourceTitle(title, url) : title}{" "}
+          <span aria-hidden="true">↗</span>
+          <span className="sr-only"> {t("newTab")}</span>
+        </a>
+      ))}
     </div>
   );
 }
@@ -60,14 +74,16 @@ export function guideMetadata(name: string) {
   if (!slug) throw new Error("Missing guide " + name);
   return {
     title: pageTitle(`${name} 공략`),
-    alternates: { canonical: `/champions/${slug}` },
+    alternates: localizedUrls(`/champions/${slug}`),
     openGraph: {
-      images: [{
-        url: `/og/champions/${champion.id}.jpg`,
-        width: 1200,
-        height: 630,
-        alt: `${name} 공략 | Runepath`,
-      }],
+      images: [
+        {
+          url: `/og/champions/${champion.id}.jpg`,
+          width: 1200,
+          height: 630,
+          alt: `${name} 공략 | Runepath`,
+        },
+      ],
     },
     description:
       "챔피언의 길 " +
@@ -112,10 +128,11 @@ function Profile({ profile }: { profile: ChampionProfile }) {
   );
 }
 
-function Traits({ profile }: { profile: ChampionProfile }) {
+function Traits({ profile, en }: { en: boolean; profile: ChampionProfile }) {
+  const t = ui(en);
   return (
     <dl className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,7rem),1fr))] gap-5 text-center">
-      {["플레이 스타일", "난이도"].map((label, i) => (
+      {[t("style"), t("difficulty")].map((label, i) => (
         <div
           className="relative bg-linear-to-b from-[#22202c] to-[#17172244] pt-7 pb-4 before:absolute before:inset-0 before:border before:border-b-0 before:border-[#dcad60] before:mask-b-from-10% before:mask-b-to-100%"
           key={label}
@@ -149,7 +166,7 @@ function Traits({ profile }: { profile: ChampionProfile }) {
             className={`mt-1 text-xl font-bold ${i ? "text-[#ffb336]" : "text-[#e296ff]"}`}
           >
             {i
-              ? ["쉬움", "보통", "어려움", "매우 어려움"][
+              ? [t("easy"), t("normal"), t("hard"), t("expert")][
                   profile.difficulty - 1
                 ]
               : profile.style}
@@ -169,14 +186,17 @@ function Heading({ children }: { children: string }) {
 }
 
 export function ChampionGuide({
+  en = false,
   profile,
   guide,
   sky,
 }: {
+  en?: boolean;
   profile: ChampionProfile;
   guide: Guide;
   sky: Sky;
 }) {
+  const t = ui(en);
   const {
     revision,
     references,
@@ -201,7 +221,7 @@ export function ChampionGuide({
           href="#main"
           className="sr-only game-button px-4 py-2 text-sm text-title focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
         >
-          본문으로 건너뛰기
+          {t("skip")}
         </a>
         <div
           aria-hidden
@@ -227,9 +247,9 @@ export function ChampionGuide({
               className="grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_260px] xl:grid-cols-[minmax(0,1fr)_300px] xl:gap-14"
             >
               <div>
-                <Heading>개요</Heading>
+                <Heading>{t("overview")}</Heading>
                 <div className="mt-9">
-                  <Traits profile={profile} />
+                  <Traits en={en} profile={profile} />
                 </div>
                 <div className="mt-5 border-t border-ornament bg-linear-to-b from-[#1c1d2aee] to-transparent p-4 sm:p-6">
                   <h3 className="text-lg font-bold text-balance text-[#ffe3ab]">
@@ -257,18 +277,18 @@ export function ChampionGuide({
                 </div>
               ))}
               <div className="sm:col-span-2">
-                <References ids={references.overview} />
+                <References en={en} ids={references.overview} />
               </div>
             </div>
             <section id="constellation">
-              <Heading>별자리</Heading>
+              <Heading>{t("constellation")}</Heading>
               <Constellation
                 sky={sky}
                 viewport={profile.viewport}
                 slug={profile.slug}
               />
               <h3 className="mt-7 text-lg font-bold text-heading">
-                투자 목표별 추천
+                {t("progression")}
               </h3>
               <dl className="mt-4 max-w-[70ch] space-y-6">
                 {growth.map(([label, text]) => (
@@ -280,95 +300,105 @@ export function ChampionGuide({
                   </div>
                 ))}
               </dl>
-              <References ids={references.growth} />
+              <References en={en} ids={references.growth} />
             </section>
             <section id="relics">
-              <Heading>유물</Heading>
+              <Heading>{t("relics")}</Heading>
               <RelicBuilds
                 key={cardId}
                 builds={builds}
                 cardId={cardId}
                 links={builds.map((build) => (
-                  <References key={build.id} ids={build.sources} />
+                  <References en={en} key={build.id} ids={build.sources} />
                 ))}
               />
               <h3 className="mt-6 text-lg font-bold text-heading">
-                {guide.acquisitionTitle ?? "유물 획득 방법"}
+                {guide.acquisitionTitle ?? t("acquisition")}
               </h3>
               <p className="max-w-[70ch]">
                 <GuideText text={acquisition} />
               </p>
-              <References ids={references.acquisition} />
+              <References en={en} ids={references.acquisition} />
             </section>
             {hasPowers && powers && (
               <section id="powers">
-                <Heading>추천 능력</Heading>
+                <Heading>{t("powers")}</Heading>
                 <ul className="divide-y divide-[#d3af6e33] border-y border-[#e6be7c33]">
                   {[...powers]
                     .sort((a, b) => {
-                      const coreDiff = Number(Boolean(b.core)) - Number(Boolean(a.core));
+                      const coreDiff =
+                        Number(Boolean(b.core)) - Number(Boolean(a.core));
                       if (coreDiff !== 0) return coreDiff;
                       const rankA = a.rarity ? powerRarityRank[a.rarity] : 4;
                       const rankB = b.rarity ? powerRarityRank[b.rarity] : 4;
                       return rankA - rankB;
                     })
                     .map((power) => (
-                    <li
-                      key={power.id}
-                      className="flex items-start gap-3.5 py-4 sm:gap-4"
-                    >
-                      <Image
-                        width={64}
-                        height={64}
-                        unoptimized
-                        src={"/lor/powers/" + power.id + ".webp"}
-                        alt=""
-                        className="w-12 shrink-0 sm:w-14"
-                      />
-                      <div className="min-w-0">
-                        <h3 className="flex flex-wrap items-center gap-2 font-bold text-[#fff0d6]">
-                          <span>{power.name}</span>
-                          {power.rarity && (
-                            <span
-                              className={`text-sm ${powerRarityColors[power.rarity]}`}
-                            >
-                              {powerRarityLabels[power.rarity]}
-                            </span>
-                          )}
-                          {power.core && (
-                            <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold tracking-wide text-[#ffdc90]">
-                              핵심
-                            </span>
-                          )}
-                        </h3>
-                        <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
-                          <GuideText text={power.effect} preferKeywords />
-                        </p>
-                        <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
-                          <GuideText text={power.note} />
-                        </p>
-                      </div>
-                    </li>
-                  ))}
+                      <li
+                        key={power.id}
+                        className="flex items-start gap-3.5 py-4 sm:gap-4"
+                      >
+                        <Image
+                          width={64}
+                          height={64}
+                          unoptimized
+                          src={"/lor/powers/" + power.id + ".webp"}
+                          alt=""
+                          className="w-12 shrink-0 sm:w-14"
+                        />
+                        <div className="min-w-0">
+                          <h3 className="flex flex-wrap items-center gap-2 font-bold text-[#fff0d6]">
+                            <span>{power.name}</span>
+                            {power.rarity && (
+                              <span
+                                className={`text-sm ${powerRarityColors[power.rarity]}`}
+                              >
+                                {en
+                                  ? power.rarity
+                                  : powerRarityLabels[power.rarity]}
+                              </span>
+                            )}
+                            {power.core && (
+                              <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold tracking-wide text-[#ffdc90]">
+                                {t("core")}
+                              </span>
+                            )}
+                          </h3>
+                          <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+                            <GuideText text={power.effect} preferKeywords />
+                          </p>
+                          <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
+                            <GuideText text={power.note} />
+                          </p>
+                        </div>
+                      </li>
+                    ))}
                 </ul>
                 {powersNote && (
                   <p className="mt-5 max-w-[70ch] border-s-2 border-[#e07a5f] bg-[#e07a5f14] px-5 py-4 text-sm leading-relaxed text-[#f6ddd6]">
                     <strong className="me-2 font-bold text-[#ffb4a2]">
-                      주의
+                      {t("caution")}
                     </strong>
                     <GuideText text={powersNote} />
                   </p>
                 )}
                 {references.powers && references.powers.length > 0 && (
-                  <References ids={references.powers} />
+                  <References en={en} ids={references.powers} />
                 )}
               </section>
             )}
             <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-[#b9995c55] pt-5 text-sm text-muted">
-              <span>운영과 투자 추천은 참고용 공략입니다.</span>
-              <span>공략 v{revision.version}</span>
-              <span>기준 패치 {revision.patch}</span>
-              <span>검토일 {revision.reviewedAt}</span>
+              <span>{t("advice")}</span>
+              <span>
+                {t("version")}
+                {revision.version}
+              </span>
+              <span>
+                {t("patchVersion")} {revision.patch}
+              </span>
+              <span>
+                {t("reviewed")} {revision.reviewedAt}
+              </span>
             </div>
           </article>
         </main>

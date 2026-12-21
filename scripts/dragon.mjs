@@ -22,9 +22,14 @@ const files = Object.fromEntries(
   }),
 );
 
-export function loadDragon({ refresh = false, offline = false } = {}) {
+export function loadDragon({
+  refresh = false,
+  offline = false,
+  locale = "ko_kr",
+} = {}) {
   const data = {};
-  for (const [key, path] of Object.entries(files)) {
+  for (const [key, template] of Object.entries(files)) {
+    const path = template.replaceAll("ko_kr", locale);
     const file = ".cache/lor/" + version + "/" + path;
     if (refresh || !existsSync(file)) {
       if (offline) throw Error("Missing " + file);
@@ -40,7 +45,7 @@ export function loadDragon({ refresh = false, offline = false } = {}) {
     }
     data[key] = JSON.parse(readFileSync(file, "utf8"));
   }
-  return { ...data, cards: sets.flatMap((key) => data[key]) };
+  return { ...data, locale, cards: sets.flatMap((key) => data[key]) };
 }
 
 export function save(file, body) {
@@ -66,6 +71,7 @@ function plain(text = "") {
 }
 
 export function indexDragon(data) {
+  const english = data.locale === "en_us";
   const byId = new Map(),
     byName = new Map();
   function add(row, kind, id) {
@@ -90,9 +96,9 @@ export function indexDragon(data) {
       ...(kind === "card" && {
         alt: [
           name,
-          "비용 " + row.cost,
-          "공격력 " + row.attack,
-          "체력 " + row.health,
+          (english ? "Cost " : "비용 ") + row.cost,
+          (english ? "Power " : "공격력 ") + row.attack,
+          (english ? "Health " : "체력 ") + row.health,
           ...row.keywords,
           plain(row.description),
           plain(row.levelupDescription),

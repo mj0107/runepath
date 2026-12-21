@@ -1,3 +1,9 @@
+"use client";
+import { localPath } from "@/app/ui";
+
+import { useUi } from "@/app/_components/locale";
+import { LanguageLink } from "./language-link";
+
 import Link from "next/link";
 import { Brand } from "./brand";
 
@@ -16,13 +22,14 @@ const brandClass =
   "inline-flex shrink-0 text-base transition-opacity duration-150 ease-out hover:opacity-85 min-[400px]:text-xl min-[460px]:text-2xl desktop:text-[1.875rem]";
 
 export function SiteHeader({ active, onReset }: Props) {
+  const { en, t } = useUi();
   return (
     <header className="sticky top-0 z-30 flex min-h-(--header-h) flex-none items-center border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003] backdrop-blur-sm">
       <div className="catalog-width flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-2.5 desktop:py-3">
         {active === "champions" && onReset ? (
           <button
             type="button"
-            aria-label="runepath 전체 목록 보기"
+            aria-label={t("resetHome")}
             onClick={onReset}
             className={brandClass}
           >
@@ -30,15 +37,18 @@ export function SiteHeader({ active, onReset }: Props) {
           </button>
         ) : (
           <Link
-            href="/"
-            aria-label="runepath 챔피언 목록으로 이동"
+            href={localPath("/", en)}
+            aria-label={t("home")}
             className={brandClass}
           >
             <Brand />
           </Link>
         )}
 
-        <nav aria-label="주요 메뉴" className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[440px]:gap-1 max-[440px]:[&>*]:px-1.5">
+        <nav
+          aria-label={t("menu")}
+          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[440px]:gap-1 max-[440px]:[&>*]:px-1.5"
+        >
           {active === "champions" ? (
             <button
               type="button"
@@ -46,11 +56,11 @@ export function SiteHeader({ active, onReset }: Props) {
               onClick={onReset}
               className={activeClass}
             >
-              챔피언 목록
+              {t("champions")}
             </button>
           ) : (
-            <Link href="/" className={inactiveClass}>
-              챔피언 목록
+            <Link href={localPath("/", en)} className={inactiveClass}>
+              {t("champions")}
             </Link>
           )}
           {active === "relics" ? (
@@ -60,25 +70,35 @@ export function SiteHeader({ active, onReset }: Props) {
               onClick={onReset}
               className={activeClass}
             >
-              유물 도감
+              {t("directory")}
             </button>
           ) : (
-            <Link href="/relics" className={inactiveClass}>
-              유물 도감
+            <Link href={localPath("/relics", en)} className={inactiveClass}>
+              {t("directory")}
             </Link>
           )}
           <Link
-            href="/updates"
-            aria-label="패치노트"
-            title="패치노트"
+            href={localPath("/updates", en)}
+            aria-label={t("updates")}
+            title={t("updates")}
             aria-current={active === "updates" ? "page" : undefined}
             className={active === "updates" ? activeClass : inactiveClass}
           >
-            <svg aria-hidden="true" className="size-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round">
+            <svg
+              aria-hidden="true"
+              className="size-4 sm:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            >
               <path d="M3 9v6h4l13 5V4L7 9H3ZM7 9v6m-3 0 2 6h4l-2-5" />
             </svg>
-            <span className="hidden sm:inline">패치노트</span>
+            <span className="hidden sm:inline">{t("updates")}</span>
           </Link>
+          <LanguageLink />
         </nav>
       </div>
     </header>

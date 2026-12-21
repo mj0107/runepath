@@ -1,4 +1,5 @@
 "use client";
+import { useUi } from "@/app/_components/locale";
 
 import { useEffect, useState } from "react";
 
@@ -11,6 +12,7 @@ const baseSections = [
 const sectionsWithPowers = [...baseSections, ["powers", "능력"]] as const;
 
 export function Contents({ hasPowers = false }: { hasPowers?: boolean }) {
+  const { en, t } = useUi();
   const sections = hasPowers ? sectionsWithPowers : baseSections;
   const lastId = sections[sections.length - 1][0];
   const [active, setActive] = useState<string>("overview");
@@ -36,7 +38,7 @@ export function Contents({ hasPowers = false }: { hasPowers?: boolean }) {
   }, [sections, lastId]);
   return (
     <nav
-      aria-label="챔피언 공략 목차"
+      aria-label={t("contents")}
       className="flex overflow-x-auto @max-[20rem]/guide:gap-4 border-b border-[#d8b37644] bg-[#14151ff5] px-4 sm:px-6 lg:flex-col lg:gap-1 lg:border-0 lg:bg-transparent lg:px-0"
     >
       {sections.map(([id, label]) => (
@@ -50,7 +52,14 @@ export function Contents({ hasPowers = false }: { hasPowers?: boolean }) {
             className="size-2 shrink-0 rotate-45 border border-current group-aria-[current=location]:bg-[#fabe54] group-aria-[current=location]:outline group-aria-[current=location]:outline-offset-2 group-aria-[current=location]:outline-[#d1a65d]"
             aria-hidden
           />
-          {label}
+          {en
+            ? {
+                overview: "Overview",
+                constellation: "Stars",
+                relics: "Relics",
+                powers: "Powers",
+              }[id]
+            : label}
         </a>
       ))}
     </nav>

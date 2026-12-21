@@ -1,4 +1,5 @@
 "use client";
+import { useUi } from "@/app/_components/locale";
 
 import { useId, type ReactNode, type Ref } from "react";
 
@@ -17,6 +18,7 @@ export function Dialog({
   widthClass = "w-[min(92vw,420px)]",
   children,
 }: Props) {
+  const { t } = useUi();
   const titleId = useId();
   return (
     <dialog
@@ -40,7 +42,7 @@ export function Dialog({
         <form method="dialog">
           <button
             className="absolute top-2 end-2 grid size-11 place-items-center text-muted transition-colors duration-150 hover:text-title"
-            aria-label="대화상자 닫기"
+            aria-label={t("close")}
           >
             <svg
               aria-hidden="true"

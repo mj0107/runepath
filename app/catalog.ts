@@ -6,6 +6,7 @@ export const roster = champions;
 export type Champion = (typeof champions)[number];
 export type CatalogChampion = Champion & {
   slug?: string;
+  alternateName?: string;
   difficulty: 1 | 2 | 3 | 4;
   style: string;
 };
@@ -165,7 +166,11 @@ export function filterChampions(
     (c) =>
       (!filters.region ||
         (icon ? c.icons.includes(icon) : c.region === filters.region)) &&
-      matchesChampionQuery(c, filters.query),
+      (matchesChampionQuery(c, filters.query) ||
+        Boolean(
+          c.alternateName &&
+          normalize(c.alternateName).includes(normalize(filters.query)),
+        )),
   );
 
   return [...filtered].sort((a, b) => {
@@ -200,10 +205,7 @@ export function parseCatalogParams(
   return { query, region, sort };
 }
 
-export function buildCatalogUrl(
-  filters: CatalogFilters,
-  currentSearch = "",
-) {
+export function buildCatalogUrl(filters: CatalogFilters, currentSearch = "") {
   const params = new URLSearchParams(currentSearch);
   if (filters.region && filters.region in regionIcons) {
     params.set("region", filters.region);

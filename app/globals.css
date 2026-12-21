@@ -24,6 +24,9 @@
 @layer base {
   html {
     --header-h: 3.75rem;
+    @media (width < 380px) {
+      --header-h: 5.4375rem;
+    }
     scroll-padding-top: calc(var(--header-h) + 3.5rem);
     cursor: url("/cursors/default.svg") 2 2, default;
 

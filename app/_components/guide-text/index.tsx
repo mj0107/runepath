@@ -1,11 +1,11 @@
 "use client";
 import { Term } from "./term";
 import type { createGlossary } from "@/content/glossary";
-import { common } from "./keyword-icon";
+import { useCommon } from "./keyword-icon";
 
 export function GuideText({
   text,
-  glossary = common,
+  glossary,
   preferKeywords = false,
   excludePower,
   onSelectPower,
@@ -16,7 +16,8 @@ export function GuideText({
   excludePower?: string;
   onSelectPower?: (index: number) => void;
 }) {
-  const { terms, entries } = glossary;
+  const common = useCommon();
+  const { terms, entries } = glossary ?? common;
   return (
     <>
       {text.split(terms).map((part, i) => {

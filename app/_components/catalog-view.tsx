@@ -1,4 +1,6 @@
 "use client";
+import { regionName, localPath } from "@/app/ui";
+import { useUi } from "@/app/_components/locale";
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
@@ -23,6 +25,12 @@ import { SiteFooter } from "./site-footer";
 
 const noop = () => {};
 
+const englishSortLabels = {
+  name: "Name",
+  new: "Newest",
+  easy: "Easiest",
+  hard: "Hardest",
+};
 const sortLabels: Record<CatalogSort, string> = {
   name: "이름순",
   new: "신규순",
@@ -43,6 +51,7 @@ function CatalogContent({
   onSearchBlur?: () => void;
   onReset: () => void;
 }) {
+  const { en, t } = useUi();
   const [selected, setSelected] = useState<Champion | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const results = useMemo(
@@ -64,43 +73,43 @@ function CatalogContent({
         href="#main"
         className="sr-only game-button px-4 py-2 text-sm text-title focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50"
       >
-        본문으로 건너뛰기
+        {t("skip")}
       </a>
       <SiteHeader active="champions" onReset={onReset} />
       <div className="catalog-scroll">
         <main id="main" className="catalog-width shrink-0 py-5 desktop:py-6">
           <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
             <h1 className="text-xl font-bold tracking-tight text-title desktop:text-2xl">
-              챔피언 목록
+              {t("champions")}
             </h1>
             <p className="text-[0.8125rem] font-medium text-muted desktop:text-sm">
-              챔피언의 길 공략 / 패치 {currentPatch}
+              {t("championsTag")} {currentPatch}
             </p>
           </div>
 
           <section
-            aria-label="챔피언 검색 및 필터"
+            aria-label={t("championFilters")}
             className="rounded-[3px] border border-[#b9995c66] bg-[#0b1420cc] p-4 shadow-[inset_0_1px_0_#fff1be14,0_8px_20px_#0004] desktop:p-5"
           >
             <CatalogControls
               query={filters.query}
               onQuery={(query) => onUpdate({ query })}
               onSearchBlur={onSearchBlur}
-              placeholder="이름 / 초성 / 영문 검색"
-              label="챔피언 이름, 초성, 영문, 별칭 검색"
+              placeholder={t("search")}
+              label={t("searchLabel")}
               sort={filters.sort}
-              sortLabels={sortLabels}
+              sortLabels={en ? englishSortLabels : sortLabels}
               onSort={(sort) => onUpdate({ sort })}
             >
               <div className="relative min-w-0 flex-[1.5] sm:hidden">
                 <select
-                  aria-label="지역 필터"
+                  aria-label={t("regionFilter")}
                   value={filters.region}
                   onChange={(e) => onUpdate({ region: e.target.value })}
                   className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight"
                 >
                   <option value="" className="bg-[#0b1420] text-[#f5efe2]">
-                    전체 지역
+                    {t("allRegions")}
                   </option>
                   {Object.keys(regionIcons).map((name) => (
                     <option
@@ -108,7 +117,7 @@ function CatalogContent({
                       value={name}
                       className="bg-[#0b1420] text-[#f5efe2]"
                     >
-                      {name}
+                      {en ? regionName(name) : name}
                     </option>
                   ))}
                 </select>
@@ -133,7 +142,7 @@ function CatalogContent({
                 id="filter-region-label"
                 className="mb-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm"
               >
-                지역
+                {t("region")}
               </p>
               <RegionFilter
                 region={filters.region}
@@ -149,8 +158,9 @@ function CatalogContent({
               aria-live="polite"
               className="text-sm font-medium text-muted tabular-nums"
             >
-              챔피언{" "}
-              <span className="font-bold text-accent">{results.length}</span>명
+              {t("championCount")}{" "}
+              <span className="font-bold text-accent">{results.length}</span>
+              {t("people")}
             </p>
             {hasFilter ? (
               <button
@@ -158,7 +168,7 @@ function CatalogContent({
                 onClick={onReset}
                 className="inline-flex min-h-9 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-3 py-1 text-[0.8125rem] font-semibold text-parchment transition-colors hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title desktop:text-sm"
               >
-                필터 초기화
+                {t("reset")}
               </button>
             ) : null}
           </div>
@@ -194,6 +204,7 @@ export function CatalogFallback({
 
 export function CatalogView({ items }: { items: readonly CatalogChampion[] }) {
   const router = useRouter();
+  const { en } = useUi();
   const searchParams = useSearchParams();
   const parsed = parseCatalogParams(searchParams);
   const [draftQuery, setDraftQuery] = useState<string | null>(null);
@@ -218,7 +229,7 @@ export function CatalogView({ items }: { items: readonly CatalogChampion[] }) {
 
   function syncUrl(nextFilters: CatalogFilters) {
     const nextUrl = buildCatalogUrl(nextFilters, window.location.search);
-    router.replace(nextUrl, { scroll: false });
+    router.replace(localPath(nextUrl, en), { scroll: false });
   }
 
   function updateFilters(patch: Partial<CatalogFilters>) {

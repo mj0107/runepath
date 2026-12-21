@@ -1,3 +1,4 @@
+import { useUi } from "@/app/_components/locale";
 import { memo } from "react";
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import Image from "next/image";
@@ -27,22 +28,24 @@ export const RelicList = memo(function RelicList({
   onSelectRelic: (id: string) => void;
   onReset: () => void;
 }) {
+  const { en, t } = useUi();
   const trimmedQuery = query.trim();
-  const rarityLabel = rarity ? rarityLabels[rarity] : "";
-  const emptyMessage =
-    rarityLabel && trimmedQuery
+  const rarityLabel = rarity ? (en ? rarity : rarityLabels[rarity]) : "";
+  const emptyMessage = en
+    ? t("noRelics")
+    : rarityLabel && trimmedQuery
       ? `‘${rarityLabel}’ 등급에서 ‘${trimmedQuery}’에 해당하는 유물이 없습니다.`
       : trimmedQuery
         ? `‘${trimmedQuery}’에 해당하는 유물이 없습니다.`
         : rarityLabel
           ? `‘${rarityLabel}’ 등급에 해당하는 유물이 없습니다.`
-          : "조건에 맞는 유물이 없습니다.";
+          : t("noRelics");
   return (
-    <section aria-label="유물 목록" className="min-w-0">
+    <section aria-label={t("relicList")} className="min-w-0">
       {!filtered.length ? (
         <EmptyResults
           message={emptyMessage}
-          action="전체 유물 보기"
+          action={t("showRelics")}
           onReset={onReset}
         />
       ) : (
@@ -84,20 +87,22 @@ export const RelicList = memo(function RelicList({
                         }`}
                       >
                         {item.champions.length > 0
-                          ? `추천 ${item.champions.length}명`
-                          : "추천 없음"}
+                          ? en
+                            ? `${item.champions.length} picks`
+                            : `추천 ${item.champions.length}명`
+                          : t("noPicks")}
                       </span>
                     </span>
                     <span
                       className={`mt-0.5 block text-[0.8125rem] font-semibold ${rarityTextColors[item.rarity]}`}
                     >
-                      {rarityLabels[item.rarity]}
+                      {en ? item.rarity : rarityLabels[item.rarity]}
                     </span>
                     <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed whitespace-pre-line text-pretty break-keep text-copy">
                       <EffectText text={item.effect} />
                     </span>
                     <span className="mt-2 block text-sm font-semibold text-accent lg:hidden">
-                      상세 보기 <span aria-hidden="true">›</span>
+                      {t("details")} <span aria-hidden="true">›</span>
                     </span>
                   </span>
                 </button>

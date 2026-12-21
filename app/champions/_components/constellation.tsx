@@ -1,4 +1,6 @@
 "use client";
+import { useUi } from "@/app/_components/locale";
+
 import { ConstellationMap } from "./constellation-map";
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
 import { GuideText, useSelectedStar } from "./guide-text";
@@ -6,6 +8,13 @@ import { resourceIcons } from "@/app/resource-icons";
 import Image from "next/image";
 import type { Profile, Sky } from "@/content/guides/types";
 
+const currencyNames = {
+  championFragments: "Champion fragments",
+  fragments: "Fragments",
+  starCrystals: "Star crystals",
+  novaCrystals: "Nova crystals",
+  gemstones: "Gemstones",
+};
 const currencies = {
   championFragments: {
     name: "전용 파편",
@@ -24,15 +33,16 @@ const currencies = {
 } as const;
 
 function UnlockCost({ cost }: { cost: Sky["nodes"][number]["cost"] }) {
+  const { en, t } = useUi();
   return (
     <div className="@container mt-4 flex flex-wrap items-center gap-3 border-t border-[#d6ad6633] pt-3 text-sm">
-      <span className="text-muted">해금 비용</span>
+      <span className="text-muted">{t("cost")}</span>
       {(Object.keys(currencies) as (keyof typeof currencies)[]).map(
         (key) =>
           cost[key] !== undefined && (
             <span
               key={key}
-              title={currencies[key].name}
+              title={en ? currencyNames[key] : currencies[key].name}
               className="inline-flex items-center gap-1 whitespace-nowrap text-[#ffe2aa]"
             >
               <Image
@@ -44,7 +54,7 @@ function UnlockCost({ cost }: { cost: Sky["nodes"][number]["cost"] }) {
                 className="size-6 object-contain"
               />
               <span className="sr-only @[310px]:not-sr-only">
-                {currencies[key].name}
+                {en ? currencyNames[key] : currencies[key].name}
               </span>{" "}
               <b className="tabular-nums">{cost[key]}</b>
             </span>
@@ -63,6 +73,7 @@ export function Constellation({
   slug: string;
   viewport: Profile["viewport"];
 }) {
+  const { en, t } = useUi();
   const { powers, nodes } = sky;
   const bounds: Profile["viewport"] = sky.reference
     ? [0, sky.height, sky.width, sky.height]
@@ -92,9 +103,7 @@ export function Constellation({
           wide ? "min-w-0 md:grid md:grid-cols-2 md:gap-x-8" : "min-w-0"
         }
       >
-        <p className="mb-4 text-sm text-muted">
-          별을 선택하면 효과와 해금 비용을 확인할 수 있습니다.
-        </p>
+        <p className="mb-4 text-sm text-muted">{t("starHint")}</p>
         <div
           className="grid gap-1"
           style={{
@@ -107,7 +116,7 @@ export function Constellation({
               type="button"
               onClick={() => select(i)}
               aria-pressed={selected === i}
-              aria-label={`${i + 1}성 ${name} 효과`}
+              aria-label={en ? `${i + 1}★ ${name}` : `${i + 1}성 ${name} 효과`}
               className="border-b-2 border-transparent pb-2 text-[0.8125rem] font-semibold text-muted transition-colors duration-150 ease-out hover:text-title aria-pressed:border-[#ffcd72] aria-pressed:text-[#ffcd72]"
             >
               <Image
@@ -118,13 +127,14 @@ export function Constellation({
                 height={54}
                 className="mx-auto mb-1"
               />
-              {i + 1}성
+              {i + 1}
+              {t("star")}
             </button>
           ))}
         </div>
         {nodes.length > powers.length && (
           <label className="mt-3 flex flex-wrap items-center gap-2 text-sm font-semibold text-[#e6c78c]">
-            보조 노드
+            {t("bonusNodes")}
             <span className="relative min-w-0 flex-1">
               <select
                 className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#181822] py-2 ps-3 pe-8 text-base font-semibold text-[#eee4d4] transition-colors hover:border-highlight focus:border-highlight sm:min-h-10 sm:py-1.5 sm:text-sm"
@@ -136,7 +146,7 @@ export function Constellation({
                   disabled
                   className="bg-[#181822] text-[#eee4d4]"
                 >
-                  선택하기
+                  {t("select")}
                 </option>
                 {nodes.map(
                   (n, i) =>
@@ -176,19 +186,19 @@ export function Constellation({
           }
         >
           <span role="status" className="sr-only">
-            {selected < powers.length ? `${selected + 1}성 ` : ""}
-            {node.name} 선택됨
+            {selected < powers.length ? `${selected + 1}${t("star")} ` : ""}
+            {node.name} {t("selected")}
           </span>
           <p className="text-sm text-ornament">
             {selected < powers.length
-              ? selected + 1 + "성 능력"
+              ? selected + 1 + t("powerSuffix")
               : node.category === "Rune"
-                ? "룬 별"
+                ? t("runeStar")
                 : node.category === "Gifts"
-                  ? "저편에서 온 선물"
+                  ? t("gift")
                   : node.category === "Bonus"
-                    ? "추가 별"
-                    : "천체 보너스"}
+                    ? t("bonusStar")
+                    : t("celestial")}
           </p>
           <h3 className="mt-1 text-xl font-bold text-balance text-[#ffe2aa]">
             <GuideText text={node.name} inConstellation />
@@ -220,8 +230,8 @@ export function Constellation({
             rel="noopener noreferrer"
             className="mt-2 inline-block py-2 text-sm text-muted underline underline-offset-4 transition-colors duration-150 ease-out hover:text-title"
           >
-            LoR 위키 별자리 비용표 <span aria-hidden="true">↗</span>
-            <span className="sr-only"> (새 탭)</span>
+            {t("costTable")} <span aria-hidden="true">↗</span>
+            <span className="sr-only"> {t("newTab")}</span>
           </a>
         </div>
       </div>

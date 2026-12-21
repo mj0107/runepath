@@ -29,15 +29,17 @@ function syncUrl(
   nextSort: RelicSort,
   nextRelic: string,
 ) {
-  const nextUrl = buildRelicUrl(
-    {
-      query: nextQuery,
-      rarity: nextRarity,
-      sort: nextSort,
-      relic: nextRelic,
-    },
-    window.location.search,
-  );
+  const nextUrl =
+    (window.location.pathname.startsWith("/en/") ? "/en" : "") +
+    buildRelicUrl(
+      {
+        query: nextQuery,
+        rarity: nextRarity,
+        sort: nextSort,
+        relic: nextRelic,
+      },
+      window.location.search,
+    );
   if (nextUrl !== window.location.pathname + window.location.search) {
     window.history.replaceState(null, "", nextUrl);
   }
