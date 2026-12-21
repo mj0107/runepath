@@ -1,0 +1,50 @@
+{
+  "overview": {
+    "headline": "Play your Fleeting cards first",
+    "intro": "Make room in hand before drawing. Copy Fleeting cards you can afford to play this round to fill the board.",
+    "win": "Draw 15 cards to level Nilah. Each attack then shuffles Slipstream into your deck and deals 2 to all enemies and the enemy Nexus without reducing them below 1 Health."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Pool Shark, which draws a Fleeting card next round, and 2-cost Hired Gun, which grants the strongest enemy Vulnerable. The 0-cost Slow spell The List is useful for having your strongest ally free-attack and kill a Vulnerable enemy."
+    ],
+    [
+      "Game plan",
+      "Any drawn Fleeting card you can't afford disappears at Round End. When you're low on mana, save Slipstream and draw spells for the next round instead of forcing them."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Water Recycler",
+      "With 1 extra starting mana, you can play 2-cost Nilah or Hired Gun on round one and start cycling Slipstream right away. Even when Fleeting cards are discarded, copies stay in your deck and you draw an extra Fleeting card next round so your draw engine keeps running."
+    ],
+    [
+      "3★ Joy Unbound II",
+      "The number of Fleeting units or spells copied each round increases from 1 to 2. Doubling your cheap Fleeting cards each round speeds up both your board development and your card draw."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Chain discounted champion spells from Echoing Spirit with Fleeting cards. Chosen by the Stars gives Nilah Fated and Augment, while Sentinel's Plate helps her survive."
+    },
+    {
+      "condition": "",
+      "tip": "Shuffle extra copies of Nilah into your deck with Echoing Spirit and draw a 0-cost card with Found Fortune. Repeatedly summoning Nilah or copying her as Fleeting stacks Guardian's Orb's Epic items across your deck fast."
+    }
+  ],
+  "notes": [
+    "If you copy the card you use for the first time every turn and overlap it with Nilah's Fleeting copy, you can roll the same card multiple times in one round.",
+    "Each round, mana gems increase, so you can use Fleeting cards steadily without running out of mana.",
+    "Lowers the cost of Slipstream and created Fleeting copies, making draw cycles and board development much smoother.",
+    "Reduces the cost of draw spells including Slipstream by 1 so you can hit your draw count much earlier.",
+    "Refills spell mana at Round Start so you can cast Slipstream and other cheap spells freely.",
+    "Creates a Fleeting Blade's Edge each round to trigger Nilah's Fleeting-copy effect reliably.",
+    "A 0-cost Fleeting Counterfeit Copies lets you shuffle Nilah or Slipstream into your deck while triggering your Fleeting copy."
+  ],
+  "powersNote": "Fleeting cards expire at Round End if you can't pay for them. Balance card draw with discounts or extra mana.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
