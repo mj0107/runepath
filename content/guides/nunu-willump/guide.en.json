@@ -1,0 +1,85 @@
+{
+  "overview": {
+    "headline": "Buff your deck before drawing a Yeti",
+    "intro": "Play cheap units first to buff allies in your deck, then push through with bigger Snowballs and Yetis.",
+    "win": "Summon four Snowballs to level Nunu & Willump and draw the strongest Snowball in your deck. They and all your Snowballs gain Overwhelm."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Snownu & Ballump, which triggers Snowshape on Last Breath, and Freljordian Lorekeeper to tutor the cards you need. The 1-cost Burst spell Snowball Barrage is useful for finishing off enemies once you have Yetis on the board."
+    ],
+    [
+      "Game plan",
+      "Don't wait for the enhanced Yeti or Snowball alone. Be careful not to lose too much health in the early game. It's more stable to deploy the 1-cost and 2-cost units first, while taking care of defense and building up the overall ability of the deck."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Yeti Magic",
+      "With 1 extra starting mana, you can play 2-cost Nunu & Willump or Freljordian Lorekeeper right on round one. Five Snowballs are shuffled into your deck at game start, making it easier to advance your level-up and draw buffed Snowballs early."
+    ],
+    [
+      "3★ Call of the Freljord II",
+      "When you play a unit, the deck-wide buff jumps from +1|+0 to +1|+1 for normal units, and from +1|+1 to +2|+2 for Yetis or 5+ cost units. Units that meet both get +3|+3 each, so your draws scale huge in just a few rounds."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Death's Foil keeps Nunu & Willump alive while attacking. Put a large Yeti or Snowball to their right so Spectral Scissors copies it and Corrupted Star Fragment absorbs its stats."
+    },
+    {
+      "condition": "",
+      "tip": "Add Epic items to your deck with Guardian's Orb and absorb stats and keywords from buffed followers with Corrupted Star Fragment. Spend the spell mana from Archangel's Staff freely on spells like Snowball Barrage."
+    }
+  ],
+  "notes": [
+    "Deploying the first unit you use every turn or Snowball twice accelerates deck strengthening and level up at once.",
+    "Once your deck buffs stack up, summoned Yetis and Snowballs strike enemies immediately to clear the board.",
+    "The Ephemeral copy helps buff your deck and gets your Snowballs rolling faster.",
+    "Discount drawn Snowballs and Yetis so you can play them cheaply on the same round you draw them.",
+    "You can recover spell mana in each round and use low-cost spells like Snowball Barrage more easily."
+  ],
+  "powersNote": "Avoid modifiers that raise unit costs. You need to keep playing units to buff your deck.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Freljord champions / Starting gold",
+      "Starting gold +100"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Freljord champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Blizzard",
+      "Oracle's Lens\nPredict"
+    ],
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Acquired spells",
+      "Ardent Censer\nGrant the top ally in your deck +3|+3."
+    ],
+    [
+      "Support champions",
+      "Full Build\nChallenger, Tough, and Overwhelm"
+    ],
+    [
+      "Snowball Barrage",
+      "Charging Sigil I\n+1 damage"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
