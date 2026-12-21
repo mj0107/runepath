@@ -1,0 +1,96 @@
+{
+  "overview": {
+    "headline": "Play cards with different names",
+    "intro": "Strike the Nexus with Zoe for more cards. Prioritize playing cards with names she hasn't seen yet.",
+    "win": "Play ten cards with different names while Zoe is in play. After she levels up, each ally you summon shares its keywords with all your allies in play."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Use Spacey Sketcher to Invoke Celestial cards costing 3 or less early, and keep Starry Scamp so you can play them for 0 cost once a Celestial card appears. Sleepy Trouble Bubble counts as two different card names by Stunning an enemy and creating a Paddle Star."
+    ],
+    [
+      "Game plan",
+      "When choosing a Celestial card with Invoke, check both which names you have already played and your remaining mana."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Celestial Herald",
+      "Starting mana increases by 1, making it easier to cycle Invoke cards with Zoe early. Every time you Invoke or Manifest, all allies gain +1|+0, boosting both Elusive Zoe's Nexus pressure and your board's damage."
+    ],
+    [
+      "3★ More Sparkles! II",
+      "The random items attached to Celestial cards increases from 1 at 1★ to 2 at 3★. Even low-cost Celestials pulled from Invoke stay strong and competitive through the mid and late game."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Roll for cheap card creation powers with Loaded Dice's Rerolls, and cycle Zoe's spell often with Echoing Spirit. Invoking high-cost Celestial cards like The Skies Descend or Aurelion Sol's cards with Space Puppy!!! quickly checks off different card names.",
+      "reason": "The cost of cards you Invoke is halved. For example, a 7-cost card drops to 4, letting you play expensive Celestial cards early."
+    },
+    {
+      "condition": "",
+      "tip": "Mix 5 level 2 champions into your deck with Oath of the Guardians. If you play two different champions with a cost reduction of 4 with two Star Gems in turn, you can target Zoe's level up and board completion at once."
+    },
+    {
+      "condition": "Low star levels",
+      "tip": "For every 200 gold, Zoe gets +1|+1. Before spending gold in the store, check the damage Zoe can withstand in the next battle.",
+      "reason": "If you increase Zoe's Health with The Bounty Hunter's Renown, you can withstand damage and easily get stats and keywords with Sentinel's Plate."
+    }
+  ],
+  "notes": [
+    "Lowers the cost of Celestial cards and cards created from Invoke to speed up Zoe's level up and board progression.",
+    "Makes it easier to play several differently named cards in one round by discounting both Invoke spells and Celestial spells.",
+    "Refills spell mana each round so you can comfortably cast Invoke spells and Zoe's spell from the early game.",
+    "Generating a Fleeting Blade each round gives you an easy extra card name toward Zoe's level up.",
+    "0-cost Fleeting Counterfeit Copies add another unique card name while shuffling copies of your best Celestial cards into your deck.",
+    "Quickly ramps mana gems so you can deploy expensive Celestial cards and multiple cards in the same round.",
+    "Copies the first Invoke card or key spell each turn to boost both board pressure and card generation.",
+    "Grants a random keyword to summoned allies, making keyword sharing dramatically stronger once Zoe levels up.",
+    "Stats increase per keyword, maximizing Zoe's level-up effect and the keyword synergy of Celestial units.",
+    "You can share the keywords of the summoned allies with everyone, even before Zoe levels up or when they are removed."
+  ],
+  "powersNote": "Prioritize discounts on created cards and cheap Fleeting cards. Replaying the same names won't advance Zoe's level up.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Targon champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Targon champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Meteor Shower / Paddle Star",
+      "Charging Sigil III\n+4 damage"
+    ],
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Regen +4"
+    ],
+    [
+      "Acquired 3+ cost spells",
+      "Standard Starchart\nInvoke"
+    ],
+    [
+      "Support champions",
+      "Chosen by the Stars\nFated, Augment\nEmpowered 10: Overwhelm, Regeneration, and Challenger."
+    ],
+    [
+      "Supercool Starchart / Paddle Star",
+      "Mana Potion\n-1 cost"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
