@@ -16,6 +16,7 @@ const notes: Record<string, [string, string[]]> = {
   "2026-12-21": [
     "English guides and in-game relic layouts",
     [
+      "Each day’s patch notes now list additions first, followed by updates and removals.",
       "Invalid links under /en now show an English error page with a link back to the English champion list.",
       "Each guide now has a search description that highlights the champion’s game plan.",
       "Fixed Equip tooltips appearing when referring to relics or runes.",

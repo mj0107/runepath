@@ -5,6 +5,9 @@ import { updates as korean } from "@/content/updates";
 import { englishUpdates } from "@/content/updates.en";
 import { SiteFooter } from "@/app/_components/site-footer";
 import { SiteHeader } from "@/app/_components/site-header";
+
+const changeOrder = ["추가", "수정", "삭제"];
+
 export default function UpdatesPage({ en = false }: { en?: boolean }) {
   const t = ui(en);
   const updates = en ? englishUpdates : korean;
@@ -47,28 +50,36 @@ export default function UpdatesPage({ en = false }: { en?: boolean }) {
                   {title}
                 </h2>
                 <ul className="mt-4 space-y-2 leading-7 text-copy">
-                  {changes.map(({ kind, text }) => (
-                    <li key={text} className="flex gap-3">
-                      <strong
-                        className={
-                          kind === "추가"
-                            ? "text-emerald-200"
-                            : kind === "수정"
-                              ? "text-accent"
-                              : "text-rose-200"
-                        }
+                  {changes
+                    .slice()
+                    .sort((a, b) => changeOrder.indexOf(a.kind) - changeOrder.indexOf(b.kind))
+                    .map(({ kind, text }, index, sorted) => (
+                      <li
+                        key={text}
+                        className={index > 0 && sorted[index - 1].kind !== kind
+                          ? "flex gap-3 pt-2"
+                          : "flex gap-3"}
                       >
-                        {en
-                          ? kind === "추가"
-                            ? "Added"
-                            : kind === "수정"
-                              ? "Updated"
-                              : "Removed"
-                          : kind}
-                      </strong>
-                      <span className="flex-1">{text}</span>
-                    </li>
-                  ))}
+                        <strong
+                          className={
+                            kind === "추가"
+                              ? "text-emerald-200"
+                              : kind === "수정"
+                                ? "text-accent"
+                                : "text-rose-200"
+                          }
+                        >
+                          {en
+                            ? kind === "추가"
+                              ? "Added"
+                              : kind === "수정"
+                                ? "Updated"
+                                : "Removed"
+                            : kind}
+                        </strong>
+                        <span className="flex-1">{text}</span>
+                      </li>
+                    ))}
                 </ul>
                 {champions && <ChampionChanges rows={champions} />}
                 <div className="mt-4 flex flex-wrap gap-2">
