@@ -1,0 +1,85 @@
+{
+  "overview": {
+    "headline": "Deal damage before playing expensive cards",
+    "intro": "Damage the enemy Nexus first. Use the discount to chain several cards together and Rally.",
+    "win": "Play six cards with Samira in play to level her. The count resets when you start a round with the attack token. Once leveled, she Rallies each time you reach six again."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Secure a means to damage the enemy Nexus from the first round with Stylish Shot or Daring Demolisher. After turning on Plunder, equipping Elegant Edge makes it easier to pressure the early game with Fearsome and high Power."
+    ],
+    [
+      "Game plan",
+      "If you meet the Rally condition while you still have the attack token, it will be wasted. Track your cards played and play the 6th card after attacking."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Style On 'Em",
+      "Starting mana increases by 1, and when you play the third card each round, all allies gain +1|+1. It pairs well with Samira, who plays several low-cost cards, and your whole board scales quickly each round."
+    ],
+    [
+      "3★ Collect Your Bounty II",
+      "After the first Nexus damage each round, the cost reduction on your next card increases from 1 at 1★ to 3. You can chain Samira or mid-cost core cards without mana pressure while hitting your 2★ three-card buff and level-up condition together."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use the low-cost cards created by Perfect Hex Core and Searing Brilliance to quickly rack up card plays. Pair them with Chosen by the Stars to grow Samira and your other allies together."
+    },
+    {
+      "condition": "",
+      "tip": "When Swain's Raven Army triggers Plunder with starting Nexus damage, Packed Powder lets you play Samira for free starting Round 1. Chain the 0-cost card drawn by Found Fortune right away to stack your card count."
+    }
+  ],
+  "notes": [
+    "Refill spell mana each round and chain low-cost spells to quickly rack up your card-play count for Samira's level-up and 2★ buff.",
+    "Getting a Fleeting Blade's Edge each round makes it easy to deal the first Nexus damage, triggering Plunder and advancing your card-play count at the same time.",
+    "Getting the attack token every round makes it much easier to reset Samira's level-up counter and keep up early pressure.",
+    "Copying the first card you play each round lets you double up on Samira or your core low-cost cards.",
+    "Gain extra mana gems to play expensive cards more easily in the mid-to-late game and chain Rallies."
+  ],
+  "powersNote": "Rally wastes an attack if you still have the attack token. Even with Domination, attack before playing your sixth card.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Support champions",
+      "Lost Chapter\nPlay: Refill your spell mana."
+    ],
+    [
+      "Stylish Shot",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Acquired 4+ cost spells",
+      "Forbidden Idol\nPlunder: I cost 3 less."
+    ],
+    [
+      "Flair",
+      "Ardent Censer\nGrant the top ally in your deck +3|+3."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Noxus champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Noxus Reward odds",
+      "Epic items +5%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
