@@ -1,0 +1,50 @@
+{
+  "overview": {
+    "headline": "Strike enemies you can kill first",
+    "intro": "Use two safe strikes to transform Kayn. Choose Rhaast if you need healing or The Shadow Assassin to attack the Nexus directly.",
+    "win": "Kayn levels up and Recalls after striking twice. Replay him in the form that suits the board."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Saga Seeker and 2-cost Startled Stomper with Overwhelm. The Burst spell Momentous Choice, which costs 1 less if you've equipped an ally, is also great for winning combat."
+    ],
+    [
+      "Game plan",
+      "You can get the killing effect and continue the next battle advantageously by removing the enemy's Barrier first and then striking."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Suitable Host",
+      "Extra starting mana brings out 5-cost Kayn and early units a round sooner. At Game Start, you get a random Darkin Equipment reduced in cost by 2, letting you gear up allies on round one and immediately turn on Momentous Choice's discount."
+    ],
+    [
+      "3★ Reap Essence II",
+      "When an ally kills a unit, the stat buff doubles from +1|+1 to +2|+2, and healing improves from 2 to full Health. Every combat win leaves your ally bigger and healthy, greatly improving board staying power."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Bring out Kayn early with Starforged Gauntlets' starting mana. Chaining the summon Strikes from The Darkin Blade and Stalker's Blade into his first attack hits two Strikes right away for a fast transform."
+    },
+    {
+      "condition": "",
+      "tip": "When the enemy has two or more enemies on board, playing Kayn triggers two Stalker's Blades right on summon for an instant level up and transform. Your champion spell from The Grand General's Counterplan keeps creating Strike opportunities in later turns."
+    }
+  ],
+  "notes": [
+    "Ramps your mana each round to bring out 5-cost Kayn and Equipment earlier for strong early pressure.",
+    "Allies pushed to 5 Power with Darkin Equipment or Kayn can immediately Strike and help level up on summon.",
+    "It is good to attack every round to fill up the Strike count and continue to grow your allies with Reap Essence II.",
+    "Adds starting mana to stabilize deploying early Equipment and 5-cost Kayn.",
+    "Copying your first unit or Equipment greatly widens your combat lines and board control.",
+    "Frostbites the strongest enemy, letting your allies trade without taking damage.",
+    "Summoned allies can pull weaker enemies into favorable fights for safe Strikes and buffing."
+  ],
+  "powersNote": "Remove Barrier before trying to kill an enemy for the buff and heal. If a power copies your first unit, save that trigger for Kayn.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
