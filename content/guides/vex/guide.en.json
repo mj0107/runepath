@@ -1,0 +1,84 @@
+{
+  "overview": {
+    "headline": "Spread Gloom across multiple enemies",
+    "intro": "Apply Gloom to multiple enemies before the round ends. Boost will weaken them ahead of the next attack.",
+    "win": "Apply Gloom five times to level Vex. After that, whenever an enemy gains Gloom, it gains it again."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Set up early defenses with Gloomsprites and Grotesque Gift to start stacking Gloom on enemy units. Pie Toss is a 1-cost Fast spell, making it great for spreading Gloom after 2★ and generating Perilous Pastry."
+    ],
+    [
+      "Adventure rewards",
+      "Prioritize large-area spells that deal damage to multiple enemies at once rather than single large-scale spells."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Psychological Warfare",
+      "Starting mana increases by 1, and all damage dealt to enemies by spells and Skills is applied as Gloom instead. Every damage spell turns into a Gloom applicator, making it much easier to level Vex and weaken enemies."
+    ],
+    [
+      "3★ Looming Darkness II",
+      "At 1★, it Boosts all enemies only on rounds with the attack token, whereas at 3★ it triggers at Round Start. Even on defending rounds, Gloom stacks up again to steadily lower enemy Power."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Roll for area-of-effect damage with Loaded Dice's Rerolls and stall until Vex returns from Frozen Tomb. With the extra 1 damage from Big Guns, a single spell spreads Gloom across wide enemy boards."
+    }
+  ],
+  "notes": [
+    "If an enemy dies outside of combat, Gloom can spread to all remaining enemies, paralyzing the board in a chain reaction.",
+    "Every out-of-combat death caused by Gloom deals damage to the enemy Nexus, helping you close out games faster.",
+    "Refills spell mana every round so you can keep chaining damage spells to stack Gloom.",
+    "Copies the first damage spell each round to spread Gloom much faster and clear wide boards.",
+    "Lowers the cost of created spells like Pie Toss and Blades so you can apply Gloom more times per turn.",
+    "The Fleeting Blade created each round doubles as a Gloom applicator after 2★ to speed up your level up.",
+    "Even before spell damage turns into Gloom, it lowers enemy Power as well for safer defense.",
+    "Whenever you kill an enemy with a spell, area damage bursts out and spreads Gloom to the remaining enemies."
+  ],
+  "powersNote": "Prioritize cheap damage spells and effects that reward deaths outside combat over expensive single-target spells.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Utmost Despair\nPlay: Grant enemies Gloom."
+    ],
+    [
+      "Starting deck",
+      "Pie Toss / Charging Sigil I \n Perilous Pastry / Charging Sigil III"
+    ],
+    [
+      "Damage spells found in adventures",
+      "Charging Sigil III\n+4 damage"
+    ],
+    [
+      "The Family Reunion",
+      "Home Turf\nGame Start: Summon one of me from deck."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bandle City / Shadow Isles champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Your regions' champions / XP",
+      "XP +75%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
