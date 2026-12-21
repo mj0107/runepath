@@ -1,0 +1,90 @@
+{
+  "overview": {
+    "headline": "Choose when to send your allies into battle",
+    "intro": "Force trades with big allies. Use Tryndamere's first lethal hit as a chance to level him up.",
+    "win": "The first time Tryndamere would die, he levels up instead. He becomes a 9/9 with Fearsome and Tough."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "While attacking with Yadulski Snowdog, buff allies in your deck and set up an early game defense line with Pouty Poro. Elixir of Iron is a 1-cost Burst spell, so it's good for helping Yadulski Snowdog survive in combat."
+    ],
+    [
+      "Game plan",
+      "Silence and Obliterate can prevent Tryndamere from leveling instead of dying. If your opponent has mana open, check which spells they can play before committing."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Bloodlust",
+      "Starting mana increases by 1, speeding up your early game, and all allies in your deck gain +1|+1 every time an ally attacks. If you attack frequently from early on, the large units you draw later in the game will be much stronger."
+    ],
+    [
+      "3★ Warlord's Pledge II",
+      "At 1★, you only get Call to Arms in rounds with attack tokens, but at 3★, it is generated at Round Start. If you already have it in your hand, the cost is reduced by 2, so you can draw units from your deck more easily each turn."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Protect the board by adding large allies with Portal Pals. With Galeforce's Scout on Tryndamere, you can attack and immediately summon units from your deck with 3★ Call to Arms.",
+      "reason": "The summoned ally's stats double for one round. Allies summoned by Portal Pals also become stronger, and Call to Arms triggers Rally."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "With The Chameleon's Necklace, increase your odds of drawing Tryndamere. Once you reach 6 mana gems, Chemtech Duplicator doubles the Redoubled Valor created by Hymn of Valor to greatly boost your Power.",
+      "reason": "Increase your odds of drawing Tryndamere with The Chameleon's Necklace and cast your buff spell twice with Chemtech Duplicator."
+    }
+  ],
+  "notes": [
+    "You can double the effect of Call to Arms or large unit development by copying the card you use for the first time every turn.",
+    "With mana gems increasing with each round, you can play Tryndamere and other expensive units sooner.",
+    "Since you get attack tokens by Rallying every round, it's good to frequently activate the full buff of the 2★ Bloodlust deck.",
+    "As soon as Tryndamere or units buffed in your deck to 5+ Power hit the board, they strike the weakest enemy to help clear it.",
+    "Since spell mana is restored every round, you can cast 3★ Call to Arms every turn more easily.",
+    "Reducing spell costs by 1 makes Call to Arms and your buff spells easier to cast.",
+    "Lowers the cost of created cards by 1, so you can cast 3★ Call to Arms nearly every round for free.",
+    "Frostbite the strongest enemy each round so your big allies can take safer trades and limit incoming damage."
+  ],
+  "powersNote": "Spell mana and discounts help pay for your created spell. When enemies have Silence or Obliterate to prevent Tryndamere's level up, buy time with defensive powers or Frostbite.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Support champions",
+      "One of Studded Leather / Phage / Titan's Axe depending on the cost."
+    ],
+    [
+      "Elixir of Iron",
+      "Elixir of Sorcery\nCopy me onto the same targets."
+    ],
+    [
+      "Acquired 4+ cost followers",
+      "Ancient Coin\n-1 cost"
+    ],
+    [
+      "Avarosan Hearthguard",
+      "Shadow Totem\nPlay: Summon an exact Ephemeral copy of me."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Freljord champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Freljord champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
