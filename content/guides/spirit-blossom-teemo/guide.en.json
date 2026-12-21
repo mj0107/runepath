@@ -1,0 +1,111 @@
+{
+  "overview": {
+    "headline": "Make room in hand before your opponent draws",
+    "intro": "When a trap triggers, you get a discounted copy of your opponent's card. Play affordable Fleeting cards first to avoid overfilling your hand.",
+    "win": "Once your opponent draws five trapped cards, Teemo becomes The Prankster King. Nexus strikes then plant Poison Puffcaps, and each trapped card drawn deals 3 to all enemies."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "With Puffcap Pup, plant Poison Puffcaps in the enemy's deck early and boost your stolen allies with Shadow Swindler. Once traps are planted, keep Yoink! to force your opponent to draw and trigger them."
+    ],
+    [
+      "Adventure rewards",
+      "Prioritize powers and cards that force your opponent to draw alongside trap-planting effects."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Hehehe",
+      "Start with 1 more mana, and whenever you play a stolen card or strike the enemy Nexus with a stolen ally, plant 3 Poison Puffcaps in the enemy deck. Your trap count keeps climbing just by playing stolen cards."
+    ],
+    [
+      "3★ I'll Take That Too",
+      "The cost reduction on Fleeting copies created from traps increases from a flat 2 at 1★ to twice the number of traps on that card. Cards loaded with traps become practically free, speeding up your board development."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use Mischiefmaker's Flute and Hextech Rifle to load the top of the enemy deck with Poison Puffcaps and Flashbomb Traps. When your opponent draws a trapped card, your 3★ effect gives you a cheap Fleeting copy while Harmless Scarecrow's Terrify keeps the pressure up."
+    },
+    {
+      "condition": "",
+      "tip": "Plant Poison Puffcaps with Mischiefmaker's Flute and mill your opponent's deck quickly with Harmless Scarecrow. Keep the attack going by adding low-cost spells boosted by Searing Brilliance and stolen enemy units to your board."
+    }
+  ],
+  "notes": [
+    "You can copy the card you use for the first time every turn and use the trap installation spell or the high-efficiency card you stole twice.",
+    "Reduces the cost of all spells, making it easier to play trap spells and Fleeting copy spells before your hand fills up.",
+    "Plants a Flashbomb Trap in the top 8 cards of the enemy deck whenever you summon an ally or attack, boosting the frequency of trap triggers.",
+    "Deals Nexus damage whenever you cast a spell and quickly plants Poison Puffcaps alongside the Puffcap Proliferation rune.",
+    "It generates Fleeting daggers for each round to stabilize Nexus damage and the number of spell activations.",
+    "Every time the round starts, reduce the cost of the spell in your hand and smoothly deploy the stolen cards and trap spells.",
+    "Using the Slow spell one more time greatly improves the efficiency of trap installation and deployment."
+  ],
+  "powersNote": "Fleeting copies from traps fill your hand quickly. Avoid Misbegotten Creation and other effects that make created cards harder to play or take up hand space.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Rune star",
+      "Equip a rune to gain its power."
+    ],
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +20"
+    ],
+    [
+      "Spirit Blossom champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Spirit Blossom champions / Regen",
+      "Regen +2"
+    ],
+    [
+      "Support champions",
+      "Horrific Visage\nPlay: Plant 2 copies of me as Nightmares in the enemy deck."
+    ],
+    [
+      "Stress Defense",
+      "Mage's Handbook\nWhen you play a spell, reduce my cost by 1."
+    ],
+    [
+      "Acquired followers",
+      "Special Delivery\nAttack: Plant 5 Poison Puffcaps in the enemy deck."
+    ],
+    [
+      "Acquired 3+ cost spells",
+      "Evil Eye\nTerrify 1"
+    ],
+    [
+      "Puffcap Pup",
+      "Special Delivery\nAttack: Plant 5 Poison Puffcaps in the enemy deck."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Spirit Blossom / Bandle City champions / Nexus Health",
+      "Nexus Health +10"
+    ],
+    [
+      "Spirit Blossom champions / XP",
+      "XP +200%"
+    ],
+    [
+      "Gifts From Beyond (10%)",
+      "Other Spirit Blossom champions have a 10% chance to create Yoink! at Game Start."
+    ],
+    [
+      "Gifts From Beyond (20%)",
+      "Other Spirit Blossom champions have a 20% chance to create Yoink! at Game Start."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
