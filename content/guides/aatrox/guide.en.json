@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Strike with Equipped allies first",
+    "intro": "Give cheap followers Darkin Equipment. Each strike helps discount cards in hand.",
+    "win": "Play World Ender to level Aatrox. He gains Overwhelm and reduces the cost of Darkin allies by 5."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Prioritize keeping 1-cost Forsaken Baccai and Steadfast Elkin so you can equip them and start striking from Round 1. The Violent Dischord triggers twice once you've equipped an ally, making it great for picking off early enemies."
+    ],
+    [
+      "Game plan",
+      "If you only have Equipment in your hand, you won't have any units to deploy, so you'll fall behind early. Make sure to keep cheap units to carry your Equipment."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Corrupted Weapon",
+      "Starting mana increases by 1, and two random Darkin equipment are created in your hand when the game starts. From the first round, you can play units and equip them right away to start reducing card costs."
+    ],
+    [
+      "3★ Infernal Chains II",
+      "Every time an ally equipped with Equipment strikes, the cost of a random card in your hand decreases by 2 instead of 1. You can summon Aatrox and World Ender much earlier."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Get Scout with Ranger's Command, attack twice per round, and accumulate Strike counts. With The Beast Within, Overwhelm is applied to all allies, making it easy to put the remaining damage into Nexus even if the opponent defends."
+    },
+    {
+      "condition": "",
+      "tip": "Use the champion spell from The Grand General's Counterplan each round to keep fighting. Each time Aatrox survives damage, Sentinel's Plate and The Berserker's Buckle trigger together to stack stats and keywords."
+    }
+  ],
+  "notes": [
+    "Copy the Darkin Equipment or World Ender, which you use for the first time every turn, to greatly increase the deployment speed and finishing firepower.",
+    "In the Aatrox deck, which quickly accumulates keywords with Darkin Equipment and relics, buffs both Power and Health of all allies evenly.",
+    "By getting attack tokens in each round, you can continuously increase the number of strikes of your equipped allies and reduce the cost of cards.",
+    "All allies equipped with the equipment gain +2|+2, greatly stabilizing field endurance until early game combat and World Ender battle.",
+    "Every time you summon an ally with 5+ Power with equipment or stat buffs, you immediately strike the enemy and get the effect of board control and cost reduction at the same time.",
+    "Recover spell mana in each round to ensure ample mana for early game spells and World Ender usage.",
+    "Darkin units with Overwhelm pierce through the opponent's low-cost defense units and directly damage the enemy Nexus.",
+    "At Game Start, you get a random Equipment discounted by 2, making it easy to equip an ally and start striking from Round 1."
+  ],
+  "powersNote": "Extra Equipment can clog your opening hand if you don't have enough cheap units to carry it. If you already use The Beast Within, give Crush a lower priority.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Support champions",
+      "Iceborn Gauntlet\nWhen I'm summoned, I Capture the strongest enemy."
+    ],
+    [
+      "World Ender",
+      "Chalice of Harmony\n-3 cost\nChalice of Harmony\n-3 cost"
+    ],
+    [
+      "Equipment found in adventures",
+      "Phage\n+2|+2"
+    ],
+    [
+      "Darkin follower",
+      "1 item"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Runeterra champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Runeterra champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
