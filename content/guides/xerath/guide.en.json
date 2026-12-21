@@ -1,0 +1,82 @@
+{
+  "overview": {
+    "headline": "Make sure there's a target when your landmark is destroyed",
+    "intro": "Destroy landmarks with short Countdowns in succession to keep hitting the strongest enemy.",
+    "win": "Destroy four allied landmarks to reach level 2. Restore the Sun Disc to reach level 3. Xerath then deals 5 damage at Round Start and whenever an allied landmark is destroyed, and Obliterates enemies that would die."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Use Unraveled Earth to summon two Roiling Sands as landmark destruction fodder, and destroy them with Ruinous Acolyte for early damage. Waste Walker costs 3, so keep it when you already have ways to destroy landmarks and grow it into a strong Overwhelm threat."
+    ],
+    [
+      "Game plan",
+      "If you overuse the effect that destroys mana gems, you may not have enough mana to play your key card in the next round. Check the remaining mana gems and use them."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Arcane Mastery",
+      "Starting mana increases by 1, making Unraveled Earth and Ruinous Acolyte easier to play early. Whenever you summon a landmark, create a Magus Codex in hand if you don't have one, keeping your landmark and spell chains going."
+    ],
+    [
+      "3★ Upstart Ascendent II",
+      "In addition to the 3 damage effect from destroying 1★ landmarks and mana gem, destroying either one of them eight times will restore the Sun Disc. You can reach level 3 of Xerath without having to find the Sun Disc separately in your deck."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Control when you destroy landmarks with the 0-cost card from Found Fortune and spell mana from Hidden Tome. As you keep targeting allies and playing created cards, Fated and Augment from Chosen by the Stars steadily grow Xerath's stats."
+    }
+  ],
+  "notes": [
+    "Create a Fleeting Countdown landmark at Round Start and advance it two rounds on summon. This speeds up landmark destruction and your progress toward level 3.",
+    "Increases starting mana and buffs all allies' Power whenever allied landmarks are destroyed.",
+    "Refills mana equal to the cost of the first landmark you play each round, letting you chain landmarks smoothly.",
+    "Fill up spell mana for each round to make it easier to use Magus Codex and landmark destruction spells.",
+    "Get one more mana gem per round to fill the gap created by Xerath's mana gem destruction effect.",
+    "By lowering the spell cost by 1, you can easily run spells for Magus Codex and landmark creation."
+  ],
+  "powersNote": "Choose powers that keep mana and landmarks available early, especially if your build consumes landmarks or mana gems.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Shurima champions / Starting gold",
+      "Starting gold +100"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shurima champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Starting deck",
+      "Rite of the Arcane / Jeweled Gauntlets \n Waste Walker / Progressive Growth"
+    ],
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Unraveled Earth / 3+ cost spells found in adventures",
+      "Sapphire Crystal\nGet an empty mana gem."
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Landmarks found in adventures",
+      "One of Equinox Crystal / Alchemist's Incendiary / Farsight Alteration"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
