@@ -1,0 +1,55 @@
+{
+  "overview": {
+    "headline": "Trigger Nightfall with a cheap card",
+    "intro": "Lead with a cheap card to activate Nightfall. Play Diana and use Challenger to pick off a weak enemy.",
+    "win": "Trigger Nightfall four times to level Diana. Each Nightfall then gives her +2|+0 and Challenger for the round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Lunari Duskbringer, who makes Duskpetal Dust, which will trigger Nightfall, and 1 cost Heavens Aligned, which works well as your first card each round. Lunari Shadestalker gains Elusive with Nightfall and is good for safely pressuring enemy Nexus from the early game."
+    ],
+    [
+      "Game plan",
+      "If you play the Nightfall unit as the first card of that round, the Nightfall effect will not be activated, so you will miss the Power and keyword strengthening. Be sure to use cheaper spells or other units first to open the condition."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Twilight Offering",
+      "Starting mana increases by 1 and you get 1 mana back every time you play the first card in each round. Even if you trigger Nightfall with a 1 cost card, the mana will not decrease, so you can summon Diana with Nightfall active immediately from the first round."
+    ],
+    [
+      "3★ Outcast's Edge II",
+      "The 1★ Nightfall +2|+0 effect is added to Quick Attack. An ally that already has Quick Attack gains Double Attack instead, so triggering Nightfall on Diana lets her strike twice in one attack."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "With the cost-reduced champion spells from Echoing Spirit and the spell mana from Hidden Tome, trigger Nightfall first round by round. Diana, raised with the Fated and Augment of Chosen by the Stars, breaks through the enemy board in one fell swoop."
+    },
+    {
+      "condition": "",
+      "tip": "With the spell mana recovered by Archangel's Staff, The Grand General's Counterplan allows you to cast the champion spell first to trigger Nightfall. With the Troll King's Crown, Overwhelm is applied to all allies, and the excess damage from Double Attack is transferred to the Nexus."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "Use another card first to meet the Nightfall condition, then play Diana. If you pull down an enemy with low health with Challenger, you can deal more damage with Overwhelm.",
+      "reason": "Caulfield's Warhammer increases Power by 4 with two and gets Overwhelm with Full Build. It knocks down the defending enemy and the remaining damage goes into the Nexus."
+    }
+  ],
+  "notes": [
+    "Copying the card you use for the first time every turn greatly increases the development that triggers Nightfall and the use of key cards at the same time.",
+    "Rally every round to keep up the pressure with Diana's Quick Attack and Double Attack.",
+    "Since spell mana is filled up every round, you can use the spell to activate Nightfall more easily first.",
+    "With the reduced spell cost, it's good to easily meet the Nightfall conditions and play Diana or other Nightfall units in the same round.",
+    "You can easily open the Nightfall condition while saving cards in hand by getting a Fleeting Blade's Edge each round.",
+    "Use the 0-cost Fleeting Counterfeit Copies each round to trigger Nightfall while adding more key cards to your deck.",
+    "Every time you cast a spell to activate Nightfall, you gain 1 spell mana, giving you room for continuous development."
+  ],
+  "powersNote": "Keep enough cheap spells and units to open each round. Filling your deck with expensive cards makes Nightfall harder to trigger on time.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.2.0"
+}
