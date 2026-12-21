@@ -1,0 +1,110 @@
+{
+  "overview": {
+    "headline": "Collect spells that target only allies",
+    "intro": "Cast cheap buffs that target only allies. Play Master Yi to animate those spells and launch a free attack.",
+    "win": "Target allies 12 times to level him into The Lonely Master. If enemies are present when he attacks, he strikes them and Recalls so you can play him again."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Spirit Aspirant and Ghost first to trigger Animate with ally-targeting spells early. Fallen Student refills your hand with Grief's Lesson via Last Breath after trading, keeping your momentum going."
+    ],
+    [
+      "Game plan",
+      "Spells that target both allies and enemies don't count as targeting only allies. Check a spell's targets before casting it."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Fruits of Wisdom",
+      "Starting mana increases by 1, and your first spell each round refills 1 spell mana. This makes it easier to cast low-cost ally-targeting spells every round."
+    ],
+    [
+      "3★ Lesson Two",
+      "Your Animate trigger on spells that target only allies improves from once per round at 1★ to every cast. Chain multiple spells in one round to build your board quickly and advance your level-up."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "After developing early followers with Lux's Incandescent Baton, double the stat buffs from ally-targeting spells with Secret Technique. Pair with The Beast Within's Overwhelm to break through blockers and push Nexus damage."
+    },
+    {
+      "condition": "",
+      "tip": "Damage the enemy Nexus first to activate Plunder discounts on both The Scourge's Stash and Packed Powder. This lets you play 8-cost Spirit Blossom Master Yi for 2 mana and spend the rest on ally buff spells."
+    }
+  ],
+  "notes": [
+    "Copy the first ally-targeting spell each round to rack up Animate triggers and level-up progress quickly.",
+    "Lets you play Spirit Blossom Master Yi early and follow up with spells using your remaining mana.",
+    "Creates a Fleeting copy of the spell you cast so you can cast the same ally-targeting spell again that round.",
+    "Every time you cast a spell, you recover 1 spell mana, and the fourth spell is used once more, which is advantageous for continuous development.",
+    "Refills 1 spell mana each time you cast a spell, making it easier to chain low-cost ally-targeting spells.",
+    "The cost of the first spell in the round is returned to spell mana, making the early game development and strengthening flow smooth."
+  ],
+  "powersNote": "Spells that target both allies and enemies don't count. Check whether a spell targets only allies before choosing a power that creates it.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Rune star",
+      "Equip a rune to gain its power."
+    ],
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Spirit Blossom champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Spirit Blossom champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Support champions",
+      "Chosen by the Stars\nFated, Augment\nEmpowered 10: Overwhelm, Regeneration, and Challenger."
+    ],
+    [
+      "Ghost",
+      "Farsight Alteration\nGame Start: Draw me if I'm not in your hand."
+    ],
+    [
+      "Units obtained during the adventure",
+      "Fae's Favor\nFated and becomes Fae"
+    ],
+    [
+      "Spells targeting allies found in adventures",
+      "Stout Shield\nGive targeted allies Barrier this round."
+    ],
+    [
+      "Blademaster's Phantom",
+      "Skirmisher's Sabre\nChallenger"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Spirit Blossom / Ionia champions / Starting gold",
+      "Starting gold +100"
+    ],
+    [
+      "Spirit Blossom champions / XP",
+      "XP +200%"
+    ],
+    [
+      "Gifts From Beyond (10%)",
+      "Other Spirit Blossom champions have a 10% chance to create Grief's Lesson at Game Start."
+    ],
+    [
+      "Gifts From Beyond (20%)",
+      "Other Spirit Blossom champions have a 20% chance to create Grief's Lesson at Game Start."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
