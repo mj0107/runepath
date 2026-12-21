@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Cast a 6-cost spell before playing units",
+    "intro": "Bank spell mana for a big spell, then deploy the units it discounted in your hand.",
+    "win": "Play two spells that cost 6 or more to level Jayce and create Acceleration Gate in hand. He then copies your first spell costing 6+ each round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Forge Chief (which builds spell mana on Strike) and 2-cost Ferros Financier (which Manifests 6+ cost spells). Keeping one copy of the 6-cost Slow spell Assembly Line gives you two Forge Workers and advances Jayce's level-up condition as soon as you have the mana."
+    ],
+    [
+      "Game plan",
+      "If you only keep spells, you won't have enough units to discount. Keep followers too so you have units to discount."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Unstable State",
+      "Starting mana increases by 1, letting you cast Jayce and 6+ cost spells sooner. When you don't have one, Hextech Anomaly creates a 6+ cost spell each round so you never stall out."
+    ],
+    [
+      "3★ Hyper Charge II",
+      "When you play a 6+ cost spell, non-spells in hand cost 1 less and all allies get +1|+0 and a random keyword for the round. Copying the spell stacks both the Power and keywords across your whole board."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Hextech Battery refunds the mana for your first 6+ cost spell and grants an extra 6 mana when Jayce levels up. Once you reach 6 mana gems, lock down the board by copying spells twice with Chemtech Duplicator."
+    },
+    {
+      "condition": "",
+      "tip": "Keep pouring Archangel's Staff's spell mana into your champion spell from The Grand General's Counterplan. Once you hit 6 mana gems, stack copies with Chemtech Duplicator to clear the board."
+    }
+  ],
+  "notes": [
+    "Copying the first card each round doubles the value of 6+ cost spells and speeds up Jayce's level up.",
+    "An extra mana gem each round brings out 6+ cost spells and Jayce earlier.",
+    "Refilling spell mana each round lets you keep casting 6+ cost spells without stalling.",
+    "Starting mana gems also speed up your first 6+ cost spell.",
+    "Refilling mana equal to the cost of your first spell of the round lets you deploy units right after a 6+ cost spell.",
+    "Refilling spell mana on your first spell of the round helps prepare for your next 6+ cost spell.",
+    "Creating a Fleeting copy of spells you cast lets you reuse 6+ cost spells."
+  ],
+  "powersNote": "Spellslinger and Vestige of Helia can reduce a 6-cost spell to 5. It will no longer count toward Jayce's level up or trigger effects that require a 6+ cost spell.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Iceborn Gauntlet\nWhen I'm summoned, I Capture the strongest enemy."
+    ],
+    [
+      "Forge Worker",
+      "Phage\n+2|+2"
+    ],
+    [
+      "Acquired 6+ cost spells",
+      "Elixir of Sorcery\nCopy me onto the same targets."
+    ],
+    [
+      "Ferros Financier",
+      "Crystal Carrier\nRound Start: Get an extra mana gem this round."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Piltover & Zaun champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Piltover & Zaun champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
