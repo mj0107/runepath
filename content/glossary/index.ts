@@ -239,5 +239,24 @@ export function createGlossary(
     "g",
   );
 
-  return { terms, entries };
+  const isIgnoredMatch = (parts: readonly string[], index: number) => {
+    const part = parts[index];
+    if (part === "장착") {
+      const prev = parts[index - 1] ?? "";
+      return (
+        /유물[을를]?\s*(?:이미\s*|두\s*개\s*|하나(?:를)?\s*)?$/.test(prev) ||
+        (entries.get(parts[index - 2])?.kind === "relic" &&
+          /^[을를]?\s*(?:두\s*개\s*|하나(?:를)?\s*|이미\s*)?$/.test(prev))
+      );
+    }
+    if (part === "Equip") {
+      const next = parts[index + 1] ?? "";
+      return /^\s+(?:a\s+rune|(?:two\s+)?(?:[a-z-]+\s+){0,2}relics?)\b/i.test(
+        next,
+      );
+    }
+    return false;
+  };
+
+  return { terms, entries, isIgnoredMatch };
 }

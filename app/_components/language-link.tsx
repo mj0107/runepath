@@ -1,7 +1,10 @@
 "use client";
+import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { localPath } from "../ui";
 import { useUi } from "./locale";
+
+const SCROLL_KEY = "runepath:lang-scroll";
 
 export function LanguageLink() {
   const path = usePathname() ?? "/";
@@ -13,6 +16,35 @@ export function LanguageLink() {
     event.currentTarget.href =
       href + window.location.search + window.location.hash;
   };
+  const handleClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    syncLocation(event);
+    try {
+      sessionStorage.setItem(
+        SCROLL_KEY,
+        JSON.stringify({ path: href, y: window.scrollY }),
+      );
+    } catch {
+      // sessionStorage가 차단된 환경에서는 기본 동작으로 둔다.
+    }
+  };
+
+  useEffect(() => {
+    try {
+      const raw = sessionStorage.getItem(SCROLL_KEY);
+      if (!raw) return;
+      sessionStorage.removeItem(SCROLL_KEY);
+      const saved = JSON.parse(raw) as { path?: string; y?: number };
+      if (
+        saved.path === path &&
+        typeof saved.y === "number" &&
+        !window.location.hash
+      ) {
+        window.scrollTo(0, saved.y);
+      }
+    } catch {
+      // 저장된 값이 손상되었거나 접근할 수 없으면 무시한다.
+    }
+  }, [path]);
 
   return (
     <a
@@ -20,7 +52,7 @@ export function LanguageLink() {
       href={href}
       onPointerEnter={syncLocation}
       onFocus={syncLocation}
-      onClick={syncLocation}
+      onClick={handleClick}
       hrefLang={language}
       lang={language}
       aria-label={inEnglish ? "한국어" : "English"}

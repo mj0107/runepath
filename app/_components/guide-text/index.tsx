@@ -17,16 +17,20 @@ export function GuideText({
   onSelectPower?: (index: number) => void;
 }) {
   const common = useCommon();
-  const { terms, entries } = glossary ?? common;
+  const { terms, entries, isIgnoredMatch } = glossary ?? common;
+  const parts = text.split(terms);
   return (
     <>
-      {text.split(terms).map((part, i) => {
+      {parts.map((part, i) => {
         const keyword = preferKeywords ? common.entries.get(part) : undefined;
         const matched =
           keyword?.kind === "keyword" ? keyword : entries.get(part);
         const entry =
-          matched?.kind === "power" &&
-          (excludePower === "*" || excludePower === matched.name)
+          (matched?.kind === "power" &&
+            (excludePower === "*" || excludePower === matched.name)) ||
+          (!preferKeywords &&
+            matched?.kind === "keyword" &&
+            isIgnoredMatch(parts, i))
             ? undefined
             : matched;
         return entry ? (

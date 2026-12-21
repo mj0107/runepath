@@ -16,6 +16,8 @@ const notes: Record<string, [string, string[]]> = {
   "2026-12-21": [
     "English guides and in-game relic layouts",
     [
+      "Fixed Equip tooltips appearing when referring to relics or runes.",
+      "Switching languages now keeps your scroll position.",
       "Use the language toggle in the menu to view any page in Korean or English. You can search for champions in either language.",
       "The relic directory now lists relics in the same order as their icons.",
       "Compare builds before and after unlocking a star. For example, Vayne switches from Fear-Cleaving Axe to Hidden Tome at six stars.",
