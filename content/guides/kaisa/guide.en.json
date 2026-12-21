@@ -1,0 +1,89 @@
+{
+  "overview": {
+    "headline": "Collect different keywords",
+    "intro": "Choose an ally with keywords Kai'Sa lacks. Use Second Skin to copy them before attacking.",
+    "win": "Collect six different positive keywords to Evolve and level Kai'Sa. Her attack then fires one shot per positive keyword, dealing 1 at a time to the lowest-Health enemies and the enemy Nexus."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Voidling for its changing keyword and Aspiring Chronomancer for Predict. Exhaust helps you trade early by reducing enemy Power by 2 and granting Vulnerable."
+    ],
+    [
+      "Adventure rewards",
+      "Duplicate keywords slow down Evolve. Choose rewards with keywords you're missing."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Voidtouched",
+      "Start with one extra mana to play Kai'Sa sooner. Allies with three or more positive keywords get +2|+2, helping you hold the board even before you Evolve."
+    ],
+    [
+      "3★ From Prey to Predator II",
+      "At 1★ your strongest ally gets a keyword only when you have the attack token. At 3★ it gets a random positive keyword every round, letting you Evolve much sooner."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "If you haven't unlocked the star that gives Scout to your support champion yet, consider Galeforce instead of Perfect Hex Core. Cast Second Skin on the ally you want to attack with to share Kai'Sa's keywords for the round.",
+      "reason": "Second Skin shares Kai'Sa's keywords with your allies too. Use Full Build and Queen's Embrace to give her more keywords to share.",
+      "choices": [
+        {}
+      ]
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "Start by stacking positive keywords on Kai'Sa with Full Build and Second Skin. The more keywords she has, the more projectiles she fires when attacking.",
+      "reason": "Equipping two Luden's Tempests adds 2 damage for each hit of Kai'Sa's attack Skill."
+    }
+  ],
+  "notes": [
+    "Kai'Sa's deck stacks multiple positive keywords on each ally, so +1|+1 per keyword quickly turns into huge stats.",
+    "Each summon spreads keywords across your board. This helps you Evolve and gives more allies the stat bonus from your 2★ power.",
+    "Every summon grants a random keyword, dramatically speeding up collecting 6 different keywords.",
+    "Casting a single-target spell like Second Skin shares its keywords with your weakest ally too, rapidly powering up your whole board."
+  ],
+  "powersNote": "Look for keywords that Kai'Sa and your other allies don't already have. Powers that share keywords on summon are especially useful.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Rerolls +1"
+    ],
+    [
+      "Support champions",
+      "Hunter's Machete\nScout"
+    ],
+    [
+      "Belvethi Elder",
+      "Speed Wraps\nQuick Attack"
+    ],
+    [
+      "Acquired followers",
+      "Bright Staff\nSpirit"
+    ],
+    [
+      "Second Skin",
+      "Hand Censer\nGrant the top ally in your deck +1|+1."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shurima champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Shurima champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
