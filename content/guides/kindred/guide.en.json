@@ -1,0 +1,94 @@
+{
+  "overview": {
+    "headline": "Sacrifice Prey first",
+    "intro": "Play Kindred, then kill Prey to mark an enemy. Let the mark resolve at Round End.",
+    "win": "Slay two enemies marked by Kindred while they're in play. At level 2, the first time you slay a unit each round, Kindred marks an enemy and gains +2|+2."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep The Wings and The Wave and Fading Icon. They give you cheap sacrifice targets. Black Spear deals 4 damage for 3 mana once an ally has died that round."
+    ],
+    [
+      "Game plan",
+      "Marked enemies die automatically at Round End, so don't waste removal spells on them."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Circle of Death",
+      "Starting mana increases by 1, playing 4-cost Kindred sooner so you can pair them with early slay tools. Spirit Journey enters your hand at Round Start—or drops in cost by 2 if you already have one—making it easy to keep marking while killing allies or enemies."
+    ],
+    [
+      "3★ Ashes to Ashes II",
+      "Damage to the enemy Nexus from slaying allied or marked units doubles from 1 to 2. Repeatedly slaying Prey and marked enemies quickly drains the enemy Nexus."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "With Kindred's Mark, you can finish off the weakest enemy left at 1 Health with Whirling Blade's 1 AoE damage. Trigger your marks and 3★ Nexus damage at once, then keep drawing Kindred and their champion spell with Echoing Spirit."
+    },
+    {
+      "condition": "",
+      "tip": "Keep casting your champion spell on Deathless Kindred to trigger your chosen summon relic effects over and over.",
+      "choices": [
+        {
+          "note": "Grants Deathless (priority order)"
+        },
+        {
+          "note": "Uses summon effects"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Whenever a unit dies outside combat from marks or spells, it deals significant damage to the enemy Nexus.",
+    "Copying the first card each round lets you rapidly cycle Prey, kill spells, and marks.",
+    "Stunning the strongest enemy each round makes it much easier to survive until Round End when marks resolve.",
+    "Lowers the cost of kill spells like Spirit Journey and Black Spear for faster turns.",
+    "Further reduces the cost of Spirit Journey created by your 2★ power.",
+    "Use Fleeting Blade's Edge each round to kill 1-Health enemies or your Prey to trigger slays and marks."
+  ],
+  "powersNote": "Marked enemies die at Round End, so save your removal spells for other targets. Favor triggers that reward Slays or deaths outside combat.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Shadow Isles champions / Vision",
+      "Vision +2 / Revive +1"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shadow Isles champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Mask Mother",
+      "Black Cleaver\nWhen I'm summoned, double my Power and Health."
+    ],
+    [
+      "Starting bonus / Vision",
+      "Vision +4 / Revive +1"
+    ],
+    [
+      "Black Spear / Damage spells found in adventures",
+      "Kindred's Mark\nWhen I target or damage an enemy, mark it."
+    ],
+    [
+      "Support champions",
+      "Immortal\nDeathless"
+    ],
+    [
+      "Spirit Journey",
+      "Otherworldly Armaments\nGrant targeted allies a Rare item."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
