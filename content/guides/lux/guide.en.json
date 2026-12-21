@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Turn mana spent on spells into extra attacks",
+    "intro": "When you're close to spending 6 mana on spells, attack first so your next Rally won't go to waste.",
+    "win": "Spend 6 mana on spells while Lux is in play to level her and get a Final Spark. Every 6 mana you spend on spells afterward creates another one."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Mageseeker Conservator for early defense and expensive spells, and Brightsteel Protector for Barrier. The 3-cost spell Succession works well in round one or two since it summons Dauntless Vanguard while triggering your first-spell mana refill."
+    ],
+    [
+      "Game plan",
+      "To get the most out of your first spell's mana refill, deploy your units before casting an expensive spell. Attack before reaching 6 mana spent on spells so you don't waste Golden Aegis's Rally."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Pushing my Limits",
+      "With 1 extra starting mana, you can play Brightsteel Protector on round one or bank spell mana quickly. Every time you spend 6+ mana on spells, you create a 0-cost Golden Aegis, which keeps your Rally chain going."
+    ],
+    [
+      "3★ Lighting the Way II",
+      "At 1★, your first spell only refills up to 3 spell mana, but at 3★ you get back regular mana equal to the spell's cost. That makes 3-cost Succession and 6-cost spells practically free, letting you develop units and Rally in the same round."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Gain extra starting mana from Lux's Incandescent Baton and fill your spell mana with Hidden Tome. This lets you chain a 6-cost spell into Golden Aegis Rally right after summoning Lux."
+    },
+    {
+      "condition": "",
+      "tip": "Once you reach 6 mana gems, Chemtech Duplicator copies your spells twice so you can chain Rallies back to back. Archangel's Staff and Arcane Comet keep supplying spell mana and spells each round so you can press forward with your surviving allies."
+    }
+  ],
+  "notes": [
+    "Casting Slow spells like Golden Aegis and Final Spark twice lets you Rally and clear enemies all at once.",
+    "Refill spell mana each round to keep your 6-mana spell cycle going without interruption.",
+    "Copy the first card you play each turn to boost both early board development and spell chains.",
+    "Get one mana gem per round, greatly advancing your 6 mana spells and Golden Aegis Rally timing.",
+    "Deal 10 extra damage whenever you cast a 6+ cost spell, fitting right into Lux's game plan.",
+    "Extra starting mana lets you replay Lux and cast expensive spells earlier.",
+    "Lower spell costs make it easier to play multiple spells in a single round."
+  ],
+  "powersNote": "Lux and Golden Aegis count the mana you actually spend. Spell discounts such as Spellslinger can delay the 6-mana threshold. Prioritize mana refills and extra mana gems.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Final Spark",
+      "Stopwatch\nBurst"
+    ],
+    [
+      "Acquired 3+ cost spells",
+      "Mighty Moustache\nSummon a Mighty Poro."
+    ],
+    [
+      "Memorial.",
+      "Hero's Horn\nDraw a champion."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Demacia champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Demacia champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
