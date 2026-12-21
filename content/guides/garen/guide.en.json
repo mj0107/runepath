@@ -1,0 +1,86 @@
+{
+  "sourceVersion": "1.1.1",
+  "overview": {
+    "headline": "Pick fights your allies can survive",
+    "intro": "Use Challenger to pull in enemies with low Power. Every strike makes your allies stronger, even on rounds when you defend.",
+    "win": "Garen levels up after striking twice. From then on, he Rallies at Round Start so you can attack every round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Fleetfeather Tracker and Brightsteel Protector. Play the Tracker first so it gains Challenger when you summon the Protector. Sharpsight can save an ally in combat or let it block an Elusive attacker."
+    ],
+    [
+      "Combat",
+      "Play your Barrier target first, then challenge an enemy it can safely strike. If your opponent has mana for removal, hold your combat trick until they commit a spell."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Justice",
+      "You start with one extra mana and create a Single Combat at Round Start if you don't already have one. Use it to level Garen quickly while building up his stats."
+    ],
+    [
+      "3★ Demacian Might II",
+      "The bonus per strike doubles from +1|+1 to +2|+2. A couple of trades or casts of Single Combat can put your board well ahead by midgame."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Spend the spell mana from Hidden Tome on Redoubled Valor from Hymn of Valor to double Garen's Power. Demacia's Will sends excess damage to the enemy Nexus even when Garen strikes outside combat with Single Combat."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "reason": "Archangel's Staff refills your spell mana for the champion spell you get each round from The Grand General's Counterplan.",
+      "tip": "Use Garen's champion spell to buff your team. Once you have six mana gems, Chemtech Duplicator copies both the champion spell and Single Combat."
+    }
+  ],
+  "notes": [
+    "Rally every round, even before Garen levels up. The extra attacks give your allies more chances to strike and grow.",
+    "Garen and other allies summoned with 5+ Power immediately strike the weakest enemy. This helps Garen level up while clearing blockers.",
+    "Spend the extra spell mana on Single Combat and combat tricks.",
+    "Overwhelm turns the extra Power from repeated strikes into Nexus damage.",
+    "Each strike grants extra Power on top of Garen's star power bonus."
+  ],
+  "powersNote": "Prioritize powers that keep allies alive through strikes, grant extra attacks or refill spell mana. Trifarian Might and Domination help Garen level up sooner.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Demacian champions",
+      "Regen +4"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Demacian champions",
+      "+100% XP"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Starting deck",
+      "Laurent Protege / Infinity Edge\nRemembrance / Chalice of Harmony"
+    ],
+    [
+      "Starting bonus",
+      "+10 Nexus Health / +4 Regen"
+    ],
+    [
+      "Followers found in adventures",
+      "3+ cost non-Elite / Elite's Crest\nElite / Phage"
+    ],
+    [
+      "Support champions",
+      "Elite's Crest\n+1|+1, Tough and I am an Elite."
+    ],
+    [
+      "Sharpsight",
+      "Stout Shield\nGive targeted allies Barrier this round."
+    ]
+  ]
+}
