@@ -1,0 +1,91 @@
+{
+  "overview": {
+    "headline": "Time Barrier around your attack order",
+    "intro": "Place the ally you want to strike immediately to Shen's right. Take the trade while Barrier is active.",
+    "win": "Shen levels up when he sees allies gain Barrier five times. Afterward, whenever an ally gains Barrier, it also gets +3|+0 this round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Kinkou Student and Ki Guardian first to chain Barriers early and draw cards alongside your allies. Sparring Student also adds solid early defense and Power as you develop your board."
+    ],
+    [
+      "Game plan",
+      "Enemies can pop your Barrier first with a low-damage spell or Skill. Keep an extra Barrier spell in hand before combat so you can respond."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Watchful Eye",
+      "Starting mana increases by 1, and at Game Start and whenever you cast another spell, create a Moral Support in hand if you don't have one. This keeps Barriers ready on both offense and defense."
+    ],
+    [
+      "3★ Kinkou Tutelage II",
+      "Adds a permanent buff to supported allies on top of the +1|+0 when gaining Barrier at 1★. Without Barrier they get +0|+2, and while Barriered they get +2|+2, greatly boosting Shen's support value."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use Luminous Orb and Starforged Gauntlets for extra starting mana to deploy Shen and your support targets early. Kinkou Tradition also grants a random keyword and refills 1 mana each time an ally gains Barrier."
+    },
+    {
+      "condition": "",
+      "tip": "Protect your core allies from removal with Black Shield's SpellShield. Then push through to the enemy Nexus with The Beast Within's Overwhelm, backed by your 3★ buffs and Stacked Deck."
+    }
+  ],
+  "notes": [
+    "Copies Barrier spells you cast on an ally onto your weakest ally, doubling your Barrier triggers and speeding up Shen's level-up.",
+    "Rally every round to keep triggering Support and Barrier bonuses nonstop.",
+    "When summoning allies, spread the keywords throughout the board to improve the efficiency of Kinkou Tradition and Barrier builds.",
+    "Gain an extra mana gem each round to play Shen and expensive Barrier spells sooner.",
+    "Convert the keywords accumulated with Kinkou Tradition or Welcome Gifts into Power and Health.",
+    "Extra starting mana lets you develop your allies early and keep Barriers up reliably.",
+    "Refill spell mana each round to keep casting Moral Support and Barrier spells.",
+    "Reducing the cost of Barrier spells makes it easier to respond multiple times during combat.",
+    "Each summoned ally gets a keyword. Pair this with Sharing Is Caring or Evolution.",
+    "Push the Power of the raised ally directly into the enemy Nexus.",
+    "Challenge favorable enemies with Barriered allies to remove them without taking damage."
+  ],
+  "powersNote": "Avoid damaging your own allies or relying on short-lived units. You may lose Barrier before it can protect an ally in combat.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Ionia champions / Starting bonus",
+      "Vision +2 / Nexus Health +10"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Ionia champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Starting deck",
+      "Ki Guardian / Mana Potion \n Moral Support / Free Spirit"
+    ],
+    [
+      "Starting bonus",
+      "Vision +4 / Nexus Health +20"
+    ],
+    [
+      "Acquired followers",
+      "One of Targon's Brace / Shadow Technique / Bonded Bucklers"
+    ],
+    [
+      "Support champions",
+      "Sentinel's Plate\nBarrier\nWhen I survive damage, grant me +3|+3 and a random keyword."
+    ],
+    [
+      "Acquired 4+ cost spells",
+      "Spark of Brilliance\nRefill your spell mana."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
