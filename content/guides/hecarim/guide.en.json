@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Attack before your Ephemeral allies disappear",
+    "intro": "Keep attacking with Ephemeral allies to level Hecarim. Once he levels, send in a full wave to break through the enemy board.",
+    "win": "Attack with seven Ephemeral allies to level Hecarim. He grants your Nexus an effect that gives all your Ephemeral allies +3|+0."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Barkbeast for its bonus when an ally dies. Oblivious Islander gives an ally in hand Ephemeral and reduces its cost by 1. Use Glimpse Beyond to turn an expiring ally into more cards."
+    ],
+    [
+      "Game plan",
+      "Save some non-Ephemeral allies to defend next round."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Onslaught of Shadows",
+      "The extra starting mana brings Hecarim and your early Ephemeral allies out a round sooner. Each round you get Onslaught of Shadows, or reduce its cost by 1 if you already have one."
+    ],
+    [
+      "3★ Devastating Charge II",
+      "At 1★, attacking Ephemeral allies get +1|+0 for the round. At 3★ the buff becomes permanent and applies to Ephemeral allies everywhere, including future Spectral Riders and copies."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Attack with the Shark Chariot from Hecarim's Glaive and your Ephemeral allies. The Beast Within gives your team Overwhelm, while Death's Foil keeps Hecarim safe during the attack.",
+      "reason": "An Ephemeral copy of your first unit each round attacks immediately. Play Hecarim first so Death's Foil protects the copy during combat."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "Level up during combat to Stun the enemy board with Tempest Blade and Rally with Crownguard Inheritance. Use Corrupted Star Fragment to absorb an Ephemeral ally before it dies.",
+      "reason": "Grow Hecarim with Corrupted Star Fragment, then attack again as soon as he levels up."
+    }
+  ],
+  "notes": [
+    "Extra mana gems help you play Hecarim and expensive Ephemeral allies sooner.",
+    "Rally every round to build up Ephemeral attacks and stack Devastating Charge.",
+    "The Ephemeral copy advances Hecarim's level up and puts extra pressure on the enemy Nexus.",
+    "An extra starting mana gem lets you play Hecarim earlier.",
+    "Stun the strongest enemy on attack rounds so your Ephemeral allies can hit the Nexus.",
+    "Raise the Power of all allies, including Ephemeral attackers, for a stronger opening."
+  ],
+  "powersNote": "Giving ordinary allies Ephemeral can leave you without blockers. Use extra mana and Rally to attack more often, then combine copies and team buffs for a stronger finish after leveling.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Shadow Isles champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shadow Isles champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Crumble",
+      "Busted Stopwatch\nFast"
+    ],
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Acquired Shadow Isles followers",
+      "Vampiric Scepter\nWhen I'm summoned, heal your Nexus equal to my cost."
+    ],
+    [
+      "Support champions",
+      "Shadow Totem\nPlay: Summon an exact Ephemeral copy of me."
+    ],
+    [
+      "Spectral Rider",
+      "Miraculous Melody\nHallowed"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
