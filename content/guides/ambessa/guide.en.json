@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Attack with units that share a name",
+    "intro": "Collect multiple copies of the same unit. Repeated attacks strengthen copies both on the board and in your deck.",
+    "win": "Attack five times to level Ambessa. She then Rallies the first time she kills an enemy each round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Prioritize keeping 1-cost Maddie to build early attacks and Legion Drummer to grant Quick Attack to allies. Cunning Sweep stuns enemies for 1 cost and can even create Sundering Slam, making it a reliable option when defense and removal are needed."
+    ],
+    [
+      "Adventure rewards",
+      "It's better to choose copies of existing units that attack more often than to increase the number of new followers. The more units with the same name, the higher the strengthening efficiency of Military Training."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Reinforce the Formation",
+      "Starting mana increases by 1 and Conscription is created in your hand at the start of each round. If you already have Conscription, the cost decreases by 1, making it easier to copy a unit of the same name to the board."
+    ],
+    [
+      "3★ Military Training II",
+      "At 1★, it only gives +1|+0 to the same-named ally when attacking, but at 3★, it also increases health by +1|+1. Even if you repeat the attack, your ally will last much longer in the battle."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Swain's Raven Army deals damage to the enemy Nexus at the start of the game, immediately meeting the Plunder condition for Packed Powder. Play discounted Ambessa early and start stacking buffs for same-named allies from the first attack.",
+      "reason": "At 10+ total attacking Power, 6★ Out of my way! kills the strongest backrow enemy. Use Packed Powder to play Ambessa early and add to the attack."
+    },
+    {
+      "condition": "Recommended at 4★",
+      "tip": "Block enemy spells that try to kill Ambessa with the SpellShield granted by Black Shield. If you buff Ambessa with Perfect Hex Core and Found Fortune, you can continue to attack steadily until the next attack.",
+      "reason": "With the Perfect Hex Core upgrade, you can grant Barrier whenever you target an ally."
+    }
+  ],
+  "notes": [
+    "Since it is a Rally in every round, you can quickly fill up your attack count to level up Ambessa and stack Military Training relentlessly.",
+    "Once copies of a unit have gained enough Power, each copy strikes the weakest enemy on summon. This also works with copies created by your star power.",
+    "Reduces the cost of Conscription created each round by 2★ Reinforce the Formation, making it easy to copy same-named units early.",
+    "The Ephemeral Ambessa gives you a second attacker with the same name to benefit from your buffs.",
+    "Each round, spell mana is restored, allowing you to deploy units while leaving plenty of mana for Conscription or Cunning Sweep.",
+    "At the start of the game, the 2 cost units immediately appear on the board, making it much easier to secure targets for attack and Conscription from the first round."
+  ],
+  "powersNote": "Repeated attacks by units with the same name give the best returns. Random followers and automatic summons can take up slots you need for copies.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Hunter's Machete\nScout"
+    ],
+    [
+      "Kato The Arm",
+      "Shadow Totem\nPlay: Summon an exact Ephemeral copy of me."
+    ],
+    [
+      "Acquired followers",
+      "Greatclub\nOverwhelm"
+    ],
+    [
+      "Conscription",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Noxus champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Noxus champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
