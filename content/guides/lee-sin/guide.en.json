@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Time your second spell for the attack",
+    "intro": "Cast two spells in the same round to give Lee Sin Challenger, Barrier and +8|+8. With Overwhelm, he can push damage through his blocker.",
+    "win": "Lee Sin levels up after eight spells. He then uses Dragon's Rage on the enemy he challenges, striking both the unit and the enemy Nexus."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Inspiring Mentor (which buffs a unit in hand) and 2-cost Greenglade Lookout (which reduces the cost of the most expensive unit in hand by 1). The Burst spell Sonic Wave creates a Fleeting Resonating Strike, making it easy to hit two spells in a round early on."
+    ],
+    [
+      "Game plan",
+      "If an ally is stronger than Lee Sin, be careful—your 3★ +8|+8 buff will go to them instead."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Extend your Senses",
+      "Starting mana increases by 1, bringing out 5-cost Lee Sin and early spell chains sooner. A Fleeting Twin Disciplines enters your hand at Round Start, helping you reliably cast two spells per round even when you're low on spells."
+    ],
+    [
+      "3★ Dragon's Spirit II",
+      "When you cast your second spell in a round, the temporary buff for your strongest ally doubles from +4|+4 to +8|+8. Lee Sin's damage spikes every attack round, making it easier to close out fights with Overwhelm or Dragon's Rage."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Pairing the Hex Core Upgrade created each round by Perfect Hex Core with Chemtech Duplicator lets you hit the two-spell requirement from just one cast once you reach 6 mana gems. Push Lee Sin's +8|+8 buff through the enemy Nexus with The Troll King's Crusher's Overwhelm."
+    },
+    {
+      "condition": "",
+      "tip": "Build up your spell count early with Starforged Gauntlets' starting mana and Perfect Hex Core's upgrade spell. Keep enough mana for two spells on Lee Sin's attack round so he can break through with The Troll King's Crusher's Overwhelm."
+    }
+  ],
+  "notes": [
+    "Lowers all spell costs, speeding up both two spells per round and Lee Sin's level up.",
+    "Lets Lee Sin punch through enemies pulled by Challenger with the +8|+8 buff and deal heavy damage to the enemy Nexus.",
+    "With spell mana refill each round, Lee Sin can freely chain units and spells.",
+    "Lowers the cost of Twin Disciplines and Fleeting spells created each round at 2★.",
+    "Casting Slow spells a second time completes your buff condition with just one spell.",
+    "Every time you cast spells consecutively, you deal extra damage to the enemy Nexus."
+  ],
+  "powersNote": "If a relic already gives you Overwhelm, give Crush a lower priority. Spellslinger or Sorcery helps keep your spell chain going.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
