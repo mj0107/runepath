@@ -1,0 +1,109 @@
+{
+  "overview": {
+    "headline": "Target the enemy Nexus first",
+    "intro": "As the enemy Nexus loses Health, your spells and Skills hit harder. At 1★, once the enemy Nexus has lost 10 Health, your first spell or Skill each round deals 2 extra damage.",
+    "win": "Deal 14 non-combat damage to level Swain. After that, non-combat damage to the enemy Nexus Stuns the strongest backrow enemy, clearing a path for your attack."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Legion Saboteur and Death's Hand first. If you have to defend first, slow down the attack with Arachnoid Sentry or increase the number of units to defend with House Spider."
+    ],
+    [
+      "Attack order",
+      "Once Swain levels up, cast Death's Hand before attacking to Stun a blocker. When Swain strikes the Nexus, he deals 3 to all enemies and the enemy Nexus."
+    ],
+    [
+      "Playing around removal",
+      "If your opponent has mana open, play cheap units first. Keep enough blockers in case Swain is removed immediately."
+    ],
+    [
+      "Adventure rewards",
+      "Prioritize powers that reduce spell costs. If you have unlocked the Pyromantic Wake node, you can also pressure the enemy Nexus with cheap spells. Taking only expensive spells makes it hard to use all three triggers at 3★."
+    ]
+  ],
+  "growth": [
+    [
+      "3★ first",
+      "Bonus damage triggers per round increase from one to three. Chain low-cost spells to clear enemy units."
+    ],
+    [
+      "5★ when Round 1 mana is short",
+      "Even with Riptide Battery and Packed Powder, you still need 3 mana after the cost reduction. If you can already summon Swain for 1 mana using two cost-reducing relics, your first summon turn stays the same."
+    ],
+    [
+      "6★ when dealing with a large number of enemies",
+      "A single-target spell can clear other enemies too. Against a solo enemy there are no extra targets, so the impact is smaller."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "1★ or higher / Start with Swain in hand",
+      "tip": "When Swain's Raven Army triggers Plunder in Round 1, the cost reductions from both relics stack. Play Swain for 1 mana, then spend your refilled spell mana to clear the enemy's first unit. If you don't have Packed Powder, you can use two copies of The Scourge's Stash.",
+      "reason": "Equip two cost-reducing relics. If Swain is in your opening hand, play him on Round 1."
+    },
+    {
+      "condition": "5★ or 3+ starting mana / Stronger area damage at 6★",
+      "tip": "With 3 starting mana, you can play Swain right away on Round 1. Wait until your opponent plays a unit so Cannon Barrage hits an enemy. At 6★, each shot also damages other enemies.",
+      "reason": "With 3 starting mana, swap one cost-reducing relic for a Riptide Battery to clear enemies with Cannon Barrage starting Round 1."
+    },
+    {
+      "condition": "Any star level / 3 mana after damaging the Nexus",
+      "tip": "Deal Nexus damage first with Legion Saboteur to combine the Plunder cost reduction with Riptide Battery in the same round. If you can't play Swain right away, block with cheap units while stacking non-combat damage."
+    },
+    {
+      "condition": "Any star level / Two copies of The Scourge's Stash",
+      "tip": "Keep Swain and Legion Saboteur in your opening hand. Play Swain for 1 mana on the round you damage the Nexus with Legion Saboteur's attack Skill. The Curator's Gatebreaker only triggers on summon, so you need to set up the first cost reduction yourself."
+    }
+  ],
+  "notes": [
+    "You can continue non-combat damage and Nexus pressure with that low-cost dagger in every round. Swain's star power damage increase and level up, as well as the stun link in the back row, can be easily activated every turn.",
+    "Keeps your Nexus healthy in a spell-heavy Swain deck that chains low-cost spells. The more spells you play, the more healing adds up.",
+    "Lets you reuse key burn spells like Death's Hand or Enraged Firespitter on the next round for steady non-combat damage without extra draws.",
+    "The cost of new spells gained from Death's Hand and adventures has decreased, allowing you to use multiple copies in a row in one round. Especially at 3★, it's good to use the additional damage 3 times per round to the end.",
+    "Since spell mana is filled up in each round, it is easy to manage early game unit development and control spells at the same time. Even in combinations that summon Swain in the first round, mana reserves will increase significantly.",
+    "Raises the base damage of all damage spells and Skills by 2. Even while the enemy Nexus is still healthy early on, non-combat damage stacks and kills come faster.",
+    "It raises the damage from daggers or small skill damage to at least 4 damage. It is good for breaking through damage reduction effects in defensive encounters like Zoe and pushing Nexus pressure and board control."
+  ],
+  "powersNote": "Avoid powers or relics that replace damage with Gloom, including Vex effects. Gloom won't trigger Swain's damage bonuses or his 6★ area damage.",
+  "acquisition": "If you collect rare relics, you can get The Scourge's Stash from Lee Sin's 2★ campaign and Riptide Battery from Yasuo's 2★ campaign. If you only have one copy, start with the Riptide Battery build.",
+  "bonus": [
+    [
+      "Nexus and gold",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Enraged Firespitter",
+      "Nomad's Medallion\n-2 cost"
+    ],
+    [
+      "Acquired spells",
+      "Pyromantic Wake\nDeal 3 to the enemy Nexus."
+    ],
+    [
+      "Pirouette",
+      "Yordle Portal\nManifest a card from my regions."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Noxus champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Noxus champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.1"
+}
