@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Keep your Tentacle alive until you attack",
+    "intro": "Grow your Tentacle through repeated attacks. Attack alongside it so Illaoi can use its Power to hit the Nexus.",
+    "win": "Deal 15 damage with Illaoi or allied Tentacles while she's in play. Once leveled, she increases Spawn by 1, fully heals your strongest Tentacle on attack and gains its stats."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Watchful Idol, which Spawns 1 at Round Start, and 2-cost Grumbleslug, which adds spell mana. The Slow spell Answered Prayer, letting you spend 2 or 5 mana to Spawn depending on the situation, also fits the early game well."
+    ],
+    [
+      "Game plan",
+      "If you lose the tentacles you raised to block weak enemies, your next attack will also be weakened."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Test of Spirit",
+      "Starting mana increases by 1, letting you play 4-cost Illaoi and Tentacle cards a round sooner. At Round Start, the weakest enemy gets Vulnerable so Illaoi or your Tentacle can pull favorable targets."
+    ],
+    [
+      "3★ Prophet of an Elder God II",
+      "Attack Spawn triples from 1 to 3. Each attack grows your Tentacle by +3|+3, helping you hit Illaoi's 15-damage level-up condition much faster."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Harsh Lesson lets you Spawn 2 on summon and have your strongest Tentacle strike the enemy when blocked. Attacking with a Tentacle that has Overwhelm and Fury from Spirit of the Buhru chains straight from the first attack into leveling up and Crownguard Inheritance's Rally."
+    },
+    {
+      "condition": "",
+      "tip": "Stay alive on attack with Death's Foil and grow your Tentacle twice in a round with Scout from Galeforce. Level up immediately and finish with Crownguard Inheritance's Rally attack."
+    }
+  ],
+  "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "powersNote": "Domination lets you attack and Spawn every round. Crush helps your Tentacle push damage through blockers, but it matters less if Spirit of the Buhru already gives it Overwhelm.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Bilgewater champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bilgewater champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Tentacle",
+      "Skirmisher's Sabre\nChallenger"
+    ],
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Regen +4"
+    ],
+    [
+      "Buhru Lookout / 4+ cost followers found in adventures",
+      "The Sea's Command\nAttune.\nWhen I'm summoned, Spawn equal to my cost."
+    ],
+    [
+      "Support champions",
+      "The Sea's Command\nAttune.\nWhen I'm summoned, Spawn equal to my cost."
+    ],
+    [
+      "Tentacle Smash",
+      "Stopwatch\nWhen I'm summoned, advance me 1."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
