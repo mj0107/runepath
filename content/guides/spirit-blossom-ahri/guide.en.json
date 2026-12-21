@@ -1,0 +1,109 @@
+{
+  "overview": {
+    "headline": "Make room for Fox-Fire before casting spells",
+    "intro": "Cast an expensive spell before combat. The cost of your most expensive spell sets your Fox-Fire's stats.",
+    "win": "Deal 25 damage with Ephemeral allies to level Ahri into The Fox Spirit. She then summons a defending Fox-Fire when you're attacked."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Petals of Fate can cycle your deck for 1 mana or chase Epic items and a bigger Fox-Fire for 3 mana, so keep it in your mulligan. Essence Thief and Sparring Student are also great for filling the board with early Fox-Fires."
+    ],
+    [
+      "Adventure rewards",
+      "Avoid items that reduce a spell's cost to 0. With a spell cost of 0, Lingering Essence won't summon a Fox-Fire."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Guided Spirits",
+      "Start with one more mana and give all Ephemeral allies Challenger. Use Fox-Fires from your spells to pick off specific enemies."
+    ],
+    [
+      "3★ Lingering Essence II",
+      "When you cast a spell costing 1 or more, Fox-Fire's stats increase from the 1★ baseline to match the cost of any 1+ cost spell you cast. The more expensive the spell, the stronger the Fox-Fire, helping you hit the 25 Ephemeral damage condition quickly."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Meet the Titanic condition with Strength of Stone and Luminous Orb to unlock Starforged Gauntlets' extra starting mana. Summoning Fox-Fires with early spells hits much harder thanks to Strength of Stone's bonus Health and Formidable."
+    },
+    {
+      "condition": "",
+      "tip": "Use Lux's Incandescent Baton to develop early followers and summon several Fox-Fires with spells to discount Spirit Blossom Ahri via Disciple of Shadows. You can then grow her with Chosen by the Stars and push through with Overwhelm and Regeneration."
+    }
+  ],
+  "notes": [
+    "Copy the first spell you cast each round to summon an extra Fox-Fire and advance your level-up faster.",
+    "Refill spell mana each round so you can keep casting spells to summon Fox-Fires early.",
+    "Extra mana gems pair well with your 3★ power, letting you cast expensive spells for stronger Fox-Fires.",
+    "Refunding the cost of your first spell each round as spell mana keeps your spell chain going.",
+    "Combining Challenger and Overwhelm lets Fox-Fires clear blockers while dealing Nexus damage toward your level-up."
+  ],
+  "powersNote": "Avoid reducing spell costs to 0. A free spell won't summon a Fox-Fire from your star power.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Rune star",
+      "Equip a rune to gain its power."
+    ],
+    [
+      "Starting bonus / Revive",
+      "Revive +1"
+    ],
+    [
+      "Spirit Blossom champions / Nexus Health",
+      "Nexus Health +5"
+    ],
+    [
+      "Spirit Blossom champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Support champions",
+      "Shadow Totem\nPlay: Summon an exact Ephemeral copy of me."
+    ],
+    [
+      "Petals of Fate",
+      "Oracle's Lens\nPredict"
+    ],
+    [
+      "Acquired 5+ cost spells",
+      "Unstable Formula\nDeal 8 to a random enemy or the enemy Nexus if there is none."
+    ],
+    [
+      "Acquired 3+ cost followers",
+      "Philosopher's Stone\nWhen I'm summoned, draw 1."
+    ],
+    [
+      "Essence Thief",
+      "Arcane Knowledge\nWhen I'm summoned, draw a spell."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Spirit Blossom / Ionia champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Spirit Blossom champions / XP",
+      "XP +200%"
+    ],
+    [
+      "Gifts From Beyond (10%)",
+      "Other Spirit Blossom champions have a 10% chance to create Petals of Fate at Game Start."
+    ],
+    [
+      "Gifts From Beyond (20%)",
+      "Other Spirit Blossom champions have a 20% chance to create Petals of Fate at Game Start."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
