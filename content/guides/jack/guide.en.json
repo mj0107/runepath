@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Spend mana before cashing in your Coins",
+    "intro": "Refill mana several times before attacking to boost the Power of your entire board.",
+    "win": "Spend 12 mana in one round to level Jack. He gains Overwhelm, creates two Coins on strike and gains Power whenever you refill mana."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Pocket Picker (which creates a Coin on death) and 2-cost Mad Ol' Babs (which grows stronger as you refill mana). The 1-cost spell Parrrley is also handy for clearing 1-Health enemies, hitting the enemy Nexus, and spending early mana."
+    ],
+    [
+      "Game plan",
+      "If you are aiming for an additional attack, choose an enemy that Jack will survive from the first attack."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Sleepin with the Fishes",
+      "Starting mana increases by 1, letting you summon Jack and prepare Coins sooner. Whenever you gain the attack token, you get a Fleeting Prize Fight in hand, so your star power keeps giving you plays on attack rounds."
+    ],
+    [
+      "3★ Tip the Scales II",
+      "Whenever you refill mana, you now deal 1 AoE damage to all enemies in addition to granting +1|+0 to all allies. If you refill mana in steps with Coins and Attune, you can clear the enemy board before attacking."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Death's Foil keeps Jack alive while attacking so he can keep striking and collecting Coins. Copy useful allies with Condenser, then cash in Coins with Jack (buffed by Chosen by the Stars) to trigger your 3★ AoE damage."
+    },
+    {
+      "condition": "",
+      "tip": "The Berserker's Buckle grants Jack +2|+2 every time he survives damage. Spend mana refilled with Coins on your champion spell from The Grand General's Counterplan and the Fleeting cards drawn by The Gravedigger's Spade."
+    }
+  ],
+  "notes": [
+    "An extra mana gem each round makes it much easier to hit Jack's 12-mana-spent level-up condition.",
+    "Creates a Fleeting copy of each spell you cast, letting you chain Coins and cheap spells.",
+    "Rallying every round gives you more Jack strikes for Coins and more 2★ Prize Fight triggers.",
+    "Refilling mana equal to the cost of your first spell each round immediately triggers your star power's Power buff and AoE damage.",
+    "Refilling spell mana every round lets you trigger your star power's board-wide Power buff and AoE damage consistently from the early game.",
+    "Adding Coins to hand each round lets you trigger mana refill effects whenever you need them."
+  ],
+  "powersNote": "Spend mana on units or spells before using Coins. Refilling mana in several steps gets more value than using all your Coins at full mana.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
