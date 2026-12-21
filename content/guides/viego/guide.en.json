@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Track deaths on each side of the board",
+    "intro": "Sacrifice an ally and kill an enemy in the same round to grow your Encroaching Mists faster.",
+    "win": "Viego levels up when he sees allies with a combined 20 Power die. At Round Start, he steals the strongest enemy or kills it if it's a champion."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Hapless Aristocrat and Fading Icon for early sacrifice targets, and summon an Encroaching Mist on round 1 with Shape of Fear. Scaling your Mists early speeds up getting Viego onto the board."
+    ],
+    [
+      "Game plan",
+      "Play Viego before your buffed Encroaching Mists die at Round End so their Power counts toward his level up."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Harrowed Path",
+      "Start with 1 more mana, and whenever a 4+ Power ally dies, reduce the cost of 4+ Power allies in your hand by 1. Once your Encroaching Mists reach 4+ Power, Viego and your key units become much cheaper."
+    ],
+    [
+      "3★ Beyond the Mists II",
+      "At 1★, Encroaching Mist only spawns when an ally dies; at 3★, it also summons once per round when an enemy dies. Getting twice as many Mists each round rapidly accelerates Viego's Power and cost reduction."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Summon Viego early with Starforged Gauntlets' starting mana and Disciple of Shadows' cost reduction. While attacking, copying an Encroaching Mist with Spectral Scissors gives you an extra Mist summon."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "Attack with an Encroaching Mist to Viego's right. Use Corrupted Star Fragment to absorb its stats before it dies. Stalker's Blade clears an enemy on summon, and Troll King's Crown helps you finish with Overwhelm.",
+      "reason": "At 3★, give all allies Overwhelm with Troll King's Crown. Once you unlock 4★ Crush, you get the same effect and can replace the Crown."
+    }
+  ],
+  "notes": [
+    "Whenever Viego or a 5+ Power Encroaching Mist is summoned, it strikes the weakest enemy to help clear the board and trigger kill effects.",
+    "Copying the first Viego or Encroaching Mist card you play each turn doubles your Mist scaling and cost reduction.",
+    "The Ephemeral copy accelerates both Mist generation and Viego's level up.",
+    "Your largest Encroaching Mists and Viego can push excess damage through to the enemy Nexus.",
+    "You can recover spell mana in each round and cast your ally sacrifice/kill spells more easily every turn.",
+    "Grants a random keyword on summon, giving Viego and your Encroaching Mists both survivability and extra pressure."
+  ],
+  "powersNote": "Leave at least one slot open before using summon or copy effects. Otherwise, an allied death or summon can trigger an Encroaching Mist with nowhere to go.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Support champions",
+      "One of Studded Leather / Phage / Titan's Axe depending on the cost."
+    ],
+    [
+      "Shape of Fear",
+      "Stopwatch\nBurst"
+    ],
+    [
+      "Acquired Shadow Isles followers",
+      "Pickaxe\n+2|+0"
+    ],
+    [
+      "Encroaching Mist",
+      "Skirmisher's Sabre\nChallenger"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shadow Isles champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Shadow Isles champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
