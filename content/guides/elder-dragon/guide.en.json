@@ -1,0 +1,88 @@
+{
+  "overview": {
+    "headline": "Look for units with a base cost of 6 or more",
+    "intro": "Play discounted heavy hitters and add stats and keywords with Dragon Boons to raise your attacking Power.",
+    "win": "Attack with a combined 75 Power to level Elder Dragon. At 30/30, he cannot be stopped."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Blue Sentinel, which ramps mana with Crest of Insight when it dies, and Ruby-Eyed Conjurer, which grants SpellShield or Overwhelm to big units in hand. Sharpsight is useful when you need to withstand early game combat or block Elusive enemies."
+    ],
+    [
+      "Adventure rewards",
+      "Even if you choose a large unit with a cost of 6 or more, don't remove all the low-cost blockers and mana replenishment methods that can withstand the early game. It's safer to balance so that your Nexus Health is not significantly reduced before the large unit comes out."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Aspect of the Dragon",
+      "Starting mana increases by 1, and whenever you play an ally with a base cost of 6 or more, it gains an extra random Dragon Boon."
+    ],
+    [
+      "3★ Dragonsire II",
+      "The cost of allies with a base cost of 6 or more is reduced by 2 instead of 1. You can pay 4 mana for a 6 cost unit, so it becomes easier to rush large units every round from the midgame."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use the starting mana of Starforged Gauntlets to quickly bring out large units with a base cost of 6 or more. When the Elder Dragon appears, you can immediately cut off the strongest enemy with Cease and Desist and fill the board with two high-cost units with 0 cost created by Portal Pals."
+    },
+    {
+      "condition": "",
+      "tip": "Restore spell mana with Lost Chapter and use the Redoubled Valor created by Hymn of Valor right away. When you collect more than 6 mana gems, the Redoubled Valor created by Chemtech Duplicator will be activated twice, quadrupling your Power."
+    }
+  ],
+  "notes": [
+    "Most allies with a base cost of 6 or more have 5+ Power, so they quickly eliminate the weakest enemy as soon as they are summoned. They are the most stable in taking control of the board from the early game.",
+    "You can deploy a large unit with 1 starting mana increase and discounted by 3★ Dragonsire first in a round. If you have Starforged Gauntlets, the speed of early game development will be greatly accelerated.",
+    "Each round, mana gems increase, and you can produce expensive units one after another, and you can meet the level-up conditions of the Elder Dragon much faster.",
+    "Copy the large unit that is played for the first time every turn and double your Dragon Boons and total Power at once.",
+    "Every time you use an ally with 5+ Power, you deal 3 damage to all enemies. Since it is a deck with many large units, it is good to clear the entire board.",
+    "When using an ally with 5+ Power, strike the strongest enemy right away. When the Elder Dragon appears, silence that enemy and cut off even the difficult keywords together.",
+    "Stun the strongest enemy in each round, so it's easy to protect the early game Nexus health before the large unit comes out.",
+    "Frostbites the strongest enemy each round, reducing the burden of early game defense."
+  ],
+  "powersNote": "Your main units have a base cost of 6 or more. Extra mana and strikes on summon help you survive early turns more reliably than powers built around cheap spells or created cards.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Support champions",
+      "Flame-Wreathed Soul\nPlay: Play two random Dragon Boons on me."
+    ],
+    [
+      "Stalking Broodmother",
+      "Dragon Egg\nPlay: Summon a random Dragon of my base cost or less."
+    ],
+    [
+      "Acquired 6+ cost followers",
+      "Progressive Growth\nRound Start: Grant me +1|+1 if I'm in play or in hand."
+    ],
+    [
+      "Kadregrin the Ruined",
+      "Iceborn\nPlay: Deal 2 to all enemies and the enemy Nexus."
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Runeterra champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Runeterra champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
