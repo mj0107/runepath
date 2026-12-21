@@ -1,0 +1,82 @@
+{
+  "overview": {
+    "headline": "Build up Darkness and aim for the Nexus",
+    "intro": "Use Darkness on high-Power enemies early. Once Veigar levels, aim the remaining damage at the enemy Nexus.",
+    "win": "Deal 12 damage with Darkness to level Veigar. You can then target the Nexus directly with Darkness."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Use Otterpus to block early attacks and bank Attune mana while keeping Darkbulb Acolyte to secure Darkness quickly. Pokey Stick is a 2-cost Fast spell, so it's great for cycling your hand while picking off a 1-Health enemy."
+    ],
+    [
+      "Game plan",
+      "Darkness is created in your hand every round, so keep at least one slot in your hand open."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ All Powerful!",
+      "Starting mana increases by 1, letting you summon Veigar earlier. Most importantly, Darkness becomes a Burst spell, so you can remove enemy units before your opponent can respond."
+    ],
+    [
+      "3★ I am Evil! II",
+      "At 1★, Darkness in your hand only gets a 1-cost reduction; at 3★, you immediately create a 0-cost Darkness at Round Start. Use it every round while saving mana to speed up Veigar's level up."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Keep Veigar on the board longer with Frozen Tomb and Guardian Angel to steadily scale Darkness damage. Once you reach 6 mana gems, Chemtech Duplicator lets you fire Darkness twice to finish the enemy Nexus quickly."
+    }
+  ],
+  "notes": [
+    "Copying Veigar or the first Darkness you play each turn doubles your damage scaling.",
+    "Every time you play Darkness, you get a Fleeting copy in hand so you can stack Darkness damage multiple times in one round.",
+    "Reduces all spell costs, including Darkness, by 1 so you can cycle Darkness cheaply from the early game.",
+    "Refilling spell mana each round lets you keep casting Darkness and support spells smoothly even before 3★.",
+    "An extra Ephemeral Veigar helps Darkness scale faster.",
+    "Also lowers the Power of enemies that survive Darkness damage, stabilizing your early defense."
+  ],
+  "powersNote": "Leave room for the Darkness you create each round. Too many card generators can cause you to lose it. Avoid effects that delay your cast or make spells more expensive.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Bandle City champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bandle City champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Twisted Catalyzer",
+      "Shadow Totem\nPlay: Summon an exact Ephemeral copy of me."
+    ],
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Regen +4"
+    ],
+    [
+      "Yordle followers found in adventures",
+      "Golden Spatula\nWhen I'm summoned, grant other allies that share a subtype with me +2|+2."
+    ],
+    [
+      "Support champions",
+      "Focusing Crystal\nWhen you play a spell, grant me +1|+1."
+    ],
+    [
+      "Tenor of Terror / Bass of Burden",
+      "Unstable Replicator\nAll of your spells and Skills deal 1 extra damage."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
