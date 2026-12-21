@@ -1,0 +1,86 @@
+{
+  "overview": {
+    "headline": "Keep sending Spiderlings into combat",
+    "intro": "Each attack buffs Spiderlings everywhere. Attack as often as possible with Elise and her Spiderlings.",
+    "win": "Start a round with at least three other Spiders in play to transform Elise into Spider Queen Elise. Your other Spiders gain Challenger and Fearsome."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Prioritize keeping 1-cost Spiderling to build your attack and Spider counts, and Spell Slinger, which will stun the opponent's main unit. Shadow Isles Tellstones are good to carry flexibly because they can add surprise damage with Mark of the Isles or reuse the summoning effect with Spirit Journey."
+    ],
+    [
+      "Game plan",
+      "If you use up all the Spiderlings when defending, the firepower of the next attack round will drop significantly. If the blocking unit is not in a hurry, save the Spiderlings."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Caught In The Webs",
+      "Starting mana increases by 1, and at Round End, if an ally died this round, summon a Spiderling. Even if you play Elise from the first round and engage in combat, the spider will be replenished in the next round, so the board will not be empty."
+    ],
+    [
+      "3★ Spider Queen II",
+      "Unlike 1★, which only gives +1|+0 to Spiderling during attacks, 3★ also grants them all positive keywords from allied champions. If you give Elise relics or items with keywords like Scout and Spirit, or Overwhelm, all Spiderlings will receive the same and end the game quickly."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use Galeforce to attack twice as soon as you play Elise. At 3★ your Spiderlings also gain Spirit, Impact and Evolve from Queen's Embrace."
+    },
+    {
+      "condition": "",
+      "tip": "Galeforce shuffles Elise back into your deck. Replay her to stack Epic items with Guardian's Orb. Troll King's Crown lets buffed Spiderlings push excess damage through blockers."
+    }
+  ],
+  "notes": [
+    "With Elise's 3★ effect, keywords stack on Spiderlings, so you get a significant increase in stats per keyword.",
+    "The keywords received by the summoned Spiderling are shared with all allies on the board, quickly increasing the firepower of the entire field.",
+    "Give each new Spiderling a random keyword. Pair this with Evolution or Sharing Is Caring.",
+    "By copying the first card every turn, you can deploy two copies of Elise or Spider Summoning spells at once.",
+    "At the start of the game, immediately summon a 2-cost unit and quickly fill up your attack count and spiders from the early game.",
+    "Your buffed Spiderlings can push damage through blockers to the enemy Nexus."
+  ],
+  "powersNote": "Don't spend all your Spiderlings blocking. Save some for your next attack, especially if you have a way to share keywords.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Spider Fang\n+1|+1, Fearsome and I'm a Spider."
+    ],
+    [
+      "Brood Awakening",
+      "Unstable Formula\nDeal 8 to a random enemy or the enemy Nexus if there is none."
+    ],
+    [
+      "Acquired 3+ cost followers",
+      "Spider Fang\n+1|+1, Fearsome and I'm a Spider."
+    ],
+    [
+      "Acquired spells",
+      "Evil Eye\nTerrify 1"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Shadow Isles champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Shadow Isles champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
