@@ -1,0 +1,90 @@
+{
+  "overview": {
+    "headline": "Start with the shortest landmark countdown",
+    "intro": "Play landmarks, then advance their Countdowns with spells and Skills to summon large units in quick succession.",
+    "win": "Summon two allies that cost 8 or more to level Lissandra and create a Watcher in hand. Your Nexus gains Tough and you get a 0-cost Fleeting Ice Shard each round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 2-cost Harbinger of Thralls, which summons or advances Frozen Thrall. The 1-cost spell Cracking Ice is great for Frostbiting enemies next round and advancing Countdowns, while 3-cost Thrall Bulwark helps protect your board from enemy spell damage."
+    ],
+    [
+      "Game plan",
+      "Too many landmarks on the board leave no room to block. Start with landmarks that have shorter Countdowns and hatch them one at a time to keep board slots open."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Frost Gathers",
+      "Extra starting mana lets you summon Frozen Thrall with Harbinger of Thralls on round one. Succumb to the Cold enters your hand each round (or drops in cost if you already have one), making it easy to consistently advance landmark Countdowns."
+    ],
+    [
+      "3★ Iceborn Subjugation II",
+      "You still advance landmarks by two rounds. Now each Titanic unit also gets a random keyword on summon. Overwhelm or SpellShield can help Frostguard Thralls and the Watcher finish the game."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Use Frozen Tomb to bring in another Lissandra. Attack with a large follower to Lissandra's right so Spectral Scissors summons an attacking Ephemeral copy.",
+      "reason": "When you start the game, each Frostguard Thrall gets two items attached. Copy the enhanced followers with Spectral Scissors and attack together."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "Play the 0-cost Warning Shots from Dreadway Chase Gun after placing your landmarks on the board. Each spell advances Countdowns by 2 rounds, hatching your large units quickly.",
+      "reason": "Two Dreadway Chase Guns give you four Warning Shots to advance landmark Countdowns for 0 mana."
+    }
+  ],
+  "notes": [
+    "Refilling spell mana each round lets you keep casting spells to advance landmark Countdowns.",
+    "All spell costs are reduced, allowing you to cast Succumb to the Cold and defense spells more easily.",
+    "Starting with a Frozen Thrall lets you advance its Countdown from round one.",
+    "Creates a Fleeting copy of each spell you cast, letting you advance Countdowns multiple times in a round.",
+    "Lowers the cost of Succumb to the Cold and Ice Shard created in hand to speed up deployment.",
+    "Refunds mana equal to your landmark cost so you can play spells and blockers alongside it.",
+    "Refills spell mana equal to the cost of your first spell of the round, easing mana pressure.",
+    "The Fleeting Blade's Edge you get each round gives you a free way to advance Countdowns with your star power."
+  ],
+  "powersNote": "Too many landmarks leave no room for blockers. Prioritize advancing Countdowns or casting spells more often.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Freljord champions / Vision",
+      "Vision +2 / Regen +2"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Freljord champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Frostguard Thrall",
+      "Progressive Growth\nRound Start: Grant me +1|+1 if I'm in play or in hand."
+    ],
+    [
+      "Starting bonus / Vision",
+      "Vision +4 / Regen +8"
+    ],
+    [
+      "Countdown landmarks found in adventures",
+      "Borrowed Hourglass\nWhen I'm summoned, advance allied landmarks equal to my cost."
+    ],
+    [
+      "Support champions",
+      "One of Frost Armor / The Berserker's Buckle"
+    ],
+    [
+      "Shatter",
+      "Stopwatch\nWhen I'm summoned, advance me 1."
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
