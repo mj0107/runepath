@@ -1,0 +1,85 @@
+{
+  "overview": {
+    "headline": "Play a discounted card, then draw the next one",
+    "intro": "Wait until the top card of your deck has been discounted before drawing. Play it to keep the discounts going.",
+    "win": "Play eight discounted cards with Janna in play to level her. She gains Elusive and cards you draw cost 1 less for the round."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 1-cost Forge Chief (which adds spell mana on Strike) and 2-cost Ballistic Bot (which creates Ignition each round). The Slow spell Howling Gale scales up in damage after you play several cards in the same round, making it useful for clearing early enemies."
+    ],
+    [
+      "Game plan",
+      "Drawing without discounted cards can clog your hand."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Eye of the Storm",
+      "Starting mana increases by 1, letting you deploy early units and summon Janna sooner. Whenever you play a discounted card, your weakest ally gets +1|+1, so your board scales as you cycle cards."
+    ],
+    [
+      "3★ What's Updraft? II",
+      "At 1★, playing a discounted card reduces the cost of only the top card of your deck; at 3★, it reduces the cost of two cards by 1 each. The more cards you draw in a row, the more discounts stack, letting you play many cards in one round."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Keep triggering your 3★ cost reduction by casting 0-1 mana spells back-to-back with Searing Brilliance and Echoing Spirit. Combine that with Attune and Divine Grace from Gale Gauntlet to scale your whole board's stats quickly."
+    },
+    {
+      "condition": "",
+      "tip": "After playing Janna, deploy discounted champions back-to-back with Oath of the Guardians and Star Gem. Stacking two Star Gems heavily discounts level 2 champions and keeps your 3★ cost reduction going."
+    }
+  ],
+  "notes": [
+    "Discounting every drawn card makes it easy to trigger Janna's level-up condition and your 2★/3★ powers every round.",
+    "Cheaper spells keep your draw chains and cost reductions flowing smoothly from the early game.",
+    "Reduces the cost of created cards such as Ballistic Bot's Ignition, triggering your 3★ cost reduction and 2★ stat buffs more often.",
+    "Refilling spell mana each round lets you keep casting draw and removal spells without stalling.",
+    "The first card with reduced cost is copied, and Janna's board tempo and level-up speed increase significantly."
+  ],
+  "powersNote": "Janna draws quickly. Balance extra draws and created cards so you don't lose key cards to a full hand.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Piltover & Zaun champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Piltover & Zaun champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Exalted Cloudwinder / Sump Dredger",
+      "Phage\n+2|+2"
+    ],
+    [
+      "Starting bonus / Regen",
+      "Regen +8"
+    ],
+    [
+      "Acquired followers",
+      "Excavator's Charge\nWhen you play a card, give me +1|+1 this round."
+    ],
+    [
+      "Support champions",
+      "Guardian's Orb\nWhen I'm summoned, grant Epic items to 3 random cards in your deck."
+    ],
+    [
+      "Starting deck",
+      "Howling Gale / Stopwatch\nDivine Whirlwind / Jeweled Gauntlets"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
