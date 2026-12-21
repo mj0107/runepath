@@ -1,0 +1,89 @@
+{
+  "overview": {
+    "headline": "Keep a slot open for Portals",
+    "intro": "Use Norra's Elusive Nexus strikes to plant Mysterious Portals. Draw cards to summon created allies.",
+    "win": "Summon six created allies to level Norra. Your Portals will then summon followers that cost 4 to 7."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep 2-cost Junk Construct, which plants a Mysterious Portal on Last Breath, and 3-cost Loping Telescope for created cards. The 2-cost Slow spell Proximity Puffcap deals 3 damage if you've opened a Portal this round, great for clearing early units."
+    ],
+    [
+      "Game plan",
+      "Don't spend all your draw cards before planting Mysterious Portals in your deck. A Portal can't summon a follower if all six slots are full, so leave at least one slot open."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Found Friends",
+      "With 1 extra starting mana, you can play 2-cost Norra or Junk Construct right on round one. At game start and whenever you play a card with a base cost of 4+, you plant Mysterious Portals in the top 4 cards of your deck to keep allies pouring out from early on."
+    ],
+    [
+      "3★ Six Sugars",
+      "The buff granted to summoned created allies jumps from +1|+1 at 1★ to +3|+1 at 3★. Even cheap followers popping out of Portals hit hard, giving you much better trades on offense and defense."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Add extra Norras to your deck with Echoing Spirit. Scales of Judgment makes your champion strike the weakest enemy when played from hand—champions summoned directly from Portals do not strike.",
+      "reason": "At 6★, Portals summon level 2 champions instead of followers, leaving fewer targets for Spectral Scissors. Fill your spell mana with Hidden Tome to plant Portals more often."
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "Attack with a follower to Norra's right. Transmogulator transforms it into a more expensive follower, Spectral Scissors copies it, and Corrupted Star Fragment absorbs its stats.",
+      "reason": "Spectral Scissors only copies followers. When followers pop out of Portals, upgrade their cost with Transmogulator before copying them."
+    }
+  ],
+  "notes": [
+    "Copy the first card each round to double up on Norra, Portal cards, and draw spells.",
+    "Pairs with Welcome Gifts to give every ally summoned from Portals a big stat boost.",
+    "Allies summoned from Portals get random keywords, which works well with Evolution.",
+    "Extra mana gems each round let you plant Portals faster with 4+ base-cost cards.",
+    "Extra starting mana lets you play Norra and draw spells comfortably starting on round one.",
+    "The Ephemeral Norra counts as a created ally and gives you another chance to strike the Nexus.",
+    "Use refilled spell mana each round to keep casting draw and Portal spells."
+  ],
+  "powersNote": "A Mysterious Portal can't summon an ally when all six slots are full. Automatic summons at Round Start can leave you short on space.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Starting gold",
+      "Starting gold +200"
+    ],
+    [
+      "Support champions",
+      "Portal Pals\nWhen I'm summoned, create 2 random 7+ cost units from your regions and reduce their cost by my base cost."
+    ],
+    [
+      "Yordle Captain",
+      "Vampiric Scepter\nWhen I'm summoned, heal your Nexus equal to my cost."
+    ],
+    [
+      "Acquired 4+ cost followers",
+      "Ancient Coin\n-1 cost"
+    ],
+    [
+      "Cosmic Binding",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bandle City champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Bandle City champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.1"
+}
