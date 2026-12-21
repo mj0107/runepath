@@ -1,0 +1,85 @@
+{
+  "overview": {
+    "headline": "Keep wounded allies alive",
+    "intro": "Block with high-Health allies, then heal them repeatedly with Soraka's Support effect.",
+    "win": "Heal damaged allies four times to level Soraka. Her Support then heals to full, and the first time you heal each round you draw a card."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Gift Giver and Star Shepherd first to focus on Gem healing and early board presence. Only keep Hush when you need to shut down a key enemy keyword or effect."
+    ],
+    [
+      "Game plan",
+      "Put a damaged ally to Soraka's right. Healing it advances her level up and triggers the stat bonus from your star power."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ The Stars Answer",
+      "Creates an Astral Diffusion in hand at Round Start, or reduces its cost by 2 if you already have one. There is no extra starting mana, but healing several damaged allies at once for cheap speeds up your scaling dramatically."
+    ],
+    [
+      "3★ Flourish II",
+      "The healing buff changes from a flat +1|+1 at 1★ to +1|+1 per Health healed, up to +3|+3 at once. Healing heavily damaged allies makes your board scale quickly."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use Cruel Experiments to deal 1 damage to allies and grant Overwhelm and Impact, then heal them with Soraka or Astral Diffusion. Combine your 3★ +3|+3 cap with Sentinel's Plate and Celestial Staff's Rally."
+    },
+    {
+      "condition": "",
+      "tip": "Boosting Soraka's Health with Strength of Stone helps meet the Titanic condition for Starforged Gauntlets' extra starting mana. Deploy high-Health allies early so they can shrug off Cruel Experiments' damage and rack up healing buffs."
+    }
+  ],
+  "notes": [
+    "Copy Soraka or the first Astral Diffusion you play each round to double your number of heals and Flourish buffs.",
+    "Rally at Round Start lets you keep attacking every round with allies grown by Soraka's Support and Flourish.",
+    "Makes it easy to spend the Astral Diffusion and spells created each round by 2★ The Stars Answer without mana pressure.",
+    "Reduces the cost of each Astral Diffusion by 1 so you can start scaling with healing and Flourish earlier.",
+    "Fully heals allies that survive at 1 Health, maximizing your Flourish buffs without losing units."
+  ],
+  "powersNote": "Avoid effects that kill all damaged units at Round End. Soraka needs wounded allies to survive long enough to heal them.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Targon champions / Regen",
+      "Regen +4"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Targon champions / XP",
+      "XP +100%"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Gem / Card",
+      "Stopwatch\nBurst"
+    ],
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Regen +4"
+    ],
+    [
+      "Acquired followers",
+      "Hearty Rations\nRegeneration"
+    ],
+    [
+      "Support champions",
+      "The Berserker's Buckle\nWhen I survive damage, grant me +2|+2."
+    ],
+    [
+      "Astral Diffusion",
+      "Ardent Censer\nGrant the top ally in your deck +3|+3."
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
