@@ -1,0 +1,49 @@
+{
+  "overview": {
+    "headline": "Leave room for sacrificed allies to return",
+    "intro": "Kill allies with Deathless to bring them back and repeat their summon and Last Breath effects.",
+    "win": "Mordekaiser levels up after 15 allied deaths. Allies with 5+ Power count twice. Once he attacks at level 2, slaying a unit Drains 1 from the enemy Nexus for the rest of the game."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Shackled Ghasts, who refills your hand through revives, and Legion Grenadier for early combat and Last Breath damage. The 2-cost Fast spell Vile Feast summons a Spiderling to sacrifice while Draining 1."
+    ],
+    [
+      "Game plan",
+      "If your six-slot board is full, units revived by Deathless or Mordekaiser's effect vanish with nowhere to land. Always leave at least one open slot before killing your own allies."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Thrice Born",
+      "With 1 extra starting mana, you can play Legion Grenadier or Vile Feast right on round one. Every revived ally gains +2|+0 and Overwhelm, making the 5+ Power death count easy to hit while boosting your Nexus pressure."
+    ],
+    [
+      "3★ Twice Slain II",
+      "At 1★, you only gain Indestructible on rounds with the attack token, but at 3★ you gain it at every Round Start and reduce its cost by 1. Killing and reviving allies on defending rounds as well stacks deaths much faster."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Place an ally with a strong summon effect to Mordekaiser's right. Corrupted Star Fragment kills it for its stats and keywords, then Mordekaiser revives it."
+    },
+    {
+      "condition": "",
+      "tip": "Play allies first to discount Mordekaiser heavily with Disciple of Shadows. Since he deals 3 damage to all other allies on Play, check their Health and your revive slots so you don't wipe out your blockers."
+    }
+  ],
+  "notes": [
+    "Allies revived by your 2★ power gain +2|+0 to easily hit 5+ Power, and they strike enemies on revival to rack up deaths and control the board at once.",
+    "Copy the first unit or spell you cast each turn to double up on sacrifice fodder and summon effects.",
+    "Gain an extra mana gem each round so you can play expensive Mordekaiser and key spells earlier.",
+    "The Ephemeral copy lets you repeat Mordekaiser's revival combo immediately.",
+    "Increase starting mana to advance the timing of Mordekaiser appearing on the board.",
+    "Rally each round to grant 1★ Indestructible and trigger Drain on attack more often."
+  ],
+  "powersNote": "Automatic summons and Ephemeral copies can fill all six slots before your allies revive. Leave room for them to return.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
