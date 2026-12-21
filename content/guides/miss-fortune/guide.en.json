@@ -1,0 +1,87 @@
+{
+  "overview": {
+    "headline": "Make every attack count, even a small one",
+    "intro": "Keep Miss Fortune safe while Powder Monkeys and other cheap units rack up attacks.",
+    "win": "Attack four times with Miss Fortune in play to level her. She gains Overwhelm and her attack Skill hits battling enemies and the enemy Nexus three times for 1 damage each."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Crackshot Corsair, which damages the enemy Nexus every time you attack, and Jagged Butcher, which becomes a 3/3 with Plunder. The 2-cost Fast spell Make it Rain is great for clearing enemy units early or triggering Plunder."
+    ],
+    [
+      "Game plan",
+      "If you have a Scout unit, attack first alone and leave an attack token. Then, if you attack again with the rest of your allies, you can activate Miss Fortune's skill twice in the same round."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Most Wanted",
+      "With 1 extra starting mana, you can play two 1-cost units on round one or hold mana for Make it Rain. Drawing a unit every time your allies attack keeps you from running out of cards even when attacking constantly."
+    ],
+    [
+      "3★ Nothing but Powder Monkeys II",
+      "At 1★, Powder Monkey only spawns on rounds with the attack token, but at 3★ it summons at every Round Start. You get free blockers and Nexus damage even on defending rounds, boosting early-game stability."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Keep cycling cheap spells with Searing Brilliance and Echoing Spirit. The Grand General's Counterplan adds a champion spell each round so you can control the enemy board while racking up attacks."
+    },
+    {
+      "condition": "",
+      "tip": "Boost Miss Fortune's attack Skill and Make it Rain damage with Luden's Tempest. Keep casting spells each round with Archangel's Staff and The Grand General's Counterplan to clear enemy blockers before combat."
+    }
+  ],
+  "notes": [
+    "Spell and Skill damage increases by 4 in combat, making Miss Fortune's attack Skill and Make it Rain hit massively harder.",
+    "In each round, rally to quickly fill up the attack count and repeatedly activate Miss Fortune's attack skill.",
+    "Increases Spell and Skill damage by 2, making it much easier to clear blockers and pressure the Nexus.",
+    "Summon Powder Monkeys and cheap units repeatedly to keep chipping away at the enemy Nexus.",
+    "A solid Spell and Skill damage boost to pick when Pyromania II isn't offered.",
+    "Each cheap spell chips away at the enemy Nexus and helps trigger Plunder.",
+    "Creates a Fleeting Blade's Edge each round to trigger Plunder or finish off low-Health enemies."
+  ],
+  "powersNote": "Prioritize spell and Skill damage and extra attacks. Expensive spells can drain your resources, and slow scaling may take too long.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Hunter's Machete\nScout"
+    ],
+    [
+      "Make it Rain",
+      "Charging Sigil II\n+2 damage"
+    ],
+    [
+      "Followers costing 2 or less found in adventures",
+      "Studded Leather\n+1|+1"
+    ],
+    [
+      "Powder Monkey",
+      "Skirmisher's Sabre\nChallenger"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Bilgewater champions / Rerolls",
+      "Rerolls +1"
+    ],
+    [
+      "Bilgewater champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.1.0"
+}
