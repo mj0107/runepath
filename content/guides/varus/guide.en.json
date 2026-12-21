@@ -1,0 +1,48 @@
+{
+  "overview": {
+    "headline": "Buff two allies with one spell",
+    "intro": "Keep Varus as your strongest ally and target another ally with buffs to power up his bow.",
+    "win": "Target allies seven times to level Varus. He gains Overwhelm and The Darkin Bow triggers twice for a much bigger hit."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Gift Giver and Lunari Cultist to generate Gems that advance your targeting count while developing early units. Momentous Choice drops to 1 cost when you equip an ally, making it a great Burst buff."
+    ],
+    [
+      "Game plan",
+      "Before casting a single-target spell, check which ally is your strongest to receive the copy."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Gift of Corruption",
+      "Starting mana increases by 1, and each round you create a Fleeting copy of a spell in your deck that costs 1 less. Keep casting spells even before summoning Varus to build up your targeting count."
+    ],
+    [
+      "3★ Blighted Blessing II",
+      "At 1★, only the first single-target spell each round is copied onto your strongest ally; at 3★, the per-round limit is removed. Chaining multiple buff spells copies all of them, greatly speeding up Varus's level up and Power growth."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "First apply a small buff with the spell mana from Hidden Tome, then keep casting the Redoubled Valor created by Hymn of Valor. Stacking Secret Technique with your 3★ copy effect skyrockets Varus's Power."
+    },
+    {
+      "condition": "",
+      "tip": "Use the Redoubled Valor created by Hymn of Valor with spell mana refilled by Lost Chapter to boost Varus's Power. If he levels up on his first attack, Crownguard Inheritance triggers Rally so you can swing again to finish."
+    }
+  ],
+  "notes": [
+    "Reducing all spell costs by 1 lets you chain multiple buff spells in one round with your 3★ copy effect.",
+    "At Round Start, spell mana refills so you can cast your 2★ copied spells and Hymn of Valor spells much more easily.",
+    "Reduces the cost of Fleeting spells and Gems from 2★ Gift of Corruption and Gift Giver / Lunari Cultist by 1, speeding up Varus's level up.",
+    "Cast a single-target buff spell together with the weakest ally to quickly increase the Power and Health of the entire field while overlapping with the 3★ effect.",
+    "Each round, the cost of spells in your hand drops by 1, letting you rack up your targeting count cheaply from early on."
+  ],
+  "powersNote": "Before casting a single-target buff, check that Varus is your strongest ally so any extra copies go where you expect.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [],
+  "sourceVersion": "1.1.0"
+}
