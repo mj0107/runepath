@@ -1,0 +1,96 @@
+{
+  "overview": {
+    "headline": "Use Tumble to attack again",
+    "intro": "Finish your regular attack before casting Tumble on an ally you want to Equip. This gives you another attack.",
+    "win": "Attack four times with Vayne in play to level her. She then generates a 0-cost Tumble each round, making it easy to keep attacking."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Keep Steadfast Elkin and Zealous Ranger-Knight first to equip allies and attack early. Since Fish Fight costs 3, only keep it when you need to remove a key enemy unit right away."
+    ],
+    [
+      "Game plan",
+      "You have to attack with a unit that is strong enough to survive the first battle, and then you can safely attack again with Tumble."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Night Hunter",
+      "Starting mana increases by 1, making it easier to use Vayne and equipment together from the early game. Every time your ally equips equipment, you can get Scout in that round, attack multiple times in one round, and advance your level up."
+    ],
+    [
+      "3★ It must do something... II",
+      "Golden Spatula is created under the same conditions as 1★, but at 3★ it also grants a random keyword. Every time you equip it on an attacking ally, it picks up an extra keyword to boost your combat power."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "Before and after 6★",
+      "tip": "Vayne equipped with Death's Foil takes no damage while attacking. Target Vayne with Tumble to trigger Fated and equip Golden Spatula.",
+      "choices": [
+        {
+          "starGuide": {
+            "before": "Fear-Cleaving Axe builds Spirit stacks every time you attack. Once she reaches 10 Power, Chosen by the Stars grants Overwhelm, Regeneration, and Challenger.",
+            "after": "Every time you attack, her Power increases by 4 for the round, easily meeting Empowered conditions. Refill spell mana with Hidden Tome and attack again with Tumble."
+          }
+        }
+      ]
+    },
+    {
+      "condition": "",
+      "tip": "With Laurent Bladerack's Challenger, draw in weak enemies and repeat attacks with Tumble. Add the spell mana filled with Lost Chapter to stabilize the stats of Guinsoo's Rageblade."
+    }
+  ],
+  "notes": [
+    "It's good to recover spell mana in each round and use Tumble more easily to continue additional attacks.",
+    "After equipping the equipment with Rally in each round, the attack tempo that follows Scout and Tumble is greatly accelerated.",
+    "Allies equipped with equipment gain +2|+2, increasing their combat power and making it easier to survive the first attack.",
+    "By getting mana gems in each round, the speed of developing equipment and spells together with Vayne will be greatly accelerated.",
+    "Copy the first Vayne or equipped unit you play each turn to quickly rack up attacks and level up.",
+    "The stats of the allied units with increased keywords such as 3★ Golden Spatula also increase significantly.",
+    "Reducing the spell cost, including Tumble, makes it easier to act multiple times in one round.",
+    "Reducing the cost of the generated Tumble and Golden Spatula by 1 each greatly improves mana efficiency."
+  ],
+  "powersNote": "Tumble and Golden Spatula already take up hand space each round. Extra Fleeting cards or other card generators can cause you to overdraw.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Rerolls",
+      "Rerolls +1 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "One of Studded Leather / Phage / Titan's Axe depending on the cost."
+    ],
+    [
+      "Fish Fight",
+      "Summoning Beacon\nSummon a follower with my cost from your regions."
+    ],
+    [
+      "Acquired followers",
+      "Speed Wraps\nQuick Attack"
+    ],
+    [
+      "Tumble",
+      "Tear of the Goddess\n-2 cost"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Demacia champions / Starting gold",
+      "Starting gold +50"
+    ],
+    [
+      "Demacia champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
