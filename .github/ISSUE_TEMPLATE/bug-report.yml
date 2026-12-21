@@ -1,0 +1,30 @@
+name: 버그 제보
+description: 화면 깨짐, 잘못된 툴팁, 동작 오류를 알려 주세요.
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 발생 페이지 주소
+      placeholder: 예) https://www.runepath.info/champions/swain
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      description: 어떤 동작을 했을 때 문제가 생겼는지 순서대로 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 동작 / 실제 동작
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 환경 (선택)
+      placeholder: 예) Chrome / macOS / 모바일 Safari

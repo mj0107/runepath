@@ -1,6 +1,17 @@
 # runepath
 
-레전드 오브 룬테라의 **챔피언의 길**을 한국어와 영어로 읽을 수 있는 팬 가이드입니다. 챔피언별 공략, 추천 능력, 유물 조합, 별자리 지도를 한곳에서 찾아볼 수 있도록 정리했습니다.
+레전드 오브 룬테라의 **챔피언의 길**을 한국어와 영어로 읽을 수 있는 팬 가이드입니다. 챔피언별 공략, 추천 능력, 유물 조합, 별자리 지도를 한곳에서 찾아볼 수 있습니다.
+
+- 한국어: [runepath.info](https://www.runepath.info)
+- English: [runepath.info/en](https://www.runepath.info/en)
+
+## 화면 미리보기
+
+![챔피언 목록 화면](docs/images/home.png)
+
+| 챔피언 공략 상세 | 별자리 지도 |
+| --- | --- |
+| ![스웨인 공략 상세 화면](docs/images/champion-guide.png) | ![스웨인 별자리 지도 화면](docs/images/constellation.png) |
 
 ## 주요 기능
 
@@ -19,6 +30,7 @@
 ## 기술 스택
 
 - **프레임워크**: Next.js 16, React 19
+- **다국어**: `next-intl`
 - **스타일**: Tailwind CSS 4
 - **언어·도구**: TypeScript, pnpm, ESLint
 - **분석**: `@vercel/analytics`
@@ -79,3 +91,11 @@ scripts/    # Data Dragon·위키·썸네일·OG 이미지 생성 스크립트
 두 언어는 같은 컴포넌트를 공유하며 공통 UI 문구는 `messages/ko.json`과 `messages/en.json`에서 같은 키로 관리합니다. 한국어 공략을 수정할 때는 같은 폴더의 `guide.en.json`도 원문 순서에 맞춰 갱신한 뒤 `sourceVersion`을 한국어 공략 버전과 맞추세요.
 
 게임 패치를 반영할 때는 `pnpm sync:lor`를 먼저 실행한 다음 `pnpm sync:en`으로 같은 버전의 Data Dragon 영문 명칭·효과·카드 이미지를 가져옵니다. 로컬 캐시가 이미 있다면 `pnpm sync:en -- --offline`으로도 갱신할 수 있습니다.
+
+## 라이선스 및 안내
+
+코드에는 [MIT 라이선스](LICENSE)를 적용합니다.
+
+`runepath`는 Riot Games의 공식 프로젝트가 아니며, Riot Games가 보증하거나 공식적으로 지원하지 않습니다. 게임 데이터·명칭·이미지의 저작권은 Riot Games에 있습니다.
+
+> runepath isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
