@@ -1,0 +1,95 @@
+{
+  "overview": {
+    "headline": "Play Yasuo before chaining Stuns",
+    "intro": "Play Yasuo before your Round Start Stun, then use spells to lock down the remaining enemies.",
+    "win": "Stun or Recall five units to level Yasuo. He then strikes each enemy you Stun or Recall instead of dealing 2 damage."
+  },
+  "tactics": [
+    [
+      "Mulligan",
+      "Use Navori Bladescout and Blastcone Seedling to handle early trades while stacking 2★ Strike buffs. Steel Tempest is a 2-cost Fast spell, ideal for Stunning high-Power attackers and progressing your level up."
+    ],
+    [
+      "Game plan",
+      "If you only need one more Stun to level up, wait until your opponent develops more units before triggering it to clear the enemy board."
+    ]
+  ],
+  "growth": [
+    [
+      "2★ Never Dull",
+      "Starting mana increases by 1, Yasuo's summoning is accelerated, and the Power permanently increases by +1|+0 every time the ally strikes. Even when the leveled up Yasuo strikes a stunned enemy, the Power continues to accumulate, increasing the firepower in the middle and late stages."
+    ],
+    [
+      "3★ Follow the Wind II",
+      "At 1★, you only Stun the strongest enemy on rounds you have the attack token; at 3★, it triggers at Round Start. Even on defending rounds it locks down the opponent's strongest unit and sets up Yasuo's Strike."
+    ]
+  ],
+  "builds": [
+    {
+      "condition": "",
+      "tip": "Use the starting mana of Yasuo's Windblade to summon Yasuo early and frequently draw Steel Tempest, which has reduced cost with Echoing Spirit, to fill up the stun count. At the moment of leveling up, the full stun of Tempest Blade will explode, allowing you to clear the board at once."
+    },
+    {
+      "condition": "Recommended at 3★",
+      "tip": "With Everfrost's Stun on summon, hitting your level-up threshold immediately triggers Tempest Blade's full-board Stun. Even if Yasuo dies, he's revived by Guardian Angel and triggers Everfrost's Stun again."
+    },
+    {
+      "condition": "Before 6★",
+      "tip": "Hold Yasuo in hand to build up Impact. Hit his final Stun with a Fast spell during combat so Tempest Blade stuns every enemy and triggers Impact on each Yasuo strike.",
+      "reason": "While stacking Impact with Wriggle's Lantern, you need to control when Yasuo levels up. The 6★ automatic Recall speeds up leveling and makes that timing harder to manage."
+    },
+    {
+      "condition": "Recommended at 6★",
+      "tip": "Start with Yasuo's Windblade for extra mana to play Yasuo early. Use Echoing Spirit to discount Steel Tempest and keep Stunning enemies each round.",
+      "reason": "Stunned enemies are Recalled at Round End. Whenever Yasuo damages them, Mischiefmaker's Flute plants Poison Puffcaps."
+    }
+  ],
+  "notes": [
+    "Round Start Stuns speed up your level up and trigger Yasuo's Strike every round once he's leveled.",
+    "Lowers the cost of Stun and Recall spells like Steel Tempest so you can lock down enemies multiple times in one round.",
+    "When Hold It! isn't available, Frostbiting the strongest enemy each round helps stabilize your defense.",
+    "Every time the round starts, you can fill up spell mana and continuously use stun and defense spells.",
+    "It's good to clear the enemy's defense with Stun and rally every round to finish quickly."
+  ],
+  "powersNote": "Avoid effects that prevent Stun or Recall, or fill your board before you can play Yasuo.",
+  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "bonus": [
+    [
+      "Starting bonus / Nexus Health",
+      "Nexus Health +10 / Starting gold +100"
+    ],
+    [
+      "Support champions",
+      "Everfrost\nWhen I'm summoned, Stun the strongest enemy."
+    ],
+    [
+      "Will of Ionia",
+      "Mage's Handbook\nWhen you play a spell, reduce my cost by 1."
+    ],
+    [
+      "Acquired spells",
+      "Mana Potion\n-1 cost"
+    ],
+    [
+      "Fae Bladetwirler",
+      "Warding Charm\nSpellShield"
+    ],
+    [
+      "Support cards",
+      "+1 item"
+    ],
+    [
+      "Reward odds",
+      "+5% Epic items and powers / +1% Legendary powers"
+    ],
+    [
+      "Ionia champions / Nexus Health",
+      "Nexus Health +10"
+    ],
+    [
+      "Ionia champions / XP",
+      "XP +100%"
+    ]
+  ],
+  "sourceVersion": "1.2.0"
+}
