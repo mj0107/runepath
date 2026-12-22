@@ -1,46 +1,51 @@
 {
   "overview": {
-    "headline": "Give your first summon Overwhelm",
-    "intro": "Make a high-Power ally your first summon each round. Aim for 15 total attacking Power to earn another attack.",
+    "headline": "Give your first play Overwhelm",
+    "intro": "Make a high-Power unit the first ally you play each round, then aim for 15 total attacking Power to earn another attack.",
     "win": "Bring the enemy Nexus to half its starting Health or less with Darius in play. He becomes a 10/7 with Overwhelm, ready to finish the game."
   },
   "tactics": [
     [
       "Mulligan",
-      "Prioritize keeping 1-cost Affectionate Poro to pull annoying blockers with Challenger, and Crimson Disciple, whose Health lets it stick around while chipping the enemy Nexus. Death's Hand is useful when fulfilling the Plunder condition or defending because it cuts off enemy units and also damages Nexus."
+      "Prioritize keeping 1-cost Affectionate Poro to pull annoying blockers with Challenger, and Crimson Disciple to survive damage while chipping the enemy Nexus. Death's Hand removes enemy units and deals Nexus damage, making it handy for Plunder or defense."
     ],
     [
       "Game plan",
-      "If you lose an enhanced high-Power ally used for defense, it will be difficult to meet the 15 Power total required for the Rally condition of 2★ Carve a Path. Leave defense to cheap units or allies with remaining health."
+      "If you lose a buffed high-Power ally while blocking, it becomes hard to reach the 15 total Power needed to Rally with 2★ Carve a Path. Leave blocking to cheap units or allies with Health to spare."
     ]
   ],
   "growth": [
     [
       "2★ Carve a Path",
-      "Starting mana increases by 1 and you Rally the first time allies attack with 15+ total Power each round. It is good to quickly deploy allies with high Power and overwhelm them twice in one round."
+      "Grants +1 starting mana and lets you Rally the first time allies attack with 15+ total Power each round. Deploy high-Power allies quickly to swing twice in a single round."
     ],
     [
       "3★ Noxian Might II",
-      "The first summon strengthening in each round is greatly strengthened from +2|+0 of 1★ to +4|+0 and Overwhelm. Even cheap units come out with high Power and Overwhelm from the early game and mercilessly cut down enemy Nexus."
+      "Upgrades your first-ally buff each round from +2|+0 at 1★ to +4|+0 and Overwhelm. Even cheap units enter early with high Power and Overwhelm to chip down the enemy Nexus."
     ]
   ],
   "builds": [
     {
       "condition": "",
-      "tip": "If you make Darius' Power 8 with The Hand of Noxus, the giant condition is met and you receive +1 starting mana from Starforged Gauntlets. With the increased mana, lay down units to attack from the early game and look for the Power enhancement ability with Loaded Dice."
+      "tip": "The Hand of Noxus raises Darius to 8 Power, making him Titanic and activating the extra starting mana from Starforged Gauntlets. Use the three extra rerolls from Loaded Dice to look for Titanic Wake or Trifarian Might."
     },
     {
       "condition": "",
-      "tip": "In the early game, damage the enemy Nexus with cheap units, then get Darius out early with the reduced Plunder cost of Packed Powder and The Scourge's Stash. At the same time as summoning, Portal Pals will make both high-cost Noxus units cost-reduced, easily surpassing the total Power of 15."
+      "tip": "Great for tough adventures where your support champion leads the attack. All three relics work without ever playing Darius, so use Loaded Dice to look for Titanic Wake or Trifarian Might while buying cheap, high-Power units at shops. At 30 cards, Stacked Deck grants all allies +1|+1, and Black Shield gives each summoned ally SpellShield for safer attacks."
+    },
+    {
+      "condition": "",
+      "tip": "Chip the enemy Nexus early with cheap units, then discount Darius using Plunder from Packed Powder and The Scourge's Stash. When he lands, Portal Pals creates two discounted high-cost Noxus units so you can easily pass 15 total Power."
     }
   ],
   "notes": [
-    "With Darius's first summon enhancement (+2|+0, 3★ +4|+0), you can easily surpass the Power of 5 or more and quickly deal with the weakest enemy in each round. You can continue the attack tempo while reducing the defensive burden.",
-    "Every time the round starts, you can get Rally and pressure the enemy Nexus relentlessly with the total Power of 15 Rally of 2★ Carve a Path.",
-    "Copy the first unit you play every turn to quickly fill up the board. It's good to hit a total Power of 15 from the early game and double the 3★ Overwhelm Strike.",
-    "You can increase the survival rate of low-Health Noxus units each round, so you can maintain them until the next attack without losing your reinforced high-Power allies.",
-    "Frostbites the strongest enemy each round, protecting the high-Power allies in the defense-weak Darius deck and reducing the defense burden.",
-    "Consistently increase the Power and Health of your low-cost allies to strengthen the 2★ Rally conditions and defense stability together."
+    "At 3★, play a 4-Power unit first in a round to give it 8 Power and Overwhelm. Titanic Wake then grants it +8|+8, bringing it to 16 Power so that unit alone can trigger your 2★ Rally.",
+    "With your 1★ (+2|+0) and 3★ (+4|+0) first-ally buffs, units easily hit 5+ Power to clear the weakest enemy each round, easing defensive pressure while keeping your attack tempo.",
+    "Grants Rally every round start, pairing with the 15-Power Rally from 2★ Carve a Path to pressure the enemy Nexus relentlessly.",
+    "Copies the first card you play each round to fill the board fast. Playing a unit first copies the 3★ +4|+0 and Overwhelm buff onto both, making it easy to hit 15 total Power early.",
+    "Boosts the survivability of low-Health Noxus units every round so your high-Power attackers survive until the next swing.",
+    "Frostbites the strongest enemy each round, protecting high-Power allies and taking pressure off Darius's fragile defense.",
+    "Steadily buffs your weakest ally's Power and Health each round to help reach 2★ Rally and shore up your defense."
   ],
   "powersNote": "Low-Health attackers can die to area damage or Quick Attack before you reach the 15 Power needed to Rally at 2★. Add Health buffs or control effects to protect your board.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
@@ -82,5 +87,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
