@@ -28,8 +28,10 @@ export function GuideText({
         const entry =
           (matched?.kind === "power" &&
             (excludePower === "*" || excludePower === matched.name)) ||
-          (!preferKeywords &&
-            matched?.kind === "keyword" &&
+          (matched?.kind === "recommendedPower" &&
+            excludePower === matched.name) ||
+          (((!preferKeywords && matched?.kind === "keyword") ||
+            matched?.kind === "recommendedPower") &&
             isIgnoredMatch(parts, i))
             ? undefined
             : matched;

@@ -29,7 +29,9 @@ export function Term({
   const hoveredRef = useRef(false);
   const isRelic = entry.kind === "relic";
   const isPower = entry.kind === "power";
-  const isInteractive = isRelic || (isPower && Boolean(onSelectPower));
+  const isRecommendedPower = entry.kind === "recommendedPower";
+  const isInteractive =
+    isRelic || (isPower && Boolean(onSelectPower)) || isRecommendedPower;
 
   const [position, setPosition] = useState<{
     left: number;
@@ -232,6 +234,11 @@ export function Term({
                   {t("starPower")}
                 </span>
               )}
+              {isRecommendedPower && (
+                <span className="mt-1 block text-xs font-semibold text-ornament">
+                  {t("powers")}
+                </span>
+              )}
               <strong className="block text-heading">
                 {entry.kind === "keyword" && <KeywordIcon name={entry.name} />}
                 {entry.name}
@@ -266,6 +273,16 @@ export function Term({
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
               <span>{t("viewStars")}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
+          {isRecommendedPower && (
+            <a
+              href={`#power-${entry.id}`}
+              onClick={close}
+              className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
+            >
+              <span>{t("viewPower")}</span>
               <span aria-hidden="true">→</span>
             </a>
           )}
