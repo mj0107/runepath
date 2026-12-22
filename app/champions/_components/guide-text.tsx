@@ -11,7 +11,7 @@ import {
 } from "react";
 import { GuideText as SharedText } from "@/app/_components/guide-text";
 import { createGlossary } from "@/content/glossary";
-import type { Profile, Sky } from "@/content/guides/types";
+import type { PowerPick, Profile, Sky } from "@/content/guides/types";
 
 const Dictionary = createContext<
   | {
@@ -28,14 +28,16 @@ export function GuideProvider({
   cards,
   aliases,
   powers,
+  recommendedPowers,
 }: Pick<Profile, "cards" | "aliases"> & {
   powers: Sky["powers"];
+  recommendedPowers?: readonly PowerPick[];
   children: ReactNode;
 }) {
   const { en } = useUi();
   const glossary = useMemo(
-    () => createGlossary(cards, aliases, powers, en),
-    [cards, aliases, powers, en],
+    () => createGlossary(cards, aliases, powers, en, recommendedPowers),
+    [cards, aliases, powers, en, recommendedPowers],
   );
   const [selected, select] = useState(0);
   const value = useMemo(
@@ -81,10 +83,12 @@ export function GuideText({
   text,
   preferKeywords,
   inConstellation,
+  excludePower,
 }: {
   text: string;
   preferKeywords?: boolean;
   inConstellation?: boolean;
+  excludePower?: string;
 }) {
   const ctx = useContext(Dictionary);
   const select = ctx?.select;
@@ -100,7 +104,7 @@ export function GuideText({
       text={text}
       glossary={ctx?.glossary}
       preferKeywords={preferKeywords}
-      excludePower={inConstellation ? "*" : undefined}
+      excludePower={inConstellation ? "*" : excludePower}
       onSelectPower={inConstellation ? undefined : jump}
     />
   );

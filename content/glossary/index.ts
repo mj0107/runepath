@@ -11,9 +11,15 @@ export type Entry = { name: string; description: string } & (
   | { kind: "item" | "card"; src: string }
   | { kind: "relic"; id: string; src: string }
   | { kind: "power"; index: number; star: number; src: string }
+  | { kind: "recommendedPower"; id: string; src: string }
 );
 type Cards = Record<string, { id?: string; description: string }>;
 type Power = readonly [id: string, name: string, effect: string];
+type RecommendedPower = {
+  readonly id: string;
+  readonly name: string;
+  readonly effect: string;
+};
 
 // Data Dragon 7_12_0 미수록 아이템 (pnpm sync:lor 덮어쓰기 방지, 공식 데이터 추가 시 items가 우선한다)
 const manualItems: Record<string, { name: string; effect: string }> = {
@@ -137,9 +143,19 @@ export function createGlossary(
   aliases: Record<string, string> = {},
   powers: readonly Power[] = [],
   english = false,
+  recommendedPowers: readonly RecommendedPower[] = [],
 ) {
   const entries = new Map<string, Entry>();
-  // 별자리 능력은 가장 먼저 넣어 이름이 겹치는 키워드·아이템·유물·카드가 우선하도록 한다.
+  // 추천 능력과 별자리 능력은 먼저 넣어 이름이 겹치는 키워드·아이템·유물·카드가 우선하도록 한다.
+  for (const { id, name, effect } of recommendedPowers) {
+    entries.set(name, {
+      kind: "recommendedPower",
+      id,
+      name,
+      description: effect,
+      src: "/lor/powers/" + id + ".webp",
+    });
+  }
   for (const [index, [id, name, effect]] of powers.entries()) {
     entries.set(name, {
       kind: "power",
@@ -228,6 +244,7 @@ export function createGlossary(
         "신성한",
         "약탈자",
         "거대괴수",
+        "자연의 마법",
       ];
   const terms = new RegExp(
     "(?<![가-힣a-zA-Z0-9])(" +
@@ -247,6 +264,14 @@ export function createGlossary(
         /유물[을를]?\s*(?:이미\s*|두\s*개\s*|하나(?:를)?\s*)?$/.test(prev) ||
         (entries.get(parts[index - 2])?.kind === "relic" &&
           /^[을를]?\s*(?:두\s*개\s*|하나(?:를)?\s*|이미\s*)?$/.test(prev))
+      );
+    }
+    if (part === "복제") {
+      const prev = parts[index - 1] ?? "";
+      const next = parts[index + 1] ?? "";
+      return (
+        /하루살이\s*$/.test(prev) ||
+        /^(?:본|해|하|되|된|될|기|\s+(?:공격|주문))/.test(next)
       );
     }
     if (part === "Equip") {

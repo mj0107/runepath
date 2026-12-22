@@ -201,6 +201,7 @@ export function ChampionGuide({
       cards={profile.cards}
       aliases={profile.aliases}
       powers={sky.powers}
+      recommendedPowers={powers}
     >
       <StructuredData
         path={`/champions/${profile.slug}`}
@@ -333,7 +334,9 @@ export function ChampionGuide({
                     .map((power) => (
                       <li
                         key={power.id}
-                        className="flex items-start gap-3.5 py-4 sm:gap-4"
+                        id={`power-${power.id}`}
+                        tabIndex={-1}
+                        className="flex items-start gap-3.5 rounded-sm py-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-title sm:gap-4"
                       >
                         <Image
                           width={64}
@@ -365,7 +368,10 @@ export function ChampionGuide({
                             <GuideText text={power.effect} preferKeywords />
                           </p>
                           <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
-                            <GuideText text={power.note} />
+                            <GuideText
+                              text={power.note}
+                              excludePower={power.name}
+                            />
                           </p>
                         </div>
                       </li>
