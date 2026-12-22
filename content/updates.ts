@@ -49,6 +49,13 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     date: "2026-12-23",
     sections: [
       {
+        title: "챔피언 공략을 열 때 발생하던 오류를 고쳤어요",
+        changes: [
+          { kind: "수정", text: "한국어와 영어 페이지에서 공략을 불러오는 동안 안내 문구가 보여요." },
+        ],
+        links: [],
+      },
+      {
         title: "패치노트에서 같은 날 변경을 주제별로 나눠 볼 수 있어요",
         changes: [
           { kind: "수정", text: "하루에 성격이 다른 변경이 여러 개 있을 때 주제별 제목과 관련 링크를 나눠서 보여 줘요." },
