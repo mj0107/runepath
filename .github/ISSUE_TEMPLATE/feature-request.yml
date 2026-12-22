@@ -1,0 +1,24 @@
+name: 기능 제안 / 개선 요청
+description: 새 기능이나 화면·사용성 개선 아이디어를 제안해 주세요.
+title: "[기능] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: 관련 화면 / 기능
+      placeholder: 예) 챔피언 목록 필터, 모바일 화면, 티어표
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 제안 내용
+      description: 어떤 기능이나 개선이 필요한지, 현재 불편한 점과 함께 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 참고 출처 (선택)
+      placeholder: 커뮤니티 댓글 링크, 스크린샷 등
