@@ -16,6 +16,7 @@ const notes: Record<string, [string, string[]]> = {
   "2026-12-23": [
     "Filter champions by region with one tap on mobile",
     [
+      "Added Get Jinxed! to the recommended powers for 15 champions, including Swain, Annie, Jhin, Lux and Veigar.",
       "All region buttons are now visible at once. Tap the selected region again to clear the region filter.",
     ],
   ],

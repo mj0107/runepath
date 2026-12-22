@@ -37,6 +37,7 @@
     }
   ],
   "notes": [
+    "Each snip from leveled Gwen's attack skill drains twice as much from the enemy Nexus.",
     "Attack every round to use Hallowed and Gwen's Drain more often.",
     "The Ephemeral copy speeds up Gwen's level up and adds another Drain.",
     "Copy your first unit or spell each turn to build Hallowed or double up on Gwen.",
@@ -84,5 +85,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }

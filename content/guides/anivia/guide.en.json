@@ -31,6 +31,7 @@
     }
   ],
   "notes": [
+    "Anivia's attack skill deals double damage to all enemies.",
     "Since it fills spell mana in each round, it is good to use elemental spells consistently to reach Enlightened sooner and hold the early board.",
     "The cost of elemental spells and removal spells has been reduced, allowing you to use multiple pieces in a row in one round. At 3★, the speed of obtaining empty mana gems is also greatly increased.",
     "Anivia's attack skill and elemental spell damage increase by 2. When dealing with a 6★ enemy whose Power has been reduced to 0 from 6★ Crystallize, the increased damage is doubled.",
@@ -79,5 +80,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

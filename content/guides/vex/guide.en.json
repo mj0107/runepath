@@ -31,6 +31,7 @@
     }
   ],
   "notes": [
+    "Prioritize spells that hit several enemies. From 2 stars onward, the extra spell damage applies more Gloom to each target.",
     "If an enemy dies outside of combat, Gloom can spread to all remaining enemies, paralyzing the board in a chain reaction.",
     "Every out-of-combat death caused by Gloom deals damage to the enemy Nexus, helping you close out games faster.",
     "Refills spell mana every round so you can keep chaining damage spells to stack Gloom.",
@@ -80,5 +81,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

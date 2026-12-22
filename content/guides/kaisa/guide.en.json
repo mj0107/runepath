@@ -40,6 +40,7 @@
     }
   ],
   "notes": [
+    "Each missile from leveled Kai'Sa deals double damage. Collect more keywords to fire more missiles.",
     "Kai'Sa's deck stacks multiple positive keywords on each ally, so +1|+1 per keyword quickly turns into huge stats.",
     "Each summon spreads keywords across your board. This helps you Evolve and gives more allies the stat bonus from your 2★ power.",
     "Every summon grants a random keyword, dramatically speeding up collecting 6 different keywords.",
@@ -85,5 +86,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.1"
 }

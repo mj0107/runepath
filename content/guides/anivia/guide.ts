@@ -23,6 +23,7 @@ const pickPower = (
 };
 
 export const powers: readonly PowerPick[] = [
+  pickPower("P0444", "애니비아가 공격할 때 적 전체가 받는 스킬 피해가 두 배로 늘어납니다."),
   pickPower(
     "P0111",
     "매 라운드 주문 마나를 채워 주므로 원소 주문을 꾸준히 사용해 각성을 앞당기고 초반 전장을 버티기 좋습니다.",
@@ -61,7 +62,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "원소 주문으로 각성을 앞당기세요",
       intro:

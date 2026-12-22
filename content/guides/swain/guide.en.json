@@ -57,6 +57,7 @@
     }
   ],
   "notes": [
+    "Death's Hand hits both the unit and the Nexus harder, helping Swain reach his non-combat damage requirement sooner.",
     "You can continue non-combat damage and Nexus pressure with that low-cost dagger in every round. Swain's star power damage increase and level up, as well as the stun link in the back row, can be easily activated every turn.",
     "Keeps your Nexus healthy in a spell-heavy Swain deck that chains low-cost spells. The more spells you play, the more healing adds up.",
     "Lets you reuse key burn spells like Death's Hand or Enraged Firespitter on the next round for steady non-combat damage without extra draws.",
@@ -105,5 +106,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.2"
 }

@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "서로 다른 키워드를 모으세요",
       intro:
@@ -59,6 +59,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "레벨 업한 카이사의 공격 스킬이 한 발마다 두 배의 피해를 줍니다. 키워드를 모아 발사 횟수도 늘리세요."),
       pickPower(
         "P0090",
         "카이사 덱은 아군마다 이로운 키워드를 여러 개 쌓아 올리는 구조라 키워드당 +1|+1이 곧장 막대한 능력치로 이어집니다.",

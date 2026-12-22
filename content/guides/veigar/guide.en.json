@@ -31,6 +31,7 @@
     }
   ],
   "notes": [
+    "Each Darkness deals more damage toward Veigar's level up. Once he levels, aim Darkness at the enemy Nexus.",
     "Copying Veigar or the first Darkness you play each turn doubles your damage scaling.",
     "Every time you play Darkness, you get a Fleeting copy in hand so you can stack Darkness damage multiple times in one round.",
     "Reduces all spell costs, including Darkness, by 1 so you can cycle Darkness cheaply from the early game.",
@@ -78,5 +79,5 @@
       "Unstable Replicator\nAll of your spells and Skills deal 1 extra damage."
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

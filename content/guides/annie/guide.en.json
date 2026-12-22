@@ -36,6 +36,7 @@
     }
   ],
   "notes": [
+    "Annie's attack skill can kill tougher blockers before combat strikes.",
     "Creates a Fleeting Blade's Edge each round to advance Annie's level up and clear cheap blockers alongside your star power's bonus damage.",
     "The cost of new spells gained from Guile and spells picked up during your adventure has been reduced, allowing you to chain spells and skills multiple times in a round.",
     "All spells and skill damage increase by 2, making it much easier to break enemy blockers with Annie's attack skills and low-cost damage spells.",
@@ -84,5 +85,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }

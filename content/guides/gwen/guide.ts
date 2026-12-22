@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "그웬을 두 번째에 놓으세요",
       intro:
@@ -69,6 +69,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "레벨 업한 그웬의 공격 스킬로 적 넥서스에서 흡수하는 체력이 매번 두 배로 늘어납니다."),
       pickPower(
         "P0112",
         "매 라운드 공격할 수 있어 신성 공격력과 그웬의 흡수 스킬을 쉴 새 없이 돌릴 수 있습니다.",

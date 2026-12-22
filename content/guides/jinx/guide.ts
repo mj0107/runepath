@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "버릴 카드도 피해로 계산하세요",
       intro:
@@ -39,6 +39,7 @@ export default edition(
       ],
     ],
     powers: [
+      pickPower("P0444", "빵야빵야로 체력이 높은 적을 처치하고 초강력 초토화 로켓!으로 적 넥서스를 마무리하세요."),
       pickPower(
         "P0104",
         "매 라운드 일회용 단검이 생성되어 값싼 주문 사용이나 버리기로 3성 피해를 꾸준히 쌓을 수 있습니다.",

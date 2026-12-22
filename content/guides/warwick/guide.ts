@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "작은 피해를 여러 번 주세요",
       intro:
@@ -57,6 +57,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "광역 주문으로 여러 적을 한 번에 처치할 때 좋습니다. 워윅의 레벨 업에 필요한 피해 횟수는 늘지 않습니다."),
       pickPower("P0083", "작은 피해를 여러 번 주는 덱 특성상 적 전체의 공격력을 빠르게 깎아 버티기 좋습니다.", true),
       pickPower("P0063", "유닛을 전개할 때마다 적 넥서스에 피해를 줘 워윅 레벨 업과 아군 강화 스택을 함께 쌓습니다.", true),
       pickPower("P0059", "피의 사냥 등 주문을 쓸 때마다 피해 횟수를 1회 더 보탤 수 있습니다."),

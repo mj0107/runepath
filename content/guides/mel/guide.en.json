@@ -36,6 +36,7 @@
     }
   ],
   "notes": [
+    "With Mel in play, target a low-health enemy with her generated damage spell to push excess damage to the enemy Nexus.",
     "Copy your first spell each turn to speed up Mel's level-up and double your 2★ damage stacks.",
     "Reduces spell costs by 1 so you can cast multiple repeating spells like Radiant Volley in a single round.",
     "Refills spell mana each round so you can steadily set up spell kills and chain damage from early on.",
@@ -83,5 +84,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
