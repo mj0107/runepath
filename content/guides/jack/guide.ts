@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "마나를 먼저 쓴 뒤 동전을 나눠 쓰세요",
       intro: "공격 전에 마나를 여러 번 회복해 아군 전체의 공격력을 높이세요.",
@@ -37,7 +37,7 @@ export default edition(
       ],
       [
         "3성 상황을 바꾸다 II",
-        "마나를 회복할 때마다 아군 전체에 +1|+0을 주는 기존 효과에 모든 적에게 피해를 1 입히는 광역 피해가 추가됩니다. 동전과 조율로 마나를 나눠 회복하면 공격 전에 적 전장을 한꺼번에 깎아 내기 쉽습니다.",
+        "마나를 회복할 때마다 아군 전체에 +1|+0을 주는 기존 효과에 모든 적에게 광역 피해 1을 입히는 능력이 추가됩니다. 동전과 조율로 마나를 나눠 회복하면 공격 전에 적 전장을 한꺼번에 깎아내기 쉽습니다.",
       ],
     ],
     builds: [

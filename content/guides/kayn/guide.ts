@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "처치할 수 있는 적부터 타격하세요",
       intro:
@@ -52,7 +52,7 @@ export default edition(
         title: "추적자의 검 / 추적자의 검",
         condition: "유물 슬롯 3개",
         slots: ["R0040", "R0040", "R0020"],
-        tip: "상대 전장에 적이 둘 이상 있을 때 케인을 내면 추적자의 검 두 개가 소환 즉시 두 번 타격해 바로 레벨 업과 변신으로 이어집니다. 대장군의 대책으로 얻는 챔피언 주문으로 이후 교전에서도 타격 기회를 꾸준히 만들 수 있습니다.",
+        tip: "상대 전장에 적이 둘 이상 있을 때 케인을 내면 추적자의 검 두 개가 소환 즉시 두 번 타격해 바로 레벨 업하고 변신합니다. 대장군의 대책에서 얻는 챔피언 주문으로 이후 교전에서도 타격 기회를 꾸준히 만들 수 있습니다.",
       },
     ],
     powers: [

@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "첫 소환에 압도를 실으세요",
       intro:
@@ -63,7 +63,7 @@ export default edition(
         title: "장전된 화약 / 천벌자리의 보물",
         condition: "유물 슬롯 3개",
         slots: ["R0065", "R0012", "R0066"],
-        tip: "초반 저비용 유닛으로 적 넥서스에 피해를 준 뒤 장전된 화약과 천벌자리의 보물의 약탈 비용 감소로 다리우스를 일찍 꺼내세요. 소환과 동시에 차원문 친구들이 고비용 녹서스 유닛 둘을 비용 감소 상태로 만들어 주어 공격력 합계 15를 쉽게 넘깁니다.",
+        tip: "초반 저비용 유닛으로 적 넥서스에 피해를 준 뒤 장전된 화약과 천벌자리의 보물의 약탈 비용 감소로 다리우스를 일찍 꺼내세요. 소환과 동시에 차원문 친구들이 고비용 녹서스 유닛 둘의 비용을 줄여 주어 공격력 합계 15를 쉽게 넘깁니다.",
       },
     ],
     powers: [

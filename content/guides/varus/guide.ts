@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "강화 주문 한 장으로 두 명을 키우세요",
       intro:
@@ -34,7 +34,7 @@ export default edition(
     growth: [
       [
         "2성 타락의 선물",
-        "시작 마나가 1 늘어나고 매 라운드 시작마다 덱에 있는 주문의 비용이 1 줄어든 일회용 복사본을 손에 얻습니다. 바루스 소환 전부터 주문을 꾸준히 굴려 대상 지정 횟수를 쌓기 좋습니다.",
+        "시작 마나가 1 늘어나고 라운드 시작마다 덱에 있는 주문의 비용이 1 줄어든 일회용 복사본을 손에 얻습니다. 바루스 소환 전부터 주문을 꾸준히 굴려 대상 지정 횟수를 쌓기 좋습니다.",
       ],
       [
         "3성 역병의 축복 II",

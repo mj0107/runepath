@@ -24,7 +24,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "사냥감을 첫 희생에 쓰세요",
       intro:
@@ -34,7 +34,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "최초의 파도나 최후의 바람으로 초반 희생과 살해를 돕는 1비용 날개와 파도와 사냥감을 함께 세우는 2비용 흐릿한 우상을 우선 남기세요. 아군이 사망한 라운드에 피해를 4 주는 3비용 신속 주문 칠흑의 창도 큰 적을 끊을 때 유용합니다.",
+        "1비용 날개와 파도는 최초의 파도나 최후의 바람으로 초반 희생과 살해를 돕고 2비용 흐릿한 우상은 사냥감을 함께 세웁니다. 이 둘을 우선 남기세요. 아군이 사망한 라운드에 피해를 4 주는 3비용 신속 주문 칠흑의 창도 큰 적을 끊을 때 유용합니다.",
       ],
       [
         "운영 주의점",

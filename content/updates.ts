@@ -49,6 +49,13 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     date: "2026-12-23",
     sections: [
       {
+        title: "챔피언 공략의 한국어 문장을 자연스럽게 다듬었어요",
+        changes: [
+          { kind: "수정", text: "챔피언 90개의 공략 문장을 점검해 73명의 어색한 표현 154건을 고쳤어요." },
+        ],
+        links: [{ href: "/", label: "챔피언 목록" }],
+      },
+      {
         title: "챔피언 공략을 열 때 발생하던 오류를 고쳤어요",
         changes: [
           { kind: "수정", text: "한국어와 영어 페이지에서 공략을 불러오는 동안 안내 문구가 보여요." },

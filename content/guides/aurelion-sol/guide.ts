@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "생성 카드를 먼저 사용하세요",
       intro:
@@ -62,7 +62,7 @@ export default edition(
       {
         title: "별벼림 건틀릿 / 완성형 마공학 핵",
         condition: "4성 추천 / 유물 슬롯 3개",
-        stage: { star: 4, reason: "유닛을 사용하면 능력치가 두 배가 됩니다. 데마시아의 수호자로 얻은 챔피언을 손에서 내면 큰 아군을 빠르게 늘릴 수 있습니다." },
+        stage: { star: 4, reason: "유닛을 사용하면 능력치가 두 배가 됩니다. 데마시아의 수호자로 얻은 챔피언을 손에서 내면 강한 아군을 빠르게 늘릴 수 있습니다." },
         slots: ["R0082", "R0125", "R0130"],
         tip: "별벼림 건틀릿의 시작 마나와 완성형 마공학 핵의 생성 카드로 첫 챔피언을 빠르게 소환하세요. 챔피언을 낼 때마다 즉시 레벨 업하므로 데마시아의 수호자 효과로 럭스와 가렌까지 연달아 불러냅니다.",
       },
@@ -77,7 +77,7 @@ export default edition(
     powers: [
       pickPower(
         "P0084",
-        "기원한 천상 카드와 보석 같은 생성 카드의 비용이 모두 1 줄어듭니다. 생성 카드를 연달아 써서 아군 챔피언의 비용을 빠르게 깎아 내는 아우렐리온 솔 운영과 가장 잘 맞습니다.",
+        "기원한 천상 카드와 보석 같은 생성 카드의 비용이 모두 1 줄어듭니다. 생성 카드를 연달아 써서 아군 챔피언의 비용을 빠르게 깎아내는 아우렐리온 솔 운영과 가장 잘 맞습니다.",
         true,
       ),
       pickPower(

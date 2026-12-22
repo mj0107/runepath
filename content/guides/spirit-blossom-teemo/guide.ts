@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -24,7 +24,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "버섯 강아지로 초반부터 적 덱에 독버섯을 심고 그림자 사기꾼으로 빼앗은 아군의 능력치를 보태세요. 낚아채기!는 함정을 미리 심어 둔 뒤 쓰면 상대에게 강제로 카드를 뽑혀 함정을 터뜨리기 좋습니다.",
+        "버섯 강아지로 초반부터 적 덱에 독버섯을 심고 그림자 사기꾼으로 빼앗은 아군의 능력치를 보태세요. 낚아채기!는 함정을 미리 심어 둔 뒤 쓰면 상대가 강제로 카드를 뽑게 해 함정을 터뜨리기 좋습니다.",
       ],
       [
         "모험 중 선택",
@@ -82,7 +82,7 @@ export default edition(
       ),
       pickPower(
         "P0325",
-        "라운드 시작마다 손에 든 주문의 비용을 줄여 빼앗은 카드와 함정 주문을 매끄럽게 전개합니다.",
+        "라운드 시작마다 손에 든 주문의 비용을 줄여 빼앗은 카드와 함정 주문을 막힘없이 전개합니다.",
       ),
       pickPower(
         "P0114",
@@ -90,7 +90,7 @@ export default edition(
       ),
     ],
     powersNote:
-      "함정으로 얻는 일회용 복사본이 손패를 빠르게 채우므로, 생성 카드가 비용이 늘어나게 만드는 효과(뜻밖의 탄생 등)나 불필요하게 손패를 막는 능력은 피하세요.",
+      "함정으로 얻는 일회용 복사본이 손패를 빠르게 채우므로, 생성 카드의 비용이 늘어나게 만드는 효과(뜻밖의 탄생 등)나 불필요하게 손패를 막는 능력은 피하세요.",
     powerRefs: [sources.riotPowers],
   },
   {

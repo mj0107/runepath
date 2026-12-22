@@ -14,11 +14,11 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "체력이 낮은 적부터 직접 처치하세요",
       intro:
-        "살해 횟수를 쌓아 능력치를 키운 나서스로 강하게 타격하는 챔피언입니다. 상대가 스스로 희생한 유닛은 내 살해 횟수에 포함되지 않습니다.",
+        "나서스는 살해 횟수를 쌓아 능력치를 키운 뒤 강하게 타격하는 챔피언입니다. 상대가 스스로 희생한 유닛은 내 살해 횟수에 포함되지 않습니다.",
       win: "나서스가 한 번의 타격으로 피해를 10 이상 입히면 2레벨로 오르고 모든 적의 공격력을 1 낮춥니다. 이후 태양 원판 복원까지 마치면 3레벨이 돼 모든 적에게 -3|-0을 걸고 전장 싸움을 유리하게 굳힙니다.",
     },
     tactics: [

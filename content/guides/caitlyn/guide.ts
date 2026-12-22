@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "상대가 카드를 뽑기 전에 섬광탄 함정을 심으세요",
       intro:
@@ -39,7 +39,7 @@ export default edition(
       ],
       [
         "운영 주의점",
-        "적 전장이 비어 있을 때 섬광탄 함정이 터지면 피해가 빗나갑니다. 상대를 강제로 뽑게 하는 카드는 적이 유닛을 꺼낸 뒤에 쓰세요.",
+        "적 전장이 비어 있을 때 섬광탄 함정이 터지면 피해가 빗나갑니다. 상대에게 카드를 강제로 뽑게 하는 카드는 적이 유닛을 꺼낸 뒤에 쓰세요.",
       ],
     ],
     growth: [

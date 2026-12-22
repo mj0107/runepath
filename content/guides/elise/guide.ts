@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "새끼거미를 공격에 계속 보내세요",
       intro:
@@ -39,7 +39,7 @@ export default edition(
       ],
       [
         "운영 주의점",
-        "수비할 때 새끼거미를 전부 소모하면 다음 공격 라운드의 화력이 크게 떨어집니다. 막을 유닛이 급하지 않다면 새끼거미를 아껴 두세요.",
+        "수비할 때 새끼거미를 전부 소모하면 다음 공격 라운드의 화력이 크게 떨어집니다. 급하게 막을 유닛이 없다면 새끼거미를 아껴 두세요.",
       ],
     ],
     growth: [
@@ -57,7 +57,7 @@ export default edition(
         title: "여왕의 포옹 / 돌풍",
         condition: "유물 슬롯 3개",
         slots: ["R0150", "R0050", "R0061"],
-        tip: "돌풍의 정찰로 엘리스를 내자마자 두 번 공격해 새끼거미 강화를 빠르게 쌓으세요. 3성 이상이면 여왕의 포옹의 영혼과 여파, 진화 키워드가 모든 새끼거미에게 옮겨가 화력이 크게 오릅니다.",
+        tip: "돌풍의 정찰로 엘리스를 내자마자 두 번 공격해 새끼거미 강화를 빠르게 쌓으세요. 3성 이상이면 여왕의 포옹에 붙은 영혼과 여파, 진화 키워드가 모든 새끼거미에게 옮겨가 화력이 크게 오릅니다.",
       },
       {
         title: "돌풍 / 수호자의 보주",
@@ -69,7 +69,7 @@ export default edition(
     powers: [
       pickPower(
         "P0090",
-        "엘리스의 3성 효과로 새끼거미에게 여러 키워드가 몰리므로 키워드당 능력치 상승을 크게 받습니다.",
+        "엘리스의 3성 효과로 새끼거미에게 여러 키워드가 몰리므로 키워드당 능력치 상승 효과가 큽니다.",
         true,
       ),
       pickPower(

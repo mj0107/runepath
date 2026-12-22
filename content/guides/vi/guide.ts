@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "바이를 손에 두고 싼 카드부터 쓰세요",
       intro:
@@ -84,7 +84,7 @@ export default edition(
       ),
       pickPower(
         "P0071",
-        "공격력이 크게 오른 바이가 도전자로 약한 적을 끌어내도 넥서스까지 피해를 넘깁니다.",
+        "공격력이 크게 오른 바이가 도전자로 약한 적을 끌어내도 남은 피해가 넥서스까지 넘어갑니다.",
       ),
       pickPower(
         "P0111",
@@ -96,7 +96,7 @@ export default edition(
       ),
     ],
     powersNote:
-      "단순히 아군을 많이 까는 능력은 3성 뽑기 강화가 바이 대신 다른 유닛에 들어갈 수 있으니 뽑기 시점을 함께 조절하세요.",
+      "아군을 많이 까는 능력을 고르면 3성 뽑기 강화가 바이 대신 다른 유닛에 들어갈 수 있으니 뽑기 시점을 함께 조절하세요.",
     powerRefs: [sources.riotPowers],
   },
   {

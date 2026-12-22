@@ -19,7 +19,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "아군이 살아남을 수 있는 적부터 타격하세요",
       intro:
@@ -29,7 +29,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "다른 아군이 나오면 도전자를 얻는 1비용 날쌘깃털 추적자와 아군에게 보호막을 씌워 안전하게 타격하게 해 주는 빛의 강철단 수호자를 우선 남기세요. 날카로운 시야는 교전에서 아군을 살려 타격 강화를 챙기거나 포착 불가 적을 막을 때 든든합니다.",
+        "다른 아군이 나오면 도전자를 얻는 1비용 날쌘깃털 추적자와 아군에게 보호막을 씌워 안전하게 타격하도록 돕는 빛의 강철단 수호자를 우선 남기세요. 날카로운 시야는 교전에서 아군을 살려 타격 강화를 챙기거나 포착 불가 적을 막을 때 든든합니다.",
       ],
       [
         "운영 주의점",
@@ -64,7 +64,7 @@ export default edition(
     powers: [
       pickPower(
         "P0112",
-        "가렌이 레벨 업하기 전부터 매 라운드 결집해 수비 라운드에도 공격으로 타격 스택과 성장을 쌓을 수 있습니다.",
+        "가렌이 레벨 업하기 전부터 매 라운드 결집해 수비 라운드에도 공격으로 타격 스택을 쌓고 성장할 수 있습니다.",
         true,
       ),
       pickPower(

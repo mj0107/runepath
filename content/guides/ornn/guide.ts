@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "장비를 든 아군 하나를 매 라운드 단련하세요",
       intro:
@@ -85,7 +85,7 @@ export default edition(
       ),
     ],
     powersNote:
-      "오른은 공격 시 숫양의 정령을 소환하고 유령 가위 복사본까지 전장에 올리므로, 라운드 시작마다 유닛을 자동으로 소환해 전장 칸을 채우는 능력은 빈칸이 부족해지지 않도록 주의하세요.",
+      "오른은 공격 시 숫양의 정령을 소환하고 유령 가위 복사본까지 전장에 올리므로, 라운드 시작마다 유닛을 자동으로 소환해 전장 칸을 채우는 능력을 쓸 때는 빈칸이 부족해지지 않도록 주의하세요.",
     powerRefs: [sources.riotPowers],
   },
   {

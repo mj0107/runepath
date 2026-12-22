@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "버릴 카드도 피해로 계산하세요",
       intro:
@@ -31,7 +31,7 @@ export default edition(
     growth: [
       [
         "2성 난장판 벌이기",
-        "시작 마나가 1 늘어 4비용 징크스를 더 일찍 소환해 손을 털어 낼 수 있습니다. 챔피언이 레벨 업할 때 초강력 초토화 로켓! 1장이 추가로 생성되어 징크스 레벨 업과 동시에 로켓 두 장으로 적 전장과 넥서스를 몰아붙일 수 있습니다.",
+        "시작 마나가 1 늘어 4비용 징크스를 더 일찍 소환해 손을 털어낼 수 있습니다. 챔피언이 레벨 업할 때 초강력 초토화 로켓! 1장이 추가로 생성되어 징크스 레벨 업과 동시에 로켓 두 장으로 적 전장과 넥서스를 몰아붙일 수 있습니다.",
       ],
       [
         "3성 죽기밖에 더하겠어? II",

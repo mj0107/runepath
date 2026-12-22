@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "태세 전환을 쓸 대상을 먼저 정하세요",
       intro:
@@ -24,7 +24,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "전조의 매로 덱 위 아군을 먼저 키우고 타고난 장인으로 초반 교전을 버티며 시간과 헌신을 챙기세요. 내면의 야수를 함께 남기면 즉발 강화와 함께 태세 전환 1장까지 일찍 확보할 수 있습니다.",
+        "전조의 매로 덱 위 아군을 먼저 키우고 타고난 장인으로 초반 교전을 버티며 시간과 헌신을 챙기세요. 내면의 야수를 함께 남기면 즉발 강화와 태세 전환 1장까지 일찍 확보할 수 있습니다.",
       ],
       [
         "운영 주의점",

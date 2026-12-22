@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "공격 전에 장비를 나눠 주세요",
       intro:
@@ -38,7 +38,7 @@ export default edition(
       ],
       [
         "3성 이케시아의 마지막 불빛 II",
-        "아군이 공격할 때 얻는 능력치가 +1|+0에서 +1|+1로 올라가고 장착한 장비의 영구 공격력 증가량도 +1|+0에서 +2|+0으로 두 배가 됩니다. 체력까지 함께 늘어 생존력이 좋아지고 잭스의 공격력 합 16 레벨 업도 훨씬 빨리 채워집니다.",
+        "아군이 공격할 때 얻는 능력치가 +1|+0에서 +1|+1로 올라가고 장착한 장비의 영구 공격력 증가량도 +1|+0에서 +2|+0으로 두 배가 됩니다. 체력까지 함께 늘어 생존력이 좋아지고 잭스의 공격력 합 16 레벨 업 조건도 훨씬 빨리 채워집니다.",
       ],
     ],
     powers: [

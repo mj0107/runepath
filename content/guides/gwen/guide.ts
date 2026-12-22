@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "그웬을 두 번째에 놓으세요",
       intro:
@@ -35,7 +35,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "초반부터 신성 수치를 쌓을 1비용 활기찬 주최자와 공포를 가진 2비용 유령 집사를 우선 남기세요. 다음 라운드 공격이나 방어를 보탤 1비용 즉발 주문 묘목 던지기도 챙겨 두면 초반 전장 유지에 보탬이 됩니다.",
+        "초반부터 신성 수치를 쌓을 1비용 활기찬 주최자와 공포를 가진 2비용 유령 집사를 우선 남기세요. 다음 라운드 공격이나 방어를 보탤 1비용 즉발 주문 묘목 던지기도 챙겨 두면 초반 전장 유지에 도움이 됩니다.",
       ],
       [
         "운영 주의점",
@@ -77,7 +77,7 @@ export default edition(
       ),
       pickPower(
         "P0062",
-        "그웬을 내면 하루살이 복사본이 함께 소환되어 레벨 업과 흡수 피해를 한 번에 크게 앞당깁니다.",
+        "그웬을 내면 하루살이 복사본이 함께 소환되어 레벨 업을 앞당기고 흡수 피해도 한 번에 크게 늘립니다.",
         true,
       ),
       pickPower(
@@ -90,7 +90,7 @@ export default edition(
       ),
       pickPower(
         "P0111",
-        "매 라운드 주문 마나를 회복해 초반 전장 유지와 그웬 보호 주문을 부담 없이 사용할 수 있습니다.",
+        "매 라운드 주문 마나를 회복해 초반 전장을 유지하고 그웬 보호 주문을 부담 없이 사용할 수 있습니다.",
       ),
       pickPower(
         "P0388",

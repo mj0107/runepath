@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -35,7 +35,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "공격 스킬로 애니의 레벨 업 조건을 함께 채워 주는 군단 파괴 공작원과 방어 유닛 둘을 한 번에 깔아 주는 집거미를 우선 남기세요. 뜨거운 붕괴는 1 피해만 더해도 대형 적을 처치할 수 있어 체력이 높은 상대에게 유용합니다.",
+        "공격 스킬로 애니의 레벨 업 조건을 함께 채워 주는 군단 파괴 공작원과 방어 유닛 둘을 한 번에 깔아 주는 집거미를 우선 남기세요. 뜨거운 붕괴는 피해 1이라도 주면 대형 적을 처치할 수 있어 체력이 높은 상대에게 유용합니다.",
       ],
       [
         "운영 주의점",
@@ -76,7 +76,7 @@ export default edition(
       ),
       pickPower(
         "P0113",
-        "책략과 모험에서 새로 얻은 주문 비용이 줄어 한 라운드에 여러 번 주문과 스킬을 이어 쓸 수 있습니다.",
+        "모험에서 새로 얻은 주문과 책략의 비용이 줄어 한 라운드에 여러 번 주문과 스킬을 이어 쓸 수 있습니다.",
         true,
       ),
       pickPower(

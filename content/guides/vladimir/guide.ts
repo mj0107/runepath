@@ -13,7 +13,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "피해를 견딜 아군을 남기세요",
       intro:
@@ -58,7 +58,7 @@ export default edition(
             note: "화학공학 복제기와 별에게 선택받은 자 연계 추천",
           },
         ],
-        tip: "블라디미르에게 피해를 자주 입혀 감시자의 판금의 +3|+3 강화와 무작위 키워드를 빠르게 쌓으세요. 남은 두 슬롯에는 화학공학 복제기나 별에게 선택받은 자를 조합하면 성장 속도가 더 올라갑니다.",
+        tip: "블라디미르에게 피해를 자주 입혀 감시자의 판금의 +3|+3 강화와 무작위 키워드를 빠르게 쌓으세요. 남은 두 슬롯에는 화학공학 복제기나 별에게 선택받은 자를 조합하면 성장 속도가 더 빨라집니다.",
       },
       {
         title: "광전사의 죔쇠 / 타락한 별 조각",
@@ -76,7 +76,7 @@ export default edition(
       pickPower("P0111", "매 라운드 주문 마나를 채워 혈마법과 피에는 피를 부담 없이 사용하도록 돕습니다."),
       pickPower("P0935", "체력 1로 자해 피해를 버틴 아군을 완전히 회복시켜 다음 라운드에도 생존 효과를 다시 발동할 수 있습니다."),
     ],
-    powersNote: "아군에게 추가 피해를 주는 효과는 체력이 낮은 유닛이 3성 핏빛 격노 II 효과나 자해 피해로 바로 쓰러지게 만들 수 있으니 주의하세요.",
+    powersNote: "아군에게 추가 피해를 주는 효과는 체력이 낮은 유닛을 3성 핏빛 격노 II 효과나 자해 피해로 바로 쓰러뜨릴 수 있으니 주의하세요.",
     powerRefs: [sources.riotPowers],
   },
   {

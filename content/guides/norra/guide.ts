@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "차원문이 열릴 자리를 비우세요",
       intro:
@@ -34,7 +34,7 @@ export default edition(
     growth: [
       [
         "2성 나랑 놀자",
-        "시작 마나가 1 늘어 1라운드부터 2비용 노라나 고물 구성체를 바로 꺼낼 수 있습니다. 게임 시작과 기본 비용 4 이상 카드를 쓸 때마다 덱 맨 위 4장에 수수께끼 차원문이 설치돼 초반부터 아군이 꾸준히 쏟아집니다.",
+        "시작 마나가 1 늘어 1라운드부터 2비용 노라나 고물 구성체를 바로 꺼낼 수 있습니다. 게임을 시작할 때와 기본 비용 4 이상 카드를 쓸 때마다 덱 맨 위 4장에 수수께끼 차원문이 설치돼 초반부터 아군이 꾸준히 쏟아집니다.",
       ],
       [
         "3성 설탕 여섯 스푼",
