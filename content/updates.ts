@@ -49,6 +49,22 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     date: "2026-12-23",
     sections: [
       {
+        title: "공략 본문에서도 추천 능력 툴팁을 볼 수 있어요",
+        changes: [
+          { kind: "추가", text: "본문에 나오는 추천 능력에 마우스를 올리면 효과를 보고 추천 능력 목록으로 바로 이동할 수 있어요." },
+          { kind: "수정", text: "‘거대한 반향’에서 ‘거대’만 키워드로 잡히던 툴팁 오탐을 고쳤어요." },
+        ],
+        links: [{ href: "/champions/darius", label: "다리우스 공략" }],
+      },
+      {
+        title: "다리우스 공략에 거대한 반향과 속임수 덱 조합을 추가했어요",
+        changes: [
+          { kind: "추가", text: "사기 주사위로 어떤 능력을 찾을지, 지원 챔피언을 중심으로 싸울 때 어떤 유물을 쓸지 정리했어요." },
+          { kind: "수정", text: "능력과 유물 설명을 실제 게임 효과에 맞게 다듬었어요." },
+        ],
+        links: [{ href: "/champions/darius", label: "다리우스 공략" }],
+      },
+      {
         title: "챔피언 공략의 한국어 문장을 자연스럽게 다듬었어요",
         changes: [
           { kind: "수정", text: "챔피언 90개의 공략 문장을 점검해 73명의 어색한 표현 154건을 고쳤어요." },

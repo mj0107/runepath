@@ -15,6 +15,24 @@ const championNames = Object.fromEntries(
 const notes: Record<string, [string, string[]][]> = {
   "2026-12-23": [
     [
+      "Recommended power tooltips in guide text",
+      [
+        "Hover recommended powers mentioned in a guide to check their effects and jump straight to the recommended powers section.",
+        "Fixed tooltips misreading parts of power names such as Titanic inside Titanic Wake.",
+      ],
+    ],
+    [
+      "Added Titanic Wake and a Stacked Deck build to the Darius guide",
+      [
+        "See which powers to reroll for with Loaded Dice and which relics to equip when your support champion leads the attack.",
+        "Tightened ability and relic descriptions to match their in-game effects.",
+      ],
+    ],
+    [
+      "Polished the Korean champion guides",
+      ["Reviewed 90 guides and revised 154 passages across 73 champions."],
+    ],
+    [
       "Fixed a navigation error when opening champion guides",
       ["Both Korean and English pages now show a message while the guide loads."],
     ],
