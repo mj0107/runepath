@@ -1,12 +1,17 @@
 {
   "title": "RuneterraRelics 다리우스",
   "url": "https://runeterrarelics.com/champions/darius/",
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-23",
   "builds": {
     "titanic-speedrunner": [
       "R0082",
       "R0115",
       "R0146"
+    ],
+    "passive-deck-utility": [
+      "R0116",
+      "R0114",
+      "R0115"
     ],
     "plunder-swarm": [
       "R0065",
