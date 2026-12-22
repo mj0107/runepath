@@ -15,6 +15,10 @@ const championNames = Object.fromEntries(
 const notes: Record<string, [string, string[]][]> = {
   "2026-12-23": [
     [
+      "Fixed a navigation error when opening champion guides",
+      ["Both Korean and English pages now show a message while the guide loads."],
+    ],
+    [
       "Group same-day patch notes by topic",
       [
         "When multiple updates land on the same day, each topic now has its own heading and related links.",
