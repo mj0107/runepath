@@ -5,7 +5,9 @@ import Link from "next/link";
 import { useState } from "react";
 import type { updates } from "@/content/updates";
 
-type Rows = NonNullable<(typeof updates)[number]["champions"]>;
+type Rows = NonNullable<
+  (typeof updates)[number]["sections"][number]["champions"]
+>;
 
 export function ChampionChanges({ rows }: { rows: Rows }) {
   const { en, t } = useUi();
