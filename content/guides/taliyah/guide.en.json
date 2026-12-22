@@ -35,6 +35,7 @@
     }
   ],
   "notes": [
+    "If leveled Taliyah's first rock kills the blocker, the next two hit the enemy Nexus.",
     "It greatly accelerates the development of landmarks and 5 cost Taliyah summoning speed.",
     "The Ephemeral copy lets you duplicate the same landmark twice. Leave enough board space.",
     "Increase your starting mana and quickly develop landmarks and Taliyah from the early game.",
@@ -81,5 +82,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

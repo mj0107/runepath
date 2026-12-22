@@ -35,6 +35,7 @@
     }
   ],
   "notes": [
+    "Target a low-health enemy with Final Spark to send more excess damage to the enemy Nexus.",
     "Casting Slow spells like Golden Aegis and Final Spark twice lets you Rally and clear enemies all at once.",
     "Refill spell mana each round to keep your 6-mana spell cycle going without interruption.",
     "Copy the first card you play each turn to boost both early board development and spell chains.",
@@ -83,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

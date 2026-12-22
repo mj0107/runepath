@@ -35,6 +35,7 @@
     }
   ],
   "notes": [
+    "Use Pow-Pow to remove tougher units and Super Mega Death Rocket! to finish off the enemy Nexus.",
     "Creates a Fleeting Blade's Edge each round, letting you keep racking up 3★ damage by casting or discarding cheap spells.",
     "Draws an extra Fleeting card each round to cycle your hand while shuffling a copy of discarded cards back into your deck.",
     "Spell and Skill damage increase by 2, greatly boosting Super Mega Death Rocket! and Pow-Pow's clearing power.",
@@ -81,5 +82,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

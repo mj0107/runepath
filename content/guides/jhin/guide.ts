@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "네 번째 주문과 스킬을 공격 전에 맞추세요",
       intro:
@@ -57,6 +57,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "레벨 업한 진이 공격하면 기절한 적과 적 넥서스에 각각 피해를 8씩 줍니다."),
       pickPower(
         "P0846",
         "아군 스킬이 한 번 더 발동해 강제 관람과 진 레벨 업 조건을 순식간에 채웁니다.",

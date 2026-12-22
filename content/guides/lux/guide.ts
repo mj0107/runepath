@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "주문 마나를 결집으로 바꾸세요",
       intro:
@@ -42,6 +42,7 @@ export default edition(
       ],
     ],
     powers: [
+      pickPower("P0444", "체력이 낮은 적에게 최후의 섬광을 쓰면 초과 피해가 적 넥서스로 넘어갑니다."),
       pickPower("P0114", "황금빛 방패와 최후의 섬광 같은 집중 주문을 두 번씩 사용해 결집과 적 정리를 한꺼번에 밀어붙이기 좋습니다.", true),
       pickPower("P0111", "매 라운드 주문 마나를 회복해 6마나 주문 사이클을 끊김 없이 이어 갈 수 있습니다.", true),
       pickPower("P0074", "매 턴 처음 사용하는 카드를 복사해 초반 전개와 주문 연계를 동시에 강화합니다."),

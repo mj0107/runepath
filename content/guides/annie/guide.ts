@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -68,6 +68,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "애니의 공격 스킬로 체력이 높은 방어 유닛도 전투 전에 처치할 수 있습니다."),
       pickPower(
         "P0104",
         "매 라운드 생기는 일회용 단검으로 주문·스킬 사용 횟수를 채워 애니 레벨 업을 앞당기고, 별의 힘 추가 피해와 겹쳐 저비용 정리를 돕습니다.",

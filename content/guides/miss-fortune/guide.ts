@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "작은 공격도 빠뜨리지 마세요",
       intro:
@@ -56,6 +56,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "레벨 업한 미스 포츈의 공격 스킬은 세 발 모두 피해가 두 배로 늘어납니다."),
       pickPower("P0434", "전투 중 주문 및 스킬 피해가 4 늘어 공격 스킬과 총알은 비를 타고의 화력이 폭발적으로 올라갑니다.", true),
       pickPower("P0112", "매 라운드 결집해 공격 횟수를 빠르게 채우고 미스 포츈의 공격 스킬을 반복 발동합니다.", true),
       pickPower("P0001", "주문과 스킬 피해가 2 늘어 방어선 정리와 넥서스 압박이 한결 수월해집니다.", true),

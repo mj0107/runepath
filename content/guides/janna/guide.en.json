@@ -35,6 +35,7 @@
     }
   ],
   "notes": [
+    "Play three other cards before Howling Gale to double the damage it gains from your earlier plays.",
     "Discounting every drawn card makes it easy to trigger Janna's level-up condition and your 2★/3★ powers every round.",
     "Cheaper spells keep your draw chains and cost reductions flowing smoothly from the early game.",
     "Reduces the cost of created cards such as Ballistic Bot's Ignition, triggering your 3★ cost reduction and 2★ stat buffs more often.",
@@ -81,5 +82,5 @@
       "Howling Gale / Stopwatch\nDivine Whirlwind / Jeweled Gauntlets"
     ]
   ],
-  "sourceVersion": "1.1.0"
+  "sourceVersion": "1.1.1"
 }

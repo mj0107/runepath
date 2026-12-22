@@ -36,6 +36,7 @@
     }
   ],
   "notes": [
+    "When leveled Jhin attacks, his skill deals 8 to each stunned enemy and the enemy Nexus.",
     "Allied Skills trigger again, quickly advancing both Captive Audience and Jhin's level up.",
     "Spell and Skill damage increase, and Stunned enemies take 4x damage, making your Stun chains finish fights much faster.",
     "Casting Fast spells and Slow spells a second time keeps your 3★ triggers and Stun chains going every round.",
@@ -83,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }

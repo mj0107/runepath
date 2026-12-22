@@ -36,6 +36,7 @@
     }
   ],
   "notes": [
+    "Use area spells to clear several enemies at once. Doubling damage does not add extra hits toward Warwick's level up.",
     "Due to the deck's characteristic of dealing small damage multiple times, it is good to quickly reduce the Power of the entire enemy.",
     "Every time you deploy your unit, you deal damage to the enemy Nexus and accumulate Warwick level-up and ally strengthening stacks together.",
     "Every time you cast a spell such as Blood Hunt, you can increase the number of damage dealt by one more time.",
@@ -83,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }

@@ -3,9 +3,9 @@ import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.2.1",
+  version: "1.2.2",
   patch: "7.12",
-  reviewedAt: "2026-12-21",
+  reviewedAt: "2026-12-23",
 };
 export const references = {
   overview: ["dcinsideNoxus", "riotSet2", "riotPowers"],
@@ -116,6 +116,7 @@ const pickPower = (
 };
 
 export const powers: readonly PowerPick[] = [
+  pickPower("P0444", "죽음의 손길로 유닛과 넥서스에 주는 피해가 모두 늘어 스웨인의 레벨 업에 필요한 비전투 피해를 빨리 채울 수 있습니다."),
   pickPower(
     "P0104",
     "매 라운드 저비용 단검으로 비전투 피해와 넥서스 압박을 이어 갈 수 있습니다. 스웨인의 별의 힘 피해 증가와 레벨 업, 뒷줄 기절 연계를 매 턴 쉽게 발동합니다.",

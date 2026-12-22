@@ -21,7 +21,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "어둠을 키워 넥서스를 노리세요",
       intro:
@@ -57,6 +57,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "어둠 한 장으로 더 큰 피해를 줘 베이가가 빨리 레벨 업합니다. 그 뒤엔 어둠으로 적 넥서스를 직접 노리세요."),
       pickPower(
         "P0074",
         "매 턴 처음으로 사용하는 어둠이나 베이가를 복사해 피해 누적 속도를 두 배로 끌어올립니다.",

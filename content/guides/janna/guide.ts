@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "비용이 줄어든 카드를 쓰고 다음 장을 뽑으세요",
       intro: "덱 위 카드의 비용이 줄어든 뒤 뽑기를 사용해 비용 감소를 이어 가세요.",
@@ -55,6 +55,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "다른 카드를 세 장 쓴 뒤 울부짖는 돌풍을 쓰세요. 그 라운드에 쓴 카드 수로 늘어난 피해까지 두 배가 됩니다."),
       pickPower("P0056", "뽑는 모든 카드의 비용이 즉시 줄어 잔나 레벨 업 조건과 2·3성 별의 힘을 매 라운드 쉽게 발동합니다.", true),
       pickPower("P0113", "주문이 가벼워져 연쇄 시전과 비용 감소 효과를 초반부터 매끄럽게 이어 갑니다.", true),
       pickPower("P0084", "탄도 로봇의 발화 등 생성된 카드 비용을 줄여 3성 비용 감소와 2성 능력치 버프를 더 자주 터뜨립니다."),

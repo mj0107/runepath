@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "우울을 여러 적에게 나누세요",
       intro:
@@ -50,6 +50,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "여러 적을 한꺼번에 맞히는 주문을 고르세요. 2성부터는 늘어난 주문 피해만큼 적마다 우울을 더 쌓을 수 있습니다."),
       pickPower("P0465", "전투 외로 적이 사망하면 남은 적 전체에 우울이 퍼져 연쇄적으로 전장을 무력화할 수 있습니다.", true),
       pickPower("P0466", "우울로 인한 전투 외 사망마다 적 넥서스에 피해가 누적되어 마무리 속도가 빨라집니다.", true),
       pickPower("P0111", "매 라운드 주문 마나가 차올라 피해 주문을 끊김 없이 굴리며 우울을 쌓기 좋습니다."),

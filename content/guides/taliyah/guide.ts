@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "초읽기가 끝나기 전에 복사하세요",
       intro:
@@ -56,6 +56,7 @@ export default edition(
       },
     ],
     powers: [
+      pickPower("P0444", "레벨 업한 탈리야의 첫 투사체로 방어 유닛을 처치하면 남은 두 발이 적 넥서스에 꽂힙니다."),
       pickPower("P0075", "명소 전개와 5비용 탈리야 소환 속도를 크게 앞당깁니다.", true),
       pickPower("P0062", "탈리야를 낼 때 하루살이 복사본이 함께 나와 명소를 두 번 복제하고 화력을 배로 올립니다.", true),
       pickPower("P0067", "시작 마나를 늘려 초반부터 명소와 탈리야를 빠르게 전개합니다."),
