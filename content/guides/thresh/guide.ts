@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "쓰레쉬가 볼 수 있게 교환하세요",
       intro:
@@ -38,7 +38,7 @@ export default edition(
       ],
       [
         "3성 비명을 음미하다 II",
-        "라운드 시작 강화 대상이 1성의 사망한 아군에서 적을 포함한 모든 사망한 유닛으로 넓어집니다. 적 유닛을 처치해도 +1|+1과 키워드를 가져오므로 교전할수록 아군이 빠르게 강해집니다.",
+        "라운드 시작 강화 대상이 1성의 사망한 아군에서 적을 포함한 사망한 모든 유닛으로 넓어집니다. 적 유닛을 처치해도 +1|+1과 키워드를 가져오므로 교전할수록 아군이 빠르게 강해집니다.",
       ],
     ],
     builds: [

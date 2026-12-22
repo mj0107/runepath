@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "폭풍 전달자가 된 카드를 확인하세요",
       intro:
@@ -73,7 +73,7 @@ export default edition(
       ),
       pickPower(
         "P0084",
-        "유물이나 능력으로 생성된 카드의 비용을 줄여 폭풍 결집 연계를 매끄럽게 만듭니다.",
+        "유물이나 능력으로 생성된 카드의 비용을 줄여 폭풍 결집 연계를 수월하게 이어 갑니다.",
         true,
       ),
       pickPower(
@@ -86,7 +86,7 @@ export default edition(
       ),
       pickPower(
         "P0104",
-        "매 라운드 손에 0~1비용 생성 카드를 보충해 폭풍 전달자 연계를 끊기지 않게 돕습니다.",
+        "매 라운드 손에 0~1비용 생성 카드를 보충해 폭풍 전달자 연계가 끊기지 않게 돕습니다.",
       ),
     ],
     powersNote:

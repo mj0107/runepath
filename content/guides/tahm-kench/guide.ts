@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "삼켜도 탐 켄치가 버틸 적부터 고르세요",
       intro:
@@ -58,7 +58,7 @@ export default edition(
     powers: [
       pickPower("P0035", "매 라운드 종료 시 아군 전체에 피해 2를 입혀 탐 켄치의 생존 강화 효과를 자동으로 발동시킵니다.", true),
       pickPower("P0089", "피해를 버티고 생존할 때마다 능력치가 추가로 올라 1성·3성 성좌 효과와 그대로 중첩됩니다.", true),
-      pickPower("P0082", "높은 체력을 가진 탐 켄치와 아군이 공격할 때마다 공격력까지 함께 끌어올립니다.", true),
+      pickPower("P0082", "체력이 높은 탐 켄치와 아군이 공격할 때마다 공격력까지 함께 끌어올립니다.", true),
       pickPower("P0083", "피해를 입힌 적의 공격력을 깎아 탐 켄치가 부담 없이 구속할 수 있는 대상을 늘려 줍니다."),
       pickPower("P0075", "마나가 빠르게 늘어나 탐 켄치와 절대 미각을 매 라운드 여유롭게 사용할 수 있습니다."),
     ],

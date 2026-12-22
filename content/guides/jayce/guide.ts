@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "6마나 주문 뒤에 유닛을 내세요",
       intro:
@@ -57,7 +57,7 @@ export default edition(
     ],
     powers: [
       pickPower("P0074", "매 턴 첫 카드를 복사해 6비용 이상 주문의 효율과 제이스 레벨 업 속도를 두 배로 끌어올립니다.", true),
-      pickPower("P0075", "라운드마다 마나 보석이 늘어 6비용 이상 주문과 제이스 전개를 빠르게 앞당깁니다.", true),
+      pickPower("P0075", "라운드마다 마나 보석이 늘어 6비용 이상 주문과 제이스 전개를 앞당깁니다.", true),
       pickPower("P0111", "매 라운드 주문 마나를 회복해 6비용 이상 주문을 끊김 없이 사용할 수 있습니다.", true),
       pickPower("P0067", "시작 마나 보석 추가로 첫 6비용 이상 주문 사용 시점을 앞당깁니다."),
       pickPower("P0024", "라운드 첫 주문 비용만큼 마나를 회복해 6비용 주문 뒤 바로 유닛을 전개하기 좋습니다."),

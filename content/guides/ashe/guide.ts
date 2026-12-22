@@ -29,7 +29,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "공격력이 0인 적은 잡지 말고 남겨 두세요",
       intro:
@@ -53,7 +53,7 @@ export default edition(
       ],
       [
         "3성 서리 화살 II",
-        "1성에서는 공격 토큰이 있는 라운드에만 최강인 적을 얼리지만 3성에서는 수비 라운드에도 매 라운드 발동합니다. 상대의 공격력이 가장 높은 유닛을 매 턴 묶고 애쉬의 레벨 업도 훨씬 빨리 채웁니다.",
+        "1성에서는 공격 토큰이 있는 라운드에만 최강인 적을 얼리지만 3성에서는 수비 라운드에도 발동합니다. 공격력이 가장 높은 상대 유닛을 매 라운드 묶고 애쉬의 레벨 업도 훨씬 빨리 채웁니다.",
       ],
     ],
     builds: [

@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "폐기와 뽑기로 침몰을 앞당기세요",
       intro:
@@ -52,7 +52,7 @@ export default edition(
         title: "별벼림 건틀릿 / 이글거리는 광휘",
         condition: "유물 슬롯 3개",
         slots: ["R0082", "R0123", "R0080"],
-        tip: "별벼림 건틀릿의 시작 마나로 전개를 앞당기고 이글거리는 광휘로 카드 뽑기가 붙은 저비용 주문을 돌려 침몰을 빠르게 여세요. 내면의 야수의 압도와 종족 강화까지 겹치면 바다괴물 전체의 돌파력이 크게 올라갑니다.",
+        tip: "별벼림 건틀릿의 시작 마나로 전개를 앞당기고 이글거리는 광휘로 카드 뽑기가 붙은 저비용 주문을 돌려 침몰을 빠르게 켜세요. 내면의 야수의 압도와 종족 강화까지 겹치면 바다괴물 전체의 돌파력이 크게 올라갑니다.",
       },
     ],
     powers: [

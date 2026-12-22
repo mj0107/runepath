@@ -17,9 +17,9 @@ function pickPower(id: string, reason: string, core = false): PowerPick {
 }
 
 export const revision = {
-  version: "1.1.1",
+  version: "1.1.2",
   patch: "7.12",
-  reviewedAt: "2026-12-21",
+  reviewedAt: "2026-12-23",
 };
 export const references = {
   overview: ["dcinsideRuneterra", "riotTpoc", "riotPowers"],
@@ -127,7 +127,7 @@ export const powers: readonly PowerPick[] = [
   ),
   pickPower(
     "P0840",
-    "유닛이 사망할 때마다 적 넥서스에 피해를 1 입혀 저비용 아군을 교환하거나 적을 정리하는 흐름에서도 덱 파괴가 멈추지 않습니다.",
+    "유닛이 사망할 때마다 적 넥서스에 피해를 1 입혀 저비용 아군을 교환하거나 적을 정리할 때도 덱 파괴가 멈추지 않습니다.",
   ),
 ];
 

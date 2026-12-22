@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "라운드가 끝날 때 키워드를 세세요",
       intro:
@@ -28,7 +28,7 @@ export default edition(
       ],
       [
         "운영 주의점",
-        "다른 아군에게 없는 유일한 키워드를 지닌 포로는 교환에 쓰지 마세요. 키워드가 4개 아래로 떨어지면 다음 라운드 시작의 전체 강화를 놓치게 됩니다.",
+        "다른 아군에게 없는 유일한 키워드를 지닌 포로는 교환에 쓰지 마세요. 키워드가 4개 아래로 떨어지면 다음 라운드 시작에 받는 전체 강화를 놓칩니다.",
       ],
     ],
     growth: [

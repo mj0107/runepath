@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "복제할 때마다 타격하세요",
       intro:
@@ -35,7 +35,7 @@ export default edition(
       ],
       [
         "3성 현혹의 비수 II",
-        "매 라운드 시작마다 손에 들어오는 일회용 예리한 결의의 비용이 1 감소에서 0으로 바뀝니다. 마나를 전혀 쓰지 않고 매 라운드 공격력을 올려 르블랑의 피해 15 레벨 업과 교전 승리를 훨씬 쉽게 챙길 수 있습니다.",
+        "라운드 시작마다 손에 들어오는 일회용 예리한 결의의 비용이 1 감소에서 0으로 바뀝니다. 마나를 전혀 쓰지 않고 매 라운드 공격력을 올려 르블랑의 피해 15 레벨 업과 교전 승리를 훨씬 쉽게 챙길 수 있습니다.",
       ],
     ],
     builds: [
@@ -72,7 +72,7 @@ export default edition(
       ),
       pickPower(
         "P0084",
-        "레벨 업으로 손에 들어오는 거울 환영과 3성 예리한 결의 등 생성된 카드의 비용을 줄여 복제 공격과 마나 활용이 훨씬 매끄러워집니다.",
+        "레벨 업으로 손에 들어오는 거울 환영과 3성 예리한 결의 등 생성된 카드의 비용을 줄여 복제 공격과 마나 활용이 훨씬 수월해집니다.",
       ),
     ],
     powersNote:

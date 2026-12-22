@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "기본 비용이 6 이상인 유닛을 먼저 찾으세요",
       intro:
@@ -104,7 +104,7 @@ export default edition(
       ),
     ],
     powersNote:
-      "기본 비용이 6 이상인 유닛이 주력이라 저비용 주문·생성 카드 중심 능력은 효율이 떨어집니다. 초반에 손패가 말리지 않도록 마나 보충과 즉시 타격 능력을 우선 챙기는 편이 안전합니다.",
+      "기본 비용이 6 이상인 유닛이 주력이라 저비용 주문·생성 카드 중심 능력은 효율이 떨어집니다. 초반에 손패가 말리지 않도록 마나 보충과 즉시 타격 능력을 우선 챙기면 안전합니다.",
     powerRefs: [sources.riotPowers],
   },
   {

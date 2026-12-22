@@ -29,7 +29,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "저비용 카드로 어스름을 여세요",
       intro:
@@ -80,7 +80,7 @@ export default edition(
     powers: [
       pickPower(
         "P0074",
-        "매 턴 처음으로 사용하는 카드를 복사해 어스름을 여는 전개와 핵심 카드 활용을 동시에 크게 높여 줍니다.",
+        "매 턴 처음으로 사용하는 카드를 복사해 어스름을 여는 전개와 핵심 카드 활용에 모두 큰 도움이 됩니다.",
         true,
       ),
       pickPower(

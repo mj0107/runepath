@@ -33,12 +33,12 @@ export const powers: readonly PowerPick[] = [
   ),
   pickPower(
     "P0112",
-    "매 라운드 공격 토큰을 얻어 장비를 든 아군의 타격 횟수와 카드 비용 감소를 끊임없이 이어 갈 수 있습니다.",
+    "매 라운드 공격 토큰을 얻어 장비를 든 아군으로 계속 타격하며 카드 비용을 꾸준히 줄일 수 있습니다.",
     true,
   ),
   pickPower(
     "P0389",
-    "장비를 장착한 모든 아군이 +2|+2를 얻어 초반 교전과 세계의 종결자 전까지의 필드 유지력이 크게 안정됩니다.",
+    "장비를 장착한 모든 아군이 +2|+2를 얻어 초반 교전부터 세계의 종결자 전까지 필드 유지력이 크게 안정됩니다.",
     true,
   ),
   pickPower(
@@ -69,7 +69,7 @@ export const references = {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     powers,
     powersNote,
     powerRefs: [sources.riotPowers],
@@ -110,7 +110,7 @@ export default edition(
         title: "대장군의 대책 / 감시자의 판금",
         condition: "유물 슬롯 3개",
         slots: ["R0020", "R0159", "R0019"],
-        tip: "대장군의 대책으로 매 라운드 얻는 챔피언 주문으로 교전을 반복하세요. 피해를 버틸 때마다 감시자의 판금과 광전사의 죔쇠가 발동해 능력치가 오르고 키워드도 함께 쌓입니다.",
+        tip: "대장군의 대책으로 매 라운드 얻는 챔피언 주문을 써서 교전을 반복하세요. 피해를 버틸 때마다 감시자의 판금과 광전사의 죔쇠가 발동해 능력치가 오르고 키워드도 함께 쌓입니다.",
       },
     ],
   },

@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "네 번째 주문과 스킬을 공격 전에 맞추세요",
       intro:
@@ -53,7 +53,7 @@ export default edition(
         title: "화학공학 복제기 / 얼음 무덤",
         condition: "유물 슬롯 3개",
         slots: ["R0048", "R0109", "R0007"],
-        tip: "얼음 무덤으로 진을 안전하게 소환하고 수호 천사로 쓰러져도 다시 전장에 복귀할 여유를 챙기세요. 마나 보석 6개 이후에는 화학공학 복제기로 강제 관람과 피해 주문을 두 번씩 써서 적 공격을 끊으면 됩니다.",
+        tip: "얼음 무덤으로 진을 안전하게 소환하고 쓰러져도 수호 천사로 전장에 복귀할 여유를 챙기세요. 마나 보석 6개 이후에는 화학공학 복제기로 강제 관람과 피해 주문을 두 번씩 써서 적 공격을 끊으면 됩니다.",
       },
     ],
     powers: [

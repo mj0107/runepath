@@ -24,7 +24,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "모래 병사가 나올 자리를 남기세요",
       intro:
@@ -99,7 +99,7 @@ export default edition(
       ),
       pickPower(
         "P1035",
-        "하루살이 아군이 여럿 함께 공격할 때 즉시 공격력이 더해져 좁은 타이밍에도 큰 피해를 낼 수 있습니다.",
+        "하루살이 아군이 여럿 함께 공격할 때 즉시 공격력이 더해져 짧은 타이밍에도 큰 피해를 낼 수 있습니다.",
       ),
       pickPower(
         "P0111",

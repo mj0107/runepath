@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     powers: [
       pickPower("P0069", "2성 효과와 겹쳐 거대 유닛을 낼 때마다 최약인 적을 두 번 타격해 폭풍의 인장과 50 피해 조건을 빠르게 채웁니다.", true),
       pickPower("P0327", "공격력·체력·비용이 8인 유닛을 +8|+8로 키워 소환 즉시 타격 피해량과 전장 장악력을 크게 끌어올립니다.", true),
@@ -54,7 +54,7 @@ export default edition(
         title: "별벼림 건틀릿 / 차원문 친구들",
         condition: "유물 슬롯 3개",
         slots: ["R0082", "R0066", "R0060"],
-        tip: "별벼림 건틀릿의 시작 마나와 그림자의 사도의 비용 감소로 볼리베어를 일찍 소환하세요. 그림자의 사도가 주는 아군 전체 피해 3을 버틸 유닛이나 차원문 친구들로 얻은 대형 유닛으로 전장을 지키기 좋습니다.",
+        tip: "별벼림 건틀릿의 시작 마나와 그림자의 사도의 비용 감소로 볼리베어를 일찍 소환하세요. 그림자의 사도가 입히는 아군 전체 피해 3을 버틸 유닛이나 차원문 친구들로 얻은 대형 유닛으로 전장을 지키기 좋습니다.",
       },
       {
         title: "정지 명령 / 별벼림 건틀릿",

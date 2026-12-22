@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "서로 다른 종족을 모으세요",
       intro:
@@ -58,7 +58,7 @@ export default edition(
     powers: [
       pickPower(
         "P0074",
-        "매 턴 처음 사용하는 니코나 종족 유닛, 형상 분리를 복사해 전장과 서사급 아이템을 빠르게 불립니다.",
+        "매 턴 처음 사용하는 니코나 종족 유닛, 형상 분리를 복사해 전장을 채우고 서사급 아이템을 빠르게 불립니다.",
         true,
       ),
       pickPower(

@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
     overview: {
       headline: "잠든 아군의 소환 효과를 다시 쓰세요",
       intro:
@@ -28,7 +28,7 @@ export default edition(
       ],
       [
         "운영 주의점",
-        "수비 직전에 마지막 방어 유닛을 재우지 마세요. 릴리아를 재울 때는 방어를 대신 막아 줄 아군을 남겨 두는 편이 안전합니다.",
+        "수비 직전에 마지막 방어 유닛을 재우지 마세요. 릴리아를 재울 때는 대신 방어해 줄 아군을 남겨 두는 편이 안전합니다.",
       ],
     ],
     growth: [
@@ -71,7 +71,7 @@ export default edition(
       pickPower("P0113", "주문 비용이 줄어 수면 주문과 뇌진탕 유발자를 가볍게 운용할 수 있습니다."),
       pickPower("P0116", "수면에서 깨어나는 아군에게 매번 무작위 키워드가 붙어 전장 유지력이 올라갑니다."),
     ],
-    powersNote: "방어 직전에 마지막 방어 유닛을 재우는 능력이나 플레이어가 생성한 카드 비용을 올리는 저주 효과는 릴리아의 회전율을 떨어뜨리므로 피하세요.",
+    powersNote: "수비 직전에 마지막 방어 유닛을 재우는 능력이나 플레이어가 생성한 카드 비용을 올리는 저주 효과는 릴리아의 회전율을 떨어뜨리므로 피하세요.",
     powerRefs: [sources.riotPowers],
   },
   {
