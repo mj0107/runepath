@@ -13,6 +13,12 @@ const championNames = Object.fromEntries(
   Object.entries(names).map(([id, name]) => [publishedGuides[id], name]),
 );
 const notes: Record<string, [string, string[]]> = {
+  "2026-12-23": [
+    "Filter champions by region with one tap on mobile",
+    [
+      "All region buttons are now visible at once. Tap the selected region again to clear the region filter.",
+    ],
+  ],
   "2026-12-21": [
     "English guides and in-game relic layouts",
     [

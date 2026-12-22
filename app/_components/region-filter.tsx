@@ -15,18 +15,19 @@ const regionNames = Object.keys(regionIcons);
 
 export function RegionFilter({ region, onChange, labelledBy }: Props) {
   const { en, t } = useUi();
+
   return (
     <div
       role="group"
       aria-labelledby={labelledBy}
       aria-label={labelledBy ? undefined : t("regionFilter")}
-      className="flex flex-wrap items-center gap-1.5"
+      className="grid grid-cols-6 gap-1.5 sm:flex sm:flex-wrap sm:items-center"
     >
       <button
         type="button"
         aria-pressed={!region}
         onClick={() => onChange("")}
-        className="filter-check inline-flex min-h-9 shrink-0 items-center justify-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm"
+        className="filter-check hidden min-h-9 shrink-0 items-center justify-center rounded-[2px] border border-[#b9995c99] bg-[#131e3099] px-2.5 py-1 text-[0.8125rem] font-semibold tracking-tight text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] sm:inline-flex desktop:text-sm"
       >
         {t("all")}
       </button>
@@ -34,14 +35,16 @@ export function RegionFilter({ region, onChange, labelledBy }: Props) {
       {regionNames.map((name) => {
         const selected = region === name;
         const dimmed = Boolean(region) && !selected;
+        const label = en ? regionName(name) : name;
         return (
           <button
             key={name}
             type="button"
             data-region={name}
+            title={label}
             aria-pressed={selected}
             onClick={() => onChange(selected ? "" : name)}
-            className="group filter-check inline-flex min-h-9 shrink-0 items-center gap-1 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] py-1 ps-1.5 pe-2 text-[0.8125rem] font-semibold tracking-tight whitespace-nowrap text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] desktop:text-sm"
+            className="group filter-check inline-flex min-h-11 w-full shrink-0 items-center justify-center gap-1 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] p-1 text-[0.8125rem] font-semibold tracking-tight whitespace-nowrap text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] sm:min-h-9 sm:w-auto sm:py-1 sm:ps-1.5 sm:pe-2 desktop:text-sm"
           >
             <Image
               alt=""
@@ -49,7 +52,7 @@ export function RegionFilter({ region, onChange, labelledBy }: Props) {
               height={36}
               unoptimized
               src={regionLogo(regionIcons[name])}
-              className={`size-[1.125rem] shrink-0 object-contain transition-[opacity,filter] duration-150 ease-out motion-safe:transition-[opacity,transform,filter] ${
+              className={`size-6 shrink-0 object-contain transition-[opacity,filter] duration-150 ease-out motion-safe:transition-[opacity,transform,filter] sm:size-[1.125rem] ${
                 selected
                   ? "opacity-100 drop-shadow-[0_0_6px_#ffce6966] motion-safe:scale-105"
                   : dimmed
@@ -57,7 +60,7 @@ export function RegionFilter({ region, onChange, labelledBy }: Props) {
                     : "opacity-90 group-hover:opacity-100 motion-safe:group-hover:scale-105"
               }`}
             />
-            <span>{en ? regionName(name) : name}</span>
+            <span className="sr-only sm:not-sr-only">{label}</span>
           </button>
         );
       })}

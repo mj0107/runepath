@@ -38,6 +38,14 @@ const revisions: Partial<Record<string, Revision>> = {
 
 export const updates = [
   {
+    date: "2026-12-23",
+    title: "휴대폰에서도 지역을 한 번에 선택할 수 있어요",
+    changes: [
+      { kind: "수정", text: "챔피언 목록에 모든 지역 버튼이 한눈에 보여요. 선택한 지역을 다시 누르면 지역 필터가 풀려요." },
+    ],
+    links: [{ href: "/", label: "챔피언 목록" }],
+  },
+  {
     date: "2026-12-21",
     title: "영어 공략을 추가하고 추천 유물을 게임 화면처럼 배치했어요",
     changes: [

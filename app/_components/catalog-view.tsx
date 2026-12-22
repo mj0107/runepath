@@ -1,11 +1,10 @@
 "use client";
-import { regionName, localPath } from "@/app/ui";
+import { localPath, regionName } from "@/app/ui";
 import { useUi } from "@/app/_components/locale";
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
-  regionIcons,
   buildCatalogUrl,
   currentPatch,
   defaultCatalogFilters,
@@ -100,50 +99,16 @@ function CatalogContent({
               sort={filters.sort}
               sortLabels={en ? englishSortLabels : sortLabels}
               onSort={(sort) => onUpdate({ sort })}
-            >
-              <div className="relative min-w-0 flex-[1.5] sm:hidden">
-                <select
-                  aria-label={t("regionFilter")}
-                  value={filters.region}
-                  onChange={(e) => onUpdate({ region: e.target.value })}
-                  className="min-h-11 w-full appearance-none rounded-[2px] border border-edge bg-[#08101acc] py-2 ps-3 pe-8 text-base font-semibold text-[#f5efe2] transition-colors hover:border-highlight focus:border-highlight"
-                >
-                  <option value="" className="bg-[#0b1420] text-[#f5efe2]">
-                    {t("allRegions")}
-                  </option>
-                  {Object.keys(regionIcons).map((name) => (
-                    <option
-                      key={name}
-                      value={name}
-                      className="bg-[#0b1420] text-[#f5efe2]"
-                    >
-                      {en ? regionName(name) : name}
-                    </option>
-                  ))}
-                </select>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ornament"
-                >
-                  <path
-                    d="m4 6 4 4 4-4"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
+            />
+            <div className="mt-3 sm:mt-4">
+              <div className="mb-2 flex items-center justify-between gap-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm">
+                <p id="filter-region-label">{t("region")}</p>
+                {filters.region ? (
+                  <span className="text-accent sm:hidden">
+                    {en ? regionName(filters.region) : filters.region}
+                  </span>
+                ) : null}
               </div>
-            </CatalogControls>
-            <div className="mt-4 hidden sm:block">
-              <p
-                id="filter-region-label"
-                className="mb-2 text-[0.8125rem] font-semibold text-ornament desktop:text-sm"
-              >
-                {t("region")}
-              </p>
               <RegionFilter
                 region={filters.region}
                 onChange={(region) => onUpdate({ region })}
