@@ -49,7 +49,7 @@
     "When several Ephemeral allies attack together, their Power is immediately increased, allowing them to deal significant damage even in tight windows.",
     "Each round, refills spell mana, allowing you to use mana generously for units and landmarks while casting counter-spells like Quicksand."
   ],
-  "powersNote": "Buried Sun Disc already occupies a slot. Stacking powers that automatically summon Poros or other units can leave no room for Sand Soldiers.",
+  "powersNote": "Buried Sun Disc already takes up a board slot. Taking both Lil' Buddies and Vanguard Lookout can leave too little room for Sand Soldiers.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [
     [
@@ -89,5 +89,5 @@
       "Studded Leather\n+1|+1"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.2"
 }
