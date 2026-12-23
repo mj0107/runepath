@@ -41,7 +41,7 @@
     "Reduces the cost of each Astral Diffusion by 1 so you can start scaling with healing and Flourish earlier.",
     "Fully heals allies that survive at 1 Health, maximizing your Flourish buffs without losing units."
   ],
-  "powersNote": "Avoid effects that kill all damaged units at Round End. Soraka needs wounded allies to survive long enough to heal them.",
+  "powersNote": "Avoid Mercy Killings. It kills all damaged units at Round End, so Soraka can lose wounded allies before she can heal them.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [
     [
@@ -81,5 +81,5 @@
       "Ardent Censer\nGrant the top ally in your deck +3|+3."
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
