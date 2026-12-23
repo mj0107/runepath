@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "덱을 키운 다음 설인을 뽑으세요",
       intro:
@@ -61,6 +61,9 @@ export default edition(
       pickPower("P0062", "누누와 윌럼프의 하루살이 복사본을 함께 소환해 덱 강화와 눈덩이 전개를 빠르게 굴립니다."),
       pickPower("P0056", "강화된 눈덩이나 설인을 뽑은 라운드에 바로 가볍게 내려 전개 속도를 끌어올립니다."),
       pickPower("P0111", "매 라운드 주문 마나를 회복해 눈덩이 팡팡팡 같은 저비용 주문을 부담 없이 사용할 수 있습니다."),
+    ],
+    tooltipPowers: [
+      { id: "P0048", ...powerGlossary.P0048 },
     ],
     powersNote: "유닛을 내며 덱을 키워야 하므로, 유닛 비용이 늘어나는 진보의 대가는 피하는 편이 좋습니다.",
     powerRefs: [sources.riotPowers],

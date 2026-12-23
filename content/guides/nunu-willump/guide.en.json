@@ -41,7 +41,7 @@
     "Discount drawn Snowballs and Yetis so you can play them cheaply on the same round you draw them.",
     "You can recover spell mana in each round and use low-cost spells like Snowball Barrage more easily."
   ],
-  "powersNote": "Avoid modifiers that raise unit costs. You need to keep playing units to buff your deck.",
+  "powersNote": "Avoid The Price of Progress. It makes units cost 1 more, so it’s harder to keep playing units to buff your deck.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [
     [
@@ -81,5 +81,5 @@
       "Charging Sigil I\n+1 damage"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
