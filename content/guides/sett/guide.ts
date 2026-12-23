@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "동전으로 마나 소비를 이어 가세요",
       intro:
@@ -56,6 +56,10 @@ export default edition(
       pickPower("P0067", "시작 마나 보석이 늘어 초반 전개와 마나 6 조건 달성이 빨라집니다."),
       pickPower("P0111", "매 라운드 주문 마나를 회복해 동전과 함께 마나 6·12 소비를 이어 줍니다.", true),
       pickPower("P0084", "생성된 카드 비용을 1 줄여 동전이나 대미 장식을 부담 없이 사용할 수 있습니다."),
+    ],
+    tooltipPowers: [
+      { id: "P0113", ...powerGlossary.P0113 },
+      { id: "P0041", ...powerGlossary.P0041 },
     ],
     powersNote:
       "주문술사나 자연의 마법처럼 주문 비용을 줄이는 능력은 한 라운드에 소모하는 마나도 함께 줄여 마나 6·12 조건 달성이 늦어질 수 있으니 주의하세요.",
