@@ -42,8 +42,7 @@
     "All spells and skill damage increase by 2, making it much easier to break enemy blockers with Annie's attack skills and low-cost damage spells.",
     "Fill up spell mana in each round to deploy cheap units alongside Guile and damage spells.",
     "It is good to clear high-Health blockers at once by raising the damage from small skills or Blade's Edge to at least 4.",
-    "It is good to continuously meet the level-up conditions because you can reuse the core damage spells or low-cost spells you played just before in the next round.",
-    "Annie, who often uses low-cost spells, provides stable replenishment of Nexus Health throughout the adventure."
+    "It is good to continuously meet the level-up conditions because you can reuse the core damage spells or low-cost spells you played just before in the next round."
   ],
   "powersNote": "Avoid effects that replace spell and Skill damage. Keep a slot free in hand for the Fleeting spell you create each round.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
@@ -85,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.4"
 }
