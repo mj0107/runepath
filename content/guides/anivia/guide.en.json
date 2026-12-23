@@ -37,7 +37,6 @@
     "Anivia's attack skill and elemental spell damage increase by 2. When dealing with a 6★ enemy whose Power has been reduced to 0 from 6★ Crystallize, the increased damage is doubled.",
     "From the start of the game, one mana gem increases, and you can advance the summoning and awakening time of Anivia by one round.",
     "Frostbites the strongest enemy each round, buying time for Eggnivia to hatch. It also reliably meets the double damage condition of 6★.",
-    "Every time you use the elemental spell, you recover 2 Nexus health, so you can steadily recover the lost health while collecting mana.",
     "You can use the key Elemental spell you just used once more in the next round to continue securing mana gems and clearing the board without additional draws."
   ],
   "powersNote": "Anivia and her Elemental spells are expensive. Prioritize extra mana gems, spell mana refills, spell discounts and Frostbite over raw Power.",
@@ -80,5 +79,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

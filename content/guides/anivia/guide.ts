@@ -48,10 +48,6 @@ export const powers: readonly PowerPick[] = [
     "매 라운드 최강인 적을 동상에 걸리게 해 얼음불사조 알이 깨어날 시간을 벌어 줍니다. 6성의 두 배 피해 조건도 안정적으로 채웁니다.",
   ),
   pickPower(
-    "P0324",
-    "원소 주문을 쓸 때마다 넥서스 체력을 2 회복하므로 마나를 모으는 동안 잃은 체력을 꾸준히 복구할 수 있습니다.",
-  ),
-  pickPower(
     "P0223",
     "직전에 쓴 핵심 원소 주문을 다음 라운드에 한 번 더 사용해 추가 드로우 없이도 마나 보석 확보와 필드 정리를 이어 갈 수 있습니다.",
   ),
@@ -62,7 +58,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "원소 주문으로 각성을 앞당기세요",
       intro:
