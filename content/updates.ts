@@ -101,6 +101,27 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "아우렐리온 솔의 첫 손패와 추천 유물 조합을 다듬었어요",
+          en: "Updated Aurelion Sol’s mulligan and relic builds",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "첫 손패에서 챔피언과 무한 목도를 우선 남기도록 추천하고 유물 조합을 서사급과 희귀급으로 나눴어요.",
+              en: "The guide now recommends keeping champions and Behold the Infinite and groups relic builds by rarity.",
+            },
+          },
+        ],
+        links: [
+          {
+            href: "/champions/aurelion-sol",
+            label: { ko: "아우렐리온 솔 공략", en: "Aurelion Sol guide" },
+          },
+        ],
+      },
+      {
+        title: {
           ko: "스웨인 6성의 효과와 투자 순서를 정리했어요",
           en: "Clarified Swain’s 6-star effect and upgrade order",
         },
