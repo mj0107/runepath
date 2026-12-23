@@ -1,4 +1,5 @@
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Cinzel, IBM_Plex_Sans_KR } from "next/font/google";
 
 import "@/app/globals.css";
@@ -38,6 +39,7 @@ export default function RootLayout({
           {children}
         </LocaleProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
