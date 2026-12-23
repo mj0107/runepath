@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "태세 전환을 쓸 대상을 먼저 정하세요",
       intro:
@@ -82,6 +82,10 @@ export default edition(
         "P0386",
         "태세 전환으로 아군을 지정할 때마다 보호막이 붙어 3성 효과의 적 타격까지 안전하게 주고받을 수 있습니다.",
       ),
+    ],
+    tooltipPowers: [
+      { id: "P0485", ...powerGlossary.P0485 },
+      { id: "P0874", ...powerGlossary.P0874 },
     ],
     powersNote:
       "생성 카드 비용을 늘리는 뜻밖의 탄생 같은 변형 규칙이나 아군을 동상에 걸리게 하는 불안감은 태세 전환 운영을 크게 방해합니다.",
