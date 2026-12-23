@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -95,10 +95,6 @@ export default edition(
       pickPower(
         "P0223",
         "직전에 쓴 핵심 피해 주문이나 저비용 주문을 다음 라운드에 다시 쓸 수 있어 레벨 업 조건을 꾸준히 채우기 좋습니다.",
-      ),
-      pickPower(
-        "P0324",
-        "저비용 주문을 자주 쓰는 애니 운영에서 모험 내내 넥서스 체력을 안정적으로 보충해 줍니다.",
       ),
     ],
     powersNote:
