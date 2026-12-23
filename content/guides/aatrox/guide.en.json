@@ -48,10 +48,9 @@
     "All allies equipped with the equipment gain +2|+2, greatly stabilizing field endurance until early game combat and World Ender battle.",
     "Every time you summon an ally with 5+ Power with equipment or stat buffs, you immediately strike the enemy and get the effect of board control and cost reduction at the same time.",
     "Recover spell mana in each round to ensure ample mana for early game spells and World Ender usage.",
-    "Darkin units with Overwhelm pierce through the opponent's low-cost defense units and directly damage the enemy Nexus.",
-    "At Game Start, you get a random Equipment discounted by 2, making it easy to equip an ally and start striking from Round 1."
+    "Darkin units with Overwhelm pierce through the opponent's low-cost defense units and directly damage the enemy Nexus."
   ],
-  "powersNote": "Extra Equipment can clog your opening hand if you don't have enough cheap units to carry it. If you already use The Beast Within, give Crush a lower priority.",
+  "powersNote": "With Corrupted Weapon at 2 stars, you start with two pieces of Darkin Equipment. If you’re short on cheap units, skip Overprepared so the extra Equipment doesn’t clog your hand. If you already use The Beast Within, give Crush a lower priority.",
   "acquisition": "Reddit players suggested the Starforged Gauntlets build. The other two builds are adapted from RuneterraRelics.",
   "bonus": [
     [
@@ -91,5 +90,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

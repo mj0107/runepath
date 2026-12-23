@@ -54,14 +54,10 @@ export const powers: readonly PowerPick[] = [
     "P0071",
     "압도가 붙은 다르킨 유닛들이 상대의 저비용 방어 유닛을 뚫고 적 넥서스에 직접 피해를 밀어넣습니다.",
   ),
-  pickPower(
-    "P0220",
-    "게임 시작 시 비용이 2 줄어든 무작위 장비를 받아 첫 라운드부터 아군에게 장착하고 타격을 시작하기 쉽습니다.",
-  ),
 ];
 
 export const powersNote =
-  "장비를 장착할 저비용 유닛이 부족한 상태에서 장비만 늘리는 능력을 고르면 초반 손패가 말릴 수 있습니다. 이미 내면의 야수 유물을 쓰는 조합이라면 압도를 주는 파괴의 우선도는 낮습니다.";
+  "2성 타락한 무기를 해금하면 게임 시작 시 다르킨 장비 두 장을 받습니다. 저비용 유닛이 부족할 때 과도한 준비까지 고르면 손에 장비만 쌓이기 쉬우니 피하세요. 이미 내면의 야수 유물을 쓰는 조합이라면 압도를 주는 파괴의 우선도는 낮습니다.";
 
 export const references = {
   powers: ["riotPowers"],
@@ -69,9 +65,10 @@ export const references = {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     powers,
     powersNote,
+    tooltipPowers: [{ id: "P0220", ...powerGlossary.P0220 }],
     powerRefs: [sources.riotPowers],
     overview: {
       headline: "장비를 든 아군으로 먼저 타격하세요",
