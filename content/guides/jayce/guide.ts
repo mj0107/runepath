@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "6마나 주문 뒤에 유닛을 내세요",
       intro:
@@ -63,6 +63,10 @@ export default edition(
       pickPower("P0024", "라운드 첫 주문 비용만큼 마나를 회복해 6비용 주문 뒤 바로 유닛을 전개하기 좋습니다."),
       pickPower("P0026", "라운드 첫 주문 사용 시 주문 마나를 회복해 다음 6비용 이상 주문을 준비할 수 있습니다."),
       pickPower("P0599", "사용한 주문의 일회용 복사본을 생성해 6비용 이상 주문을 반복 활용하기 좋습니다."),
+    ],
+    tooltipPowers: [
+      { id: "P0113", ...powerGlossary.P0113 },
+      { id: "P0234", ...powerGlossary.P0234 },
     ],
     powersNote: "주문술사나 헬리아의 잔재처럼 주문 비용을 1 줄이는 능력은 6비용 주문을 5비용으로 만들어 제이스의 레벨 업과 6비용 이상 주문 시너지가 발동하지 않으므로 피하세요.",
     powerRefs: [sources.riotPowers],
