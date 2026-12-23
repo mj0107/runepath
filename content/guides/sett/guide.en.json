@@ -38,7 +38,7 @@
     "Refill spell mana each round to smoothly hit your 6- and 12-mana thresholds with Coins.",
     "Reduces the cost of created cards by 1 so you can play Coins and Show Stoppers more easily."
   ],
-  "powersNote": "Spell discounts such as Spellslinger reduce the mana you spend each round. They can delay your 6- and 12-mana triggers.",
+  "powersNote": "Spellslinger discounts spells, and Natural Magic discounts all cards. Both can make it harder to spend 6 or 12 mana in a round.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [
     [
@@ -78,5 +78,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
