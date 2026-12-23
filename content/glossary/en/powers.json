@@ -1004,11 +1004,6 @@
     "effect": "When you slay a unit, summon 2 Sigil of the Storm.",
     "rarity": "Epic"
   },
-  "P0324": {
-    "name": "Urumi Shield",
-    "effect": "When you play a spell, heal your Nexus 1. If it was elemental, heal it 2 instead.",
-    "rarity": "Common"
-  },
   "P0325": {
     "name": "Mystic Meditation",
     "effect": "Round Start: Reduce the cost of spells in hand by 1.",
