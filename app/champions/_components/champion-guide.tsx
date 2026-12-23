@@ -202,6 +202,7 @@ export function ChampionGuide({
       aliases={profile.aliases}
       powers={sky.powers}
       recommendedPowers={powers}
+      tooltipPowers={guide.tooltipPowers}
     >
       <StructuredData
         path={`/champions/${profile.slug}`}

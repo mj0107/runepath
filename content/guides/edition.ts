@@ -29,6 +29,7 @@ type Editorial = {
   builds: readonly Recommendation[];
   acquisition?: string;
   powers?: Guide["powers"];
+  tooltipPowers?: Guide["tooltipPowers"];
   powersNote?: Guide["powersNote"];
   powerRefs?: readonly Reference[];
 };

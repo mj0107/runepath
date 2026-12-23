@@ -11,7 +11,7 @@ import {
 } from "react";
 import { GuideText as SharedText } from "@/app/_components/guide-text";
 import { createGlossary } from "@/content/glossary";
-import type { PowerPick, Profile, Sky } from "@/content/guides/types";
+import type { Guide, PowerPick, Profile, Sky } from "@/content/guides/types";
 
 const Dictionary = createContext<
   | {
@@ -29,15 +29,17 @@ export function GuideProvider({
   aliases,
   powers,
   recommendedPowers,
+  tooltipPowers,
 }: Pick<Profile, "cards" | "aliases"> & {
   powers: Sky["powers"];
+  tooltipPowers?: Guide["tooltipPowers"];
   recommendedPowers?: readonly PowerPick[];
   children: ReactNode;
 }) {
   const { en } = useUi();
   const glossary = useMemo(
-    () => createGlossary(cards, aliases, powers, en, recommendedPowers),
-    [cards, aliases, powers, en, recommendedPowers],
+    () => createGlossary(cards, aliases, powers, en, recommendedPowers, tooltipPowers),
+    [cards, aliases, powers, en, recommendedPowers, tooltipPowers],
   );
   const [selected, select] = useState(0);
   const value = useMemo(
