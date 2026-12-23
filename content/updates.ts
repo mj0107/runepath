@@ -49,6 +49,20 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     date: "2026-12-24",
     sections: [
       {
+        title: "스웨인 6성의 효과와 투자 순서를 정리했어요",
+        changes: [
+          { kind: "수정", text: "스웨인을 3성까지 키운 뒤 6성을 추천하는 이유를 설명했어요." },
+        ],
+        links: [{ href: "/champions/swain", label: "스웨인 공략" }],
+      },
+      {
+        title: "추천 능력에서 우루미 방패를 뺐어요",
+        changes: [
+          { kind: "삭제", text: "6.5 패치에서 사라진 우루미 방패를 스웨인, 아크샨, 애니, 애니비아 공략에서 뺐어요." },
+        ],
+        links: [],
+      },
+      {
         title: "주의사항에서도 능력 효과를 확인할 수 있어요",
         changes: [
           { kind: "추가", text: "아트록스와 아지르 등 챔피언 9명의 공략에서 주의사항에 나온 능력 이름에 마우스를 올리거나 누르면 효과가 표시돼요." },
