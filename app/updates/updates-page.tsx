@@ -1,8 +1,7 @@
 import { ChampionChanges } from "@/app/updates/champion-changes";
 import { ui } from "@/app/translations";
 import Link from "next/link";
-import { updates as korean } from "@/content/updates";
-import { englishUpdates } from "@/content/updates.en";
+import { updates } from "@/content/updates";
 import { SiteFooter } from "@/app/_components/site-footer";
 import { SiteHeader } from "@/app/_components/site-header";
 
@@ -10,7 +9,7 @@ const changeOrder = ["추가", "수정", "삭제"];
 
 export default function UpdatesPage({ en = false }: { en?: boolean }) {
   const t = ui(en);
-  const updates = en ? englishUpdates : korean;
+  const lang = en ? "en" : "ko";
   return (
     <div className="catalog-shell">
       <a
@@ -48,9 +47,9 @@ export default function UpdatesPage({ en = false }: { en?: boolean }) {
                 </time>
                 <div className="mt-2 space-y-8">
                   {sections.map(({ title, changes, links, champions }) => (
-                    <section key={title}>
+                    <section key={title[lang]}>
                       <h2 className="text-xl leading-snug font-bold text-parchment sm:text-2xl">
-                        {title}
+                        {title[lang]}
                       </h2>
                       <ul className="mt-3 space-y-2 leading-7 text-copy">
                         {changes
@@ -58,7 +57,7 @@ export default function UpdatesPage({ en = false }: { en?: boolean }) {
                           .sort((a, b) => changeOrder.indexOf(a.kind) - changeOrder.indexOf(b.kind))
                           .map(({ kind, text }, index, sorted) => (
                             <li
-                              key={text}
+                              key={text[lang]}
                               className={index > 0 && sorted[index - 1].kind !== kind
                                 ? "flex gap-3 pt-2"
                                 : "flex gap-3"}
@@ -80,20 +79,28 @@ export default function UpdatesPage({ en = false }: { en?: boolean }) {
                                       : "Removed"
                                   : kind}
                               </strong>
-                              <span className="min-w-0 flex-1">{text}</span>
+                              <span className="min-w-0 flex-1">{text[lang]}</span>
                             </li>
                           ))}
                       </ul>
-                      {champions && <ChampionChanges rows={champions} />}
+                      {champions && (
+                        <ChampionChanges
+                          rows={champions.map(({ slug, revision, [lang]: loc }) => ({
+                            slug,
+                            ...loc,
+                            revision: revision?.[lang],
+                          }))}
+                        />
+                      )}
                       {links.length > 0 && (
                         <div className="mt-4 flex flex-wrap gap-2">
                           {links.map(({ href, label }) => (
                             <Link
                               key={href}
-                              href={href}
+                              href={en ? (href === "/" ? "/en" : `/en${href}`) : href}
                               className="game-button inline-flex min-h-11 items-center gap-2 px-4 text-sm font-semibold text-accent"
                             >
-                              {label} <span aria-hidden="true">→</span>
+                              {label[lang]} <span aria-hidden="true">→</span>
                             </Link>
                           ))}
                         </div>

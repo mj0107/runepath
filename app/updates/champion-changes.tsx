@@ -3,13 +3,9 @@ import { useUi } from "@/app/_components/locale";
 
 import Link from "next/link";
 import { useState } from "react";
-import type { updates } from "@/content/updates";
+import type { ChampionChangeRow } from "@/content/updates";
 
-type Rows = NonNullable<
-  (typeof updates)[number]["sections"][number]["champions"]
->;
-
-export function ChampionChanges({ rows }: { rows: Rows }) {
+export function ChampionChanges({ rows }: { rows: ChampionChangeRow[] }) {
   const { en, t } = useUi();
   const [query, setQuery] = useState("");
   const [expanded, setExpanded] = useState(false);
