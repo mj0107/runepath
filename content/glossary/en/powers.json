@@ -184,9 +184,24 @@
     "effect": "Round Start: Stun the strongest enemy.",
     "rarity": "Epic"
   },
+  "P0040": {
+    "name": "Petricite's Presence",
+    "effect": "ALL spells cost 6.",
+    "rarity": "Epic"
+  },
   "P0041": {
     "name": "Natural Magic",
     "effect": "ALL cards cost 2 less.",
+    "rarity": "Epic"
+  },
+  "P0044": {
+    "name": "Mercy Killings",
+    "effect": "Round End: Kill ALL damaged units.",
+    "rarity": "Epic"
+  },
+  "P0048": {
+    "name": "The Price of Progress",
+    "effect": "Your spells cost 2 less. Your units cost 1 more.",
     "rarity": "Epic"
   },
   "P0053": {
