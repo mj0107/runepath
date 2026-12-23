@@ -24,7 +24,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "모래 병사가 나올 자리를 남기세요",
       intro:
@@ -105,6 +105,10 @@ export default edition(
         "P0111",
         "매 라운드 주문 마나가 차올라 모래늪 같은 대응 주문을 쓰면서도 유닛과 명소에 마나를 아낌없이 쓸 수 있습니다.",
       ),
+    ],
+    tooltipPowers: [
+      { id: "P0109", ...powerGlossary.P0109 },
+      { id: "P0100", ...powerGlossary.P0100 },
     ],
     powersNote:
       "매몰된 태양 원판이 전장 한 칸을 차지하므로 포로나 유닛을 계속 자동 소환하는 능력(예: 작은 친구들, 선봉대 감시병)을 겹쳐 고르면 전장이 꽉 차서 아지르가 소환할 모래 병사 자리가 막힙니다.",
