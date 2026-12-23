@@ -31,7 +31,8 @@ export function GuideText({
           (matched?.kind === "recommendedPower" &&
             excludePower === matched.name) ||
           (((!preferKeywords && matched?.kind === "keyword") ||
-            matched?.kind === "recommendedPower") &&
+            matched?.kind === "recommendedPower" ||
+            matched?.kind === "tooltipPower") &&
             isIgnoredMatch(parts, i))
             ? undefined
             : matched;

@@ -75,6 +75,7 @@ export type Guide = {
   acquisition: string;
   acquisitionTitle?: string;
   powers?: readonly PowerPick[];
+  tooltipPowers?: readonly Pick<PowerPick, "id" | "name" | "effect">[];
   powersNote?: string;
 };
 export type Sky = ReturnType<typeof constellation>;

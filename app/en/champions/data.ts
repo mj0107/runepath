@@ -102,6 +102,7 @@ export async function loadGuide(slug: string) {
     acquisitionTitle:
       slug === "fiddlesticks" ? "Alternative relics" : "Relic build sources",
     powersNote: copy.powersNote,
+    tooltipPowers: guide.tooltipPowers?.map(({ id }) => ({ id, ...powerData[id] })),
     powers: guide.powers?.map((p, i) => ({
       ...p,
       name: powerData[p.id].name,

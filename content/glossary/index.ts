@@ -11,11 +11,11 @@ export type Entry = { name: string; description: string } & (
   | { kind: "item" | "card"; src: string }
   | { kind: "relic"; id: string; src: string }
   | { kind: "power"; index: number; star: number; src: string }
-  | { kind: "recommendedPower"; id: string; src: string }
+  | { kind: "recommendedPower" | "tooltipPower"; id: string; src: string }
 );
 type Cards = Record<string, { id?: string; description: string }>;
 type Power = readonly [id: string, name: string, effect: string];
-type RecommendedPower = {
+type GuidePower = {
   readonly id: string;
   readonly name: string;
   readonly effect: string;
@@ -143,10 +143,20 @@ export function createGlossary(
   aliases: Record<string, string> = {},
   powers: readonly Power[] = [],
   english = false,
-  recommendedPowers: readonly RecommendedPower[] = [],
+  recommendedPowers: readonly GuidePower[] = [],
+  tooltipPowers: readonly GuidePower[] = [],
 ) {
   const entries = new Map<string, Entry>();
   // 추천 능력과 별자리 능력은 먼저 넣어 이름이 겹치는 키워드·아이템·유물·카드가 우선하도록 한다.
+  for (const { id, name, effect } of tooltipPowers) {
+    entries.set(name, {
+      kind: "tooltipPower",
+      id,
+      name,
+      description: effect,
+      src: "/lor/powers/" + id + ".webp",
+    });
+  }
   for (const { id, name, effect } of recommendedPowers) {
     entries.set(name, {
       kind: "recommendedPower",
