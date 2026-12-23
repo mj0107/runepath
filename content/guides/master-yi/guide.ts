@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "강화 주문을 공격 직전까지 아끼세요",
       intro:
@@ -83,6 +83,10 @@ export default edition(
         "P0212",
         "아군에게 단일 대상 주문을 쓸 때 가장 강한 아군에게도 똑같이 적용돼 마스터 이의 화력을 두 배로 키우기 좋습니다.",
       ),
+    ],
+    tooltipPowers: [
+      { id: "P0040", ...powerGlossary.P0040 },
+      { id: "P0485", ...powerGlossary.P0485 },
     ],
     powersNote:
       "일회용 주문만 잔뜩 늘리면 양면의 규율 생성 조건(일회용이 아닌 주문)을 채우기 어려워집니다. 페트리사이트의 존재감처럼 주문 비용을 고정하는 능력이나 뜻밖의 탄생처럼 생성 카드 비용을 올리는 능력은 피하세요.",
