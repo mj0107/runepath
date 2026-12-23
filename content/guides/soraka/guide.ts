@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "다친 아군을 살려 두세요",
       intro:
@@ -78,6 +78,9 @@ export default edition(
         "P0935",
         "체력 1로 버틴 아군을 완전히 회복시켜 아군을 잃지 않고 번영 능력치 증가를 크게 챙길 수 있습니다.",
       ),
+    ],
+    tooltipPowers: [
+      { id: "P0044", ...powerGlossary.P0044 },
     ],
     powersNote:
       "자비로운 처치는 라운드 종료에 피해를 입은 모든 유닛을 처치합니다. 아군을 다친 채로 살려 두고 회복해야 하는 소라카의 운영과 맞지 않으므로 피하세요.",
