@@ -32,8 +32,8 @@
       "Even with Riptide Battery and Packed Powder, you still need 3 mana after the cost reduction. If you can already summon Swain for 1 mana using two cost-reducing relics, your first summon turn stays the same."
     ],
     [
-      "6★ when dealing with a large number of enemies",
-      "A single-target spell can clear other enemies too. Against a solo enemy there are no extra targets, so the impact is smaller."
+      "Aim for 6★ after 3★",
+      "When a spell or Skill damages one enemy, every other enemy takes the same damage. This includes the bonus damage from 3★, so even a cheap spell can clear several enemies at once."
     ]
   ],
   "builds": [
@@ -59,7 +59,6 @@
   "notes": [
     "Death's Hand hits both the unit and the Nexus harder, helping Swain reach his non-combat damage requirement sooner.",
     "You can continue non-combat damage and Nexus pressure with that low-cost dagger in every round. Swain's star power damage increase and level up, as well as the stun link in the back row, can be easily activated every turn.",
-    "Keeps your Nexus healthy in a spell-heavy Swain deck that chains low-cost spells. The more spells you play, the more healing adds up.",
     "Lets you reuse key burn spells like Death's Hand or Enraged Firespitter on the next round for steady non-combat damage without extra draws.",
     "The cost of new spells gained from Death's Hand and adventures has decreased, allowing you to use multiple copies in a row in one round. Especially at 3★, it's good to use the additional damage 3 times per round to the end.",
     "Since spell mana is filled up in each round, it is easy to manage early game unit development and control spells at the same time. Even in combinations that summon Swain in the first round, mana reserves will increase significantly.",
@@ -106,5 +105,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.3"
+  "sourceVersion": "1.2.4"
 }

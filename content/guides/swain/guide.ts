@@ -3,9 +3,9 @@ import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.2.3",
+  version: "1.2.4",
   patch: "7.12",
-  reviewedAt: "2026-12-23",
+  reviewedAt: "2026-12-24",
 };
 export const references = {
   overview: ["dcinsideNoxus", "riotSet2", "riotPowers"],
@@ -68,8 +68,8 @@ export const growth = [
     "역조 포대와 장전된 화약을 쓰면 비용을 줄인 뒤에도 마나 3이 필요합니다. 비용 감소 유물 두 개로 이미 마나 1에 소환한다면 첫 소환 시점은 같습니다.",
   ],
   [
-    "6성은 다수의 적을 상대할 때",
-    "단일 대상 주문 한 장으로 다른 적까지 정리할 수 있습니다. 적이 하나뿐이면 추가로 맞을 유닛이 없어 효과가 작습니다.",
+    "3성 이후 목표는 6성",
+    "주문이나 스킬로 적 하나에게 피해를 주면 다른 모든 적도 같은 피해를 받습니다. 3성의 추가 피해도 함께 들어가므로 저비용 주문 한 장으로도 적 여럿을 정리할 수 있습니다.",
   ],
 ];
 export const acquisition =
@@ -121,10 +121,6 @@ export const powers: readonly PowerPick[] = [
     "P0104",
     "매 라운드 저비용 단검으로 비전투 피해와 넥서스 압박을 이어 갈 수 있습니다. 스웨인의 별의 힘 피해 증가와 레벨 업, 뒷줄 기절 연계를 매 턴 쉽게 발동합니다.",
     true,
-  ),
-  pickPower(
-    "P0324",
-    "저비용 주문을 연달아 쓰는 스웨인 운영에서 모험 중 넥서스 체력을 안정적으로 유지해 줍니다. 주문 비중이 높을수록 누적 회복량이 큽니다.",
   ),
   pickPower(
     "P0223",
