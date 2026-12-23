@@ -13,6 +13,19 @@ const championNames = Object.fromEntries(
   Object.entries(names).map(([id, name]) => [publishedGuides[id], name]),
 );
 const notes: Record<string, [string, string[]][]> = {
+  "2026-12-24": [
+    [
+      "Power tooltips in caution notes",
+      [
+        "Hover over or tap a power name in the caution notes to see its effect in nine guides, including Aatrox and Azir.",
+        "Added missing power names to five English guides.",
+      ],
+    ],
+    [
+      "Removed Overprepared from Aatrox’s recommended powers",
+      ["At 2 stars, Aatrox starts with two pieces of Darkin Equipment. The guide now explains why to skip Overprepared when you’re short on cheap units."],
+    ],
+  ],
   "2026-12-23": [
     [
       "Added a Starforged Gauntlets build to the Aatrox guide",

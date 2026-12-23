@@ -46,6 +46,26 @@ const revisions: Partial<Record<string, Revision>> = {
 
 export const updates: { date: string; sections: UpdateSection[] }[] = [
   {
+    date: "2026-12-24",
+    sections: [
+      {
+        title: "주의사항에서도 능력 효과를 확인할 수 있어요",
+        changes: [
+          { kind: "추가", text: "아트록스와 아지르 등 챔피언 9명의 공략에서 주의사항에 나온 능력 이름에 마우스를 올리거나 누르면 효과가 표시돼요." },
+          { kind: "수정", text: "영어 공략 5개에서 설명만 있던 능력에 이름을 덧붙였어요." },
+        ],
+        links: [{ href: "/champions/azir", label: "아지르 공략" }],
+      },
+      {
+        title: "아트록스 추천 능력에서 과도한 준비를 뺐어요",
+        changes: [
+          { kind: "수정", text: "2성부터는 다르킨 장비 두 장을 받고 시작해요. 저비용 유닛이 부족할 때 과도한 준비를 피해야 하는 이유를 주의사항에 적었어요." },
+        ],
+        links: [{ href: "/champions/aatrox", label: "아트록스 공략" }],
+      },
+    ],
+  },
+  {
     date: "2026-12-23",
     sections: [
       {
