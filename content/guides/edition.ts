@@ -10,6 +10,7 @@ type PowerId = keyof typeof powers;
 type Recommendation = {
   slots: Slots;
   stage?: Build["stage"];
+  communitySources?: readonly Reference[];
   alternateSource?: { anchor: string; star: number };
   choices?: Build["choices"];
   rune?: { id: PowerId; required?: boolean };
@@ -49,6 +50,7 @@ export function edition(
     ? [refs.regional, refs.relicGuide]
     : [refs.relicGuide];
   const anchors = Object.keys(refs.relicGuide.builds);
+  let relicGuideIndex = 0;
   const hasRune = content.builds.some((build) => build.rune);
   return {
     ...content,
@@ -63,10 +65,11 @@ export function edition(
       ],
       ...(content.powerRefs && { powers: content.powerRefs }),
     },
-    builds: content.builds.map(({ alternateSource, ...build }, index) => {
+    builds: content.builds.map(({ communitySources, alternateSource, ...build }, index) => {
+      const anchor = communitySources ? "" : anchors[relicGuideIndex++];
       const starCondition =
         build.condition.replace("유물 슬롯 3개", "").replace(/ ?\/ $/, "") ||
-        (/(?:^|-)3-star(?:-|$)/.test(anchors[index]) ? "3성" : "");
+        (/(?:^|-)3-star(?:-|$)/.test(anchor) ? "3성" : "");
       return {
         ...build,
         rune: build.rune
@@ -81,8 +84,8 @@ export function edition(
         condition: /^\d+성$/.test(starCondition)
           ? starCondition + " 기준"
           : starCondition,
-        sources: [
-          anchors[index],
+        sources: communitySources ?? [
+          anchor,
           ...(alternateSource ? [alternateSource.anchor] : []),
         ].map((anchor) => ({
           title: alternateSource

@@ -69,7 +69,7 @@ export const references = {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
     powers,
     powersNote,
     powerRefs: [sources.riotPowers],
@@ -99,12 +99,24 @@ export default edition(
         "장비를 장착한 아군이 타격할 때마다 손에 있는 무작위 카드 한 장의 비용이 1 대신 2씩 줄어듭니다. 아트록스와 세계의 종결자를 훨씬 일찍 낼 수 있습니다.",
       ],
     ],
+    acquisition: "별벼림 건틀릿 조합은 레딧 이용자들이 추천했고, 나머지 두 조합은 RuneterraRelics를 참고했습니다.",
     builds: [
+      {
+        title: "내면의 야수 / 별벼림 건틀릿",
+        condition: "유물 슬롯 3개",
+        slots: ["R0080", "R0082"],
+        communitySources: [
+          { title: "Reddit / BearSeekSeekLest", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19ugalu3qm6pt/" },
+          { title: "Reddit / YakaryBovine", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19uhcm3kfa741/" },
+        ],
+        choices: [{ pick: 1, options: ["R0147", "R0026"] }],
+        tip: "다르킨의 검이나 빛나는 구를 끼면 아트록스의 체력이 5에서 8로 올라 거대 조건을 충족합니다. 별벼림 건틀릿으로 시작 마나가 늘어나니 첫 라운드부터 아군을 내고 장비를 장착하세요. 둘 다 있다면 다르킨의 검을 추천합니다. 다르킨을 사용하거나 변신시킬 때마다 그 다르킨이 가장 약한 적을 타격합니다.",
+      },
       {
         title: "숨겨진 고서 / 기동대의 명령",
         condition: "유물 슬롯 3개",
         slots: ["R0113", "R0164", "R0080"],
-        tip: "기동대의 명령으로 정찰을 얻어 한 라운드에 두 번 공격하며 타격 횟수를 쌓으세요. 내면의 야수로 아군 전체에 압도가 붙어 상대가 방어해도 남는 피해를 넥서스에 넣기 쉽습니다.",
+        tip: "공격 토큰이 있는 라운드에 기동대의 명령으로 정찰을 얻은 아군만 먼저 공격시키세요. 두 번의 공격에서 장비를 장착한 아군이 타격할 때마다 세계의 종결자 비용이 줄어듭니다. 챔피언을 내면 숨겨진 고서가 주문 마나를 채워 주니 그 마나로 세계의 종결자를 사용하세요.",
       },
       {
         title: "대장군의 대책 / 감시자의 판금",
