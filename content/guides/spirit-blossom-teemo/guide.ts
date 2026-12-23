@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -88,6 +88,9 @@ export default edition(
         "P0114",
         "집중 주문을 한 번 더 사용해 함정 설치와 전개 효율을 크게 끌어올립니다.",
       ),
+    ],
+    tooltipPowers: [
+      { id: "P0485", ...powerGlossary.P0485 },
     ],
     powersNote:
       "함정으로 얻는 일회용 복사본이 손패를 빠르게 채우므로, 생성 카드의 비용이 늘어나게 만드는 효과(뜻밖의 탄생 등)나 불필요하게 손패를 막는 능력은 피하세요.",
