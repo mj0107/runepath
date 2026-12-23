@@ -47,10 +47,6 @@ export const powers: readonly PowerPick[] = [
     "매 턴 처음으로 사용하는 카드를 복사해 아군 대상 주문과 초읽기 진행 효율을 크게 끌어올립니다.",
   ),
   pickPower(
-    "P0324",
-    "저비용 주문을 자주 돌리는 아크샨 운영에서 모험 중 넥서스 체력을 안정적으로 유지해 줍니다.",
-  ),
-  pickPower(
     "P0104",
     "매 라운드 저비용 일회용 주문을 확보해 주문 연계를 돕습니다. 다만 3성 이상에서는 명소 보상을 받을 때 손패가 넘치지 않도록 미리 써 두세요.",
   ),
@@ -61,7 +57,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "타격과 아군 지정 주문을 같은 라운드에 쓰세요",
       intro:

@@ -40,7 +40,6 @@
     "Get a Fleeting copy of your last spell next round. Reuse it to advance Countdowns even if you don't draw another targeting spell.",
     "By Rallying every round, you can strike with Akshan more often. Every time you strike, the Countdown of Warlord's Palace and Warlord's Hoard decreases quickly.",
     "Copy the first card you play each turn to get more value from spells that target allies and advance Countdowns.",
-    "Since Akshan cycles cheap spells frequently, this steadily tops up your Nexus Health throughout the adventure.",
     "Gives you cheap Fleeting spells each round to chain casts. At 3★ or higher, spend them beforehand so your hand doesn't overflow when landmark rewards trigger."
   ],
   "powersNote": "At 3★, Countdown rewards trigger twice. Play cheap cards before the Countdown finishes so you don't lose rewards to a full hand.",
@@ -83,5 +82,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
