@@ -49,6 +49,14 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     date: "2026-12-23",
     sections: [
       {
+        title: "아트록스 공략에 별벼림 건틀릿 조합을 추가했어요",
+        changes: [
+          { kind: "추가", text: "다르킨의 검이 없을 때는 빛나는 구로 바꿔도 시작 마나를 1 더 얻을 수 있어요." },
+          { kind: "수정", text: "숨겨진 고서로 주문 마나를 채워 세계의 종결자를 쓰는 방법을 덧붙였어요." },
+        ],
+        links: [{ href: "/champions/aatrox", label: "아트록스 공략" }],
+      },
+      {
         title: "공략 본문에서도 추천 능력 툴팁을 볼 수 있어요",
         changes: [
           { kind: "추가", text: "본문에 나오는 추천 능력에 마우스를 올리면 효과를 보고 추천 능력 목록으로 바로 이동할 수 있어요." },

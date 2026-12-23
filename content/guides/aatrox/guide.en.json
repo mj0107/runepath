@@ -27,7 +27,14 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Get Scout with Ranger's Command, attack twice per round, and accumulate Strike counts. With The Beast Within, Overwhelm is applied to all allies, making it easy to put the remaining damage into Nexus even if the opponent defends."
+      "tip": "The Darkin Blade and Luminous Orb each raise Aatrox’s Health from 5 to 8, making him Titanic. Use the extra starting mana from Starforged Gauntlets to play and equip an ally on round one. Pick The Darkin Blade if you have it. Whenever you play or transform a Darkin, it strikes the weakest enemy.",
+      "choices": [
+        {}
+      ]
+    },
+    {
+      "condition": "",
+      "tip": "When you start a round with the attack token, attack first with only the ally that gained Scout from Ranger's Command. Each strike by an equipped ally across both attacks reduces the cost of World Ender. Play a champion to refill your spell mana with Hidden Tome and help pay the remaining cost."
     },
     {
       "condition": "",
@@ -45,7 +52,7 @@
     "At Game Start, you get a random Equipment discounted by 2, making it easy to equip an ally and start striking from Round 1."
   ],
   "powersNote": "Extra Equipment can clog your opening hand if you don't have enough cheap units to carry it. If you already use The Beast Within, give Crush a lower priority.",
-  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "acquisition": "Reddit players suggested the Starforged Gauntlets build. The other two builds are adapted from RuneterraRelics.",
   "bonus": [
     [
       "Starting bonus / Regen",
@@ -84,5 +91,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }

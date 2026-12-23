@@ -15,6 +15,13 @@ const championNames = Object.fromEntries(
 const notes: Record<string, [string, string[]][]> = {
   "2026-12-23": [
     [
+      "Added a Starforged Gauntlets build to the Aatrox guide",
+      [
+        "If you don’t have The Darkin Blade, equip Luminous Orb to get the same extra starting mana.",
+        "Explained how to use Hidden Tome to refill spell mana for World Ender.",
+      ],
+    ],
+    [
       "Recommended power tooltips in guide text",
       [
         "Hover recommended powers mentioned in a guide to check their effects and jump straight to the recommended powers section.",
