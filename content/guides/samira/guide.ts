@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "첫 피해 뒤에 비싼 카드를 쓰세요",
       intro:
@@ -45,12 +45,15 @@ export default edition(
       {
         title: "별에게 선택받은 자 / 완성형 마공학 핵",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0058", "R0125", "R0123"],
         tip: "완성형 마공학 핵과 이글거리는 광휘가 만들어 주는 저비용 카드로 사용 횟수를 빠르게 쌓으세요. 별에게 선택받은 자를 장착한 사미라와 다른 아군을 함께 키우기 좋습니다.",
       },
       {
         title: "스웨인의 까마귀 군대 / 장전된 화약",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0104", "R0065", "R0062"],
         tip: "스웨인의 까마귀 군대가 주는 시작 피해로 약탈이 켜지면 장전된 화약 덕분에 첫 라운드부터 사미라를 무료로 낼 수 있습니다. 찾아낸 행운으로 뽑은 0비용 카드를 바로 이어 써서 카드 사용 횟수를 채우세요.",
       },
