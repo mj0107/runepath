@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -78,10 +78,6 @@ export default edition(
       pickPower(
         "P0059",
         "주문을 쓸 때마다 적 넥서스에 피해를 입혀 버섯 확산 룬과 맞물려 독버섯을 빠르게 불립니다.",
-      ),
-      pickPower(
-        "P0104",
-        "매 라운드 일회용 단검을 생성해 넥서스 피해와 주문 발동 횟수를 안정적으로 채워 줍니다.",
       ),
       pickPower(
         "P0325",

@@ -39,7 +39,6 @@
     "Reduces the cost of all spells, making it easier to play trap spells and Fleeting copy spells before your hand fills up.",
     "Plants a Flashbomb Trap in the top 8 cards of the enemy deck whenever you summon an ally or attack, boosting the frequency of trap triggers.",
     "Deals Nexus damage whenever you cast a spell and quickly plants Poison Puffcaps alongside the Puffcap Proliferation rune.",
-    "It generates Fleeting daggers for each round to stabilize Nexus damage and the number of spell activations.",
     "Every time the round starts, reduce the cost of the spell in your hand and smoothly deploy the stolen cards and trap spells.",
     "Using the Slow spell one more time greatly improves the efficiency of trap installation and deployment."
   ],
@@ -107,5 +106,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Yoink! at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.4"
 }

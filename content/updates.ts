@@ -101,6 +101,27 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "영혼의 꽃 티모 추천 능력에서 단검 투척을 뺐어요",
+          en: "We removed Bouncing Blades from Spirit Blossom Teemo’s recommended powers",
+        },
+        changes: [
+          {
+            kind: "삭제",
+            text: {
+              ko: "버섯 확산 룬을 쓰면 단검으로 적 넥서스에 피해를 1 입혀 독버섯 1장을 심을 수 있어요. 하지만 단검은 빼앗은 카드가 아니라서 2성 능력으로 독버섯 3장을 더 심을 수는 없어요. 매번 마나 1을 써야 하고 손에 단검이 남아 있으면 함정으로 얻을 복사본을 놓칠 수도 있어요.",
+              en: "With Puffcap Proliferation, dealing 1 damage to the enemy Nexus with Blade's Edge plants 1 Poison Puffcap. Blade's Edge isn’t a stolen card, so it won’t plant the 3 extra Puffcaps from Teemo’s 2-star power. Each copy costs 1 mana to play and can take up the last slot in your hand when a trap would give you a copy of an enemy card.",
+            },
+          },
+        ],
+        links: [
+          {
+            href: "/champions/spirit-blossom-teemo",
+            label: { ko: "영혼의 꽃 티모 공략", en: "Spirit Blossom Teemo guide" },
+          },
+        ],
+      },
+      {
+        title: {
           ko: "공략은 어떻게 쓰나요?",
           en: "How are guides written?",
         },
