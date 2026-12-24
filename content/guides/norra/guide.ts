@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "차원문이 열릴 자리를 비우세요",
       intro:
@@ -45,13 +45,27 @@ export default edition(
       {
         title: "숨겨진 고서 / 심판의 저울",
         condition: "6성 추천 / 유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         stage: { star: 6, reason: "차원문에서 추종자 대신 2레벨 챔피언이 나와 유령 가위로 복사할 대상이 줄어듭니다. 숨겨진 고서로 주문 마나를 채워 차원문을 더 자주 심으세요." },
         slots: ["R0113", "R0127", "R0061"],
         tip: "메아리치는 영혼으로 덱에 노라를 늘리세요. 심판의 저울은 챔피언을 손에서 낼 때 최약인 적을 타격하게 합니다. 차원문에서 바로 소환된 챔피언은 타격하지 않습니다.",
       },
       {
+        title: "수호자의 서약 / 별 보석 2개",
+        condition: "3성 추천",
+        priority: "consensus",
+        slots: ["R0064", "R0043", "R0043"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-oath-gems-c3" },
+        ],
+        tip: "노라를 먼저 내고 수호자의 서약으로 뽑은 2레벨 챔피언을 소환하세요. 별 보석 두 개로 비용이 4 줄고 생성된 챔피언을 소환할 때마다 노라의 레벨 업 조건도 채울 수 있습니다.",
+      },
+      {
         title: "형태변환기 / 유령 가위",
         condition: "6성 이전 / 유물 슬롯 3개",
+        priority: "general",
         stage: { star: 6, before: true, reason: "유령 가위는 추종자만 복사합니다. 차원문에서 추종자가 나올 때는 형태변환기로 비용을 높인 뒤 복사하기 좋습니다." },
         slots: ["R0081", "R0092", "R0045"],
         tip: "노라 오른쪽에 추종자를 두고 공격하세요. 형태변환기로 더 비싼 추종자로 바꾼 뒤 유령 가위로 복사하고 타락한 별 조각으로 능력치를 흡수합니다.",

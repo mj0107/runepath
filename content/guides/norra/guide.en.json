@@ -31,6 +31,10 @@
       "reason": "At 6★, Portals summon level 2 champions instead of followers, leaving fewer targets for Spectral Scissors. Fill your spell mana with Hidden Tome to plant Portals more often."
     },
     {
+      "condition": "Recommended at 3★",
+      "tip": "Play Norra first, then summon the level 2 champion you draw from Oath of the Guardians. Two Star Gems reduce champion costs by 4. Each created champion you summon counts toward Norra’s level-up."
+    },
+    {
       "condition": "Before 6★",
       "tip": "Attack with a follower to Norra's right. Transmogulator transforms it into a more expensive follower, Spectral Scissors copies it, and Corrupted Star Fragment absorbs its stats.",
       "reason": "Spectral Scissors only copies followers. When followers pop out of Portals, upgrade their cost with Transmogulator before copying them."
@@ -85,5 +89,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }
