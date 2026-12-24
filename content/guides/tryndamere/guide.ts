@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "출전 명령을 쓸 시점을 고르세요",
       intro:
@@ -46,6 +46,8 @@ export default edition(
         title: "메아리치는 영혼 / 차원문 친구들",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "소환한 아군의 능력치가 한 라운드 동안 두 배가 됩니다. 차원문 친구들로 부른 아군도 강해지고 출전 명령을 쓰면 결집합니다." },
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0061", "R0066", "R0050"],
         tip: "차원문 친구들로 대형 아군을 보태며 전장을 지키세요. 돌풍의 정찰이 붙은 트린다미어로 공격하면서 3성 출전 명령으로 덱의 유닛을 바로 소환할 수 있습니다.",
       },
@@ -53,6 +55,7 @@ export default edition(
         title: "화학공학 복제기 / 카멜레온의 목걸이",
         condition: "3성 추천 / 유물 슬롯 3개",
         stage: { star: 3, reason: "카멜레온의 목걸이로 트린다미어를 뽑을 확률을 높이고 화학공학 복제기로 강화 주문을 두 번 쓰세요." },
+        priority: "accessible",
         slots: ["R0048", "R0028", "R0037"],
         tip: "카멜레온의 목걸이로 덱의 트린다미어 비중을 높여 두세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 용맹의 찬가가 만든 배가된 용기를 두 번 써서 공격력을 크게 키울 수 있습니다.",
       },
