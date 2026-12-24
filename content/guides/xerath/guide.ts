@@ -13,7 +13,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "명소가 깨질 때 적이 있게 하세요",
       intro:
@@ -44,6 +44,7 @@ export default edition(
       {
         title: "찾아낸 행운 / 별에게 선택받은 자",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0062", "R0058", "R0113"],
         tip: "찾아낸 행운으로 뽑은 0비용 카드와 숨겨진 고서의 주문 마나로 명소 파괴 시점을 자유롭게 조절하세요. 대상 지정과 생성 카드가 이어지면 별에게 선택받은 자의 운명과 증강으로 제라스의 능력치도 함께 올라갑니다.",
       },
