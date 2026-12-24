@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "보호막을 공격 순서에 맞추세요",
       intro: "쉔 오른쪽에 타격할 아군을 배치하고 보호막이 유지된 상태에서 교전하세요.",
@@ -44,12 +44,14 @@ export default edition(
       {
         title: "킨코우 전통 / 별벼림 건틀릿",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0186", "R0082", "R0026"],
         tip: "빛나는 구와 별벼림 건틀릿으로 시작 마나를 늘려 지원받을 아군과 쉔을 빠르게 전개하세요. 킨코우 전통 덕분에 아군이 보호막을 얻을 때마다 무작위 키워드와 마나 1 회복이 함께 따라옵니다.",
       },
       {
         title: "내면의 야수 / 속임수 덱",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0080", "R0116", "R0114"],
         tip: "칠흑의 방패의 주문 방어막으로 핵심 아군을 처치하려는 적 주문을 막아 내세요. 3성 능력과 속임수 덱으로 키운 아군의 공격력을 내면의 야수의 압도로 적 넥서스에 밀어 넣기 좋습니다.",
       },
