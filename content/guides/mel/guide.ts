@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "체력이 낮은 적을 주문으로 마무리하세요",
       intro:
@@ -46,12 +46,14 @@ export default edition(
         title: "메아리치는 영혼 / 드레드웨이 추격포",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "한 라운드에 주문마다 한 번씩 일회용 복사본을 받습니다. 드레드웨이 추격포가 주는 경고 사격은 복사본도 마나 없이 쓸 수 있습니다." },
+        priority: "general",
         slots: ["R0061", "R0021", "R0021"],
         tip: "드레드웨이 추격포로 얻는 경고 사격은 넥서스 압박과 2성 피해량 누적에 활용하세요. 적 유닛을 마무리해 3성 광역 피해를 터뜨릴 주문은 따로 남겨 두는 편이 좋습니다.",
       },
       {
         title: "화학공학 복제기 / 사라진 양피지",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0048", "R0015", "R0020"],
         tip: "사라진 양피지로 주문 마나를 채운 뒤 마나 보석이 6개에 닿으면 화학공학 복제기로 주문을 두 번씩 사용하세요. 첫 주문에 적이 바로 쓰러지면 두 번째 복제 주문이 대상을 잃을 수 있으니 체력이 넉넉한 적을 고르세요.",
       },
