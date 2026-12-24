@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "우울을 여러 적에게 나누세요",
       intro:
@@ -45,6 +45,7 @@ export default edition(
       {
         title: "사기 주사위 / 대형 화기",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0115", "R0111", "R0109"],
         tip: "사기 주사위의 다시 받기로 광역 피해 능력을 찾고 얼음 무덤에서 벡스가 합류할 때까지 버티세요. 대형 화기의 추가 피해 1이 더해지면 주문 한 장으로 적 유닛 여럿에게 우울을 넓게 퍼뜨릴 수 있습니다.",
       },
