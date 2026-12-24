@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "6마나 주문 뒤에 유닛을 내세요",
       intro:
@@ -45,12 +45,15 @@ export default edition(
       {
         title: "제이스의 마법공학 배터리 / 화학공학 복제기",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0105", "R0048", "R0161"],
         tip: "재생하는 힘으로 첫 6비용 이상 주문의 마나를 그대로 돌려받고 제이스의 마법공학 배터리로 레벨 업 시 마나 6까지 추가로 확보하세요. 마나 보석 6개 이후에는 화학공학 복제기로 주문을 두 번씩 써서 전장을 제압하면 됩니다.",
       },
       {
         title: "화학공학 복제기 / 대천사의 지팡이",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0048", "R0013", "R0020"],
         tip: "대천사의 지팡이로 회복한 주문 마나를 대장군의 대책 챔피언 주문에 계속 투자하세요. 마나 보석 6개 이후에는 화학공학 복제기까지 겹쳐 주문을 연달아 복제하며 전장을 정리할 수 있습니다.",
       },
