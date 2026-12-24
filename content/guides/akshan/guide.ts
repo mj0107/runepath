@@ -57,7 +57,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "타격과 아군 지정 주문을 같은 라운드에 쓰세요",
       intro:
@@ -88,12 +88,14 @@ const base = edition(
       {
         title: "완성형 마공학 핵 / 별에게 선택받은 자",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0125", "R0058", "R0061"],
         tip: "완성형 마공학 핵이 매 라운드 만드는 마공학 핵 업그레이드로 아크샨의 운명과 증강을 함께 키우세요. 아군 지정 효과 덕분에 명소 초읽기도 빠르게 줄어듭니다.",
       },
       {
         title: "추적자의 검 / 크라운가드 유산",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0040", "R0001", "R0013"],
         tip: "추가 타격으로 초읽기를 끝내 레벨 업할 수 있다면 그 전에 공격 토큰부터 쓰세요. 레벨 업 시 크라운가드 유산으로 결집해 한 번 더 공격합니다.",
       },
