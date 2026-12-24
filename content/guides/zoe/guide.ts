@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "서로 다른 이름의 카드를 사용하세요",
       intro:
@@ -46,12 +46,14 @@ export default edition(
         title: "메아리치는 영혼 / 우주 멍멍이!!!",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "기원한 카드의 비용이 절반으로 줄어듭니다. 예를 들어 비용이 7이면 4가 됩니다. 우주 멍멍이!!!로 비용이 높은 천상 카드를 골라도 일찍 쓸 수 있습니다." },
+        priority: "general",
         slots: ["R0061", "R0180", "R0115"],
         tip: "사기 주사위의 다시 받기로 저렴한 카드 생성 능력을 찾고 메아리치는 영혼으로 조이 주문을 자주 돌리세요. 우주 멍멍이!!!로 아우렐리온 솔 카드까지 포함한 고비용 천상 카드를 기원하면 서로 다른 이름의 카드를 빠르게 채울 수 있습니다.",
       },
       {
         title: "수호자의 서약 / 별 보석",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0064", "R0043", "R0043"],
         tip: "수호자의 서약으로 덱에 2레벨 챔피언 5장을 섞어 넣으세요. 별 보석 두 개로 비용이 4 줄어든 서로 다른 챔피언들을 차례로 내면 조이 레벨 업과 전장 마무리를 한꺼번에 노릴 수 있습니다.",
       },
@@ -59,6 +61,7 @@ export default edition(
         title: "별에게 선택받은 자 / 현상금 사냥꾼의 명성 / 감시자의 판금",
         condition: "낮은 성급 추천 / 유물 슬롯 3개",
         stage: { star: 6, before: true, reason: "현상금 사냥꾼의 명성으로 조이의 체력을 늘려 두면 피해를 버티며 감시자의 판금으로 능력치와 키워드를 얻기 쉽습니다." },
+        priority: "accessible",
         slots: ["R0058", "R0027", "R0159"],
         tip: "골드 200마다 조이가 +1|+1을 얻습니다. 상점에서 골드를 쓰기 전에 조이가 다음 전투에서 피해를 버틸 수 있는지 확인하세요.",
       },
