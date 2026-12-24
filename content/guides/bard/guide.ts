@@ -29,7 +29,7 @@ const pickPower = (
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "손에서 강화한 유닛을 내세요",
       intro:
@@ -58,14 +58,27 @@ export default edition(
     ],
     builds: [
       {
+        title: "별벼림 건틀릿 / 빛나는 구 / 메아리치는 영혼",
+        condition: "시작 마나 강화",
+        priority: "consensus",
+        slots: ["R0082", "R0026", "R0061"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-titanic-tempo" },
+        ],
+        tip: "빛나는 구로 바드의 체력이 8이 되면 별벼림 건틀릿으로 시작 마나를 1 더 받습니다. 메아리치는 영혼이 덱에 바드 7장을 추가해 매 라운드 심는 고대의 종이 늘어납니다. 바드를 일찍 내고 공격해 종을 더 심으세요.",
+      },
+      {
         title: "메아리치는 영혼 / 숨겨진 고서",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0061", "R0113", "R0031"],
         tip: "메아리치는 영혼으로 덱에 바드 복사본을 늘리면 매 라운드 심기는 고대의 종 수가 크게 늘어납니다. 폭풍의 검으로 적 전체를 기절시킬 수 있도록 레벨 업 직전에 공격할 아군을 미리 깔아 두세요.",
       },
       {
         title: "대장군의 대책 / 대천사의 지팡이",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0020", "R0013", "R0028"],
         tip: "카멜레온의 목걸이로 덱에 바드를 늘려 매 라운드 심는 고대의 종을 보태세요. 대천사의 지팡이로 회복한 주문 마나로 대장군의 대책이 주는 챔피언 주문을 쓰면 종을 끊임없이 쌓을 수 있습니다.",
       },
