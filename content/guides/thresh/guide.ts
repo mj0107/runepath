@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "쓰레쉬가 볼 수 있게 교환하세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "영혼 랜턴 / 별 보석",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0139", "R0043", "R0050"],
         tip: "돌풍의 정찰로 쓰레쉬가 두 번 공격하면 영혼 랜턴 효과로 덱에서 챔피언 복사본을 연달아 불러낼 수 있습니다. 손에 들어온 챔피언도 별 보석의 비용 감소 덕분에 저렴하게 바로 낼 수 있습니다.",
       },
       {
         title: "영혼 랜턴 / 그림자의 사도",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0139", "R0060", "R0064"],
         tip: "값싼 아군을 먼저 깔아 두면 그림자의 사도로 쓰레쉬를 일찍 내면서 동시에 아군 사망 횟수도 채울 수 있습니다. 수호자의 서약으로 덱에 능력치가 두 배인 2레벨 챔피언을 채워 영혼 랜턴으로 계속 불러내세요.",
       },
