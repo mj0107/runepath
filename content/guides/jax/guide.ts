@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "공격 전에 장비를 나눠 주세요",
       intro:
@@ -77,12 +77,14 @@ export default edition(
       {
         title: "내면의 야수 / 크라운가드 유산",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0080", "R0001", "R0112"],
         tip: "살아있는 무기로 매 라운드 단련한 잭스로 첫 공격에서 바로 레벨 업을 노리세요. 크라운가드 유산의 결집과 내면의 야수의 압도가 겹치면 같은 라운드에 한 번 더 공격해 승부를 끝낼 수 있습니다.",
       },
       {
         title: "크라운가드 유산 / 로렌트가 무기 보관인",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0001", "R0023", "R0025"],
         tip: "로렌트가 무기 보관인의 도전자로 단단한 적 방어 유닛을 옆으로 끌어내세요. 트롤 왕의 왕관의 전체 압도와 크라운가드 유산의 결집을 묶어 남은 아군들의 피해를 적 넥서스에 꽂으면 됩니다.",
       },
