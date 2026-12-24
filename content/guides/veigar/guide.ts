@@ -21,7 +21,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "어둠을 키워 넥서스를 노리세요",
       intro:
@@ -52,6 +52,7 @@ export default edition(
       {
         title: "얼음 무덤 / 화학공학 복제기",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0109", "R0048", "R0007"],
         tip: "얼음 무덤과 수호 천사로 베이가가 전장에 머무는 시간을 늘려 어둠 피해를 꾸준히 키우세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 어둠을 두 번씩 쏘아 적 넥서스를 빠르게 마무리할 수 있습니다.",
       },
