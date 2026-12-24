@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "생성 카드를 먼저 사용하세요",
       intro:
@@ -56,18 +56,21 @@ export default edition(
       {
         title: "별벼림 건틀릿 / 완성형 마공학 핵",
         condition: "서사급 추천 / 생성 주문 / 유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0125", "R0086"],
         tip: "별벼림 건틀릿으로 시작 마나를 챙기고 완성형 마공학 핵과 주문술사의 교향곡이 만드는 무료 생성 카드를 연달아 쓰세요. 비용이 줄어든 아우렐리온 솔과 지원 챔피언을 첫 라운드부터 차례로 내기 좋습니다.",
       },
       {
         title: "별벼림 건틀릿 / 완성형 마공학 핵",
         condition: "서사급 추천 / 추가 챔피언 / 유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0125", "R0130"],
         tip: "완성형 마공학 핵이 만드는 카드를 써서 첫 챔피언을 빨리 내세요. 챔피언이 레벨 업하면 데마시아의 수호자가 손에 럭스를 추가합니다. 이미 럭스가 있다면 가렌을 받습니다.",
       },
       {
         title: "환술사의 문장 / 폭풍의 검 / 크라운가드 유산",
         condition: "희귀급 대체 / 유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0011", "R0031", "R0001"],
         tip: "아우렐리온 솔이 레벨 업하면 폭풍의 검으로 적을 모두 기절시키고 크라운가드 유산으로 결집합니다. 공격한 뒤에 아우렐리온 솔을 내면 한 번 더 공격할 수 있습니다. 환술사의 문장으로 받은 챔피언 주문은 이번 라운드에 비용이 0입니다.",
       },
