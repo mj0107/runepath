@@ -31,6 +31,10 @@
       "reason": "At 10+ total attacking Power, 6★ Out of my way! kills the strongest backrow enemy. Use Packed Powder to play Ambessa early and add to the attack."
     },
     {
+      "condition": "10★ Zoe",
+      "tip": "Champion's Purse and Spectral Scissors bring Ambessa to 9 Power, activating the extra starting mana from Starforged Gauntlets. Challenge a weak enemy and kill it in combat to earn two Coins. Spend them to set up the next attack."
+    },
+    {
       "condition": "Recommended at 4★",
       "tip": "Block enemy spells that try to kill Ambessa with the SpellShield granted by Black Shield. If you buff Ambessa with Perfect Hex Core and Found Fortune, you can continue to attack steadily until the next attack.",
       "reason": "With the Perfect Hex Core upgrade, you can grant Barrier whenever you target an ally."
@@ -84,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.2.0"
 }
