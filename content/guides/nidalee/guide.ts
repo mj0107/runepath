@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "매복 비용까지 남겨 두세요",
       intro:
@@ -45,12 +45,15 @@ export default edition(
       {
         title: "형태변환기 / 유령 가위",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0081", "R0092", "R0015"],
         tip: "사라진 양피지로 매복과 변신에 쓸 주문 마나를 확보한 뒤 니달리 오른쪽에 추종자를 두고 공격하세요. 형태변환기의 변신과 유령 가위의 하루살이 복제가 함께 터져 3성 복사본과 여파 화력이 크게 불어납니다.",
       },
       {
         title: "폭풍의 검 / 사라진 양피지",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0031", "R0015", "R0001"],
         tip: "사라진 양피지로 변신 마나를 넉넉히 확보하고 공격 토큰을 먼저 쓴 뒤 레벨 업하세요. 적 전체가 폭풍의 검으로 기절한 상태에서 크라운가드 유산의 결집까지 바로 이어져 일방적으로 마무리할 수 있습니다.",
       },
