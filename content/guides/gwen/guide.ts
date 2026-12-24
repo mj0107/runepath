@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "그웬을 두 번째에 놓으세요",
       intro:
@@ -57,6 +57,7 @@ export default edition(
         title: "그림자의 사도 / 돌풍",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "게임 시작 시 유령 악단 넷이 나옵니다. 그림자의 사도로 그웬의 비용을 줄이면서 유령 악단이 쓰러질 때 신성을 쌓을 수 있습니다." },
+        priority: "general",
         slots: ["R0060", "R0050", "R0017"],
         tip: "그림자의 사도로 신성 아군을 희생해 그웬의 비용을 줄이면서 신성 수치까지 함께 쌓으세요. 돌풍의 정찰과 루덴의 폭풍을 조합하면 한 라운드에 두 번 공격해 흡수 피해가 크게 늘어납니다.",
       },
@@ -64,6 +65,7 @@ export default edition(
         title: "추적자의 검 / 루덴의 폭풍",
         condition: "3성 추천 / 유물 슬롯 3개",
         stage: { star: 3, reason: "추적자의 검으로 레벨 업에 필요한 피해를 먼저 쌓으면 첫 공격에서 크라운가드 유산의 결집을 노릴 수 있습니다." },
+        priority: "accessible",
         slots: ["R0040", "R0017", "R0001"],
         tip: "추적자의 검의 소환 타격으로 그웬의 레벨 업을 앞당기세요. 이어서 크라운가드 유산의 결집과 루덴의 폭풍이 더해져 같은 라운드에 한 번 더 흡수 공격을 넣을 수 있습니다.",
       },
