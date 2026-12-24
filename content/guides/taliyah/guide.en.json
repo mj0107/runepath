@@ -26,6 +26,10 @@
   ],
   "builds": [
     {
+      "condition": "Extra starting mana",
+      "tip": "Luminous Orb gives Taliyah enough Health to be Titanic and activate Starforged Gauntlets. Use the extra starting mana to play her before Stormcarved Spire finishes its Countdown and copy the landmark."
+    },
+    {
       "condition": "",
       "tip": "Copy or advance the Stormcarved Spire created by Frozen Tomb to get two Taliyahs on board. When leveled Taliyah attacks, Luden's Tempest adds 2 damage to every Threaded Volley projectile."
     },
@@ -82,5 +86,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.2.0"
 }

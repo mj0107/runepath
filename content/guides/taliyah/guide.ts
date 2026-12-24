@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "초읽기가 끝나기 전에 복사하세요",
       intro:
@@ -43,14 +43,27 @@ export default edition(
     ],
     builds: [
       {
+        title: "별벼림 건틀릿 / 빛나는 구 / 얼음 무덤",
+        condition: "시작 마나 추가",
+        priority: "consensus",
+        slots: ["R0082", "R0026", "R0109"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-titanic-ramp" },
+        ],
+        tip: "빛나는 구로 탈리야의 체력을 높여 별벼림 건틀릿의 거대 조건을 채우세요. 시작 마나가 늘어나니 폭풍조각 첨탑의 초읽기가 끝나기 전에 탈리야를 내서 첨탑을 복제하기가 한결 쉽습니다.",
+      },
+      {
         title: "얼음 무덤 / 루덴의 폭풍",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0109", "R0017", "R0017"],
         tip: "얼음 무덤이 만들어 주는 폭풍조각 첨탑을 복제하거나 깨워 탈리야를 둘로 늘리세요. 레벨 업한 탈리야가 공격하면 바위 엮기 투사체마다 루덴의 폭풍 두 개의 추가 피해가 모두 들어갑니다.",
       },
       {
         title: "얼음 무덤 / 장전된 화약",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0109", "R0065", "R0104"],
         tip: "스웨인의 까마귀 군대의 시작 피해로 약탈을 켜면 장전된 화약 덕분에 탈리야를 3비용으로 일찍 낼 수 있습니다. 얼음 무덤이나 잠든 명소의 초읽기가 끝나기 전에 탈리야로 바로 복제해 전장을 넓히세요.",
       },
