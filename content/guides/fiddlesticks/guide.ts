@@ -17,9 +17,9 @@ function pickPower(id: string, reason: string, core = false): PowerPick {
 }
 
 export const revision = {
-  version: "1.1.2",
+  version: "1.1.3",
   patch: "7.12",
-  reviewedAt: "2026-12-23",
+  reviewedAt: "2026-12-24",
 };
 export const references = {
   overview: ["dcinsideRuneterra", "riotTpoc", "riotPowers"],
@@ -78,6 +78,7 @@ export const builds = [
   {
     id: "scarecrow",
     title: "무해한 허수아비 기본형",
+    priority: "general",
     slots: ["R0121", "R0061", "R0028"],
     condition: "별 등급 무관 / 무해한 허수아비 보유",
     tip: "초반 방어를 갖춘 뒤 비용 3 이상인 카드를 사용해 공포 선사를 이어 가세요. 나머지 두 자리는 피들스틱 복사본을 늘리는 용도입니다. 메아리치는 영혼이 없다면 카멜레온의 목걸이를 한 개 더 쓰고 주문 비용을 미리 남겨 두세요.",
@@ -86,6 +87,7 @@ export const builds = [
   {
     id: "mill",
     title: "6성 덱 파괴",
+    priority: "general",
     slots: ["R0100", "R0094", "R0008"],
     condition: "6성 추천 / 피해 횟수 전략은 3성부터",
     stage: { star: 6, reason: "비용이 낮은 아군 여럿으로 넥서스에 피해를 자주 주려면 충격과 공포를 장착하세요. 이 조합은 3성부터 쓸 수 있습니다." },
@@ -95,6 +97,7 @@ export const builds = [
   {
     id: "reroll",
     title: "서사급 없이 시작",
+    priority: "accessible",
     slots: ["R0048", "R0008", "R0008"],
     condition: "3성 추천 / Z-드라이브 시제품 2개 필요",
     stage: { star: 3, reason: "서사급 유물이 없다면 Z-드라이브 시제품 두 개로 다시 받기 횟수를 늘려 넥서스에 피해를 주는 능력을 찾으세요." },
