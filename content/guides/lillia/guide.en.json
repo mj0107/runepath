@@ -30,13 +30,17 @@
       "tip": "Wake Lillia from Sleep when the enemy has two or more units on board. Both Stalker's Blades trigger back-to-back to clear enemies at once."
     },
     {
-      "condition": "",
+      "condition": "10★ Zoe",
       "tip": "Keep your deck lean by cutting extra cards. Every time Lillia wakes up, Guardian's Orb's Epic items will stack on your key cards."
     },
     {
       "condition": "Recommended at 6★",
       "tip": "Play Lillia as your first unit of the round. When she attacks, put a follower to her right for Spectral Scissors to copy.",
       "reason": "An Ephemeral copy of your first unit each round attacks immediately. A copy of Lillia equipped with Death's Foil won't die during the attack."
+    },
+    {
+      "condition": "Monthly Challenges",
+      "tip": "Wake Lillia before the enemy attacks. Two Stalker’s Blades let her strike twice, starting with the weakest enemy. Guardian’s Orb grants Epic items to 3 random cards in your deck."
     }
   ],
   "notes": [
@@ -88,5 +92,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.3.0"
 }
