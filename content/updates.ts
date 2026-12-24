@@ -101,6 +101,22 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "공통 추천 전설 능력을 따로 모았어요",
+          en: "Legendary powers for all champions",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "챔피언별 추천 목록 아래에서 복제와 완벽한 마나순환을 펼쳐 보세요. 두 능력의 활용법과 어떤 상황에서 다른 능력을 먼저 고르면 좋을지 정리했어요.",
+              en: "Expand the section below each champion’s recommendations to see how to use Duplicate and Perfected Manaflow and when to prioritize other powers.",
+            },
+          },
+        ],
+        links: [],
+      },
+      {
+        title: {
           ko: "나서스 첫 손패 추천을 바꿨어요",
           en: "Updated Nasus’s mulligan advice",
         },

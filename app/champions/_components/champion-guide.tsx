@@ -1,3 +1,5 @@
+import koPowers from "@/content/glossary/powers.generated.json";
+import enPowers from "@/content/glossary/en/powers.json";
 import { ui } from "@/app/translations";
 import { localizedDate, pageMetadata, siteOrigin } from "@/app/site";
 import { StructuredData } from "@/app/_components/structured-data";
@@ -13,6 +15,7 @@ import { SiteFooter } from "../../_components/site-footer";
 import type {
   Profile as ChampionProfile,
   Guide,
+  PowerPick,
   Sky,
 } from "@/content/guides/types";
 import { rankedBuilds, type Reference } from "@/content/guides/types";
@@ -170,6 +173,83 @@ function Heading({ children }: { children: string }) {
   );
 }
 
+const sharedPowerConfig = [
+  { id: "P0074", tip: "duplicatePriority" },
+  { id: "P0075", tip: "manaflowPriority" },
+] as const;
+
+type ListedPower = PowerPick & { priorityTip?: string };
+
+function PowerList({ powers, en }: { powers: readonly ListedPower[]; en: boolean }) {
+  const t = ui(en);
+  return (
+    <ul className="divide-y divide-[#d3af6e33] border-y border-[#e6be7c33]">
+      {[...powers]
+        .sort((a, b) => {
+          const coreDiff =
+            Number(Boolean(b.core)) - Number(Boolean(a.core));
+          if (coreDiff !== 0) return coreDiff;
+          const rankA = a.rarity ? powerRarityRank[a.rarity] : 4;
+          const rankB = b.rarity ? powerRarityRank[b.rarity] : 4;
+          return rankA - rankB;
+        })
+        .map((power) => (
+          <li
+            key={power.id}
+            id={`power-${power.id}`}
+            tabIndex={-1}
+            className="flex items-start gap-3.5 rounded-sm py-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-title sm:gap-4"
+          >
+            <Image
+              width={64}
+              height={64}
+              unoptimized
+              src={"/lor/powers/" + power.id + ".webp"}
+              alt=""
+              className="w-12 shrink-0 sm:w-14"
+            />
+            <div className="min-w-0">
+              <h3 className="flex flex-wrap items-center gap-2 font-bold text-[#fff0d6]">
+                <span>{power.name}</span>
+                {power.rarity && (
+                  <span
+                    className={`text-sm ${powerRarityColors[power.rarity]}`}
+                  >
+                    {en
+                      ? power.rarity
+                      : powerRarityLabels[power.rarity]}
+                  </span>
+                )}
+                {power.core && (
+                  <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold tracking-wide text-[#ffdc90]">
+                    {t("core")}
+                  </span>
+                )}
+              </h3>
+              <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
+                <GuideText text={power.effect} preferKeywords />
+              </p>
+              {power.note && (
+                <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
+                  <GuideText
+                    text={power.note}
+                    excludePower={power.name}
+                  />
+                </p>
+              )}
+              {power.priorityTip && (
+                <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
+                  <strong className="me-2 text-[#ffdc90]">{t("lowerPriority")}</strong>
+                  {power.priorityTip}
+                </p>
+              )}
+            </div>
+          </li>
+        ))}
+    </ul>
+  );
+}
+
 export function ChampionGuide({
   en = false,
   profile,
@@ -193,7 +273,20 @@ export function ChampionGuide({
     powersNote,
   } = guide;
   const builds = rankedBuilds(guide.builds);
-  const hasPowers = Boolean(powers && powers.length > 0);
+  const specificPowers = powers?.filter(
+    (power) => !sharedPowerConfig.some(({ id }) => id === power.id),
+  ) ?? [];
+  const sharedPowers = sharedPowerConfig.map(({ id, tip }): ListedPower => {
+    const entry = (en ? enPowers : koPowers)[id];
+    return {
+      id,
+      ...entry,
+      priorityTip: t(tip),
+      rarity: entry.rarity as PowerPick["rarity"],
+      note: powers?.find((power) => power.id === id)?.note ?? "",
+    };
+  });
+  const hasPowers = Boolean(powers?.length);
   const cardId = profile.preview[0].id;
   const metadata = guideMetadata(profile, guide, en);
   return (
@@ -201,7 +294,7 @@ export function ChampionGuide({
       cards={profile.cards}
       aliases={profile.aliases}
       powers={sky.powers}
-      recommendedPowers={powers}
+      recommendedPowers={hasPowers ? [...specificPowers, ...sharedPowers] : undefined}
       tooltipPowers={guide.tooltipPowers}
     >
       <StructuredData
@@ -319,65 +412,16 @@ export function ChampionGuide({
               </p>
               <References en={en} ids={references.acquisition} />
             </section>
-            {hasPowers && powers && (
+            {hasPowers && (
               <section id="powers">
                 <Heading>{t("powers")}</Heading>
-                <ul className="divide-y divide-[#d3af6e33] border-y border-[#e6be7c33]">
-                  {[...powers]
-                    .sort((a, b) => {
-                      const coreDiff =
-                        Number(Boolean(b.core)) - Number(Boolean(a.core));
-                      if (coreDiff !== 0) return coreDiff;
-                      const rankA = a.rarity ? powerRarityRank[a.rarity] : 4;
-                      const rankB = b.rarity ? powerRarityRank[b.rarity] : 4;
-                      return rankA - rankB;
-                    })
-                    .map((power) => (
-                      <li
-                        key={power.id}
-                        id={`power-${power.id}`}
-                        tabIndex={-1}
-                        className="flex items-start gap-3.5 rounded-sm py-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-title sm:gap-4"
-                      >
-                        <Image
-                          width={64}
-                          height={64}
-                          unoptimized
-                          src={"/lor/powers/" + power.id + ".webp"}
-                          alt=""
-                          className="w-12 shrink-0 sm:w-14"
-                        />
-                        <div className="min-w-0">
-                          <h3 className="flex flex-wrap items-center gap-2 font-bold text-[#fff0d6]">
-                            <span>{power.name}</span>
-                            {power.rarity && (
-                              <span
-                                className={`text-sm ${powerRarityColors[power.rarity]}`}
-                              >
-                                {en
-                                  ? power.rarity
-                                  : powerRarityLabels[power.rarity]}
-                              </span>
-                            )}
-                            {power.core && (
-                              <span className="rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold tracking-wide text-[#ffdc90]">
-                                {t("core")}
-                              </span>
-                            )}
-                          </h3>
-                          <p className="mt-1 text-base leading-relaxed whitespace-pre-line text-copy">
-                            <GuideText text={power.effect} preferKeywords />
-                          </p>
-                          <p className="mt-1.5 max-w-[70ch] text-sm leading-relaxed text-[#dfd6ca]">
-                            <GuideText
-                              text={power.note}
-                              excludePower={power.name}
-                            />
-                          </p>
-                        </div>
-                      </li>
-                    ))}
-                </ul>
+                <PowerList powers={specificPowers} en={en} />
+                <details className="mt-2">
+                  <summary className="cursor-pointer rounded-sm py-3 font-semibold text-[#ffdc90] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-title">
+                    {t("sharedPowers")} {sharedPowers.map((power) => power.name).join(" / ")}
+                  </summary>
+                  <PowerList powers={sharedPowers} en={en} />
+                </details>
                 {powersNote && (
                   <p className="mt-5 max-w-[70ch] border-s-2 border-[#e07a5f] bg-[#e07a5f14] px-5 py-4 text-sm leading-relaxed text-[#f6ddd6]">
                     <strong className="me-2 font-bold text-[#ffb4a2]">
