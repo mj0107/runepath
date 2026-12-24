@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "장비를 든 아군 하나를 매 라운드 단련하세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "정지 명령 / 유령 가위",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0108", "R0092", "R0085"],
         tip: "비밀 기술로 시간과 헌신의 단련 능력치 상승량을 두 배로 키워 오른의 공격력을 빠르게 10 이상으로 올리세요. 정지 명령으로 가장 강한 적을 자유 공격하고 본 공격에서는 오른 오른쪽에 큰 추종자를 두어 유령 가위 복사본까지 함께 밀어 넣으면 됩니다.",
       },
       {
         title: "별벼림 건틀릿 / 죽음의 항거",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0059", "R0092"],
         tip: "별벼림 건틀릿의 시작 마나로 초반 장비 전개를 앞당기고 죽음의 항거로 오른이 공격 중 쓰러지지 않게 지키세요. 오른이 공격할 때 숫양의 정령과 유령 가위 복사본이 모두 나올 수 있도록 전장 빈칸을 여유 있게 남겨 두세요.",
       },
