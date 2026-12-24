@@ -30,7 +30,7 @@
       "tip": "Use Luminous Orb's extra Health to unlock Starforged Gauntlets' starting mana and summon Leona early. Draw a 0-cost card with an Epic item from Found Fortune and play it as your Daybreak opener to stack Stuns and board-wide growth."
     },
     {
-      "condition": "Recommended at 4★",
+      "condition": "Recommended at 4★ / 10★ Zoe",
       "tip": "Buy time with Daybreak Stuns. Buff allies with discounted champion spells from Echoing Spirit and Hex Core Upgrade. Found Fortune draws a free card with an Epic item to help you develop faster.",
       "reason": "Target an ally each round with Perfect Hex Core to grant Barrier for free without spending mana."
     },
@@ -87,5 +87,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.1"
 }
