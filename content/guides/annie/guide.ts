@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -52,19 +52,67 @@ export default edition(
         "주문과 스킬의 추가 피해가 1에서 2로 늘어납니다. 1비용 애니의 공격 스킬과 책략의 피해량이 크게 올라 저비용 카드만으로도 적 유닛을 깔끔하게 정리합니다.",
       ],
     ],
+    acquisition: "디시 녹서스 공략과 RuneterraRelics 모두 원턴킬 조합을 추천합니다. 소용돌이 칼날 조합은 레딧에서 제안한 빌드입니다.",
     builds: [
       {
+        title: "충격과 공포 / 폭풍의 검 / 크라운가드 유산",
+        condition: "6성 원턴킬",
+        priority: "consensus",
+        slots: ["R0100", "R0031", "R0001"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-c6-first-turn-kill-aggro" },
+        ],
+        tip: "애니와 비용 1인 아군을 함께 공격에 보내세요. 충격과 공포로 공격 스킬이 늘어나고 6성 효과로 각 스킬이 두 번씩 발동합니다. 전투 중 애니가 레벨 업하면 폭풍의 검으로 모든 적이 기절하고 크라운가드 유산으로 결집합니다. 두 번째 공격으로 넥서스를 마무리하세요.",
+      },
+      {
         title: "운명의 덱 / 이글거리는 광휘",
-        condition: "6성 추천 / 유물 슬롯 3개",
+        condition: "6성 컨트롤",
         stage: { star: 6, reason: "공격 전에 운명의 덱으로 얻은 주문을 써서 적을 약화시키세요. 공격할 때는 아군의 스킬이 두 번 발동합니다." },
+        priority: "general",
         slots: ["R0134", "R0123", "R0144"],
-        tip: "정서적 지원 곰으로 강화된 티버와 이글거리는 광휘의 생성 주문으로 전장을 넓히세요. 6성 어둠의 아이와 함께 공격 스킬이 있는 아군을 보내면 피해가 두 번씩 쌓입니다.",
+        tip: "이글거리는 광휘로 비용이 줄어든 주문을 쓰면서 카드를 뽑으세요. 적이 많으면 만능 카드에서 레드 카드를 고르고 체력이 높은 적은 정서적 지원 곰으로 강화한 티버로 막으세요.",
+      },
+      {
+        title: "충격과 공포 / 대형 화기 / 속삭임",
+        condition: "6성 번 딜",
+        priority: "general",
+        slots: ["R0100", "R0111", "R0137"],
+        communitySources: [regional],
+        tip: "공격하기 전에 책략으로 적을 기절시키세요. 속삭임은 기절한 적 하나당 스킬 피해를 1씩 늘립니다. 애니와 비용 1인 아군을 함께 보내면 충격과 공포로 발동하는 스킬에도 대형 화기와 속삭임의 추가 피해가 적용됩니다.",
+      },
+      {
+        title: "대장군의 대책 / 드레드웨이 추격포 2개",
+        condition: "3~4성 추천",
+        priority: "accessible",
+        slots: ["R0020", "R0021", "R0021"],
+        communitySources: [regional],
+        tip: "애니를 소환하면 드레드웨이 추격포 두 개로 경고 사격 4장을 얻습니다. 다음 라운드에 대장군의 대책으로 받은 복사본을 뜨거운 붕괴로 쓰세요. 애니가 먼저 쓰러지면 복사본을 소환해 경고 사격을 보충하세요.",
+      },
+      {
+        title: "운명의 덱 / 이글거리는 광휘 / 메아리치는 영혼",
+        condition: "10성 조이 광역 피해",
+        priority: "adventure",
+        slots: ["R0134", "R0123", "R0061"],
+        communitySources: [regional],
+        tip: "모험 중 다른 주문을 덱에서 빼서 이글거리는 광휘가 만능 카드를 강화할 확률을 높이세요. 조이가 포로를 여럿 소환하면 체력이 높은 적에게 먼저 뜨거운 붕괴를 쓰고 레드 카드로 한꺼번에 정리하세요.",
       },
       {
         title: "메아리치는 영혼 / 쌍둥이 용사냥개",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 정찰",
+        priority: "adventure",
         slots: ["R0061", "R0120", "R0050"],
-        tip: "돌풍의 정찰로 공격 기회를 늘리면 한 라운드에 애니의 스킬이 두 번 발동합니다. 두 번째 공격에서는 쌍둥이 용사냥개의 광역 피해까지 함께 터집니다.",
+        tip: "첫 공격에는 애니를 비롯한 정찰 유닛만 보내 공격 토큰을 다시 얻으세요. 두 번째 공격에도 애니를 보내면 쌍둥이 용사냥개가 모든 적에게 피해를 줘 포로를 정리할 수 있습니다.",
+      },
+      {
+        title: "운명의 덱 / 메아리치는 영혼 / 소용돌이 칼날",
+        condition: "뜨거운 붕괴",
+        priority: "alternative",
+        slots: ["R0134", "R0061", "R0160"],
+        communitySources: [
+          { title: "Reddit", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19ugalu3qm6pt/" },
+        ],
+        tip: "메아리치는 영혼이 덱에 애니 7장을 추가합니다. 애니가 전장에 있으면 손에 든 다른 애니는 비용이 1 줄어든 뜨거운 붕괴로 바뀝니다. 처치할 적에게 뜨거운 붕괴를 먼저 쓰세요. 같은 라운드에 만능 카드에서 레드 카드를 고르거나 애니로 공격해 소용돌이 칼날을 발동하면 모든 적이 피해를 받고 지정한 적은 쓰러집니다.",
       },
     ],
     powers: [

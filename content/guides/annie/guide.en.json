@@ -26,13 +26,33 @@
   ],
   "builds": [
     {
-      "condition": "Recommended at 6★",
-      "tip": "Expand the board with Tibbers and spells created by Searing Brilliance, which are enhanced by Emotional Support Bear. If you send an ally with an attack skill along with a 6★ Dark Child, the damage will be doubled.",
+      "condition": "6★ First-turn kill",
+      "tip": "Attack with Annie and a 1-cost ally. Shock & Awe and her 6-star power stack enough Skills to help Annie level up in combat. Tempest Blade then Stuns all enemies and Crownguard Inheritance lets you Rally. Attack again to finish off the Nexus."
+    },
+    {
+      "condition": "6★ Control",
+      "tip": "Cycle through your deck with discounted spells from Searing Brilliance. Pick Red Card against a wide board and use the buffed Tibbers from Emotional Support Bear to block large enemies.",
       "reason": "Weaken the enemy by using the spells you get from Deck of Destiny before attacking. When attacking, your ally's skills are activated twice."
     },
     {
-      "condition": "",
-      "tip": "If you increase your attack opportunities with Scout from Galeforce, Annie's skill will be activated twice in one round. In the second attack, the area damage of the Twin Drakehounds will also explode together."
+      "condition": "6★ Burn",
+      "tip": "Stun an enemy with Guile before attacking. Whisper adds 1 damage to your Skills for each Stunned enemy. Attack with Annie and other 1-cost allies so Big Guns and Whisper also boost the Skills from Shock & Awe."
+    },
+    {
+      "condition": "3–4★ Recommended",
+      "tip": "Two Dreadway Chase Guns give you 4 Warning Shots when you summon Annie. Next round, use the Fleeting copy from The Grand General's Counterplan as Disintegrate while Annie is in play. If she dies, summon the copy for more Warning Shots."
+    },
+    {
+      "condition": "10★ Zoe Area damage",
+      "tip": "Cut other spells during the adventure so Searing Brilliance is more likely to upgrade Wild Card. When Zoe fills the board with Poros, cast Disintegrate on enemies that would survive Red Card, then play Red Card."
+    },
+    {
+      "condition": "10★ Zoe Scout",
+      "tip": "Attack with Scout units alone first to ready your attack. Send Annie in again to hit all enemies with Twin Drakehounds and clear the Poros."
+    },
+    {
+      "condition": "Disintegrate",
+      "tip": "Echoing Spirit adds 7 copies of Annie to your deck. With Annie in play, each extra copy in hand becomes Disintegrate and costs 1 less. Cast Disintegrate on the enemies you want to kill. That round, pick Red Card from a Wild Card created by Deck of Destiny or attack with Annie to trigger Whirling Blade. Either way, you damage all enemies and kill the ones you targeted."
     }
   ],
   "notes": [
@@ -45,7 +65,7 @@
     "It is good to continuously meet the level-up conditions because you can reuse the core damage spells or low-cost spells you played just before in the next round."
   ],
   "powersNote": "Avoid effects that replace spell and Skill damage. Keep a slot free in hand for the Fleeting spell you create each round.",
-  "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
+  "acquisition": "Both the DC Inside Noxus guide and RuneterraRelics recommend the first-turn kill build. The Whirling Blade build comes from a Reddit discussion.",
   "bonus": [
     [
       "Starting bonus / Rerolls",
@@ -84,5 +104,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.2.0"
 }
