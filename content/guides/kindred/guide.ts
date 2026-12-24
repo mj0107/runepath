@@ -24,7 +24,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "사냥감을 첫 희생에 쓰세요",
       intro:
@@ -55,12 +55,14 @@ export default edition(
       {
         title: "킨드레드의 표식 / 소용돌이 칼날",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0185", "R0160", "R0061"],
         tip: "킨드레드의 표식으로 체력이 1이 된 가장 약한 적을 소용돌이 칼날의 전체 피해 1로 바로 정리하세요. 표식 처치와 3성 넥서스 피해를 한 번에 챙기고 메아리치는 영혼으로 킨드레드와 챔피언 주문을 꾸준히 뽑아 이어 가면 됩니다.",
       },
       {
         title: "불사 활용 (선택형)",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: [],
         choices: [
           {
