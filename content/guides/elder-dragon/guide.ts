@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "기본 비용이 6 이상인 유닛을 먼저 찾으세요",
       intro:
@@ -56,12 +56,14 @@ export default edition(
       {
         title: "별벼림 건틀릿 / 정지 명령",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0108", "R0066"],
         tip: "별벼림 건틀릿의 시작 마나로 기본 비용이 6 이상인 대형 유닛을 일찍 꺼내세요. 장로 드래곤이 나오면 정지 명령으로 최강인 적을 바로 끊고 차원문 친구들이 만드는 0비용 고비용 유닛 둘로 전장을 채울 수 있습니다.",
       },
       {
         title: "사라진 양피지 / 용맹의 찬가",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0015", "R0037", "R0048"],
         tip: "사라진 양피지로 주문 마나를 회복해 용맹의 찬가가 만든 배가된 용기를 바로 쓰세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 배가된 용기가 두 번 발동해 공격력이 네 배로 뛰어오릅니다.",
       },
