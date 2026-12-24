@@ -29,7 +29,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "껍데기를 한 번에 하나씩 쓰세요",
       intro:
@@ -60,12 +60,14 @@ export default edition(
       {
         title: "세이렌의 부름 / 폭풍의 검",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0117", "R0031", "R0001"],
         tip: "세이렌의 부름으로 첫 손패에 이블린을 확정으로 챙기고 레벨 업 직전에 먼저 공격하세요. 이후 껍데기를 흡수해 레벨 업하면 폭풍의 검으로 적 전체가 기절하고 크라운가드 유산으로 결집해 수비 없는 넥서스를 한 번 더 칩니다.",
       },
       {
         title: "스웨인의 까마귀 군대 / 장전된 화약",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0104", "R0065", "R0031"],
         tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스에 피해를 줘 장전된 화약의 약탈 비용 감소로 이블린을 일찍 꺼냅니다. 상대가 공격을 준비할 때 레벨 업을 맞춰 폭풍의 검으로 적 전체를 기절시키세요.",
       },
