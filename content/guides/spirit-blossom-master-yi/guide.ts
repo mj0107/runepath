@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "아군만 지정하는 주문을 모으세요",
       intro:
@@ -45,6 +45,7 @@ export default edition(
       {
         title: "비밀 기술 / 내면의 야수",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0085", "R0080", "R0098"],
         rune: { id: "P0891" },
         tip: "럭스의 찬란히 빛나는 지휘봉으로 초반 추종자를 확보한 뒤 비밀 기술로 아군 지정 주문의 능력치 증가를 두 배로 키우세요. 내면의 야수의 압도가 더해지면 상대 방어를 뚫고 넥서스에 큰 피해를 줄 수 있습니다.",
@@ -52,6 +53,7 @@ export default edition(
       {
         title: "천벌자리의 보물 / 장전된 화약",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0012", "R0065", "R0012"],
         rune: { id: "P0059", required: true },
         tip: "먼저 적 넥서스에 피해를 입혀 천벌자리의 보물 두 개와 장전된 화약의 약탈 비용 감소를 모두 켜세요. 8비용인 영혼의 꽃 마스터 이를 2비용으로 싸게 내고 아낀 마나로 아군 강화 주문을 이어 쓰기 좋습니다.",
