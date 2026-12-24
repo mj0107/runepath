@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "비용이 줄어든 카드를 쓰고 다음 장을 뽑으세요",
       intro: "덱 위 카드의 비용이 줄어든 뒤 뽑기를 사용해 비용 감소를 이어 가세요.",
@@ -44,12 +44,15 @@ export default edition(
       {
         title: "메아리치는 영혼 / 이글거리는 광휘",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0061", "R0123", "R0182"],
         tip: "이글거리는 광휘와 메아리치는 영혼으로 0~1마나 주문을 연달아 써서 3성 비용 감소를 계속 발동하세요. 돌풍 건틀릿의 조율과 신성한 은혜까지 더해지면 아군 전체의 능력치가 빠르게 올라갑니다.",
       },
       {
         title: "수호자의 서약 / 별 보석",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0064", "R0043", "R0043"],
         tip: "잔나를 낸 뒤 수호자의 서약과 별 보석으로 비용이 줄어든 챔피언들을 연달아 사용하세요. 별 보석 두 개가 겹치면 2레벨 챔피언을 훨씬 가볍게 꺼내며 3성 비용 감소까지 이어 갈 수 있습니다.",
       },
