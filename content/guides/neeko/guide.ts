@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "서로 다른 종족을 모으세요",
       intro:
@@ -44,13 +44,15 @@ export default edition(
     builds: [
       {
         title: "메아리치는 영혼 / 이글거리는 광휘",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험",
+        priority: "adventure",
         slots: ["R0061", "R0123", "R0052"],
         tip: "메아리치는 영혼으로 덱에 니코를 늘리고 비용이 줄어든 챔피언 주문으로 형상 분리를 반복하세요. 니코가 계속 새로 소환되면서 수호자의 보주의 서사급 아이템이 덱 전체에 빠르게 쌓입니다.",
       },
       {
         title: "메아리치는 영혼 / 공포분쇄 도끼",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0061", "R0097", "R0080"],
         tip: "공격 전에 서로 다른 종족 아군을 최대한 펼쳐 두세요. 2성 여파와 내면의 야수의 압도 및 종족 강화에 공포분쇄 도끼의 가속까지 겹쳐 전장 화력이 크게 올라갑니다.",
       },

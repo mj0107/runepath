@@ -26,7 +26,7 @@
   ],
   "builds": [
     {
-      "condition": "",
+      "condition": "10★ Zoe adventure",
       "tip": "Add extra copies of Neeko to your deck with Echoing Spirit and keep cycling discounted Shapesplitters. Each new Neeko summon spreads Guardian's Orb's Epic items across your deck fast."
     },
     {
@@ -84,5 +84,5 @@
       "XP +10%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
