@@ -26,6 +26,10 @@
   ],
   "builds": [
     {
+      "condition": "Summon strikes",
+      "tip": "Two Stalker’s Blades let Ahri strike the weakest enemy twice when summoned. If the first strike kills it, the second hits the next weakest enemy. Use her discounted champion spell from Echoing Spirit to Recall and replay her."
+    },
+    {
       "condition": "Recommended at 6★",
       "tip": "First damage Nexus with 6★ Parting Gift or Elusive unit. If the cost decreases due to Plunder, you can repeat Found Fortune by bringing Ahri back with Packed Powder for 0 cost.",
       "reason": "Since the enemy Nexus is struck every time an ally returns, it is easy to fill in Packed Powder's Plunder condition again."
@@ -89,5 +93,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.3.0"
 }

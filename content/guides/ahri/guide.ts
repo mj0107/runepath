@@ -60,7 +60,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.3.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "아리 오른쪽에 다시 쓸 아군을 두세요",
       intro:
@@ -89,15 +89,28 @@ const base = edition(
     ],
     builds: [
       {
+        title: "메아리치는 영혼 / 추적자의 검 2개",
+        condition: "소환 타격",
+        priority: "consensus",
+        slots: ["R0061", "R0040", "R0040"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-stalker-control" },
+        ],
+        tip: "아리를 소환하면 추적자의 검 두 개로 최약인 적을 두 번 타격합니다. 첫 타격으로 적을 처치하면 다음으로 약한 적을 타격합니다. 메아리치는 영혼으로 비용이 줄어든 매혹을 써서 아리를 귀환시킨 뒤 다시 소환하세요.",
+      },
+      {
         title: "메아리치는 영혼 / 찾아낸 행운",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "아군이 귀환할 때마다 적 넥서스를 타격하므로 장전된 화약의 약탈 조건을 다시 채우기 쉽습니다." },
+        priority: "general",
         slots: ["R0061", "R0062", "R0065"],
         tip: "6성 작별 선물이나 포착 불가 유닛으로 넥서스에 먼저 피해를 주세요. 약탈로 비용이 줄어들면 장전된 화약으로 아리를 0비용에 다시 내며 찾아낸 행운을 반복할 수 있습니다.",
       },
       {
         title: "별에게 선택받은 자 / 용맹의 찬가",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0058", "R0037", "R0113"],
         tip: "숨겨진 고서로 회복한 주문 마나로 용맹의 찬가의 배가된 용기를 써서 아리의 공격력을 먼저 키우세요. 별에게 선택받은 자 조건을 채우면 자리를 바꿀 때마다 압도와 재생으로 큰 피해를 줍니다.",
       },
@@ -105,6 +118,7 @@ const base = edition(
         title: "용맹의 찬가 / 사라진 양피지 / 관리자의 관문 부수기",
         condition: "6성 이전 / 유물 슬롯 3개",
         stage: { star: 6, before: true, reason: "귀환만으로는 넥서스를 타격할 수 없습니다. 관리자의 관문 부수기를 장착하면 아리를 다시 낼 때마다 넥서스를 타격합니다." },
+        priority: "accessible",
         slots: ["R0037", "R0015", "R0038"],
         tip: "아리를 소환하면 사라진 양피지로 주문 마나를 채우고 용맹의 찬가로 배가된 용기를 받습니다. 아리의 공격력을 두 배로 키운 뒤 귀환시켜 다시 내세요.",
       },
