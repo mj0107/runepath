@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "주문 마나를 결집으로 바꾸세요",
       intro:
@@ -57,14 +57,28 @@ export default edition(
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 화학공학 복제기",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0098", "R0048", "R0113"],
         tip: "럭스의 찬란히 빛나는 지휘봉으로 시작 마나를 보태고 숨겨진 고서로 주문 마나를 채우세요. 럭스를 소환한 라운드에 바로 6마나 주문과 황금빛 방패 결집을 이어 가기 좋습니다.",
       },
       {
         title: "화학공학 복제기 / 대천사의 지팡이",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0048", "R0013", "R0046"],
         tip: "마나 보석이 6개가 되면 화학공학 복제기로 주문을 두 번씩 사용해 결집을 연달아 발동하세요. 대천사의 지팡이와 신비로운 유성이 매 라운드 주문 마나와 주문을 공급해 주므로 살아남은 아군으로 계속 몰아칠 수 있습니다.",
+      },
+      {
+        title: "럭스의 찬란히 빛나는 지휘봉 / 신비로운 유성 / 화학공학 복제기",
+        condition: "10성 조이",
+        priority: "consensus",
+        slots: ["R0098", "R0046", "R0048"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-zoe-challenger" },
+        ],
+        tip: "신비로운 유성이 매 라운드 주는 혜성 낙하로 까다로운 적이나 명소를 소멸시키세요. 마나 보석이 6개 이상이면 화학공학 복제기가 최후의 섬광을 한 번 더 사용합니다.",
       },
     ],
   },

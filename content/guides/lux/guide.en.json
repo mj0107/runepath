@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Once you reach 6 mana gems, Chemtech Duplicator copies your spells twice so you can chain Rallies back to back. Archangel's Staff and Arcane Comet keep supplying spell mana and spells each round so you can press forward with your surviving allies."
+    },
+    {
+      "condition": "10★ Zoe",
+      "tip": "Use the Fleeting Falling Comet from Arcane Comet each round to Obliterate a dangerous enemy or landmark. Once you have 6 mana gems, Chemtech Duplicator casts Final Spark a second time."
     }
   ],
   "notes": [
@@ -84,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }
