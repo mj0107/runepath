@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "폭풍 전달자가 된 카드를 확인하세요",
       intro:
@@ -45,13 +45,16 @@ export default edition(
       {
         title: "야스오의 바람검 / 완성형 마공학 핵",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0103", "R0125", "R0020"],
         rune: { id: "P0084" },
         tip: "완성형 마공학 핵의 업그레이드와 대장군의 대책이 주는 챔피언 주문으로 매 라운드 폭풍 결집 횟수를 꾸준히 쌓으세요. 야스오의 바람검으로 귀환시킨 적의 비용까지 늘려 두면 상대의 재전개를 늦추기 좋습니다.",
       },
       {
         title: "완성형 마공학 핵 / 주문술사의 교향곡",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험",
+        priority: "adventure",
         slots: ["R0125", "R0086", "R0066"],
         tip: "완성형 마공학 핵과 주문술사의 교향곡이 만들어 주는 0비용 주문으로 폭풍 결집을 연달아 발동하세요. 영혼의 꽃 야스오를 일찍 낸 뒤에는 차원문 친구들로 뽑은 대형 아군을 앞세워 전장을 굳힐 수 있습니다.",
       },
