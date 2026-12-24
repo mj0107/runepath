@@ -39,12 +39,12 @@
     "Allies pushed to 5 Power with Darkin Equipment or Kayn can immediately Strike and help level up on summon.",
     "It is good to attack every round to fill up the Strike count and continue to grow your allies with Reap Essence II.",
     "Adds starting mana to stabilize deploying early Equipment and 5-cost Kayn.",
-    "Copying your first unit or Equipment greatly widens your combat lines and board control.",
+    "Play a unit as your first card of the turn so its copy can also earn buffs and healing from kills.",
     "Frostbites the strongest enemy, letting your allies trade without taking damage.",
     "Summoned allies can pull weaker enemies into favorable fights for safe Strikes and buffing."
   ],
-  "powersNote": "Remove Barrier before trying to kill an enemy for the buff and heal. If a power copies your first unit, save that trigger for Kayn.",
+  "powersNote": "Remove Barrier before trying to kill an enemy for the buff and heal. To summon two copies of Kayn with Duplicate, play him as your first card of the turn.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

@@ -35,7 +35,7 @@
     }
   ],
   "notes": [
-    "Copy the first spell you cast each round to summon an extra Fox-Fire and advance your level-up faster.",
+    "Play a spell that costs at least 1 mana as your first card of the turn. Leave two spaces on your board for both Fox-Fires.",
     "Refill spell mana each round so you can keep casting spells to summon Fox-Fires early.",
     "Extra mana gems pair well with your 3★ power, letting you cast expensive spells for stronger Fox-Fires.",
     "Refunding the cost of your first spell each round as spell mana keeps your spell chain going.",
@@ -105,5 +105,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Petals of Fate at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

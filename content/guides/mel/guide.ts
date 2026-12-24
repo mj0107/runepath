@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "체력이 낮은 적을 주문으로 마무리하세요",
       intro:
@@ -60,7 +60,7 @@ export default edition(
     ],
     powers: [
       pickPower("P0444", "멜이 전장에 있을 때 빛의 세례로 적을 처치하면 남는 피해까지 적 넥서스에 줄 수 있습니다."),
-      pickPower("P0074", "매 턴 첫 주문을 복사해 멜의 레벨 업 조건을 빠르게 채우고 2성 피해량도 두 배로 쌓습니다.", true),
+      pickPower("P0074", "그 턴의 첫 카드로 주문을 쓰면 같은 주문을 두 번 써야 하는 멜의 레벨 업 조건을 채우기 좋습니다.", true),
       pickPower("P0113", "주문 비용이 1 줄어 빛의 세례 같은 반복 주문을 한 라운드에 여러 장 굴리기 좋습니다.", true),
       pickPower("P0111", "라운드마다 주문 마나를 회복해 초반부터 주문 처치와 연쇄 피해를 안정적으로 노릴 수 있습니다.", true),
       pickPower("P0114", "울부짖는 돌풍 같은 집중 주문을 두 번 사용해 적 핵심 유닛을 끊기 좋습니다."),

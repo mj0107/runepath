@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "주문을 쓰기 전에 여우불 자리를 비우세요",
       intro:
@@ -62,7 +62,7 @@ export default edition(
     powers: [
       pickPower(
         "P0074",
-        "매 라운드 첫 주문을 복사해 여우불을 한 번 더 소환하고 레벨 업 조건을 빠르게 채워줍니다.",
+        "그 턴의 첫 카드로 비용이 1 이상인 주문을 쓰세요. 여우불을 한 번 더 소환할 수 있도록 전장에 두 자리를 비워 두세요.",
         true,
       ),
       pickPower(

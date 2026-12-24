@@ -35,7 +35,7 @@
     }
   ],
   "notes": [
-    "Copy the first ally-targeting spell each round to rack up Animate triggers and level-up progress quickly.",
+    "At 3★ or higher, play a spell that targets only allies as your first card of the turn to trigger Animate twice.",
     "Lets you play Spirit Blossom Master Yi early and follow up with spells using your remaining mana.",
     "Creates a Fleeting copy of the spell you cast so you can cast the same ally-targeting spell again that round.",
     "Every time you cast a spell, you recover 1 spell mana, and the fourth spell is used once more, which is advantageous for continuous development.",
@@ -106,5 +106,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Grief's Lesson at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }

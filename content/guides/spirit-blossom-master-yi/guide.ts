@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "아군만 지정하는 주문을 모으세요",
       intro:
@@ -60,7 +60,7 @@ export default edition(
       },
     ],
     powers: [
-      pickPower("P0074", "매 라운드 첫 아군 지정 주문을 복사해 생기 부여 횟수와 레벨 업 조건을 빠르게 채웁니다.", true),
+      pickPower("P0074", "3성부터는 아군만 지정하는 주문을 그 턴의 첫 카드로 쓰면 생기 부여가 두 번 발동합니다.", true),
       pickPower("P0075", "8비용인 영혼의 꽃 마스터 이를 빨리 꺼내고 남는 마나로 주문을 연달아 쓸 수 있습니다.", true),
       pickPower("P0599", "사용한 주문의 일회용 복사본이 손에 생겨 같은 아군 지정 주문을 한 라운드에 한 번 더 돌릴 수 있습니다."),
       pickPower("P0182", "주문을 쓸 때마다 주문 마나를 1 회복하고 네 번째 주문은 한 번 더 사용되어 연속 전개에 유리합니다."),

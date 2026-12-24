@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "우울을 여러 적에게 나누세요",
       intro:
@@ -55,7 +55,7 @@ export default edition(
       pickPower("P0465", "전투 외로 적이 사망하면 남은 적 전체에 우울이 퍼져 연쇄적으로 전장을 무력화할 수 있습니다.", true),
       pickPower("P0466", "우울로 인한 전투 외 사망마다 적 넥서스에 피해가 누적되어 마무리 속도가 빨라집니다.", true),
       pickPower("P0111", "매 라운드 주문 마나가 차올라 피해 주문을 끊김 없이 굴리며 우울을 쌓기 좋습니다."),
-      pickPower("P0074", "매 라운드 첫 피해 주문을 복사해 우울 부여 속도와 광역 정리력을 크게 높입니다."),
+      pickPower("P0074", "2성부터는 여러 적에게 피해를 주는 주문을 그 턴의 첫 카드로 쓰면 우울을 한 번 더 부여할 수 있습니다."),
       pickPower("P0084", "파이 던지기와 단검 같은 생성 주문의 비용을 줄여 턴당 우울 부여 횟수를 늘려 줍니다."),
       pickPower("P0104", "매 라운드 생성되는 일회용 단검이 2성 이후 우울 부여 수단으로 쓰여 레벨 업을 앞당깁니다."),
       pickPower("P0083", "주문 피해가 우울로 들어가기 전에도 공격력을 추가로 깎아 방어 안정성이 높아집니다."),

@@ -35,7 +35,7 @@
     "If an enemy dies outside of combat, Gloom can spread to all remaining enemies, paralyzing the board in a chain reaction.",
     "Every out-of-combat death caused by Gloom deals damage to the enemy Nexus, helping you close out games faster.",
     "Refills spell mana every round so you can keep chaining damage spells to stack Gloom.",
-    "Copies the first damage spell each round to spread Gloom much faster and clear wide boards.",
+    "At 2★ or higher, play a spell that damages multiple enemies as your first card of the turn to apply Gloom twice.",
     "Lowers the cost of created spells like Pie Toss and Blades so you can apply Gloom more times per turn.",
     "The Fleeting Blade created each round doubles as a Gloom applicator after 2★ to speed up your level up.",
     "Even before spell damage turns into Gloom, it lowers enemy Power as well for safer defense.",
@@ -81,5 +81,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

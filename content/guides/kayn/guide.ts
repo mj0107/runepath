@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "처치할 수 있는 적부터 타격하세요",
       intro:
@@ -62,12 +62,12 @@ export default edition(
       pickPower("P0069", "다르킨 장비로 공격력 5를 맞춘 아군이나 케인이 소환 즉시 타격해 처치와 레벨 업을 돕습니다.", true),
       pickPower("P0112", "매 라운드 공격해 타격 횟수를 채우고 정수 수확 II로 아군을 계속 키우기 좋습니다.", true),
       pickPower("P0067", "시작 마나를 늘려 5비용 케인과 초반 장비 전개를 안정적으로 앞당깁니다."),
-      pickPower("P0074", "첫 유닛이나 장비를 복사해 처치 각과 전장 장악력을 크게 높입니다."),
+      pickPower("P0074", "유닛을 그 턴의 첫 카드로 내면 복사본으로도 적을 처치해 강화와 회복을 받을 수 있습니다."),
       pickPower("P0107", "가장 강한 적을 동상에 걸리게 해 아군이 피해 없이 처치 효과를 챙기도록 돕습니다."),
       pickPower("P0081", "소환한 아군이 처치하기 쉬운 약한 적을 끌어와 타격과 강화를 안전하게 이어 갑니다."),
     ],
     powersNote:
-      "아군이 처치해야 강화와 회복을 받으므로 적의 보호막은 먼저 벗겨 두세요. 복제는 케인을 내기 전에 다른 유닛을 먼저 사용하면 낭비될 수 있으니 첫 카드 순서를 신경 쓰면 좋습니다.",
+      "아군이 처치해야 강화와 회복을 받으므로 적의 보호막은 먼저 벗겨 두세요. 복제로 케인을 두 명 소환하려면 그 턴의 첫 카드로 케인을 내세요.",
     powerRefs: [sources.riotPowers],
   },
   {
