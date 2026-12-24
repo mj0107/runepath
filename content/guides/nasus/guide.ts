@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "체력이 낮은 적부터 직접 처치하세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "그림자의 사도 / 환술사의 문장",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0060", "R0011", "R0011"],
         tip: "전장에 아군이 많을 때 그림자의 사도로 나서스를 저렴하게 소환하세요. 사용 피해로 아군을 처치해 살해 횟수를 빠르게 채운 뒤 나서스가 10피해 타격으로 레벨 업하면 환술사의 문장 두 개로 비용 0 챔피언 주문을 두 장 얻을 수 있습니다.",
       },
       {
         title: "추적자의 검 / 추적자의 검",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0040", "R0040", "R0020"],
         tip: "추적자의 검 두 개로 적을 바로 처치할 수 있는 시점에 나서스를 소환하세요. 소환 즉시 연속 타격으로 살해 횟수와 능력치가 오르며 10피해 레벨 업까지 한 번에 연결하기 좋습니다.",
       },
