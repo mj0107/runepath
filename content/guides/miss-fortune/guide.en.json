@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Boost Miss Fortune's attack Skill and Make it Rain damage with Luden's Tempest. Keep casting spells each round with Archangel's Staff and The Grand General's Counterplan to clear enemy blockers before combat."
+    },
+    {
+      "condition": "4★ and up / Early Nexus damage",
+      "tip": "Swain’s Raven Army damages the enemy Nexus at game start, triggering Plunder on Packed Powder so Miss Fortune costs 1. Play her alongside 1-cost allies on the first round and attack together to deal Nexus damage with Shock & Awe."
     }
   ],
   "notes": [
@@ -84,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }

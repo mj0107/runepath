@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "작은 공격도 빠뜨리지 마세요",
       intro:
@@ -45,14 +45,28 @@ export default edition(
       {
         title: "메아리치는 영혼 / 이글거리는 광휘",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0061", "R0123", "R0020"],
         tip: "이글거리는 광휘와 메아리치는 영혼으로 저렴한 주문을 계속 돌리세요. 대장군의 대책이 매 라운드 챔피언 주문까지 보태 주므로 공격 횟수를 쌓는 동안 적 전장을 깔끔하게 견제할 수 있습니다.",
       },
       {
         title: "대장군의 대책 / 루덴의 폭풍",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0020", "R0017", "R0013"],
         tip: "루덴의 폭풍으로 미스 포츈의 공격 스킬과 총알은 비를 타고 피해를 높이세요. 대천사의 지팡이와 대장군의 대책으로 매 라운드 주문을 이어 쓰면 적 방어 유닛이 전투에 들어가기 전에 정리됩니다.",
+      },
+      {
+        title: "충격과 공포 / 장전된 화약 / 스웨인의 까마귀 군대",
+        condition: "4성부터 / 초반 넥서스 공격",
+        priority: "consensus",
+        slots: ["R0100", "R0065", "R0104"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-shock-and-awe-unit-focus" },
+        ],
+        tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스에 피해를 주면 장전된 화약의 약탈 효과로 미스 포츈의 비용이 1로 줄어듭니다. 첫 라운드에 미스 포츈과 비용 1인 아군을 내세요. 함께 공격해 충격과 공포로 넥서스를 노리세요.",
       },
     ],
     powers: [
