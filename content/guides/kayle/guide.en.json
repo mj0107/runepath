@@ -33,6 +33,10 @@
     {
       "condition": "",
       "tip": "Once Kayle has grown enough, cast Redoubled Valor created by Hymn of Valor. Overlapping Secret Technique's double buffs with Chemtech Duplicator's spell copying sends Kayle's Power soaring at once."
+    },
+    {
+      "condition": "SpellShield and Overwhelm",
+      "tip": "Black Shield grants SpellShield to allies when you summon them. Cast buffs before attacking so Secret Technique doubles the stat gains. The Beast Within grants Overwhelm, sending excess damage through blockers to the enemy Nexus."
     }
   ],
   "notes": [
@@ -83,5 +87,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }
