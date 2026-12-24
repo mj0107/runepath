@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "네 번째 주문을 미리 정하세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "별에게 선택받은 자 / 용맹의 찬가",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0058", "R0037", "R0085"],
         tip: "용맹의 찬가로 얻는 배가된 용기와 각종 강화 주문을 비밀 기술로 두 배씩 적용하세요. 별에게 선택받은 자의 운명과 증강까지 빠르게 쌓여 포착 불가 아군과 함께 단숨에 게임을 끝낼 수 있습니다.",
       },
       {
         title: "메아리치는 영혼 / 대장군의 대책",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0061", "R0020", "R0048"],
         tip: "메아리치는 영혼과 대장군의 대책으로 비용이 줄어든 챔피언 주문을 매 라운드 이어 쓰세요. 3성이나 화학공학 복제기로 주문이 두 번 발동할 때는 카드 뽑기로 손패가 타지 않게 미리 공간을 비워 두는 편이 좋습니다.",
       },
