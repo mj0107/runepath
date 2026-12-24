@@ -51,7 +51,7 @@
     "Darkin units with Overwhelm pierce through the opponent's low-cost defense units and directly damage the enemy Nexus."
   ],
   "powersNote": "With Corrupted Weapon at 2 stars, you start with two pieces of Darkin Equipment. If you’re short on cheap units, skip Overprepared so the extra Equipment doesn’t clog your hand. If you already use The Beast Within, give Crush a lower priority.",
-  "acquisition": "Reddit players suggested the Starforged Gauntlets build. The other two builds are adapted from RuneterraRelics.",
+  "acquisition": "The DC Inside Runeterra guide and Reddit both recommend pairing Starforged Gauntlets with Luminous Orb. RuneterraRelics and Reddit also recommend The Darkin Blade.",
   "bonus": [
     [
       "Starting bonus / Regen",
@@ -90,5 +90,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.4"
 }
