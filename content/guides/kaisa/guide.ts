@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "서로 다른 키워드를 모으세요",
       intro:
@@ -46,6 +46,7 @@ export default edition(
         title: "완전한 채비 / 여왕의 포옹",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "두 번째 피부로 카이사의 키워드를 아군에게도 줄 수 있습니다. 완전한 채비와 여왕의 포옹으로 나눠 줄 키워드를 늘리세요." },
+        priority: "general",
         slots: ["R0089", "R0150"],
         choices: [{ pick: 1, options: ["R0125", "R0050"] }],
         tip: "지원 챔피언에게 정찰을 주는 별을 아직 찍지 않았다면 완성형 마공학 핵 대신 돌풍을 추천합니다. 공격할 아군에게 두 번째 피부를 써서 이번 라운드에 카이사의 키워드를 넘겨주세요.",
@@ -54,6 +55,7 @@ export default edition(
         title: "루덴의 폭풍 / 루덴의 폭풍",
         condition: "6성 이전 / 유물 슬롯 3개",
         stage: { star: 6, before: true, reason: "루덴의 폭풍을 두 개 장착하면 카이사의 공격 스킬이 적중할 때마다 피해가 2 늘어납니다." },
+        priority: "accessible",
         slots: ["R0017", "R0017", "R0089"],
         tip: "완전한 채비와 두 번째 피부로 카이사의 이로운 키워드 수를 먼저 늘리세요. 키워드가 많을수록 카이사가 공격할 때 투사체를 더 많이 발사합니다.",
       },
