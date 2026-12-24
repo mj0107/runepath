@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "다친 아군을 살려 두세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "천상의 지팡이 / 잔인한 실험",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0153", "R0122", "R0159"],
         tip: "잔인한 실험으로 아군에게 피해 1과 압도, 여파를 먼저 준 뒤 소라카나 별의 확산으로 회복하세요. 3성 능력의 최대 +3|+3 강화와 감시자의 판금, 천상의 지팡이의 결집을 함께 터뜨리기 좋습니다.",
       },
       {
         title: "잔인한 실험 / 바위의 위력",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0122", "R0091", "R0082"],
         tip: "바위의 위력으로 소라카의 체력을 올려 거대함 조건을 채우면 별벼림 건틀릿의 시작 마나를 바로 챙길 수 있습니다. 체력이 넉넉한 아군을 일찍 펼쳐 잔인한 실험의 피해 1을 버티며 회복 성장을 쌓으세요.",
       },
