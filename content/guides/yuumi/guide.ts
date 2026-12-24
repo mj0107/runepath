@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "오래 살아남을 아군에게 밀착하세요",
       intro:
@@ -45,6 +45,7 @@ export default edition(
       {
         title: "돌풍 / 완성형 마공학 핵",
         condition: "2성 이상 / 유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0050", "R0125"],
         choices: [
           {
@@ -63,6 +64,7 @@ export default edition(
       {
         title: "그림자의 사도 / 서큐버스의 낙인",
         condition: "6성 추천 / 유물 슬롯 3개",
+        priority: "general",
         slots: ["R0060", "R0053", "R0079"],
         tip: "부흐루의 영혼으로 강해진 비용 1 이하 아군을 깔아 두고 그림자의 사도로 유미를 싸게 소환하세요. 서큐버스의 낙인으로 소환되는 껍데기에도 부흐루의 영혼이 적용되며 밀착 대상이 쓰러져 유미가 손으로 돌아와도 다음 아군에게 바로 붙일 수 있습니다.",
       },
