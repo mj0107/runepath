@@ -26,6 +26,10 @@
   ],
   "builds": [
     {
+      "condition": "Copy Fleeting champions",
+      "tip": "Play Nilah to draw a level 2 champion with doubled stats. Two Star Gems reduce champion costs by 4. When you draw a Fleeting champion, play it while you still have a copy available from your star power this round."
+    },
+    {
       "condition": "",
       "tip": "Chain discounted champion spells from Echoing Spirit with Fleeting cards. Chosen by the Stars gives Nilah Fated and Augment, while Sentinel's Plate helps her survive."
     },
@@ -46,5 +50,5 @@
   "powersNote": "Fleeting cards expire at Round End if you can't pay for them. Balance card draw with discounts or extra mana.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.2.0"
 }

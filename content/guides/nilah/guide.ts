@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "일회용부터 사용하세요",
       intro:
@@ -43,14 +43,27 @@ export default edition(
     ],
     builds: [
       {
+        title: "수호자의 서약 / 별 보석 2개",
+        condition: "일회용 챔피언 복사",
+        priority: "consensus",
+        slots: ["R0064", "R0043", "R0043"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-oath-gems" },
+        ],
+        tip: "닐라를 먼저 내면 수호자의 서약으로 능력치가 두 배인 2레벨 챔피언을 뽑습니다. 별 보석 두 개로 비용이 4 줄어드니 일회용으로 뽑은 챔피언은 복사 횟수가 남아 있을 때 내세요.",
+      },
+      {
         title: "별에게 선택받은 자 / 감시자의 판금",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0058", "R0159", "R0061"],
         tip: "메아리치는 영혼으로 저렴해진 챔피언 주문과 일회용 카드를 연달아 사용하세요. 별에게 선택받은 자의 운명과 증강에 감시자의 판금의 생존 강화까지 더해져 닐라의 능력치가 빠르게 올라갑니다.",
       },
       {
         title: "메아리치는 영혼 / 찾아낸 행운",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0061", "R0062", "R0052"],
         tip: "메아리치는 영혼으로 덱에 닐라를 넉넉히 섞어 두고 찾아낸 행운으로 0비용 카드를 뽑아내세요. 닐라를 반복 소환하거나 일회용으로 복사하면 수호자의 보주의 서사급 아이템이 덱 전체에 빠르게 쌓입니다.",
       },
