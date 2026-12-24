@@ -26,6 +26,10 @@
   ],
   "builds": [
     {
+      "condition": "3★ Scout",
+      "tip": "Cruel Experiments gives Elise Overwhelm and Impact. Attack with Scouts alone first to ready your attack. At 3 stars, Spiderlings gain Elise’s keywords too. Send Elise in again to stack more Spirit and Impact with Fear-Cleaving Axe."
+    },
+    {
       "condition": "",
       "tip": "Use Galeforce to attack twice as soon as you play Elise. At 3★ your Spiderlings also gain Spirit, Impact and Evolve from Queen's Embrace."
     },
@@ -82,5 +86,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.2.0"
 }

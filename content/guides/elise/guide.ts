@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "새끼거미를 공격에 계속 보내세요",
       intro:
@@ -54,14 +54,27 @@ export default edition(
     ],
     builds: [
       {
+        title: "잔인한 실험 / 공포분쇄 도끼 / 돌풍",
+        condition: "3성 정찰",
+        priority: "consensus",
+        slots: ["R0122", "R0097", "R0050"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-experimental-aggression" },
+        ],
+        tip: "잔인한 실험으로 엘리스가 압도와 여파를 얻습니다. 첫 공격에는 정찰 유닛만 보내 공격 토큰을 되찾으세요. 3성부터는 새끼거미도 엘리스의 키워드를 얻습니다. 두 번째 공격에도 엘리스를 보내 공포분쇄 도끼로 영혼과 여파를 한 번 더 쌓으세요.",
+      },
+      {
         title: "여왕의 포옹 / 돌풍",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0150", "R0050", "R0061"],
         tip: "돌풍의 정찰로 엘리스를 내자마자 두 번 공격해 새끼거미 강화를 빠르게 쌓으세요. 3성 이상이면 여왕의 포옹에 붙은 영혼과 여파, 진화 키워드가 모든 새끼거미에게 옮겨가 화력이 크게 오릅니다.",
       },
       {
         title: "돌풍 / 수호자의 보주",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0050", "R0052", "R0025"],
         tip: "돌풍으로 덱에 돌아간 엘리스를 매 라운드 다시 내면서 수호자의 보주로 덱에 서사급 아이템을 쌓으세요. 트롤 왕의 왕관으로 아군 전체에 압도가 붙어 능력치가 오른 새끼거미들이 방어 유닛을 뚫고 넥서스까지 피해를 줍니다.",
       },
