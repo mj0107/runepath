@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "덱을 키운 다음 설인을 뽑으세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "죽음의 항거 / 유령 가위",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0059", "R0092", "R0045"],
         tip: "죽음의 항거를 낀 누누와 윌럼프는 공격 중 죽지 않으므로 마음 놓고 공격을 선언하세요. 오른쪽에 크게 자란 설인이나 눈덩이를 두면 유령 가위의 복사본 소환과 타락한 별 조각의 능력치 흡수가 함께 터져 단숨에 큰 피해를 줄 수 있습니다.",
       },
       {
         title: "타락한 별 조각 / 수호자의 보주",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0045", "R0052", "R0013"],
         tip: "수호자의 보주로 덱에 서사급 아이템을 보태고 타락한 별 조각으로 강화된 추종자의 능력치와 키워드를 흡수하세요. 대천사의 지팡이로 매 라운드 채워지는 주문 마나는 눈덩이 팡팡팡 같은 주문에 아낌없이 쓰면 됩니다.",
       },
