@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "바이를 손에 두고 싼 카드부터 쓰세요",
       intro:
@@ -46,12 +46,14 @@ export default edition(
         title: "정지 명령 / 관리자의 관문 부수기",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "손에 든 바이의 공격력이 충분히 올랐다면 관리자의 관문 부수기 두 개로 넥서스를 두 번 타격하세요." },
+        priority: "general",
         slots: ["R0108", "R0038", "R0038"],
         tip: "손에서 카드를 여러 장 써서 6성 효과와 함께 바이의 공격력을 10 이상으로 키우세요. 그 상태로 소환하면 관리자의 관문 부수기 두 번의 넥서스 타격과 정지 명령의 자유 공격이 한 번에 이어집니다.",
       },
       {
         title: "이글거리는 광휘 / 바위의 위력",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험",
+        priority: "adventure",
         slots: ["R0123", "R0091", "R0082"],
         tip: "이글거리는 광휘의 저비용 주문으로 손패를 돌리고 바위의 위력으로 체력이 오른 아군을 앞세우세요. 별벼림 건틀릿의 시작 마나까지 받으면 바이를 일찍 소환해 도전자로 까다로운 적을 정리하기 쉽습니다.",
       },
@@ -59,6 +61,7 @@ export default edition(
         title: "별벼림 건틀릿 / 빛나는 구 / 바위의 위력",
         condition: "6성 이전 / 유물 슬롯 3개",
         stage: { star: 6, before: true, reason: "공격력이 오르기를 기다리는 대신 바위의 위력으로 위엄을 부여해 체력만큼 피해를 입히세요." },
+        priority: "general",
         slots: ["R0082", "R0026", "R0091"],
         tip: "빛나는 구와 바위의 위력으로 바이의 체력을 높이면 별벼림 건틀릿의 거대 조건을 채울 수 있습니다. 체력이 높을 때 도전자로 약한 적부터 끌어내세요.",
       },

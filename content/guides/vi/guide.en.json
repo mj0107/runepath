@@ -31,7 +31,7 @@
       "reason": "If the Power of Vi in your hand has increased enough, strike Nexus twice with two The Curator's Gatebreakers."
     },
     {
-      "condition": "",
+      "condition": "10★ Zoe adventure",
       "tip": "Cycle through cheap spells from Searing Brilliance and lead with high-Health allies boosted by Strength of Stone. Starforged Gauntlets lets you play Vi earlier and challenge dangerous enemies."
     },
     {
@@ -89,5 +89,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.2"
 }
