@@ -31,7 +31,7 @@
       "reason": "Summon followers directly with Lurk. Even when Pyke isn't in hand, The Beast Within and Black Shield buff your attacking allies."
     },
     {
-      "condition": "",
+      "condition": "Zoe adventure",
       "tip": "Soften enemies with Wicked Harvest's 3 AoE damage first. Leaving low-Health targets for Stalker's Blade's summon strike lets Voidborne Carapace absorb keywords and chain kills naturally."
     },
     {
@@ -86,5 +86,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.1"
 }
