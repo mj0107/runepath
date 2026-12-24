@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "예언한 유닛을 바로 뽑으세요",
       intro:
@@ -56,6 +56,7 @@ export default edition(
       {
         title: "이글거리는 광휘 / 메아리치는 영혼",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0123", "R0061", "R0058"],
         tip: "이글거리는 광휘로 비용이 줄고 카드 뽑기가 붙은 주문과 메아리치는 영혼의 챔피언 주문으로 예언을 계속 돌리세요. 생성 카드와 아군 지정 주문이 이어지면서 별에게 선택받은 자의 증강과 운명으로 에코의 능력치가 빠르게 올라갑니다.",
       },
@@ -63,6 +64,7 @@ export default edition(
         title: "별에게 선택받은 자 / 숨겨진 고서",
         condition: "4성 추천 / 유물 슬롯 3개",
         stage: { star: 4, reason: "4성은 라운드 시작에만 주문 마나를 채웁니다. 숨겨진 고서가 있으면 주문 마나를 먼저 쓴 뒤 에코를 내거나 레벨 업할 때 다시 채울 수 있습니다." },
+        priority: "general",
         slots: ["R0058", "R0113", "R0061"],
         tip: "숨겨진 고서로 에코를 소환하거나 레벨 업할 때마다 주문 마나를 회복하세요. 메아리치는 영혼의 저렴한 챔피언 주문으로 예언과 아군 지정을 이어 가면 별에게 선택받은 자 조건도 금세 채워집니다.",
       },
@@ -70,6 +72,7 @@ export default edition(
         title: "수호자의 서약 / 별 보석",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "예언에서 발견한 유닛의 능력치가 두 배가 됩니다. 수호자의 서약으로 이미 능력치를 두 배로 늘린 챔피언을 찾아보세요." },
+        priority: "general",
         slots: ["R0064", "R0043", "R0043"],
         tip: "에코를 내고 예언으로 2레벨 챔피언을 찾으세요. 에코가 전장에 있으면 별 보석 두 개로 다른 챔피언의 비용이 4 줄어듭니다.",
       },
