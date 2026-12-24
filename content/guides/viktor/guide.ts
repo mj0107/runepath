@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "생성된 카드는 증강 아군 뒤에 쓰세요",
       intro:
@@ -46,6 +46,7 @@ export default edition(
         title: "메아리치는 영혼 / 완성형 마공학 핵",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "생성한 주문과 유닛을 한 번 더 사용합니다. 완성형 마공학 핵의 업그레이드뿐 아니라 메아리치는 영혼으로 만든 빅토르도 한 번 더 사용합니다." },
+        priority: "general",
         slots: ["R0061", "R0125", "R0037"],
         tip: "메아리치는 영혼과 완성형 마공학 핵으로 생성 카드를 쏟아내 증강 능력치를 빠르게 키우세요. 공격력이 충분히 쌓이면 용맹의 찬가가 만든 배가된 용기로 두 배로 올려 마무리할 수 있습니다.",
       },
@@ -53,6 +54,7 @@ export default edition(
         title: "완성형 마공학 핵 / 화학공학 복제기",
         condition: "4성 추천 / 유물 슬롯 3개",
         stage: { star: 4, reason: "주문을 쓸 때마다 적 넥서스에 피해를 줍니다. 마공학 핵 업그레이드로 약탈을 발동해 장전된 화약으로 비용을 줄이세요." },
+        priority: "accessible",
         slots: ["R0125", "R0048", "R0065"],
         tip: "적 넥서스에 먼저 피해를 입혀 장전된 화약의 약탈 비용 감소로 빅토르를 싸게 소환하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 완성형 마공학 핵이 만든 마공학 핵 업그레이드를 두 번씩 쓸 수 있습니다.",
       },
