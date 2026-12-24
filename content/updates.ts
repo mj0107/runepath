@@ -101,6 +101,22 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "공략은 어떻게 쓰나요?",
+          en: "How are guides written?",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "이제 출처 파일을 내려받지 않아도 페이지 하단에서 게임 데이터의 출처와 공략 작성 과정을 확인할 수 있어요.",
+              en: "We replaced the download link in the footer with a summary of where game data comes from and how guides are written.",
+            },
+          },
+        ],
+        links: [],
+      },
+      {
+        title: {
           ko: "챔피언과 유물 이미지를 미리 불러와요",
           en: "Champion and relic lists load more images in advance",
         },

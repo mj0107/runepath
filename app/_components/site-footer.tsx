@@ -21,6 +21,9 @@ export function SiteFooter() {
               {t("tagline")}
             </span>
           </div>
+          <p className="mt-2 max-w-prose leading-relaxed text-pretty break-keep">
+            {t("guideMethod")}
+          </p>
           <p className="mt-2 text-[0.8125rem] leading-relaxed text-pretty break-keep text-[#acb2bb]">
             {t("disclaimer")}
           </p>
@@ -45,13 +48,6 @@ export function SiteFooter() {
           >
             {t("communityGuide")} <span aria-hidden="true">↗</span>
             <span className="sr-only"> {t("newTab")}</span>
-          </a>
-          <a
-            href="/lor/SOURCES.md"
-            download="runepath-sources.md"
-            aria-label={t("download")}
-          >
-            {t("sources")} <span aria-hidden="true">↓</span>
           </a>
         </nav>
       </div>
