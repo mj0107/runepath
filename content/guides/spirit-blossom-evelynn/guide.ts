@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "타격할 아군을 여러 명 준비하세요",
       intro:
@@ -45,6 +45,7 @@ export default edition(
       {
         title: "흡수된 비애 / 바위의 위력",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0138", "R0091", "R0113"],
         rune: { id: "P0857" },
         tip: "바위의 위력으로 위엄과 체력을 보태고 흡수된 비애로 적 체력을 깎아 매혹하기 쉽게 만드세요. 이후 숨겨진 고서로 회복한 주문 마나를 써서 비용이 줄어든 손짓하는 시선을 바로 이어 쓰기 좋습니다.",
@@ -52,6 +53,7 @@ export default edition(
       {
         title: "비밀 기술 / 메아리치는 영혼",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0085", "R0061", "R0080"],
         tip: "비밀 기술로 주문 강화량을 두 배로 키워 빼앗은 아군을 강하게 만드세요. 메아리치는 영혼으로 챔피언 주문을 자주 돌리고 내면의 야수의 압도로 넥서스를 뚫으면 다음 손짓하는 시선 비용도 함께 줄어듭니다.",
       },
