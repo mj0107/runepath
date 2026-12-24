@@ -30,7 +30,7 @@
       "tip": "First apply a small buff with the spell mana from Hidden Tome, then keep casting the Redoubled Valor created by Hymn of Valor. Stacking Secret Technique with your 3★ copy effect skyrockets Varus's Power."
     },
     {
-      "condition": "",
+      "condition": "Monthly Challenge / Only the Strong",
       "tip": "Use the Redoubled Valor created by Hymn of Valor with spell mana refilled by Lost Chapter to boost Varus's Power. If he levels up on his first attack, Crownguard Inheritance triggers Rally so you can swing again to finish."
     }
   ],
@@ -44,5 +44,5 @@
   "powersNote": "Before casting a single-target buff, check that Varus is your strongest ally so any extra copies go where you expect.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
