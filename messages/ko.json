@@ -105,6 +105,8 @@
   "after": "획득 후",
   "active": "✓ 선택 중",
   "chooseBuild": "조합 선택",
+  "moreBuilds": "다른 유물 조합 {count}개 보기",
+  "collapseBuilds": "추가 조합 접기",
   "builds": "추천 유물 조합",
   "build": "유물 조합",
   "requiredRune": "룬 필수",

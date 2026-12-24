@@ -8,8 +8,10 @@ import { roster } from "@/app/catalog";
 type Slots = Build["slots"];
 type PowerId = keyof typeof powers;
 type Recommendation = {
+  priority?: Build["priority"];
   slots: Slots;
   stage?: Build["stage"];
+  additionalSources?: readonly Reference[];
   communitySources?: readonly Reference[];
   alternateSource?: { anchor: string; star: number };
   choices?: Build["choices"];
@@ -66,8 +68,18 @@ export function edition(
       ],
       ...(content.powerRefs && { powers: content.powerRefs }),
     },
-    builds: content.builds.map(({ communitySources, alternateSource, ...build }, index) => {
+    builds: content.builds.map((recommendation, index) => {
+      const { communitySources, additionalSources, alternateSource, ...build } = recommendation;
       const anchor = communitySources ? "" : anchors[relicGuideIndex++];
+      const primarySources = communitySources ?? [
+        anchor,
+        ...(alternateSource ? [alternateSource.anchor] : []),
+      ].map((key) => ({
+        title: alternateSource
+          ? `${refs.relicGuide.title} (${alternateSource.star}성${key === alternateSource.anchor ? " 이전" : ""})`
+          : refs.relicGuide.title,
+        url: refs.relicGuide.url + "#build-" + key,
+      }));
       const starCondition =
         build.condition.replace("유물 슬롯 3개", "").replace(/ ?\/ $/, "") ||
         (/(?:^|-)3-star(?:-|$)/.test(anchor) ? "3성" : "");
@@ -85,15 +97,7 @@ export function edition(
         condition: /^\d+성$/.test(starCondition)
           ? starCondition + " 기준"
           : starCondition,
-        sources: communitySources ?? [
-          anchor,
-          ...(alternateSource ? [alternateSource.anchor] : []),
-        ].map((anchor) => ({
-          title: alternateSource
-            ? `${refs.relicGuide.title} (${alternateSource.star}성${anchor === alternateSource.anchor ? " 이전" : ""})`
-            : refs.relicGuide.title,
-          url: refs.relicGuide.url + "#build-" + anchor,
-        })),
+        sources: [...primarySources, ...(additionalSources ?? [])],
       };
     }),
     acquisitionTitle: "유물 조합 출처",

@@ -15,7 +15,7 @@ import type {
   Guide,
   Sky,
 } from "@/content/guides/types";
-import type { Reference } from "@/content/guides/types";
+import { rankedBuilds, type Reference } from "@/content/guides/types";
 import { sources } from "@/content/sources";
 import { rarityLabels, rarityTextColors } from "@/app/relics/helpers";
 
@@ -185,7 +185,6 @@ export function ChampionGuide({
   const {
     revision,
     references,
-    builds,
     overview,
     tactics,
     growth,
@@ -193,6 +192,7 @@ export function ChampionGuide({
     powers,
     powersNote,
   } = guide;
+  const builds = rankedBuilds(guide.builds);
   const hasPowers = Boolean(powers && powers.length > 0);
   const cardId = profile.preview[0].id;
   const metadata = guideMetadata(profile, guide, en);

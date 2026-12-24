@@ -4,7 +4,7 @@ import { regionName } from "@/app/ui";
 import { roster } from "@/app/catalog";
 import { publishedGuides } from "@/app/published-guides";
 import { relics } from "@/content/glossary/relics";
-import type { Build } from "@/content/guides/types";
+import { rankedBuilds, type Build } from "@/content/guides/types";
 import type { RelicBuildSummary, RelicEntry, RelicRarity } from "./helpers";
 
 type GuideModule = {
@@ -67,7 +67,7 @@ export async function getRelicDirectory(en = false): Promise<{
       focus: champion.focus,
     };
     const perRelicBuilds = new Map<string, RelicBuildSummary[]>();
-    for (const build of builds) {
+    for (const build of rankedBuilds(builds)) {
       const counts = new Map<string, number>();
       for (const slotId of build.slots) {
         counts.set(slotId, (counts.get(slotId) ?? 0) + 1);

@@ -287,6 +287,8 @@ function ToggleRelicRow({
   );
 }
 
+const initialBuildCount = 3;
+
 function stageLabel(build: Build) {
   if (/★|Any star|Low star/.test(build.condition))
     return build.condition.split(" / ")[0].replace("★", "");
@@ -388,6 +390,8 @@ export function RelicBuilds({
   const { en, t } = useUi();
   const relics = en ? englishRelics : koreanRelics;
   const [index, setIndex] = useState(0);
+  const [expanded, setExpanded] = useState(false);
+  const visibleBuilds = expanded ? builds : builds.slice(0, initialBuildCount);
   const build = builds[index];
   const listRef = useRef<HTMLDivElement>(null);
   const starChoice = build.choices?.find((group) => group.starGuide);
@@ -408,8 +412,8 @@ export function RelicBuilds({
         aria-label={t("builds")}
         className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2.5"
       >
-        {builds.map(({ id, slots, rune }, i) => {
-          const label = stageLabel(builds[i]);
+        {visibleBuilds.map(({ id, slots, rune, condition }, i) => {
+          const label = /^10(성|★)/.test(condition) ? condition : condition.split(" / ")[0];
           const equipped = loadouts[i];
           const summary = summarizeBuildRarities(equipped);
           return (
@@ -425,7 +429,6 @@ export function RelicBuilds({
               </span>
               {label && (
                 <span className="text-sm font-semibold text-accent">
-                  <span aria-hidden="true">★ </span>
                   {label}
                 </span>
               )}
@@ -502,6 +505,22 @@ export function RelicBuilds({
           );
         })}
       </div>
+      {builds.length > initialBuildCount && (
+        <button
+          type="button"
+          aria-expanded={expanded}
+          className="game-button mt-3 min-h-11 w-full px-3 py-2 text-sm font-semibold text-accent"
+          onClick={() => {
+            if (expanded && index >= initialBuildCount) setIndex(0);
+            setExpanded(!expanded);
+          }}
+        >
+          {expanded
+            ? t("collapseBuilds")
+            : t("moreBuilds", { count: builds.length - initialBuildCount })}
+          <span aria-hidden="true">{expanded ? " ⌃" : " ⌄"}</span>
+        </button>
+      )}
       <div>
         <span role="status" className="sr-only">
           {loadouts[index].map((id) => relics[id].name).join(" / ")}{" "}
@@ -563,7 +582,7 @@ export function RelicBuilds({
           </ul>
         </div>
         <StageComparison
-          builds={builds}
+          builds={visibleBuilds}
           loadouts={loadouts}
           index={index}
           onSelect={(next) => {

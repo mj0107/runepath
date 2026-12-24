@@ -30,7 +30,16 @@ export type PowerPick = {
   rarity?: "Common" | "Rare" | "Epic" | "Legendary";
   core?: boolean;
 };
+const buildPriority = {
+  consensus: 0,
+  general: 1,
+  accessible: 2,
+  adventure: 3,
+  alternative: 4,
+} as const;
+
 export type Build = {
+  priority?: keyof typeof buildPriority;
   id: string;
   title: string;
   condition: string;
@@ -45,6 +54,12 @@ export type Build = {
   rune?: BuildRune;
   sources: readonly Reference[];
 };
+export function rankedBuilds(builds: readonly Build[]) {
+  return [...builds].sort(
+    (a, b) => buildPriority[a.priority ?? "general"] - buildPriority[b.priority ?? "general"],
+  );
+}
+
 export type Profile = {
   slug: string;
   name: string;

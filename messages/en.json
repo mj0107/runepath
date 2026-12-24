@@ -105,6 +105,8 @@
   "after": "After",
   "active": "✓ Selected",
   "chooseBuild": "Select build",
+  "moreBuilds": "Show {count} more {count, plural, one {build} other {builds}}",
+  "collapseBuilds": "Show fewer builds",
   "builds": "Recommended relic builds",
   "build": "Build",
   "requiredRune": "Rune required",
