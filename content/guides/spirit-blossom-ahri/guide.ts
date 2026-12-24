@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "주문을 쓰기 전에 여우불 자리를 비우세요",
       intro:
@@ -45,13 +45,15 @@ export default edition(
       {
         title: "바위의 위력 / 별벼림 건틀릿",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0091", "R0082", "R0026"],
         rune: { id: "P0857" },
         tip: "바위의 위력과 빛나는 구로 거대함 조건을 채워 별벼림 건틀릿의 시작 마나를 확보하세요. 초반부터 주문을 돌려 여우불을 소환하면 바위의 위력이 부여하는 추가 체력과 위엄 덕분에 화력이 크게 올라갑니다.",
       },
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 별에게 선택받은 자",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험",
+        priority: "adventure",
         slots: ["R0098", "R0058", "R0060"],
         rune: { id: "P0084", required: true },
         tip: "럭스의 찬란히 빛나는 지휘봉으로 초반 추종자를 챙기고 주문으로 여우불을 여럿 소환해 그림자의 사도로 비용을 줄이세요. 저렴하게 낸 영혼의 꽃 아리를 별에게 선택받은 자로 키워 압도와 재생으로 밀어붙이면 됩니다.",
