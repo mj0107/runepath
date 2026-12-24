@@ -101,6 +101,34 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "추천 유물 조합을 세 개까지 먼저 보여 드려요",
+          en: "Champion guides now show up to three builds first",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "챔피언 90명의 유물 조합 214개를 정리했어요. 여러 공략에서 공통으로 추천하는 조합이 있으면 먼저 보여 드려요. 나머지 조합은 목록을 펼쳐서 볼 수 있어요.",
+              en: "We reviewed 214 relic builds across all 90 champions. Builds recommended by multiple sources appear first. Expand the list to see the rest.",
+            },
+          },
+          {
+            kind: "수정",
+            text: {
+              ko: "애니와 아트록스 공략의 유물 조합 출처에서 작성자 닉네임을 빼고 원문 링크는 유지했어요.",
+              en: "Annie and Aatrox’s relic builds still link to the original comments without displaying usernames.",
+            },
+          },
+        ],
+        links: [
+          {
+            href: "/champions/annie",
+            label: { ko: "애니 공략", en: "Annie guide" },
+          },
+        ],
+      },
+      {
+        title: {
           ko: "아우렐리온 솔의 첫 손패와 추천 유물 조합을 다듬었어요",
           en: "Updated Aurelion Sol’s mulligan and relic builds",
         },
