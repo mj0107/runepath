@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "마나를 먼저 쓴 뒤 동전을 나눠 쓰세요",
       intro: "공격 전에 마나를 여러 번 회복해 아군 전체의 공격력을 높이세요.",
@@ -44,12 +44,14 @@ export default edition(
       {
         title: "죽음의 항거 / 응축기",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0059", "R0075", "R0058"],
         tip: "죽음의 항거 덕분에 공격 중 죽지 않는 잭으로 계속 타격해 동전을 모으세요. 응축기로 유용한 아군을 복사해 두고 별에게 선택받은 자로 강화된 잭과 함께 동전을 터뜨려 3성 전체 피해로 몰아치면 됩니다.",
       },
       {
         title: "대장군의 대책 / 무덤지기의 삽",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0020", "R0014", "R0019"],
         tip: "광전사의 죔쇠로 피해를 버틸 때마다 잭에게 +2|+2를 쌓으세요. 동전으로 회복한 마나는 대장군의 대책 챔피언 주문과 무덤지기의 삽으로 뽑은 일회용 카드에 쏟아부으면 됩니다.",
       },
