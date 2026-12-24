@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "강화 주문을 공격 직전까지 아끼세요",
       intro:
@@ -45,12 +45,15 @@ export default edition(
       {
         title: "별에게 선택받은 자 / 메아리치는 영혼",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0058", "R0061", "R0085"],
         tip: "양면의 규율 같은 강화 주문을 마스터 이에게 몰아주면 비밀 기술과 별에게 선택받은 자의 운명 효과가 겹칩니다. 공격력이 빠르게 10을 넘어 압도와 재생까지 켜지므로 한 번의 공격으로 레벨 업을 노리기 좋습니다.",
       },
       {
         title: "이글거리는 광휘 / 비밀 기술",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0123", "R0085", "R0058"],
         tip: "이글거리는 광휘로 비용이 줄고 카드 뽑기가 붙은 주문을 연달아 사용하세요. 비밀 기술로 능력치 강화가 두 배로 들어가므로 마스터 이가 손에 없어도 다른 아군을 크게 키워 밀어붙일 수 있습니다.",
       },
