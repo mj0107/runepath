@@ -429,9 +429,19 @@
     "effect": "+1|+1\nPower: Game Start: Create a 1 cost Wild Card in your deck for every 7 cards in your deck.",
     "rarity": "Epic"
   },
+  "R0135": {
+    "name": "Champion's Purse",
+    "effect": "+2|+0 and Overwhelm.\nWhen I kill an enemy in combat, create 2 Coins in hand.",
+    "rarity": "Epic"
+  },
   "R0136": {
     "name": "Mischiefmaker's Flute",
     "effect": "Spellshield\nWhen I deal damage, plant that many Poison Puffcaps in the enemy deck.",
+    "rarity": "Epic"
+  },
+  "R0137": {
+    "name": "Whisper",
+    "effect": "Power: Your Skills deal 1 extra damage per Stunned enemy.",
     "rarity": "Epic"
   },
   "R0138": {
