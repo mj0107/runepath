@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -45,13 +45,16 @@ export default edition(
       {
         title: "말썽꾼의 플룻 / 마법공학 소총",
         condition: "유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0136", "R0107", "R0121"],
         rune: { id: "P0860", required: true },
         tip: "말썽꾼의 플룻과 마법공학 소총으로 적 덱 위쪽에 독버섯과 섬광탄 함정을 겹쳐 쌓으세요. 상대가 함정 카드를 뽑을 때 3성 효과로 일회용 복사본을 아주 싸게 확보하고 무해한 허수아비의 공포 선사로 압박을 이어 가기 좋습니다.",
       },
       {
         title: "말썽꾼의 플룻 / 무해한 허수아비",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험",
+        priority: "adventure",
         slots: ["R0136", "R0121", "R0123"],
         rune: { id: "P0860", required: true },
         tip: "말썽꾼의 플룻으로 독버섯을 심고 무해한 허수아비로 상대 덱을 빠르게 깎으세요. 이글거리는 광휘가 강화한 저비용 주문과 상대에게서 훔쳐 온 복사본 유닛을 전장에 더해 공세를 이어 가면 됩니다.",
