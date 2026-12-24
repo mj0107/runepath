@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "두 번째 주문 강화를 공격에 맞추세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "완성형 마공학 핵 / 화학공학 복제기",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0125", "R0048", "R0002"],
         tip: "완성형 마공학 핵이 매 라운드 주는 업그레이드 주문과 화학공학 복제기를 묶으면 마나 보석 6개 이후 주문 한 장만으로 두 번 사용 조건을 채웁니다. 트롤 왕의 둔기의 압도가 달린 리 신에게 +8|+8 강화를 몰아 적 넥서스를 뚫으세요.",
       },
       {
         title: "별벼림 건틀릿 / 트롤 왕의 둔기",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0002", "R0125"],
         tip: "별벼림 건틀릿의 시작 마나와 완성형 마공학 핵의 업그레이드 주문으로 초반부터 주문 횟수를 빠르게 쌓으세요. 리 신이 공격하는 라운드에는 트롤 왕의 둔기의 압도를 살릴 수 있도록 주문 두 장 분량의 마나를 꼭 남겨 두세요.",
       },
