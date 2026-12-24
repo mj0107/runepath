@@ -3,7 +3,7 @@ import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.2.4",
+  version: "1.3.0",
   patch: "7.12",
   reviewedAt: "2026-12-24",
 };
@@ -25,6 +25,7 @@ export const builds = [
     title: "첫 라운드에 스웨인 소환",
     id: "early",
     condition: "1성부터 / 첫 라운드에 스웨인이 손에 있어야 합니다.",
+    priority: "general",
     stage: { star: 1, reason: "비용을 줄이는 유물을 두 개 장착하세요. 첫 손패에 스웨인이 있다면 첫 라운드에 내세요." },
     sources: ["dcinsideNoxus"],
     slots: ["R0104", "R0065", "R0012"],
@@ -34,15 +35,44 @@ export const builds = [
     title: "역조 포대로 적 유닛 정리",
     id: "barrage",
     condition: "5성 또는 시작 마나 3 이상 / 6성에서 광역 피해 강화",
+    priority: "consensus",
     stage: { star: 5, reason: "시작 마나가 3이면 비용 감소 유물 하나를 역조 포대로 바꿀 수 있습니다. 첫 라운드부터 포탄 세례로 적을 정리하세요." },
-    sources: ["runeterraRelicsSwain"],
+    sources: [
+      "dcinsideNoxus",
+      { title: "RuneterraRelics 스웨인", url: "https://runeterrarelics.com/champions/swain/#build-turn-1-nuke" },
+    ],
     slots: ["R0104", "R0034", "R0065"],
     tip: "시작 마나가 3이면 첫 라운드에 바로 낼 수 있습니다. 포탄 세례가 적에게 맞도록 상대가 먼저 유닛을 낼 때까지 기다리세요. 6성에서는 한 발이 다른 적에게도 피해를 줍니다.",
+  },
+  {
+    id: "zoe",
+    title: "조이 모험 첫 라운드 소환",
+    condition: "10성 조이 / 시작 마나 3 이상",
+    priority: "consensus",
+    slots: ["R0104", "R0111", "R0065"],
+    sources: [
+      "dcinsideNoxus",
+      { title: "RuneterraRelics 스웨인", url: "https://runeterrarelics.com/champions/swain/#build-zoe-specialized-10-star" },
+    ],
+    tip: "적 넥서스의 강인함에 피해가 막히지 않도록 대형 화기로 주문과 스킬 피해를 높이세요. 시작 마나가 3이면 장전된 화약으로 비용이 줄어든 스웨인을 첫 라운드에 내고 주문 마나를 채울 수 있습니다.",
+  },
+  {
+    id: "spell-burn",
+    title: "만능 카드로 광역 피해",
+    condition: "10성 조이 / 주문 피해",
+    priority: "consensus",
+    slots: ["R0123", "R0134", "R0111"],
+    sources: [
+      "dcinsideNoxus",
+      { title: "RuneterraRelics 스웨인", url: "https://runeterrarelics.com/champions/swain/#build-spell-burn" },
+    ],
+    tip: "만능 카드에서 레드 카드를 골라 적 유닛과 넥서스에 피해를 주세요. 대형 화기로 피해를 높이고 이글거리는 광휘로 강화한 주문을 쓰면서 다음 카드를 뽑으세요.",
   },
   {
     title: "희귀 유물로 포탄 세례",
     id: "rare-barrage",
     condition: "별 등급 무관 / 넥서스에 피해를 준 뒤 마나 3 필요",
+    priority: "accessible",
     sources: ["dcinsideNoxus"],
     slots: ["R0038", "R0034", "R0012"],
     tip: "군단 파괴 공작원으로 적 넥서스에 먼저 피해를 주면 같은 라운드에 약탈 비용 감소와 역조 포대를 활용할 수 있습니다. 스웨인을 바로 내기 어렵다면 저비용 유닛으로 막으며 비전투 피해를 쌓으세요.",
@@ -52,6 +82,7 @@ export const builds = [
     id: "budget",
     title: "희귀 유물로 1마나 소환",
     condition: "별 등급 무관 / 천벌자리의 보물 2개 필요",
+    priority: "accessible",
     slots: ["R0012", "R0012", "R0038"],
     sources: ["runeterraRelicsSwain"],
     tip: "첫 손패에 스웨인과 군단 파괴 공작원을 함께 남기세요. 공작원의 공격 스킬로 넥서스에 피해를 준 라운드에 스웨인을 마나 1로 내세요. 관리자의 관문 부수기는 소환 후에 발동하므로 첫 비용 감소는 직접 준비해야 합니다.",

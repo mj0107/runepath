@@ -48,6 +48,14 @@
       "reason": "With 3 starting mana, swap one cost-reducing relic for a Riptide Battery to clear enemies with Cannon Barrage starting Round 1."
     },
     {
+      "condition": "10★ Zoe / 3+ starting mana",
+      "tip": "Big Guns increases spell and Skill damage so you can get through Tough on the enemy Nexus. With 3 starting mana, use the discount from Packed Powder to play Swain on round one and refill your spell mana."
+    },
+    {
+      "condition": "10★ Zoe / Spell damage",
+      "tip": "Pick Red Card from Wild Card to damage all enemies and the enemy Nexus. Big Guns boosts the damage. Cast the spell upgraded by Searing Brilliance to draw another card."
+    },
+    {
       "condition": "Any star level / 3 mana after damaging the Nexus",
       "tip": "Deal Nexus damage first with Legion Saboteur to combine the Plunder cost reduction with Riptide Battery in the same round. If you can't play Swain right away, block with cheap units while stacking non-combat damage."
     },
@@ -105,5 +113,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.4"
+  "sourceVersion": "1.3.0"
 }
