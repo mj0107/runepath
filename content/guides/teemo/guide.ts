@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "공격으로 심고 타격으로 늘리세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "무해한 허수아비 / 메아리치는 영혼",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0121", "R0061", "R0050"],
         tip: "돌풍의 정찰로 첫 라운드부터 티모로 두 번 공격해 적 덱의 독버섯을 빠르게 불리세요. 메아리치는 영혼으로 티모를 꾸준히 다시 뽑고 무해한 허수아비의 공포 선사로 적 덱을 깎아 독버섯을 강제로 터뜨리기 좋습니다.",
       },
       {
         title: "수호자의 서약 / 별 보석",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0064", "R0043", "R0043"],
         tip: "1비용 티모를 낸 뒤 수호자의 서약으로 덱에 능력치가 두 배인 2레벨 챔피언을 섞으세요. 별 보석 두 개가 챔피언 비용을 4 줄여 주므로 뽑아 온 2레벨 챔피언들을 곧바로 쏟아낼 수 있습니다.",
       },
