@@ -26,6 +26,10 @@
   ],
   "builds": [
     {
+      "condition": "Stance Swap",
+      "tip": "Black Shield gives Udyr SpellShield when you summon him. Spend the spell mana from Hidden Tome on Stance Swap. Secret Technique doubles the stats it grants."
+    },
+    {
       "condition": "",
       "tip": "Start the game with Swain's Raven Army and damage the enemy Nexus from the start to reduce the cost of Plunder Packed Powder and get Udyr early. Then, use the Stance Swap with Secret Technique applied, which doubles your stats."
     },
@@ -82,5 +86,5 @@
       "Mana Potion\n-1 cost"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }

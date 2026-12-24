@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "태세 전환을 쓸 대상을 먼저 정하세요",
       intro:
@@ -43,14 +43,27 @@ export default edition(
     ],
     builds: [
       {
+        title: "비밀 기술 / 숨겨진 고서 / 칠흑의 방패",
+        condition: "태세 전환 강화",
+        priority: "consensus",
+        slots: ["R0085", "R0113", "R0114"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-consistent-stance-mastery" },
+        ],
+        tip: "우디르를 내면 칠흑의 방패가 주문 방어막을 부여합니다. 숨겨진 고서로 채운 주문 마나로 태세 전환을 쓰세요. 비밀 기술 덕분에 태세 전환으로 얻는 능력치가 두 배가 됩니다.",
+      },
+      {
         title: "비밀 기술 / 장전된 화약",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0085", "R0065", "R0104"],
         tip: "스웨인의 까마귀 군대로 게임 시작부터 적 넥서스에 피해를 입혀 장전된 화약의 약탈 비용 감소로 우디르를 일찍 내세요. 이후 비밀 기술이 적용된 태세 전환을 쓰면 능력치가 두 배씩 올라갑니다.",
       },
       {
         title: "별벼림 건틀릿 / 빛나는 구",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0026", "R0085"],
         tip: "빛나는 구로 체력을 보강해 별벼림 건틀릿의 시작 마나 효과를 챙기고 튼튼한 아군을 먼저 전개하세요. 그 아군에게 비밀 기술로 두 배 강화되는 태세 전환을 몰아주면 전장을 쉽게 장악할 수 있습니다.",
       },
