@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "지원받을 아군을 오른쪽에 놓으세요",
       intro:
@@ -45,6 +45,7 @@ export default edition(
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 공포분쇄 도끼",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0098", "R0097", "R0062"],
         tip: "공격 전에 영혼과 여파를 여러 아군에게 미리 붙여 두세요. 공격 시 공포분쇄 도끼의 가속 효과가 발동해 전장의 아군 전체가 한꺼번에 강해집니다.",
       },
