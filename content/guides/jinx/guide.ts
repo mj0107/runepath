@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "버릴 카드도 피해로 계산하세요",
       intro:
@@ -70,12 +70,14 @@ export default edition(
       {
         title: "난폭한 말괄량이의 폭발력 / 킨드레드의 표식",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0036", "R0185", "R0065"],
         tip: "장전된 화약의 약탈로 비용을 줄인 뒤 손패가 많을 때 징크스를 소환하세요. 난폭한 말괄량이의 폭발력으로 손패를 전부 버려 빵야빵야와 3성 피해를 쏟아붓고 킨드레드의 표식으로 남은 적까지 정리하면 됩니다.",
       },
       {
         title: "루덴의 폭풍 / 역조 포대",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0017", "R0034", "R0034"],
         tip: "적 넥서스에 먼저 피해를 준 뒤 징크스를 내면 역조 포대 두 개의 포탄 세례가 연속으로 발동합니다. 루덴의 폭풍까지 더해져 모든 포탄과 주문 피해가 1씩 늘어납니다.",
       },
