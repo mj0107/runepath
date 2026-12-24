@@ -7,7 +7,7 @@
   "tactics": [
     [
       "Mulligan",
-      "Keep Baccai Reaper for early Slays and Defenders of the Sun Disc for its Daybreak effect. Exhaust is a 1-cost Burst spell that makes an enemy Vulnerable so you can force a favorable trade."
+      "Prioritize the 1-cost Baccai Reaper and keep Exhaust alongside it. Before attacking, cast Exhaust on a low-Health enemy so you can pull it into combat. Baccai Reaper gains 1 Power each time you slay a unit."
     ],
     [
       "Game plan",
@@ -84,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

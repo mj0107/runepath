@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "체력이 낮은 적부터 직접 처치하세요",
       intro:
@@ -24,7 +24,7 @@ export default edition(
     tactics: [
       [
         "첫 손패",
-        "초반 살해 횟수를 쌓아 줄 1비용 바카이 사신과 해오름으로 후속 유닛을 보충하는 2비용 태양 원판 수호병을 우선 남기세요. 1비용 즉발 주문 탈진은 적을 약점 노출 상태로 만들어 유리한 교환을 끌어내기 좋습니다.",
+        "1비용 바카이 사신을 우선 남기고 함께 쓸 탈진도 챙기세요. 공격 전에 체력이 낮은 적에게 탈진을 걸어 끌어오세요. 유닛을 살해할 때마다 바카이 사신의 공격력이 1씩 오릅니다.",
       ],
       [
         "운영 주의점",

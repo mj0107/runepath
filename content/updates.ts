@@ -101,6 +101,27 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "나서스 첫 손패 추천을 바꿨어요",
+          en: "Updated Nasus’s mulligan advice",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "태양 원판 수호병을 추천에서 빼고 바카이 사신과 탈진으로 초반에 적을 처치하는 법을 설명했어요.",
+              en: "We removed Defenders of the Sun Disc from the mulligan recommendations and explained how to use Baccai Reaper and Exhaust to get early Slays.",
+            },
+          },
+        ],
+        links: [
+          {
+            href: "/champions/nasus",
+            label: { ko: "나서스 공략", en: "Nasus guide" },
+          },
+        ],
+      },
+      {
+        title: {
           ko: "제라스의 명소 파괴 효과와 초반 추천을 수정했어요",
           en: "Updated Xerath’s landmark tips, mulligan and recommended powers",
         },

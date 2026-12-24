@@ -1,6 +1,6 @@
 {
   "name": "runepath",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "private": true,
   "scripts": {
     "dev": "node scripts/champion-og.mjs && node scripts/champion-og.mjs --en && next dev",
