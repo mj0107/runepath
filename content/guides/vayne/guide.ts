@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-21" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-24" },
     powers: [
       pickPower("P0111", "매 라운드 주문 마나를 회복해 구르기를 부담 없이 써서 추가 공격을 이어 가기 좋습니다.", true),
       pickPower("P0112", "매 라운드 결집해 장비 장착 후 정찰과 구르기로 이어지는 공격 템포가 크게 빨라집니다.", true),
@@ -57,6 +57,8 @@ export default edition(
       {
         title: "별에게 선택받은 자 / 죽음의 항거",
         condition: "6성 전후 / 유물 슬롯 3개",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0058", "R0059"],
         alternateSource: { anchor: "pre-c6-scaling-combatant", star: 6 },
         choices: [
@@ -76,6 +78,7 @@ export default edition(
       {
         title: "구인수의 격노검 / 로렌트가 무기 보관인",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0024", "R0023", "R0015"],
         tip: "로렌트가 무기 보관인의 도전자로 약한 적을 끌어내며 구르기로 반복 공격하세요. 사라진 양피지로 채운 주문 마나를 보태면 구인수의 격노검 능력치를 안정적으로 쌓을 수 있습니다.",
       },
