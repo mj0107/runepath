@@ -31,7 +31,7 @@
       "reason": "With Cruel Experiments, Warwick recovers health when he kills an enemy after taking 1 damage. If he recovers for the first time in that round without an attack token, he rallies with the Celestial Staff."
     },
     {
-      "condition": "",
+      "condition": "10★ Zoe adventure",
       "tip": "Clear low-Health enemies with Wicked Harvest's 3 AoE damage and the extra hits from Cruel Experiments. Adding the Husks created by Succubus's Brand and an Overwhelm ally makes Warwick's swings much stronger."
     }
   ],
@@ -84,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

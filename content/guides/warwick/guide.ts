@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "작은 피해를 여러 번 주세요",
       intro:
@@ -46,12 +46,14 @@ export default edition(
         title: "잔인한 실험 / 천상의 지팡이",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "잔인한 실험으로 워윅이 피해를 1 입은 뒤 적을 처치하면 체력을 회복합니다. 공격 토큰이 없을 때 그 라운드에 처음 회복하면 천상의 지팡이로 결집합니다." },
+        priority: "general",
         slots: ["R0122", "R0153", "R0060"],
         tip: "잔인한 실험과 그림자의 사도의 소환 피해로 피해 횟수를 빠르게 채워 아군 공격력을 키우세요. 6성 처치 회복으로 워윅의 체력이 회복되면 천상의 지팡이의 결집이 발동해 추가 공격까지 이어 갈 수 있습니다.",
       },
       {
         title: "사악한 수확 / 서큐버스의 낙인",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험",
+        priority: "adventure",
         slots: ["R0090", "R0053", "R0122"],
         tip: "사악한 수확의 전체 3피해와 잔인한 실험으로 피해 횟수를 몰아 쌓고 체력이 낮은 적부터 정리하세요. 서큐버스의 낙인으로 만든 껍데기와 압도 아군을 보태면 워윅의 공격이 훨씬 강해집니다.",
       },
