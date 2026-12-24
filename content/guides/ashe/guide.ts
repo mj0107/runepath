@@ -29,7 +29,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "공격력이 0인 적은 잡지 말고 남겨 두세요",
       intro:
@@ -61,6 +61,8 @@ export default edition(
         title: "관리자의 관문 부수기 / 관리자의 관문 부수기",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "동상으로 깎은 공격력을 손에 든 아군에게 나눠 줍니다. 애쉬의 공격력이 오를수록 관리자의 관문 부수기 세 개로 주는 피해도 커집니다." },
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0038", "R0038", "R0038"],
         tip: "6성 아바로사의 선물로 손에 든 애쉬의 공격력을 충분히 키운 뒤 소환하세요. 소환하자마자 관리자의 관문 부수기 세 개가 연달아 발동해 적 넥서스를 세 번 타격합니다.",
       },
@@ -68,6 +70,7 @@ export default edition(
         title: "메아리치는 영혼 / 대장군의 대책",
         condition: "4성 추천 / 유물 슬롯 3개",
         stage: { star: 4, reason: "매 라운드 처음 소환된 적은 자동으로 동상에 걸립니다. 대장군의 대책으로 받은 주문은 두 번째 적에게 쓰세요." },
+        priority: "general",
         slots: ["R0061", "R0020", "R0109"],
         tip: "얼음 무덤으로 애쉬를 안전하게 불러낸 뒤 대장군의 대책과 메아리치는 영혼으로 챔피언 주문을 꾸준히 확보하세요. 상대가 첫 유닛을 내기 전에 서둘러 주문을 쓰지 않아도 됩니다.",
       },
