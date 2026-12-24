@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "복제할 때마다 타격하세요",
       intro:
@@ -42,6 +42,7 @@ export default edition(
       {
         title: "별에게 선택받은 자 / 추적자의 검",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0058", "R0040", "R0040"],
         tip: "상대가 유닛을 전개한 뒤 르블랑을 내면 추적자의 검 두 개가 약한 적부터 타격해 레벨 업 조건을 단숨에 채웁니다. 별에게 선택받은 자로 공격력을 10 이상까지 키우면 압도와 재생, 도전자까지 붙어 2성 하루살이 르블랑 복제 공격만으로 전장을 쓸어 버립니다.",
       },
