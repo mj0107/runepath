@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "상대가 카드를 뽑기 전에 섬광탄 함정을 심으세요",
       intro:
@@ -57,12 +57,26 @@ export default edition(
         title: "마법공학 소총 / 무해한 허수아비",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "비장의 한 발을 쓸 마나를 남기기 어렵다면 숨겨진 고서로 케이틀린을 낼 때 주문 마나를 채우세요." },
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0107", "R0121", "R0113"],
         tip: "마법공학 소총으로 게임 시작부터 함정을 깔고 빗나간 함정도 다시 심어 낭비를 줄이세요. 숨겨진 고서로 주문 마나를 확보한 뒤 무해한 허수아비의 공포 선사로 적 덱을 깎아 함정 발동을 앞당기면 좋습니다.",
       },
       {
+        title: "메아리치는 영혼 / 찾아낸 행운 / 대장군의 대책",
+        condition: "6성 이전",
+        priority: "consensus",
+        slots: ["R0061", "R0062", "R0020"],
+        communitySources: [
+          regional,
+          { title: relicGuide.title, url: relicGuide.url + "#build-peacemaker-protocol" },
+        ],
+        tip: "케이틀린을 내면 찾아낸 행운이 카드를 한 장 뽑아 비용을 0으로 줄입니다. 다음 라운드부터 대장군의 대책으로 받는 필트오버 피스메이커로 적을 처치하고 섬광탄 함정을 심으세요. 메아리치는 영혼 덕분에 챔피언 주문 비용도 1 줄어듭니다.",
+      },
+      {
         title: "대장군의 대책 / 추적자의 검",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0020", "R0040", "R0007"],
         tip: "추적자의 검의 소환 타격으로 케이틀린을 내자마자 섬광탄 함정을 심으세요. 대장군의 대책이 매 라운드 주는 챔피언 주문과 수호 천사의 부활로 타격 횟수를 계속 늘릴 수 있습니다.",
       },

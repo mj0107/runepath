@@ -31,6 +31,10 @@
       "reason": "If it's difficult to leave mana to use Ace in the Hole, fill your spell mana when you play Caitlyn with the Hidden Tome."
     },
     {
+      "condition": "Before 6★",
+      "tip": "Play Caitlyn to draw a card that Found Fortune discounts to 0. Each round after that, use Piltover Peacemaker from The Grand General’s Counterplan to finish off enemies and plant Flashbomb Traps. Echoing Spirit makes the champion spell cost 1 less."
+    },
+    {
       "condition": "",
       "tip": "As soon as you summon Caitlyn with Stalker's Blade's Summon Strike, set up a Flashbomb Trap. The Grand General's Counterplan allows you to continue increasing the number of Strikes with champion spells given per round and Guardian Angel's Revive."
     }
@@ -85,5 +89,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }
