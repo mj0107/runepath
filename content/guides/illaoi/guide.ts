@@ -22,7 +22,7 @@ const pickPower = (id: string, core = false): PowerPick => ({
 
 export default edition(
   {
-    revision: { version: "1.1.0", patch: "7.12", reviewedAt: "2026-12-20" },
+    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "공격하기 전까지 촉수를 살려 두세요",
       intro:
@@ -53,12 +53,14 @@ export default edition(
       {
         title: "혹독한 가르침 / 크라운가드 유산",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0181", "R0001", "R0079"],
         tip: "혹독한 가르침으로 소환 시 촉수 소환 2회를 챙기고 방어당할 때도 최강인 촉수가 대신 적을 타격하게 만드세요. 부흐루의 영혼으로 압도와 분노를 받은 촉수로 공격하면 첫 공격부터 레벨 업과 크라운가드 유산의 결집까지 이어집니다.",
       },
       {
         title: "돌풍 / 크라운가드 유산",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0050", "R0001", "R0059"],
         tip: "죽음의 항거로 공격 중 생존을 보장한 채 돌풍의 정찰로 촉수를 한 라운드에 두 번 키우세요. 곧바로 레벨 업해 크라운가드 유산의 결집 공격으로 마무리하면 됩니다.",
       },
