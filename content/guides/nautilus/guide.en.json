@@ -30,7 +30,7 @@
       "tip": "Use the starting mana from Starforged Gauntlets and the buffs from Stacked Deck to survive until you go Deep. The Beast Within gives your Sea Monsters Overwhelm and extra stats to break through blockers."
     },
     {
-      "condition": "",
+      "condition": "10★ Zoe adventure",
       "tip": "Speed up your tempo with Starforged Gauntlets' starting mana and go Deep fast by cycling cheap draw spells with Searing Brilliance. Pair that with The Beast Within's Overwhelm and subtype buff so your Sea Monsters smash right through blockers."
     }
   ],
@@ -84,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
