@@ -19,7 +19,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "아군이 살아남을 수 있는 적부터 타격하세요",
       intro:
@@ -50,6 +50,7 @@ export default edition(
       {
         title: "데마시아의 의지 / 용맹의 찬가",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0184", "R0037", "R0113"],
         tip: "숨겨진 고서로 회복한 주문 마나로 용맹의 찬가의 배가된 용기를 써서 가렌의 공격력을 두 배로 키우세요. 데마시아의 의지 효과 덕분에 일대일 결투 같은 비전투 타격의 초과 피해까지 적 넥서스로 들어갑니다.",
       },
@@ -57,6 +58,7 @@ export default edition(
         title: "대천사의 지팡이 / 화학공학 복제기",
         condition: "3성 추천 / 유물 슬롯 3개",
         stage: { star: 3, reason: "대천사의 지팡이로 매 라운드 주문 마나를 채우면 대장군의 대책으로 받은 챔피언 주문을 쓰기 좋습니다." },
+        priority: "accessible",
         slots: ["R0013", "R0048", "R0020"],
         tip: "대천사의 지팡이로 주문 마나를 확보해 대장군의 대책이 매 라운드 주는 챔피언 주문으로 아군을 강화하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 챔피언 주문과 일대일 결투가 두 번씩 발동해 전장을 순식간에 밀어붙입니다.",
       },
