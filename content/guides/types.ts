@@ -39,7 +39,7 @@ const buildPriority = {
 } as const;
 
 export type Build = {
-  priority?: keyof typeof buildPriority;
+  priority: keyof typeof buildPriority;
   id: string;
   title: string;
   condition: string;
@@ -56,7 +56,7 @@ export type Build = {
 };
 export function rankedBuilds(builds: readonly Build[]) {
   return [...builds].sort(
-    (a, b) => buildPriority[a.priority ?? "general"] - buildPriority[b.priority ?? "general"],
+    (a, b) => buildPriority[a.priority] - buildPriority[b.priority],
   );
 }
 

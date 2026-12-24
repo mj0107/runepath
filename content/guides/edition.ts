@@ -8,7 +8,7 @@ import { roster } from "@/app/catalog";
 type Slots = Build["slots"];
 type PowerId = keyof typeof powers;
 type Recommendation = {
-  priority?: Build["priority"];
+  priority: Build["priority"];
   slots: Slots;
   stage?: Build["stage"];
   additionalSources?: readonly Reference[];
