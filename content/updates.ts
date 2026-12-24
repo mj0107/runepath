@@ -97,6 +97,30 @@ const revisions: Partial<Record<string, Localized<Revision>>> = {
 
 export const updates: { date: string; sections: UpdateSection[] }[] = [
   {
+    date: "2026-12-25",
+    sections: [
+      {
+        title: {
+          ko: "챔피언과 유물 이미지를 미리 불러와요",
+          en: "Champion and relic lists load more images in advance",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "목록을 열면 챔피언은 처음 18장까지, 유물은 처음 12개까지 이미지를 바로 불러와요. 챔피언 초상화가 뜨기 전에는 카드 안쪽이 금색으로 깜빡이지 않도록 어두운 배경을 깔았어요.",
+              en: "The first 18 champion portraits and 12 relic icons start loading as soon as you open each list. Champion cards now show a dark background to prevent a flash of gold while portraits load.",
+            },
+          },
+        ],
+        links: [
+          { href: "/", label: { ko: "챔피언 목록", en: "Champions" } },
+          { href: "/relics", label: { ko: "유물 도감", en: "Relics" } },
+        ],
+      },
+    ],
+  },
+  {
     date: "2026-12-24",
     sections: [
       {

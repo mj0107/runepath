@@ -50,7 +50,7 @@ export const RelicList = memo(function RelicList({
         />
       ) : (
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {filtered.map((item) => {
+          {filtered.map((item, index) => {
             const isSelected = hasSidebar && activeRelic?.id === item.id;
             return (
               <li key={item.id}>
@@ -68,6 +68,7 @@ export const RelicList = memo(function RelicList({
                 >
                   <Image
                     src={relicThumbnail(item.id)}
+                    loading={index < 12 ? "eager" : "lazy"}
                     alt=""
                     width={56}
                     height={56}

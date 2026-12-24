@@ -19,12 +19,13 @@ const crops: Record<string, string> = {
   "01FR038": "scale-[1.14] origin-[50%_10%]",
 };
 
-function RegionIcons({ icons }: { icons: string[] }) {
+function RegionIcons({ icons, eager }: { icons: string[]; eager: boolean }) {
   return (
     <span className="absolute end-[3%] bottom-1.5 grid gap-0.5">
       {icons.map((icon) => (
         <Image
           key={icon}
+          loading={eager ? "eager" : "lazy"}
           unoptimized
           src={regionLogo(icon)}
           width={72}
@@ -69,7 +70,7 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
     (releasePatch === currentPatch ? t("newSuffix") : "");
   const content = (
     <>
-      <picture className="absolute inset-0 -z-10">
+      <picture className="absolute inset-0 -z-10 before:absolute before:inset-[.6%] before:rounded-[2%] before:bg-[#101927]">
         <source
           srcSet={`${championThumbnail(id, 240)} 1x, ${championThumbnail(id, 400)} 2x`}
         />
@@ -97,7 +98,10 @@ export function ChampionCard({ champion, eager, onSelect }: Props) {
             </span>
           ))}
         </span>
-        <RegionIcons icons={regions.map((name) => regionIcons[name])} />
+        <RegionIcons
+          icons={regions.map((name) => regionIcons[name])}
+          eager={eager}
+        />
       </span>
       {releasePatch === currentPatch && (
         <span className="absolute top-0 left-1/2 z-10 -translate-x-1/2 rounded-b-[5px] border border-[#fac65e] bg-[#211b1b] px-[5%] py-[1%] text-xs leading-tight font-bold tracking-[.12em] text-[#ffdc88]">
