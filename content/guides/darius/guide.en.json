@@ -34,6 +34,10 @@
       "tip": "Great for tough adventures where your support champion leads the attack. All three relics work without ever playing Darius, so use Loaded Dice to look for Titanic Wake or Trifarian Might while buying cheap, high-Power units at shops. At 30 cards, Stacked Deck grants all allies +1|+1, and Black Shield gives each summoned ally SpellShield for safer attacks."
     },
     {
+      "condition": "10★ Zoe",
+      "tip": "Spectral Scissors brings Darius to 8 Power, activating the extra starting mana from Starforged Gauntlets. Use the rerolls from Loaded Dice to look for Titanic Wake. Draft a 3- or 4-cost support champion to attack before you can afford Darius."
+    },
+    {
       "condition": "",
       "tip": "Chip the enemy Nexus early with cheap units, then discount Darius using Plunder from Packed Powder and The Scourge's Stash. When he lands, Portal Pals creates two discounted high-cost Noxus units so you can easily pass 15 total Power."
     }
@@ -87,5 +91,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.2.0"
 }
