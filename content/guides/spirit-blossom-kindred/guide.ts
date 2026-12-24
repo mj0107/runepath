@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "표식을 확인한 뒤 교환하세요",
       intro:
@@ -44,14 +44,17 @@ export default edition(
     builds: [
       {
         title: "메아리치는 영혼 / 대장군의 대책",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험 주문 제어",
+        priority: "consensus",
+        additionalSources: [regional],
         slots: ["R0061", "R0020", "R0080"],
         rune: { id: "P0084" },
         tip: "대장군의 대책과 메아리치는 영혼으로 저렴한 챔피언 주문을 매 라운드 사용해 표식 처치를 빠르게 쌓으세요. 내면의 야수의 압도까지 더해지면 남은 아군으로도 적 넥서스에 큰 피해를 줄 수 있습니다.",
       },
       {
         title: "화학공학 복제기 / 얼음 무덤",
-        condition: "유물 슬롯 3개",
+        condition: "10성 조이 모험 주문 복제",
+        priority: "adventure",
         slots: ["R0048", "R0109", "R0080"],
         rune: { id: "P0819" },
         tip: "얼음 무덤으로 데려가는 자를 안전하게 전장에 소환하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 비용이 줄어든 야수의 광기와 주문을 두 번씩 써서 상대를 몰아붙이기 좋습니다.",

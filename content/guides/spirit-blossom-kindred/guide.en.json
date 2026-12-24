@@ -26,11 +26,11 @@
   ],
   "builds": [
     {
-      "condition": "",
+      "condition": "10★ Zoe adventure / Spell control",
       "tip": "Use cheap champion spells with The Grand General's Counterplan and Echoing Spirit to rack up mark kills each round. Combined with The Beast Within's Overwhelm, you can push big damage through to the enemy Nexus with your remaining allies."
     },
     {
-      "condition": "",
+      "condition": "10★ Zoe adventure / Spell duplication",
       "tip": "Summon The Taker safely to the board with Frozen Tomb. When you collect more than 6 mana gems, it's good to use Beast's Frenzy, which costs less with a Chemtech Duplicator, and cast the spell twice to push your opponent."
     }
   ],
@@ -107,5 +107,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Unleashed Frenzy at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.2"
 }
