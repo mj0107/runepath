@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "삼켜도 탐 켄치가 버틸 적부터 고르세요",
       intro:
@@ -45,12 +45,14 @@ export default edition(
       {
         title: "감시자의 판금 / 잔인한 실험",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0159", "R0122", "R0058"],
         tip: "잔인한 실험의 피해 1과 약한 교전을 여러 번 버티면 3성의 +2|+2 강화와 감시자의 판금의 +3|+3 및 키워드가 함께 쌓입니다. 능력치가 크게 오른 탐 켄치에 별에게 선택받은 자까지 더해지면 재생과 도전자로 전장을 장악하기 쉽습니다.",
       },
       {
         title: "별벼림 건틀릿 / 바위의 위력",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0082", "R0091", "R0006"],
         tip: "바위의 위력으로 체력을 올려 별벼림 건틀릿의 시작 마나를 챙기고 워모그의 갑옷의 재생으로 버티며 운영하세요. 다만 체력이 크게 빠진 상태에서 무리하게 공격력이 높은 적을 구속하다 끊기지 않도록 주의해야 합니다.",
       },
