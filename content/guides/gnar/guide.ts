@@ -25,7 +25,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-23" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "수비 라운드에도 넥서스를 노리세요",
       intro:
@@ -56,12 +56,14 @@ export default edition(
       {
         title: "스웨인의 까마귀 군대 / 장전된 화약",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0104", "R0065", "R0130"],
         tip: "스웨인의 까마귀 군대의 시작 피해로 첫 라운드부터 약탈 조건이 바로 채워집니다. 장전된 화약으로 비용이 2 줄어든 나르를 첫 라운드부터 내고 레벨 업 뒤 데마시아의 수호자 효과까지 이어 가세요.",
       },
       {
         title: "대장군의 대책 / 대천사의 지팡이",
         condition: "유물 슬롯 3개",
+        priority: "accessible",
         slots: ["R0020", "R0013", "R0008"],
         tip: "대천사의 지팡이로 회복한 주문 마나로 대장군의 대책 챔피언 주문을 매 라운드 활용하세요. Z-드라이브 시제품의 다시 받기는 저비용 적 넥서스 피해 능력을 찾는 데 쓰면 좋습니다.",
       },
