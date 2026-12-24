@@ -101,6 +101,34 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "제라스의 명소 파괴 효과와 초반 추천을 수정했어요",
+          en: "Updated Xerath’s landmark tips, mulligan and recommended powers",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "적 유닛이 없어도 1성부터 별 능력이 적 넥서스에 피해를 3 입히고, 3레벨 제라스도 피해를 5 입힌다는 설명을 덧붙였어요.",
+              en: "We clarified that when there are no enemy units, Xerath’s star power deals 3 damage to the enemy Nexus from 1 star onward. At level 3, Xerath also deals 5 damage to the Nexus.",
+            },
+          },
+          {
+            kind: "삭제",
+            text: {
+              ko: "첫 손패 추천에서 황무지를 걷는 자를 빼고, 일반 추천 능력에서 탈리야의 재생한 돌과 무른 돌을 뺐어요.",
+              en: "We removed Waste Walker from the mulligan recommendations and Taliyah’s Recycled Stone and Supple Stone from the general power recommendations.",
+            },
+          },
+        ],
+        links: [
+          {
+            href: "/champions/xerath",
+            label: { ko: "제라스 공략", en: "Xerath guide" },
+          },
+        ],
+      },
+      {
+        title: {
           ko: "영혼의 꽃 티모 추천 능력에서 단검 투척을 뺐어요",
           en: "We removed Bouncing Blades from Spirit Blossom Teemo’s recommended powers",
         },

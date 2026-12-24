@@ -1,13 +1,13 @@
 {
   "overview": {
-    "headline": "Make sure there's a target when your landmark is destroyed",
-    "intro": "Destroy landmarks with short Countdowns in succession to keep hitting the strongest enemy.",
-    "win": "Destroy four allied landmarks to reach level 2. Restore the Sun Disc to reach level 3. Xerath then deals 5 damage at Round Start and whenever an allied landmark is destroyed, and Obliterates enemies that would die."
+    "headline": "Destroy landmarks even when the enemy board is empty",
+    "intro": "Starting at 1 star, Xerath’s star power deals 3 damage to the strongest enemy whenever you destroy an allied landmark. If there are no enemy units, the damage goes to the enemy Nexus instead.",
+    "win": "Destroy four allied landmarks to reach level 2, then restore the Sun Disc to reach level 3. At levels 1 and 2, Xerath only hits the weakest enemy unit. At level 3, he deals 5 damage to the weakest enemy or, if there are none, the enemy Nexus at Round Start and whenever an allied landmark is destroyed. He also Obliterates enemies that would die."
   },
   "tactics": [
     [
       "Mulligan",
-      "Use Unraveled Earth to summon two Roiling Sands as landmark destruction fodder, and destroy them with Ruinous Acolyte for early damage. Waste Walker costs 3, so keep it when you already have ways to destroy landmarks and grow it into a strong Overwhelm threat."
+      "Prioritize Unraveled Earth. If you also draw Ruinous Acolyte, keep it to destroy one of the two Roiling Sands that Unraveled Earth summons."
     ],
     [
       "Game plan",
@@ -32,8 +32,6 @@
   ],
   "notes": [
     "Create a Fleeting Countdown landmark at Round Start and advance it two rounds on summon. This speeds up landmark destruction and your progress toward level 3.",
-    "Increases starting mana and buffs all allies' Power whenever allied landmarks are destroyed.",
-    "Refills mana equal to the cost of the first landmark you play each round, letting you chain landmarks smoothly.",
     "Fill up spell mana for each round to make it easier to use Magus Codex and landmark destruction spells.",
     "Get one more mana gem per round to fill the gap created by Xerath's mana gem destruction effect.",
     "By lowering the spell cost by 1, you can easily run spells for Magus Codex and landmark creation."
@@ -78,5 +76,5 @@
       "One of Equinox Crystal / Alchemist's Incendiary / Farsight Alteration"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }
