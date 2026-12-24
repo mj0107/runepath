@@ -58,7 +58,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
     overview: {
       headline: "원소 주문으로 각성을 앞당기세요",
       intro:
@@ -89,6 +89,7 @@ const base = edition(
       {
         title: "화학공학 복제기 / 수호 천사",
         condition: "유물 슬롯 3개",
+        priority: "general",
         slots: ["R0048", "R0007", "R0089"],
         tip: "마나 보석이 6개 이상 모이면 화학공학 복제기로 주문을 두 번 써서 적 유닛을 정리하세요. 애니비아가 수호 천사로 부활할 수 있도록 전장 한 칸은 비워 두세요.",
       },
