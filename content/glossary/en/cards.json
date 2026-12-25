@@ -1039,6 +1039,10 @@
     "name": "Golden Aegis",
     "effect": "Give an ally Barrier this round. Rally."
   },
+  "01DE042T1": {
+    "name": "Lux's Prismatic Barrier",
+    "effect": "Give an ally Barrier this round. Create a Lux in your deck."
+  },
   "01DE032": {
     "name": "Prismatic Barrier",
     "effect": "Give an ally Barrier this round."
