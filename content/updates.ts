@@ -108,7 +108,7 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
           {
             kind: "추가",
             text: {
-              ko: "럭스는 황금빛 방패로 결집하면서 마나를 회복해요. 럭스: 광명은 광명 요정이 보호막을 넘겨줄 때 무작위 키워드도 얻어요.",
+              ko: "럭스는 황금빛 방패로 결집하면서 마나를 회복해요. 럭스: 광명은 광명 요정의 지원으로 보호막을 얻을 때 무작위 키워드도 얻어요.",
               en: "Lux can refill mana while Rallying with Golden Aegis. Lux: Illuminated gains a random keyword when Luminosprite shares Barrier with her.",
             },
           },

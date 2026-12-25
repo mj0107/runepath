@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "지원받을 아군을 오른쪽에 놓으세요",
       intro:
@@ -57,7 +57,7 @@ export default edition(
         communitySources: [
           { title: "Reddit", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19uiw8l87sl8g/" },
         ],
-        tip: "공격 전에 광명 요정에게 프리즘 보호막을 쓰고 요정 바로 오른쪽에 럭스를 놓으세요. 공격할 때 요정이 럭스에게 보호막과 이로운 키워드를 넘겨줍니다. 두 유닛이 각각 보호막을 얻으면 마나를 총 2 회복합니다.",
+        tip: "공격 전에 광명 요정에게 프리즘 보호막을 쓰고 요정 바로 오른쪽에 럭스를 놓으세요. 공격할 때 요정이 럭스를 지원하면 이번 라운드에 럭스도 요정의 보호막과 다른 이로운 키워드를 얻습니다. 두 유닛이 각각 보호막을 얻으면 마나를 총 2 회복합니다.",
       },
     ],
     powers: [

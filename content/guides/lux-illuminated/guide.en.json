@@ -31,7 +31,7 @@
     },
     {
       "condition": "2★ or higher",
-      "tip": "Cast Prismatic Barrier on Luminosprite before attacking, then place Lux immediately to its right. When Luminosprite Supports Lux, it shares Barrier and its other positive keywords with her. If both units gain Barrier, you refill 2 mana in total."
+      "tip": "Cast Prismatic Barrier on Luminosprite before attacking, then place Lux immediately to its right. When Luminosprite Supports Lux on attack, it keeps its positive keywords and Lux also gains them, including Barrier, for the rest of the round. If both units gain Barrier, you refill 2 mana in total."
     }
   ],
   "notes": [
@@ -81,5 +81,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }
