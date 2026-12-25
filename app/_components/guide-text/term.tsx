@@ -64,10 +64,7 @@ export function Term({
     closeTimerRef.current = window.setTimeout(close, 150);
   }, [cancelClose, close]);
 
-  function show(button: HTMLButtonElement) {
-    if (closeActive && closeActive !== close) closeActive();
-    closeActive = close;
-    cancelClose();
+  const updatePosition = useCallback((button: HTMLButtonElement) => {
     const rect = button.getBoundingClientRect();
     const above = rect.top > innerHeight - rect.bottom;
     const maxHeight = (above ? rect.top : innerHeight - rect.bottom) - 20;
@@ -85,6 +82,13 @@ export function Term({
       top: above ? rect.top - 6 : rect.bottom + 6,
       transform: above ? "translateY(-100%)" : "none",
     });
+  }, [entry.kind]);
+
+  function show(button: HTMLButtonElement) {
+    if (closeActive && closeActive !== close) closeActive();
+    closeActive = close;
+    cancelClose();
+    updatePosition(button);
   }
 
   useEffect(() => {
@@ -114,6 +118,14 @@ export function Term({
         containerRef.current?.contains(e.target as Node)
       )
         return;
+      const button = buttonRef.current;
+      if (button?.matches(":focus-visible")) {
+        const rect = button.getBoundingClientRect();
+        if (rect.bottom > 0 && rect.top < innerHeight) {
+          updatePosition(button);
+          return;
+        }
+      }
       close();
     };
     window.addEventListener("keydown", escape);
@@ -126,7 +138,7 @@ export function Term({
       window.removeEventListener("scroll", onScrollOrResize, true);
       window.removeEventListener("resize", onScrollOrResize);
     };
-  }, [position, close]);
+  }, [position, close, updatePosition]);
 
   return (
     <span ref={containerRef} className="inline">
@@ -157,6 +169,7 @@ export function Term({
         }}
         onFocus={(e) => {
           if (e.currentTarget.matches(":focus-visible")) {
+            e.currentTarget.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "instant" });
             show(e.currentTarget);
           }
         }}
