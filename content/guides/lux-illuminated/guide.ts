@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "지원받을 아군을 오른쪽에 놓으세요",
       intro:
@@ -48,6 +48,16 @@ export default edition(
         priority: "general",
         slots: ["R0098", "R0097", "R0062"],
         tip: "공격 전에 영혼과 여파를 여러 아군에게 미리 붙여 두세요. 공격 시 공포분쇄 도끼의 가속 효과가 발동해 전장의 아군 전체가 한꺼번에 강해집니다.",
+      },
+      {
+        title: "공포분쇄 도끼 / 킨코우 전통",
+        condition: "2성 이상",
+        priority: "alternative",
+        slots: ["R0098", "R0097", "R0186"],
+        communitySources: [
+          { title: "Reddit", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19uiw8l87sl8g/" },
+        ],
+        tip: "공격 전에 광명 요정에게 프리즘 보호막을 쓰고 요정 바로 오른쪽에 럭스를 놓으세요. 공격할 때 요정이 럭스에게 보호막과 이로운 키워드를 넘겨줍니다. 두 유닛이 각각 보호막을 얻으면 마나를 총 2 회복합니다.",
       },
     ],
     powers: [

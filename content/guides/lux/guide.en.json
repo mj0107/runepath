@@ -36,6 +36,10 @@
     {
       "condition": "10★ Zoe",
       "tip": "Use the Fleeting Falling Comet from Arcane Comet each round to Obliterate a dangerous enemy or landmark. Once you have 6 mana gems, Chemtech Duplicator casts Final Spark a second time."
+    },
+    {
+      "condition": "2★ or higher",
+      "tip": "Once Lux is in play, use Golden Aegis or Lux's Prismatic Barrier on an ally without Barrier. That ally gains a random keyword and you refill 1 mana. Echoing Spirit adds 7 copies of Lux to your deck, making her champion spell easier to find but expensive spells harder to draw."
     }
   ],
   "notes": [
@@ -88,5 +92,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.1"
 }

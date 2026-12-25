@@ -97,6 +97,30 @@ const revisions: Partial<Record<string, Localized<Revision>>> = {
 
 export const updates: { date: string; sections: UpdateSection[] }[] = [
   {
+    date: "2026-12-26",
+    sections: [
+      {
+        title: {
+          ko: "럭스와 럭스: 광명에 킨코우 전통 조합을 추가했어요",
+          en: "New Kinkou Tradition builds for Lux and Lux: Illuminated",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "럭스는 황금빛 방패로 결집하면서 마나를 회복해요. 럭스: 광명은 광명 요정이 보호막을 넘겨줄 때 무작위 키워드도 얻어요.",
+              en: "Lux can refill mana while Rallying with Golden Aegis. Lux: Illuminated gains a random keyword when Luminosprite shares Barrier with her.",
+            },
+          },
+        ],
+        links: [
+          { href: "/champions/lux", label: { ko: "럭스 공략", en: "Lux guide" } },
+          { href: "/champions/lux-illuminated", label: { ko: "럭스: 광명 공략", en: "Lux: Illuminated guide" } },
+        ],
+      },
+    ],
+  },
+  {
     date: "2026-12-25",
     sections: [
       {

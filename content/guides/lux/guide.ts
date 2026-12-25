@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-25" },
     overview: {
       headline: "주문 마나를 결집으로 바꾸세요",
       intro:
@@ -79,6 +79,16 @@ export default edition(
           { title: relicGuide.title, url: relicGuide.url + "#build-zoe-challenger" },
         ],
         tip: "신비로운 유성이 매 라운드 주는 혜성 낙하로 까다로운 적이나 명소를 소멸시키세요. 마나 보석이 6개 이상이면 화학공학 복제기가 최후의 섬광을 한 번 더 사용합니다.",
+      },
+      {
+        title: "럭스의 찬란히 빛나는 지휘봉 / 메아리치는 영혼 / 킨코우 전통",
+        condition: "2성 이상 / 유물 슬롯 3개",
+        priority: "alternative",
+        slots: ["R0098", "R0061", "R0186"],
+        communitySources: [
+          { title: "Reddit", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19uiw8l87sl8g/" },
+        ],
+        tip: "럭스를 낸 뒤 황금빛 방패나 럭스의 프리즘 보호막으로 보호막이 없는 아군을 지켜 주세요. 그 아군에게 무작위 키워드 하나를 부여하고 마나를 1 회복합니다. 메아리치는 영혼으로 챔피언 주문을 자주 쓸 수 있지만 덱에 럭스가 7장 더 들어가 비싼 주문을 뽑기는 어려워집니다.",
       },
     ],
   },
