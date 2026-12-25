@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { regionName } from "@/app/ui";
 
 import { useUi } from "@/app/_components/locale";
@@ -34,7 +35,7 @@ export function GuideDialog({ ref, champion }: Props) {
             rel="noopener noreferrer"
           >
             {champion.post ? t("original") : t("wikiLink")}{" "}
-            <span aria-hidden="true">↗</span>
+            <ArrowUpRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             <span className="sr-only"> {t("newTab")}</span>
           </a>
         </div>

@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "lucide-react";
 import { localPath } from "@/app/ui";
 
 import { useUi } from "@/app/_components/locale";
@@ -38,7 +39,7 @@ export function SiteFooter() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {t("patch")} {currentPatch} <span aria-hidden="true">↗</span>
+            {t("patch")} {currentPatch} <ArrowUpRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             <span className="sr-only"> {t("newTab")}</span>
           </a>
           <a
@@ -46,7 +47,7 @@ export function SiteFooter() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {t("communityGuide")} <span aria-hidden="true">↗</span>
+            {t("communityGuide")} <ArrowUpRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             <span className="sr-only"> {t("newTab")}</span>
           </a>
         </nav>

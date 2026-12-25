@@ -101,6 +101,22 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "공략의 툴팁과 아이콘을 다듬었어요",
+          en: "Guide tooltips and icons",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "Tab 키로 카드 이름을 선택할 때 화면이 자동으로 스크롤돼도 툴팁이 닫히지 않아요. 버튼과 링크의 화살표, 유물 선택 표시를 아이콘으로 바꿨어요.",
+              en: "When you tab to a card name, its tooltip now stays open as the page scrolls into place. We also replaced text arrows and check marks with icons on buttons, links and selected relics.",
+            },
+          },
+        ],
+        links: [],
+      },
+      {
+        title: {
           ko: "럭스와 럭스: 광명에 킨코우 전통 조합을 추가했어요",
           en: "New Kinkou Tradition builds for Lux and Lux: Illuminated",
         },

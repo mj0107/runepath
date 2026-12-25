@@ -1,3 +1,4 @@
+import { ChevronRight } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
 import { memo } from "react";
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
@@ -103,7 +104,7 @@ export const RelicList = memo(function RelicList({
                       <EffectText text={item.effect} />
                     </span>
                     <span className="mt-2 block text-sm font-semibold text-accent lg:hidden">
-                      {t("details")} <span aria-hidden="true">›</span>
+                      {t("details")} <ChevronRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
                     </span>
                   </span>
                 </button>

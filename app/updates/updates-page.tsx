@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import { ChampionChanges } from "@/app/updates/champion-changes";
 import { ui } from "@/app/translations";
 import Link from "next/link";
@@ -100,7 +101,7 @@ export default function UpdatesPage({ en = false }: { en?: boolean }) {
                               href={en ? (href === "/" ? "/en" : `/en${href}`) : href}
                               className="game-button inline-flex min-h-11 items-center gap-2 px-4 text-sm font-semibold text-accent"
                             >
-                              {label[lang]} <span aria-hidden="true">→</span>
+                              {label[lang]} <ArrowRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
                             </Link>
                           ))}
                         </div>

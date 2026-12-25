@@ -1,4 +1,5 @@
 "use client";
+import { Check, ChevronDown } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
 
 import { Dialog } from "@/app/_components/dialog";
@@ -231,9 +232,7 @@ function ChoiceSlot({
                   />
                   {relics[option].name}
                   {current && (
-                    <span className="ms-auto" aria-hidden="true">
-                      ✓
-                    </span>
+                    <Check aria-hidden="true" className="ms-auto size-4 shrink-0" />
                   )}
                   {locked && (
                     <span className="ms-auto text-xs">{t("equipped")}</span>
@@ -509,7 +508,7 @@ export function RelicBuilds({
         <button
           type="button"
           aria-expanded={expanded}
-          className="game-button mt-3 min-h-11 w-full px-3 py-2 text-sm font-semibold text-accent"
+          className="game-button group mt-3 flex min-h-11 w-full items-center justify-center gap-1 px-3 py-2 text-sm font-semibold text-accent"
           onClick={() => {
             if (expanded && index >= initialBuildCount) setIndex(0);
             setExpanded(!expanded);
@@ -518,7 +517,7 @@ export function RelicBuilds({
           {expanded
             ? t("collapseBuilds")
             : t("moreBuilds", { count: builds.length - initialBuildCount })}
-          <span aria-hidden="true">{expanded ? " ⌃" : " ⌄"}</span>
+          <ChevronDown aria-hidden="true" className="size-4 shrink-0 group-aria-expanded:rotate-180" />
         </button>
       )}
       <div>
@@ -617,7 +616,7 @@ export function RelicBuilds({
                         {relics[id].name}
                         {selected && (
                           <span className="text-sm font-medium text-accent">
-                            <span aria-hidden="true">✓ </span>
+                            <Check aria-hidden="true" size="1em" className="me-1 inline-block align-middle" />
                             {t("current")}
                           </span>
                         )}

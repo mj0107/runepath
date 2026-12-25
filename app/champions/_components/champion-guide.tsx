@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import koPowers from "@/content/glossary/powers.generated.json";
 import enPowers from "@/content/glossary/en/powers.json";
 import { ui } from "@/app/translations";
@@ -61,7 +62,7 @@ function References({ ids, en }: { en: boolean; ids: readonly Reference[] }) {
           rel="noopener noreferrer"
         >
           {en && /[가-힣]/.test(title) ? englishSourceTitle(title, url) : title}{" "}
-          <span aria-hidden="true">↗</span>
+          <ArrowUpRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
           <span className="sr-only"> {t("newTab")}</span>
         </a>
       ))}

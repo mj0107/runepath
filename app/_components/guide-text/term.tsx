@@ -1,4 +1,5 @@
 "use client";
+import { ArrowRight } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
 
 import Image from "next/image";
@@ -272,7 +273,7 @@ export function Term({
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
               <span>{t("users")}</span>
-              <span aria-hidden="true">→</span>
+              <ArrowRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             </Link>
           )}
           {isPower && onSelectPower && (
@@ -286,7 +287,7 @@ export function Term({
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
               <span>{t("viewStars")}</span>
-              <span aria-hidden="true">→</span>
+              <ArrowRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             </a>
           )}
           {isRecommendedPower && (
@@ -296,7 +297,7 @@ export function Term({
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >
               <span>{t("viewPower")}</span>
-              <span aria-hidden="true">→</span>
+              <ArrowRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             </a>
           )}
         </span>

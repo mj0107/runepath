@@ -1,4 +1,5 @@
 "use client";
+import { ArrowUpRight } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
 
 import { ConstellationMap } from "./constellation-map";
@@ -230,7 +231,7 @@ export function Constellation({
             rel="noopener noreferrer"
             className="mt-2 inline-block py-2 text-sm text-muted underline underline-offset-4 transition-colors duration-150 ease-out hover:text-title"
           >
-            {t("costTable")} <span aria-hidden="true">↗</span>
+            {t("costTable")} <ArrowUpRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             <span className="sr-only"> {t("newTab")}</span>
           </a>
         </div>
