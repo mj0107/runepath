@@ -101,6 +101,33 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "10성 조이 모험에 쓸 유물 조합을 모았어요",
+          en: "Relic builds for the 10★ Zoe adventure",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "모험 메뉴에서 월드맵을 열고 타곤의 조이 표식을 누르면 특별 규칙, 보스 능력과 클리어 횟수별 보상이 나와요. 지역별로 필터링해 챔피언별 유물 조합과 운영법을 한눈에 볼 수 있어요.",
+              en: "Open the world map under Adventures and select Zoe in Targon to see the rules, boss powers, and rewards for each clear. Filter by region to view each champion’s relic builds and tips at a glance.",
+            },
+          },
+          {
+            kind: "추가",
+            text: {
+              ko: "애니 공략에 3성 재소환 조합을, 조이 공략에 신비로운 유성으로 적을 소멸시키는 조합을 추가했어요.",
+              en: "Annie’s guide now includes a 3★ resummon build. Zoe’s new Spellslinger build uses Arcane Comet to obliterate enemies.",
+            },
+          },
+        ],
+        links: [
+          { href: "/adventures", label: { ko: "월드맵", en: "World map" } },
+          { href: "/adventures/zoe", label: { ko: "10성 조이 모험", en: "10★ Zoe adventure" } },
+          { href: "/champions/zoe#relics", label: { ko: "조이 공략", en: "Zoe guide" } },
+        ],
+      },
+      {
+        title: {
           ko: "공략의 툴팁과 아이콘을 다듬었어요",
           en: "Guide tooltips and icons",
         },
