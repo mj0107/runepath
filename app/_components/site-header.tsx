@@ -8,7 +8,7 @@ import Link from "next/link";
 import { Brand } from "./brand";
 
 type Props = {
-  active?: "champions" | "relics" | "updates";
+  active?: "champions" | "relics" | "adventures" | "updates";
   onReset?: () => void;
 };
 
@@ -19,12 +19,12 @@ const inactiveClass =
   "inline-flex min-h-9 shrink-0 items-center rounded-[2px] border border-[#b9995c88] bg-[#131e30aa] px-2.5 py-1.5 text-[0.8125rem] font-semibold text-parchment transition-[border-color,background-color,color] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4dcc] hover:text-title min-[380px]:px-3 min-[380px]:text-sm";
 
 const brandClass =
-  "inline-flex shrink-0 text-base transition-opacity duration-150 ease-out hover:opacity-85 min-[400px]:text-xl min-[460px]:text-2xl desktop:text-[1.875rem]";
+  "inline-flex shrink-0 text-base transition-opacity duration-150 ease-out hover:opacity-85 min-[540px]:text-xl min-[700px]:text-2xl desktop:text-[1.875rem]";
 
 export function SiteHeader({ active, onReset }: Props) {
   const { en, t } = useUi();
   return (
-    <header className="sticky top-0 z-30 flex min-h-(--header-h) flex-none items-center border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003] backdrop-blur-sm">
+    <header className="sticky top-0 z-30 flex @max-[19rem]/adventure:static min-h-(--header-h) flex-none items-center border-b border-[#b9995c55] bg-[#0b1420e6] shadow-[0_6px_14px_#0003] backdrop-blur-sm">
       <div className="catalog-width flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-2.5 desktop:py-3">
         {active === "champions" && onReset ? (
           <button
@@ -47,7 +47,7 @@ export function SiteHeader({ active, onReset }: Props) {
 
         <nav
           aria-label={t("menu")}
-          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[440px]:gap-1 max-[440px]:[&>*]:px-1.5"
+          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[700px]:gap-1 max-[700px]:[&>*]:px-1.5 max-[540px]:w-full max-[540px]:justify-between max-[350px]:[&>*]:px-0.5"
         >
           {active === "champions" ? (
             <button
@@ -75,6 +75,19 @@ export function SiteHeader({ active, onReset }: Props) {
           ) : (
             <Link href={localPath("/relics", en)} className={inactiveClass}>
               {t("directory")}
+            </Link>
+          )}
+          {active === "adventures" && onReset ? (
+            <a href="#world" onClick={onReset} aria-current="page" className={activeClass}>
+              {en ? "Adventures" : "모험"}
+            </a>
+          ) : (
+            <Link
+              href={localPath("/adventures", en)}
+              aria-current={active === "adventures" ? "page" : undefined}
+              className={active === "adventures" ? activeClass : inactiveClass}
+            >
+              {en ? "Adventures" : "모험"}
             </Link>
           )}
           <Link

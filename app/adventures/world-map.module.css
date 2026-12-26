@@ -1,0 +1,588 @@
+.world {
+  position: relative;
+  isolation: isolate;
+  container-type: size;
+  height: calc(100svh - var(--header-h));
+  min-height: 31rem;
+  overflow: clip;
+  color: #fff1d5;
+  background: #090d16;
+}
+.viewport {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  touch-action: pinch-zoom;
+  user-select: none;
+  cursor: grab;
+}
+.viewport[data-zoomed="false"] {
+  touch-action: pan-y pinch-zoom;
+}
+@media (any-pointer: coarse) {
+  .world::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 4rem;
+    touch-action: pan-y pinch-zoom;
+  }
+}
+.viewport:active {
+  cursor: grabbing;
+}
+.world[data-focused="true"] .viewport {
+  cursor: default;
+  touch-action: auto;
+}
+.terrain {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(108cqw, 145cqh);
+  aspect-ratio: 1;
+  transition: translate 0.52s cubic-bezier(0.25, 0.05, 0.15, 1);
+}
+.viewport[data-dragging] .terrain {
+  transition: none;
+}
+.land {
+  background: #08060a;
+  position: absolute;
+  inset: 0;
+  transform-origin: 40% 69%;
+  transition: scale 0.54s cubic-bezier(0.25, 0.05, 0.15, 1);
+}
+.land::before {
+  background:
+    linear-gradient(#73242d66, #a9452655),
+    url("/lor/maps/terrain_z1.jpg") center/cover;
+  filter: sepia(0.45) saturate(1.5) hue-rotate(-20deg) brightness(0.65)
+    contrast(1.14);
+}
+
+.land::before,
+.aura::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mask:
+    linear-gradient(white 0 0),
+    url("/lor/maps/ocean_z1.jpg") center/cover luminance;
+  mask-composite: subtract;
+}
+.aura {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.2s;
+  filter: drop-shadow(0 0 0.55px #d9baff) drop-shadow(0 0 2px #7540ed);
+}
+.aura::before {
+  clip-path: polygon(
+    34% 68.8%,
+    40% 68.5%,
+    41.8% 68.8%,
+    42.1% 69.3%,
+    43% 70%,
+    43.8% 70.8%,
+    44.4% 71.6%,
+    44.3% 72.3%,
+    43.5% 72.2%,
+    42.7% 71.8%,
+    42.3% 72.2%,
+    41% 72.1%,
+    40% 73%,
+    34% 74%
+  );
+  background: radial-gradient(
+    ellipse 5% 3% at 39.8% 70.4%,
+    #fff5d680 12%,
+    #ba94ff33 59%,
+    #9e72ff66 94%,
+    #dbc5ff99
+  );
+}
+.world[data-focused="true"] .aura {
+  opacity: 1;
+  transition-delay: 0.22s;
+}
+.mist {
+  transform-origin: 40% 69%;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.38;
+  filter: blur(1px) saturate(0.7);
+  mix-blend-mode: screen;
+  background:
+    url("/lor/maps/power4_bilgewater_clouds_tx.png") 22% 40% / 12% 10%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 51% 34% / 14% 7%,
+    url("/lor/maps/power4_bilgewater_clouds_tx.png") 73% 39% / 13% 11%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 38% 54% / 10% 5%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 9% 59% / 16% 8%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 61% 53% / 13% 6.5%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 70% 69% / 18% 9%;
+  background-repeat: no-repeat;
+  transition:
+    opacity 0.22s,
+    scale 0.6s;
+  animation: drift 4.8s ease-out both;
+}
+@keyframes drift {
+  from {
+    translate: -1.5% 0;
+  }
+  to {
+    translate: 1% -0.4%;
+  }
+}
+.world[data-focused="true"] .mist {
+  opacity: 0;
+}
+.viewport::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(#374450e0, transparent 34%, transparent 81%, #090c1b85),
+    radial-gradient(ellipse, transparent 54%, #07051166);
+  background-origin: border-box;
+  background-clip: border-box;
+  border: solid transparent;
+  border-width: clamp(6px, 0.7cqw, 10px) clamp(11px, 1.3cqw, 18px)
+    clamp(42px, 8cqh, 72px) clamp(11px, 1.3cqw, 18px);
+  border-image: url("/lor/maps/hardmode_frame.png") 20 34 128 34 stretch;
+}
+.world::before,
+.viewport::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: url("/lor/maps/primarynav_corner_frame_256x256.png") no-repeat
+    top left;
+  background-size: clamp(64px, 9cqw, 128px);
+}
+.viewport::before {
+  transform: scaleX(-1);
+}
+.heading,
+.bottom,
+.controls {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+}
+.heading {
+  left: clamp(1rem, 3vw, 3rem);
+  top: clamp(0.75rem, 3cqh, 2rem);
+  max-width: calc(100% - 2rem);
+  gap: min(1rem, 3vw);
+  overflow-wrap: anywhere;
+  text-shadow: 0 2px 5px #000;
+}
+.heading > img,
+.heading a,
+.controls button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: clamp(48px, 12vw, 3.25rem);
+  aspect-ratio: 1;
+  height: auto;
+  background: linear-gradient(#334b70, #132030 80%);
+  border: 2px solid #8795ab;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 3px #142032,
+    0 3px 8px #0008;
+}
+.heading > img {
+  border-color: #55d8fc;
+  box-shadow: 0 0 18px #00c9ff88;
+  padding: 3px;
+}
+.heading a img {
+  width: 36%;
+  height: auto;
+  transform: translateX(-1px);
+}
+.heading span {
+  font-size: 0.9rem;
+  color: #f4cb86;
+  font-weight: 700;
+}
+.heading h1 {
+  font-size: clamp(1rem, 1.5vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.controls {
+  right: clamp(0.75rem, 3vw, 3rem);
+  top: 23%;
+  flex-direction: column;
+  gap: 0;
+}
+.controls button {
+  color: #fff0cb;
+  background:
+    linear-gradient(115deg, #ffffff0f, transparent 55%),
+    linear-gradient(#293445ed, #101722f5);
+  border: 1px solid #c9a86f;
+  box-shadow:
+    inset 0 0 0 2px #111822,
+    inset 0 0 0 3px #82705766,
+    0 3px 8px #0006;
+  width: clamp(44px, 10vw, 2.8rem);
+  height: auto;
+}
+.controls button:first-of-type {
+  border-radius: 50% 50% 0 0;
+  border-bottom: 1px solid #62616a;
+}
+.controls button:nth-of-type(2) {
+  border-radius: 0 0 50% 50%;
+  border-top: none;
+}
+.controls button:last-child {
+  margin-top: 1rem;
+}
+.controls button[aria-disabled="true"] {
+  cursor: default;
+  color: #848a93;
+}
+.controls button[aria-disabled="true"] img {
+  opacity: 0.35;
+}
+.controls button:not([aria-disabled="true"]):hover,
+.heading a:hover {
+  border-color: #fff0c2;
+  filter: brightness(1.24);
+}
+.controls button:focus-visible,
+.heading a:focus-visible,
+.region:focus-visible,
+.boss:focus-visible {
+  outline: 2px solid #ffe6a8;
+  outline-offset: 4px;
+}
+.controls button:not([aria-disabled="true"]):active img {
+  scale: 0.9;
+}
+.region,
+.boss {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-shadow:
+    0 2px 4px #000,
+    0 0 12px #000,
+    0 0 4px #000;
+  z-index: 2;
+  width: max-content;
+  max-width: calc(100cqw - 24px);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.heading > div {
+  text-shadow: 0 2px 5px black;
+}
+.caption {
+  display: grid;
+  line-height: 1.35;
+  max-width: 100%;
+}
+.region {
+  left: 40%;
+  top: 69%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+.region .caption {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  translate: 0 -50%;
+  white-space: nowrap;
+}
+.region strong,
+.boss strong {
+  font-size: clamp(0.95rem, 1.4vw, 1.25rem);
+}
+
+.crest {
+  display: grid;
+  place-items: center;
+  width: clamp(3.25rem, 11cqh, 5.75rem);
+  aspect-ratio: 1;
+  background:
+    url("/lor/maps/region-bezel.svg") center/contain no-repeat,
+    url("/lor/maps/regionpinbg_128x128.png") center/78% 78% no-repeat;
+  filter: drop-shadow(0 4px 6px #000b);
+}
+.crest img {
+  width: 52%;
+  height: auto;
+}
+.region:is(:hover, :focus-visible) .crest,
+.boss:is(:hover, :focus-visible) .pin {
+  filter: drop-shadow(0 0 12px #ffcb43) brightness(1.2);
+}
+.bottom {
+  bottom: clamp(1rem, 4vh, 3rem);
+  left: clamp(1rem, 3vw, 3rem);
+  max-width: calc(100% - 2rem);
+  overflow-wrap: anywhere;
+}
+.shortcut {
+  display: flex;
+  align-items: center;
+  gap: min(0.8rem, 3vw);
+  font-size: 0.875rem;
+  background: linear-gradient(95deg, #101925, #142538ef);
+  padding: 0 min(1.5rem, 4vw) 0 0;
+  border: 1px solid #ab8047;
+  border-radius: 3rem 0.2rem 0.2rem 3rem;
+}
+.shortcut img {
+  flex: none;
+  width: min(4.5rem, 20vw);
+  height: min(4.5rem, 20vw);
+  border-radius: 50%;
+  border: 3px solid #e9bc61;
+  object-fit: cover;
+  margin: -0.45rem 0 -0.45rem -0.25rem;
+  box-shadow:
+    0 0 0 3px #111b26,
+    0 0 0 4px #bd9450;
+}
+.shortcut strong {
+  display: block;
+  font-size: 1.15rem;
+}
+.shortcut small {
+  color: #ffcc72;
+}
+.shortcut:hover {
+  border-color: #ffe392;
+  box-shadow: 0 0 13px #ffdc6929;
+}
+.world[data-focused="true"] .bottom {
+  display: none;
+}
+.summit {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  --dome: min(42cqw, 55cqh);
+  --center: 43%;
+  --pin: clamp(76px, 16cqh, 138px);
+}
+.world[data-near="false"] .summit {
+  --dome: min(25cqw, 32cqh);
+  --center: 49%;
+}
+.mountain {
+  width: var(--dome);
+  aspect-ratio: 1.35;
+  position: absolute;
+  top: var(--center);
+  translate: 0 -50%;
+  border-radius: 50%;
+  border: 3px solid #eed081;
+  box-shadow:
+    0 0 0 4px #50301788,
+    0 0 0 6px #df9d4555,
+    0 12px 22px #160922aa,
+    inset 0 0 22px #18072a;
+  background:
+    linear-gradient(#54181d80, #11042399),
+    url("/lor/maps/targon.webp") 100% 0% / 217% auto;
+  transition:
+    width 0.5s,
+    top 0.5s,
+    scale 0.32s 0.32s cubic-bezier(0.2, 0.8, 0.32, 1.2);
+}
+.mountain::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 16%;
+  translate: -50% -50%;
+  width: 12%;
+  aspect-ratio: 1.5;
+  border: 3px solid #90edff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 10px #46caff,
+    inset 0 0 8px #46caff;
+}
+.boss {
+  left: 50%;
+  top: calc(var(--center) - var(--dome) * 0.25);
+  translate: -50% -100%;
+  font-weight: 600;
+  transition:
+    top 0.5s,
+    opacity 0.18s 0.24s,
+    transform 0.3s 0.24s;
+}
+.boss .caption {
+  position: absolute;
+  top: calc(100% + var(--dome) * 0.66);
+  width: max-content;
+  max-width: 80cqw;
+  transition: top 0.5s;
+}
+.pin {
+  width: var(--pin);
+  aspect-ratio: 1;
+  position: relative;
+  background: url("/lor/maps/worldadv_pin_backing_256x256.png") center/contain
+    no-repeat;
+  display: grid;
+  place-items: center;
+  margin-bottom: calc(var(--pin) * 0.44);
+}
+@starting-style {
+  .boss {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  .mountain {
+    scale: 0.05;
+  }
+}
+
+.pin img {
+  object-position: 50% 32%;
+  width: 68%;
+  height: 68%;
+  object-fit: cover;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.pin::before {
+  z-index: 1;
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/lor/maps/worldadv_pin_frame_256x256.png") center/contain
+    no-repeat;
+}
+.rank {
+  position: absolute;
+  top: 81%;
+  z-index: 2;
+  font-size: max(0.875rem, calc(var(--pin) * 0.16));
+  line-height: 1.2;
+  padding: calc(var(--pin) * 0.15) 0.45em 0.12em;
+  background: #171721;
+  border: 1px solid #b1935d;
+  border-radius: 0 0 45% 45%;
+}
+.rank::before {
+  content: "";
+  position: absolute;
+  width: calc(var(--pin) * 0.64);
+  height: calc(var(--pin) * 0.32);
+  left: 50%;
+  top: calc(var(--pin) * -0.13);
+  transform: translateX(-50%);
+  background: url("/lor/maps/worldadv_pin_starframe_256x128.png") center/contain
+    no-repeat;
+}
+.rank::after {
+  content: "";
+  position: absolute;
+  inset: -0.4rem -0.45rem calc(var(--pin) * -0.27);
+  background: url("/lor/maps/pinplacementbase.png") center bottom/contain
+    no-repeat;
+  z-index: -1;
+}
+
+.summit::after {
+  content: "";
+  position: absolute;
+  top: 60%;
+  left: 65%;
+  width: 7cqh;
+  aspect-ratio: 1;
+  pointer-events: none;
+  background: url("/lor/maps/star_04.png") center/contain no-repeat;
+  animation: glint 1.6s 0.42s 2 both;
+}
+@keyframes glint {
+  0%,
+  100% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+    scale: 1;
+  }
+}
+@container (aspect-ratio < 1/1) {
+  .terrain {
+    width: 138cqh;
+  }
+  .summit {
+    --dome: 72cqw;
+    --center: 49%;
+    --pin: min(25cqw, 14cqh);
+  }
+  .world[data-near="false"] .summit {
+    --dome: 46cqw;
+    --center: 53%;
+  }
+  .controls {
+    top: 16%;
+    right: 8px;
+  }
+  .heading {
+    gap: 8px;
+  }
+  .heading > img,
+  .heading a {
+    width: 44px;
+  }
+  .bottom {
+    bottom: 1.5rem;
+  }
+  .shortcut img {
+    width: 50px;
+    height: 50px;
+  }
+  .shortcut {
+    font-size: 0.8rem;
+  }
+  .shortcut strong {
+    font-size: 1rem;
+  }
+}
+@container (height < 600px) {
+  .summit {
+    --center: 49%;
+    --pin: 74px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .summit::after {
+    display: none;
+  }
+  .world *,
+  .world *::before,
+  .world *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

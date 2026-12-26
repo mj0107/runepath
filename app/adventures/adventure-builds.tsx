@@ -1,0 +1,259 @@
+"use client";
+
+import { useMemo, useRef, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { useUi } from "@/app/_components/locale";
+import { RegionFilter } from "@/app/_components/region-filter";
+import { championThumbnail, regionIcons, regionLogo } from "@/app/catalog";
+import { localPath } from "@/app/ui";
+import {
+  rarityLabels,
+  rarityTextColors,
+  type RelicRarity,
+} from "@/app/relics/helpers";
+import { relicThumbnail } from "@/content/glossary/relics";
+
+export type AdventureBuildItem = {
+  id: string;
+  condition: string;
+  tip: string;
+  relics: { id: string; name: string; rarity: RelicRarity }[];
+  rune?: { id: string; name: string; required: boolean };
+};
+
+export type AdventureChampionGroup = {
+  slug: string;
+  championId: string;
+  focus: number;
+  name: string;
+  icons: string[];
+  regions: string;
+  builds: AdventureBuildItem[];
+};
+
+const regionKeys = Object.keys(regionIcons);
+
+export function AdventureBuilds({
+  champions,
+}: {
+  champions: AdventureChampionGroup[];
+}) {
+  const { en, t } = useUi();
+  const [region, setRegion] = useState("");
+  const headingRef = useRef<HTMLHeadingElement>(null);
+
+  const disabledRegions = useMemo(() => {
+    const disabled = new Set<string>();
+    for (const name of regionKeys) {
+      const code = regionIcons[name];
+      if (!champions.some((champ) => champ.icons.includes(code))) {
+        disabled.add(name);
+      }
+    }
+    return disabled;
+  }, [champions]);
+
+  const matches = region
+    ? champions.filter((champ) => champ.icons.includes(regionIcons[region]))
+    : champions;
+  const buildCount = matches.reduce((sum, champ) => sum + champ.builds.length, 0);
+
+  return (
+    <section
+      aria-labelledby="champion-builds-heading"
+      className="break-keep [overflow-wrap:anywhere]"
+    >
+      <div className="flex flex-col gap-4 border-b border-ornament/40 pb-5">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-2">
+          <div>
+            <h2
+              id="champion-builds-heading"
+              ref={headingRef}
+              tabIndex={-1}
+              className="text-xl font-bold text-title focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-title sm:text-2xl"
+            >
+              {en ? "Champion builds" : "챔피언별 공략"}
+            </h2>
+            <p role="status" className="mt-1 text-sm text-muted tabular-nums">
+              {en
+                ? `${matches.length} champion${matches.length === 1 ? "" : "s"} / ${buildCount} build${buildCount === 1 ? "" : "s"}`
+                : `챔피언 ${matches.length}명 / 조합 ${buildCount}개`}
+            </p>
+          </div>
+          {region && (
+            <button
+              type="button"
+              onClick={() => {
+                setRegion("");
+                headingRef.current?.focus();
+              }}
+              className="min-h-11 rounded-[2px] border border-edge bg-[#131e30] px-3 text-sm font-semibold text-accent hover:border-highlight hover:text-title sm:hidden"
+            >
+              {en ? "Show all regions" : "전체 지역 보기"}
+            </button>
+          )}
+        </div>
+
+        <RegionFilter
+          region={region}
+          onChange={setRegion}
+          disabledRegions={disabledRegions}
+        />
+      </div>
+
+      {!matches.length ? (
+        <div className="mt-6 rounded-md border border-ornament/40 bg-[#101c2a] px-5 py-8 text-center">
+          <p className="text-parchment">
+            {en
+              ? "No adventure builds for this region yet."
+              : "이 지역에 등록된 공략이 아직 없습니다."}
+          </p>
+          <button
+            type="button"
+            className="game-button mt-4 min-h-11 px-4 py-2 text-title"
+            onClick={() => {
+              setRegion("");
+              headingRef.current?.focus();
+            }}
+          >
+            {en ? "Show all regions" : "전체 지역 보기"}
+          </button>
+        </div>
+      ) : (
+        <div className="mt-6 flex flex-col gap-4">
+          {matches.map((champ) => (
+            <article
+              key={champ.slug}
+              className="rounded-md border border-ornament/45 bg-[#101b28]/90 p-4 sm:p-5"
+            >
+              <header className="flex flex-wrap items-center justify-between gap-3 border-b border-ornament/30 pb-4">
+                <div className="flex min-w-0 items-center gap-3">
+                  <span className="relative block size-14 shrink-0 rounded-full border-2 border-[#bc9658] bg-[#0a1019] p-0.5 sm:size-16">
+                    <Image
+                      unoptimized
+                      src={championThumbnail(champ.championId, 240)}
+                      alt=""
+                      width={64}
+                      height={64}
+                      style={{ objectPosition: champ.focus + "% center" }}
+                      className="size-full rounded-full object-cover"
+                    />
+                    <Image
+                      unoptimized
+                      src={regionLogo(
+                        region ? regionIcons[region] : champ.icons[0],
+                      )}
+                      width={22}
+                      height={22}
+                      alt=""
+                      className="absolute -right-1 -bottom-1 size-5.5 rounded-full border border-ornament bg-[#101925] p-0.5"
+                    />
+                  </span>
+                  <div className="min-w-0">
+                    <h3 className="text-lg font-bold leading-snug text-title sm:text-xl">
+                      {champ.name}
+                    </h3>
+                    <p className="mt-0.5 text-sm text-muted">
+                      {champ.regions}
+                      {champ.builds.length > 1 && (
+                        <span>
+                          {" "}
+                          /{" "}
+                          {en
+                            ? `${champ.builds.length} builds`
+                            : `조합 ${champ.builds.length}개`}
+                        </span>
+                      )}
+                    </p>
+                  </div>
+                </div>
+                <Link
+                  href={localPath("/champions/" + champ.slug + "#relics", en)}
+                  aria-label={
+                    en
+                      ? `Full guide for ${champ.name}`
+                      : `${champ.name} 공략 보기`
+                  }
+                  className="game-button inline-flex min-h-11 shrink-0 items-center gap-1.5 px-3.5 py-2 text-sm text-accent hover:text-title"
+                >
+                  {en ? "Full guide" : "공략 보기"}
+                  <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </header>
+
+              <div className="divide-y divide-ornament/25">
+                {champ.builds.map((build, idx) => (
+                  <section key={build.id} className="pt-4 not-last:pb-4">
+                    {(build.condition || champ.builds.length > 1) && (
+                      <h4 className="mb-3 text-sm font-bold text-heading">
+                        {build.condition ||
+                          (en ? `Build ${idx + 1}` : `조합 ${idx + 1}`)}
+                      </h4>
+                    )}
+
+                    <ul className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                      {build.relics.map((relic, relicIdx) => (
+                        <li key={`${relic.id}-${relicIdx}`} className="min-w-0">
+                          <Link
+                            href={localPath("/relics?relic=" + relic.id, en)}
+                            className={`flex min-h-14 items-center gap-2.5 rounded-sm border border-ornament/25 bg-[#0c1420]/85 px-2.5 py-2 text-sm font-medium transition-colors hover:border-ornament/70 hover:bg-[#172538] ${rarityTextColors[relic.rarity]}`}
+                          >
+                            <Image
+                              unoptimized
+                              src={relicThumbnail(relic.id)}
+                              width={44}
+                              height={44}
+                              alt=""
+                              className="size-11 shrink-0"
+                            />
+                            <span className="min-w-0 leading-snug">
+                              <span className="block">{relic.name}</span>
+                              <span className="mt-0.5 block text-xs font-normal text-muted">
+                                {en ? relic.rarity : rarityLabels[relic.rarity]}
+                              </span>
+                            </span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+
+                    {build.rune && (
+                      <p className="mt-3 flex flex-wrap items-center gap-2 text-sm font-medium text-accent">
+                        <Image
+                          unoptimized
+                          src={`/lor/powers/${build.rune.id}.webp`}
+                          alt=""
+                          width={28}
+                          height={28}
+                          className="size-7 shrink-0"
+                        />
+                        <span
+                          className={
+                            build.rune.required
+                              ? "rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold text-[#ffdc90]"
+                              : "rounded border border-[#8eb2cf55] bg-[#19394f66] px-1.5 py-0.5 text-xs font-bold text-[#c9d8e4]"
+                          }
+                        >
+                          {build.rune.required
+                            ? t("requiredRune")
+                            : t("recommendedRune")}
+                        </span>
+                        <span className="text-parchment">{build.rune.name}</span>
+                      </p>
+                    )}
+
+                    <p className="mt-3 text-sm leading-6 text-parchment/95 sm:text-[0.9375rem]">
+                      {build.tip}
+                    </p>
+                  </section>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}

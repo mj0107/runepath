@@ -9,12 +9,19 @@ type Props = {
   region: string;
   onChange: (region: string) => void;
   labelledBy?: string;
+  disabledRegions?: ReadonlySet<string>;
 };
 
 const regionNames = Object.keys(regionIcons);
 
-export function RegionFilter({ region, onChange, labelledBy }: Props) {
+export function RegionFilter({
+  region,
+  onChange,
+  labelledBy,
+  disabledRegions,
+}: Props) {
   const { en, t } = useUi();
+  const emptyLabel = en ? "No guides yet" : "등록된 공략 없음";
 
   return (
     <div
@@ -33,18 +40,21 @@ export function RegionFilter({ region, onChange, labelledBy }: Props) {
       </button>
 
       {regionNames.map((name) => {
-        const selected = region === name;
-        const dimmed = Boolean(region) && !selected;
+        const disabled = Boolean(disabledRegions?.has(name));
+        const selected = !disabled && region === name;
+        const dimmed = !disabled && Boolean(region) && !selected;
         const label = en ? regionName(name) : name;
         return (
           <button
             key={name}
             type="button"
             data-region={name}
-            title={label}
-            aria-pressed={selected}
-            onClick={() => onChange(selected ? "" : name)}
-            className="group filter-check inline-flex min-h-11 w-full shrink-0 items-center justify-center gap-1 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] p-1 text-[0.8125rem] font-semibold tracking-tight whitespace-nowrap text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] sm:min-h-9 sm:w-auto sm:py-1 sm:ps-1.5 sm:pe-2 desktop:text-sm"
+            disabled={disabled}
+            title={disabled ? `${label} / ${emptyLabel}` : label}
+            aria-label={disabled ? `${label} (${emptyLabel})` : undefined}
+            aria-pressed={disabled ? undefined : selected}
+            onClick={() => !disabled && onChange(selected ? "" : name)}
+            className="group filter-check inline-flex min-h-11 w-full shrink-0 items-center justify-center gap-1 rounded-[2px] border border-[#b9995c99] bg-[#131e3099] p-1 text-[0.8125rem] font-semibold tracking-tight whitespace-nowrap text-muted transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:border-highlight hover:bg-[#1e2f4db3] hover:text-parchment disabled:cursor-not-allowed disabled:opacity-35 disabled:grayscale disabled:hover:border-[#b9995c99] disabled:hover:bg-[#131e3099] disabled:hover:text-muted aria-pressed:border-highlight aria-pressed:bg-linear-to-b aria-pressed:from-[#324c7e] aria-pressed:to-[#182233] aria-pressed:text-accent aria-pressed:shadow-[inset_0_1px_0_#fff1be38,0_0_10px_#e6ac5b38] sm:min-h-9 sm:w-auto sm:py-1 sm:ps-1.5 sm:pe-2 desktop:text-sm"
           >
             <Image
               alt=""

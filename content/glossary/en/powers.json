@@ -2069,6 +2069,26 @@
     "effect": "Your CardRef are replaced with Mastered Stance Swap. Your Mastered Stance Swap accelerate to Burst",
     "rarity": "Legendary"
   },
+  "P0996": {
+    "name": "Time for Friendship",
+    "effect": "Round Start: The Foe fills their backrow with 1 cost Poros. If it's already full, grant their units everywhere +1|+1 and a random keyword.",
+    "rarity": "Legendary"
+  },
+  "P1000": {
+    "name": "Forever",
+    "effect": "As long as the Foe has 2+ champions, their Nexus can't take damage.",
+    "rarity": "Legendary"
+  },
+  "P1001": {
+    "name": "Best Friends",
+    "effect": "Round End: Transform the Foe's Poro followers into new champions from their region.",
+    "rarity": "Legendary"
+  },
+  "P1002": {
+    "name": "Durability",
+    "effect": "Game Start: The Foe summons Extra Plating. For each map the player has completed, increase its Countdown by 1.",
+    "rarity": "Legendary"
+  },
   "P1018": {
     "name": "Winds of Change",
     "effect": "Round Start: If you don't have a Galesong Swallow, create a 1 cost Fleeting CardRef in hand.\nAllied Champions and Birds with 15+ Power have \"Attack: Updraft the strongest enemy.\"",

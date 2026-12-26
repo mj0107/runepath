@@ -1,5 +1,6 @@
 "use client";
-import { Check, ChevronDown } from "lucide-react";
+import { localPath } from "@/app/ui";
+import { ArrowRight, Check, ChevronDown } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
 
 import { Dialog } from "@/app/_components/dialog";
@@ -411,8 +412,10 @@ export function RelicBuilds({
         aria-label={t("builds")}
         className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,13rem),1fr))] gap-2.5"
       >
-        {visibleBuilds.map(({ id, slots, rune, condition }, i) => {
-          const label = /^10(성|★)/.test(condition) ? condition : condition.split(" / ")[0];
+        {visibleBuilds.map(({ id, slots, rune, condition, adventures }, i) => {
+          const label = adventures?.length || /^10(성|★)/.test(condition)
+            ? condition
+            : condition.split(" / ")[0];
           const equipped = loadouts[i];
           const summary = summarizeBuildRarities(equipped);
           return (
@@ -676,6 +679,15 @@ export function RelicBuilds({
           )}
           <GuideText text={build.tip} />
         </p>
+        {build.adventures?.includes("zoe") && (
+          <Link
+            href={localPath("/adventures/zoe", en)}
+            className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline"
+          >
+            {en ? "All 10★ Zoe adventure builds" : "10성 조이 모험 조합 전체 보기"}
+            <ArrowRight aria-hidden="true" size={16} />
+          </Link>
+        )}
         {links[index]}
       </div>
     </>

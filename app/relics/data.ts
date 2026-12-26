@@ -12,6 +12,34 @@ type GuideModule = {
   default?: { builds: readonly Build[] };
 };
 
+export async function getChampionBuilds(en: boolean) {
+  return Promise.all(
+    roster.map(async (champion) => {
+      const slug = publishedGuides[champion.id];
+      if (!slug) return null;
+
+      const mod: GuideModule = await import(
+        `../../content/guides/${slug}/guide`
+      );
+      const builds = mod.builds ?? mod.default?.builds ?? [];
+      if (!en) return { champion, slug, builds };
+      const {
+        default: copy,
+      }: { default: { builds: { condition: string; tip: string }[] } } =
+        await import(`../../content/guides/${slug}/guide.en.json`);
+      return {
+        champion,
+        slug,
+        builds: builds.map((build, i) => ({
+          ...build,
+          condition: copy.builds[i].condition,
+          tip: copy.builds[i].tip,
+        })),
+      };
+    }),
+  );
+}
+
 export async function getRelicDirectory(en = false): Promise<{
   items: RelicEntry[];
   relicNames: Record<string, string>;
@@ -30,31 +58,7 @@ export async function getRelicDirectory(en = false): Promise<{
     });
   }
 
-  const guides = await Promise.all(
-    roster.map(async (champion) => {
-      const slug = publishedGuides[champion.id];
-      if (!slug) return null;
-
-      const mod: GuideModule = await import(
-        `../../content/guides/${slug}/guide`
-      );
-      const builds = mod.builds ?? mod.default?.builds ?? [];
-      if (!en) return { champion, slug, builds };
-      const {
-        default: copy,
-      }: { default: { builds: { condition: string }[] } } = await import(
-        `../../content/guides/${slug}/guide.en.json`
-      );
-      return {
-        champion,
-        slug,
-        builds: builds.map((build, i) => ({
-          ...build,
-          condition: copy.builds[i].condition,
-        })),
-      };
-    }),
-  );
+  const guides = await getChampionBuilds(en);
 
   for (const guide of guides) {
     if (!guide) continue;

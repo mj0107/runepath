@@ -1,0 +1,11 @@
+{
+  "slug": "zoe",
+  "campaign": { "ko": "악몽", "en": "Nightmare" },
+  "region": "Targon",
+  "boss": "03MT009",
+  "name": { "ko": "이런 친구들이라면...", "en": "With Friends Like These..." },
+  "stars": 10,
+  "rules": ["P1002", "P0996"],
+  "bossPowers": ["P1000", "P1001"],
+  "recommended": ["P0111", "P0067"]
+}

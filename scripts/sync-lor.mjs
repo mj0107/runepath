@@ -95,6 +95,15 @@ function collect(folder) {
 for (const folder of readdirSync("content/guides", { withFileTypes: true })) {
   if (folder.isDirectory()) collect("content/guides/" + folder.name);
 }
+for (const file of readdirSync("content/adventures")) {
+  if (!file.endsWith(".json")) continue;
+  const adventure = json("content/adventures/" + file);
+  for (const id of [...adventure.rules, ...adventure.bossPowers, ...adventure.recommended]) {
+    const power = byId.get(id);
+    if (power?.kind !== "power") throw Error("Unknown adventure power " + id);
+    used.set(id, power);
+  }
+}
 const generated = { items: {}, relics: {}, powers: {}, keywords: {} };
 const sources = {};
 const manifest = "public/lor/dragon-sources.json";

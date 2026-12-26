@@ -55,7 +55,7 @@ export function LanguageLink() {
       onClick={handleClick}
       hrefLang={language}
       lang={language}
-      aria-label={inEnglish ? "한국어" : "English"}
+      aria-label={inEnglish ? "한국어" : "EN (English)"}
     >
       {inEnglish ? "한국어" : "EN"}
     </a>
