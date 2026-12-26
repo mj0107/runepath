@@ -3,9 +3,9 @@ import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.3.0",
+  version: "1.3.1",
   patch: "7.12",
-  reviewedAt: "2026-12-24",
+  reviewedAt: "2026-12-26",
 };
 export const references = {
   overview: ["dcinsideNoxus", "riotSet2", "riotPowers"],
@@ -47,6 +47,7 @@ export const builds = [
   {
     id: "zoe",
     title: "조이 모험 첫 라운드 소환",
+    adventures: ["zoe"],
     condition: "10성 조이 / 시작 마나 3 이상",
     priority: "consensus",
     slots: ["R0104", "R0111", "R0065"],
@@ -59,6 +60,7 @@ export const builds = [
   {
     id: "spell-burn",
     title: "만능 카드로 광역 피해",
+    adventures: ["zoe"],
     condition: "10성 조이 / 주문 피해",
     priority: "consensus",
     slots: ["R0123", "R0134", "R0111"],

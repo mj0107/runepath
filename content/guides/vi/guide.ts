@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "바이를 손에 두고 싼 카드부터 쓰세요",
       intro:
@@ -52,6 +52,7 @@ export default edition(
       },
       {
         title: "이글거리는 광휘 / 바위의 위력",
+        adventures: ["zoe"],
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0123", "R0091", "R0082"],

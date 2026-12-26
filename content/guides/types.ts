@@ -42,6 +42,7 @@ export type Build = {
   priority: keyof typeof buildPriority;
   id: string;
   title: string;
+  adventures?: readonly "zoe"[];
   condition: string;
   stage?: {
     star: number;

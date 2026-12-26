@@ -58,7 +58,7 @@ const powersNote =
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "같은 이름의 유닛을 모아 공격하세요",
       intro:
@@ -97,6 +97,7 @@ export default edition(
       },
       {
         title: "별벼림 건틀릿 / 챔피언의 지갑 / 유령 가위",
+        adventures: ["zoe"],
         condition: "10성 조이",
         priority: "consensus",
         slots: ["R0082", "R0135", "R0092"],

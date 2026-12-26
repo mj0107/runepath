@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -53,6 +53,7 @@ export default edition(
       },
       {
         title: "말썽꾼의 플룻 / 무해한 허수아비",
+        adventures: ["zoe"],
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0136", "R0121", "R0123"],

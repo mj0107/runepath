@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "서로 다른 종족을 모으세요",
       intro:
@@ -44,6 +44,7 @@ export default edition(
     builds: [
       {
         title: "메아리치는 영혼 / 이글거리는 광휘",
+        adventures: ["zoe"],
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0061", "R0123", "R0052"],

@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "주문 마나를 결집으로 바꾸세요",
       intro:
@@ -71,6 +71,7 @@ export default edition(
       },
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 신비로운 유성 / 화학공학 복제기",
+        adventures: ["zoe"],
         condition: "10성 조이",
         priority: "consensus",
         slots: ["R0098", "R0046", "R0048"],

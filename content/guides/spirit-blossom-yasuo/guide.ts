@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "폭풍 전달자가 된 카드를 확인하세요",
       intro:
@@ -53,6 +53,7 @@ export default edition(
       },
       {
         title: "완성형 마공학 핵 / 주문술사의 교향곡",
+        adventures: ["zoe"],
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0125", "R0086", "R0066"],

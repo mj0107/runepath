@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.3.0", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -91,6 +91,7 @@ export default edition(
       },
       {
         title: "운명의 덱 / 이글거리는 광휘 / 메아리치는 영혼",
+        adventures: ["zoe"],
         condition: "10성 조이 광역 피해",
         priority: "adventure",
         slots: ["R0134", "R0123", "R0061"],
@@ -99,10 +100,20 @@ export default edition(
       },
       {
         title: "메아리치는 영혼 / 쌍둥이 용사냥개",
+        adventures: ["zoe"],
         condition: "10성 조이 정찰",
         priority: "adventure",
         slots: ["R0061", "R0120", "R0050"],
         tip: "첫 공격에는 애니를 비롯한 정찰 유닛만 보내 공격 토큰을 다시 얻으세요. 두 번째 공격에도 애니를 보내면 쌍둥이 용사냥개가 모든 적에게 피해를 줘 포로를 정리할 수 있습니다.",
+      },
+      {
+        title: "수호 천사 / 굶주린 히드라 / 드레드웨이 추격포",
+        adventures: ["zoe"],
+        condition: "애니 3성 / 10성 조이 재소환",
+        priority: "adventure",
+        slots: ["R0007", "R0016", "R0021"],
+        additionalSources: [{ title: "YouTube", url: "https://www.youtube.com/watch?v=fIecNjQbbv4" }],
+        tip: "포로가 여럿 나왔을 때 애니를 소환하세요. 굶주린 히드라가 모든 적에게 피해를 1 입히고 드레드웨이 추격포가 경고 사격 2장을 만듭니다. 애니가 방어하다 쓰러지면 수호 천사의 불사로 부활해 두 효과가 다시 발동합니다.",
       },
       {
         title: "운명의 덱 / 메아리치는 영혼 / 소용돌이 칼날",

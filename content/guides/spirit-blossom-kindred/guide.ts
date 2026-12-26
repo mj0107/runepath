@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "표식을 확인한 뒤 교환하세요",
       intro:
@@ -44,6 +44,7 @@ export default edition(
     builds: [
       {
         title: "메아리치는 영혼 / 대장군의 대책",
+        adventures: ["zoe"],
         condition: "10성 조이 모험 주문 제어",
         priority: "consensus",
         additionalSources: [regional],
@@ -53,6 +54,7 @@ export default edition(
       },
       {
         title: "화학공학 복제기 / 얼음 무덤",
+        adventures: ["zoe"],
         condition: "10성 조이 모험 주문 복제",
         priority: "adventure",
         slots: ["R0048", "R0109", "R0080"],

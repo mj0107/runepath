@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "주문을 쓰기 전에 여우불 자리를 비우세요",
       intro:
@@ -52,6 +52,7 @@ export default edition(
       },
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 별에게 선택받은 자",
+        adventures: ["zoe"],
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0098", "R0058", "R0060"],

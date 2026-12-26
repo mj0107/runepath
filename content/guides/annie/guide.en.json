@@ -51,6 +51,10 @@
       "tip": "Attack with Scout units alone first to ready your attack. Send Annie in again to hit all enemies with Twin Drakehounds and clear the Poros."
     },
     {
+      "condition": "3★ Annie / 10★ Zoe resummon",
+      "tip": "Summon Annie when there are several Poros on the board. Ravenous Hydra deals 1 to all enemies and Dreadway Chase Gun creates 2 Warning Shots. If Annie dies while blocking, Deathless from Guardian Angel revives her and triggers both effects again."
+    },
+    {
       "condition": "Disintegrate",
       "tip": "Echoing Spirit adds 7 copies of Annie to your deck. With Annie in play, each extra copy in hand becomes Disintegrate and costs 1 less. Cast Disintegrate on the enemies you want to kill. That round, pick Red Card from a Wild Card created by Deck of Destiny or attack with Annie to trigger Whirling Blade. Either way, you damage all enemies and kill the ones you targeted."
     }
@@ -104,5 +108,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.3.0"
 }

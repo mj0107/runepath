@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "첫 공격 전에 덱 위를 확인하세요",
       intro:
@@ -53,7 +53,8 @@ export default edition(
       },
       {
         title: "사악한 수확 / 공허 태생 껍질",
-        condition: "조이 모험",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0090", "R0049", "R0040"],
         tip: "사악한 수확의 광역 피해 3으로 적 체력을 먼저 깎아 두세요. 이어서 추적자의 검의 소환 타격으로 처치할 적을 남기면 공허 태생 껍질의 키워드 흡수와 연쇄 처치가 자연스럽게 이어집니다.",

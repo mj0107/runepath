@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "해오름 기절로 적 수비를 먼저 뚫으세요",
       intro:
@@ -51,6 +51,7 @@ export default edition(
       },
       {
         title: "메아리치는 영혼 / 찾아낸 행운",
+        adventures: ["zoe"],
         condition: "4성 추천 / 10성 조이",
         stage: { star: 4, reason: "완성형 마공학 핵으로 매 라운드 아군을 지정하면 마나를 쓰지 않고 보호막을 줄 수 있습니다." },
         priority: "adventure",

@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.3.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.3.1", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "잠든 아군의 소환 효과를 다시 쓰세요",
       intro:
@@ -52,6 +52,7 @@ export default edition(
       },
       {
         title: "메아리치는 영혼 / 수호자의 보주",
+        adventures: ["zoe"],
         condition: "10성 조이",
         priority: "consensus",
         additionalSources: [regional],

@@ -25,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "라운드 첫 아군에 압도를 실으세요",
       intro:
@@ -71,6 +71,7 @@ export default edition(
       },
       {
         title: "사기 주사위 / 별벼림 건틀릿 / 유령 가위",
+        adventures: ["zoe"],
         condition: "10성 조이",
         priority: "consensus",
         slots: ["R0115", "R0082", "R0092"],
