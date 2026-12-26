@@ -1,7 +1,7 @@
 {
   "title": "RuneterraRelics 조이",
   "url": "https://runeterrarelics.com/champions/zoe/",
-  "reviewedAt": "2026-12-21",
+  "reviewedAt": "2026-12-26",
   "builds": {
     "space-puppy-c6": [
       "R0061",
@@ -17,6 +17,11 @@
       "R0058",
       "R0027",
       "R0159"
+    ],
+    "spellslinger": [
+      "R0046",
+      "R0161",
+      "R0013"
     ]
   }
 }

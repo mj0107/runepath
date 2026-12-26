@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-26" },
     overview: {
       headline: "서로 다른 이름의 카드를 사용하세요",
       intro:
@@ -64,6 +64,13 @@ export default edition(
         priority: "accessible",
         slots: ["R0058", "R0027", "R0159"],
         tip: "골드 200마다 조이가 +1|+1을 얻습니다. 상점에서 골드를 쓰기 전에 조이가 다음 전투에서 피해를 버틸 수 있는지 확인하세요.",
+      },
+      {
+        title: "신비로운 유성 / 재생하는 힘 / 대천사의 지팡이",
+        condition: "주문으로 적 제거 / 유물 슬롯 3개",
+        priority: "alternative",
+        slots: ["R0046", "R0161", "R0013"],
+        tip: "매 라운드 신비로운 유성으로 만든 혜성 낙하로 가장 위협적인 적을 소멸시키세요. 재생하는 힘은 라운드마다 처음 쓰는 비용 6 이상 주문의 마나를 돌려줍니다. 아이템으로 혜성 낙하의 비용이 5 이하로 줄면 마나를 돌려받지 못합니다.",
       },
     ],
     powers: [

@@ -38,6 +38,10 @@
       "condition": "Low star levels",
       "tip": "For every 200 gold, Zoe gets +1|+1. Before spending gold in the store, check the damage Zoe can withstand in the next battle.",
       "reason": "If you increase Zoe's Health with The Bounty Hunter's Renown, you can withstand damage and easily get stats and keywords with Sentinel's Plate."
+    },
+    {
+      "condition": "Spell removal",
+      "tip": "Use the Falling Comet from Arcane Comet each round to Obliterate the most dangerous enemy. Renewing Power refunds the cost of the first spell you play each round that costs 6 or more. If an item reduces Falling Comet’s cost to 5 or less, it won’t refund any mana."
     }
   ],
   "notes": [
@@ -92,5 +96,5 @@
       "Mana Potion\n-1 cost"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.3"
 }
