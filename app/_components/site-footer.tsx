@@ -25,9 +25,6 @@ export function SiteFooter() {
           <p className="mt-2 max-w-prose leading-relaxed text-pretty break-keep">
             {t("guideMethod")}
           </p>
-          <p className="mt-2 text-[0.8125rem] leading-relaxed text-pretty break-keep text-[#acb2bb]">
-            {t("disclaimer")}
-          </p>
         </div>
         <nav
           aria-label={t("resources")}
@@ -51,6 +48,20 @@ export function SiteFooter() {
             <span className="sr-only"> {t("newTab")}</span>
           </a>
         </nav>
+      </div>
+      <div className="catalog-width space-y-1 border-t border-ornament/25 py-4 text-[0.8125rem] leading-relaxed text-pretty break-keep text-[#bac2ce]">
+        <p>{t("disclaimer")}</p>
+        <p>{t("riotRights")}</p>
+        <a
+          className="inline-flex min-h-11 items-center gap-1 text-[#e7c48a] underline underline-offset-4 hover:text-title"
+          href={en ? "https://www.riotgames.com/en/legal" : "https://www.riotgames.com/ko/legal"}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {t("riotPolicy")}
+          <ArrowUpRight aria-hidden="true" size={14} />
+          <span className="sr-only"> {t("newTab")}</span>
+        </a>
       </div>
     </footer>
   );
