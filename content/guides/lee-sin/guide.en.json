@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Build up your spell count early with Starforged Gauntlets' starting mana and Perfect Hex Core's upgrade spell. Keep enough mana for two spells on Lee Sin's attack round so he can break through with The Troll King's Crusher's Overwhelm."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Refill spell mana by playing Lee Sin, cast two spells in a round to double your buffs, and pull a transformed champion before pushing Overwhelm."
     }
   ],
   "notes": [
@@ -45,5 +49,5 @@
   "powersNote": "If a relic already gives you Overwhelm, give Crush a lower priority. Spellslinger or Sorcery helps keep your spell chain going.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

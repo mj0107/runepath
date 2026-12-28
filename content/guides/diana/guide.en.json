@@ -37,6 +37,10 @@
       "condition": "Recommended at 3★",
       "tip": "Use another card first to meet the Nightfall condition, then play Diana. If you pull down an enemy with low health with Challenger, you can deal more damage with Overwhelm.",
       "reason": "Caulfield's Warhammer increases Power by 4 with two and gets Overwhelm with Full Build. It knocks down the defending enemy and the remaining damage goes into the Nexus."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Cast a discounted spell before playing Diana to trigger Nightfall. Challenge a Poro she can kill with Quick Attack."
     }
   ],
   "notes": [
@@ -51,5 +55,5 @@
   "powersNote": "Keep enough cheap spells and units to open each round. Filling your deck with expensive cards makes Nightfall harder to trigger on time.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.3"
 }

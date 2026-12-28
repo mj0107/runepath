@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -18,7 +19,7 @@ function pickPower(id: string, note: string, core?: boolean): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "포탑을 놓을 자리를 비우세요",
       intro:
@@ -51,6 +52,10 @@ export default edition(
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "게임 시작부터 공학 유닛이 전장에 나옵니다. 그림자의 사도로 하이머딩거의 비용을 줄일 때 이 유닛도 포함됩니다." },
         priority: "general",
+        additionalSources: [zoePost(682887), zoePost(677810)],
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "작은 아군을 먼저 내 하이머딩거의 비용을 줄이세요. 매 라운드 받는 혜성 낙하로 위험한 챔피언을 소멸시키고 생성된 포탑으로 포로를 막으세요.",
         slots: ["R0118", "R0060", "R0046"],
         tip: "그림자의 사도로 작은 아군을 희생해 하이머딩거의 소환 비용을 줄이세요. 방위 예산으로 아군 넥서스에 강인함을 챙긴 뒤 남은 마나로 신비로운 유성의 혜성 낙하를 써서 첫 포탑을 뽑으면 됩니다.",
       },
@@ -68,6 +73,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0104", "R0012", "R0012"],
         tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스의 체력을 흡수해 약탈이 발동합니다. 첫 라운드에 하이머딩거를 낸 뒤 저비용 주문으로 포탑을 만드세요.",
+      },
+      {
+        title: "내면의 야수 / 그림자의 사도 / 사기 주사위",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0080", "R0060", "R0115"],
+        communitySources: [zoeSource(3, 6, 266)],
+        tip: "사기 주사위로 마나 능력을 찾고 작은 아군을 희생해 하이머딩거를 일찍 낸 뒤, 6마나 이상 주문으로 키운 포탑과 압도로 포로를 밟으세요.",
       },
     ],
     powers: [

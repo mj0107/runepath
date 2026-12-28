@@ -36,6 +36,14 @@
     {
       "condition": "",
       "tip": "When Swain's Raven Army triggers Plunder with starting Nexus damage, Packed Powder lets you play Taliyah for 3 mana. Copy Frozen Tomb or Countdown landmarks right before they finish to flood the board."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Frozen Tomb’s landmark counts toward Taliyah’s level-up. Play cheap allies to discount her, then attack when Tempest Blade stuns the board."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Taliyah from hand before Frozen Tomb counts down to copy the landmark. Spend the spell mana from Hidden Tome to stop the next Poro attack."
     }
   ],
   "notes": [
@@ -86,5 +94,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.2"
 }

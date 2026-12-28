@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "서로 다른 키워드를 모으세요",
       intro:
@@ -58,6 +59,25 @@ export default edition(
         priority: "accessible",
         slots: ["R0017", "R0017", "R0089"],
         tip: "완전한 채비와 두 번째 피부로 카이사의 이로운 키워드 수를 먼저 늘리세요. 키워드가 많을수록 카이사가 공격할 때 투사체를 더 많이 발사합니다.",
+      },
+      {
+        title: "완성형 마공학 핵 / 별에게 선택받은 자 / 여왕의 포옹",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0125", "R0058", "R0150"],
+        communitySources: [zoeSource(2, 6, 345)],
+        tip: "마공학 핵 업그레이드와 두 번째 피부로 카이사 공격력을 10 넘긴 뒤 도전자로 포로를 끌어와 정리하고, 공격 스킬로 남은 적을 마무리하세요.",
+      },
+      {
+        title: "완전한 채비 / 완성형 마공학 핵 / 돌풍",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0089", "R0125", "R0050"],
+        communitySources: [zoePost(682887)],
+        tip: "매 라운드 마공학 핵 업그레이드로 부족한 키워드를 채워 진화를 활성화하세요. 카이사가 레벨 업하면 정찰로 먼저 공격해 공격 스킬을 한 라운드에 두 번 쓰세요.",
       },
     ],
     powers: [

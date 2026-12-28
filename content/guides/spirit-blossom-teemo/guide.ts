@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.7", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "상대가 뽑기 전에 손을 비우세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "적 덱 상단에 독버섯과 섬광탄을 겹쳐 쌓은 뒤 공포 선사와 훔친 카드로 손패와 필드를 굴리세요. 함정 피해가 들어갈 때 남은 포로부터 먼저 정리하면 후반 압박이 한결 편합니다.",
         title: "말썽꾼의 플룻 / 마법공학 소총",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(4, 7, 681), zoePost(682887), zoePost(681146), zoePost(677810), { title: "YouTube", url: "https://www.youtube.com/watch?v=BeEGApQnAoM" }, regional],
         slots: ["R0136", "R0107", "R0121"],
         rune: { id: "P0860", required: true },
         tip: "말썽꾼의 플룻과 마법공학 소총으로 적 덱 위쪽에 독버섯과 섬광탄 함정을 겹쳐 쌓으세요. 상대가 함정 카드를 뽑을 때 3성 효과로 일회용 복사본을 아주 싸게 확보하고 무해한 허수아비의 공포 선사로 압박을 이어 가기 좋습니다.",
@@ -54,6 +58,7 @@ export default edition(
       {
         title: "말썽꾼의 플룻 / 무해한 허수아비",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0136", "R0121", "R0123"],

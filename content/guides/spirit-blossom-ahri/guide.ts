@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "주문을 쓰기 전에 여우불 자리를 비우세요",
       intro:
@@ -53,11 +54,24 @@ export default edition(
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 별에게 선택받은 자",
         adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
         condition: "10성 조이 모험",
         priority: "adventure",
+        additionalSources: [zoeSource(4, 4, 625, 638), { title: "YouTube", url: "https://www.youtube.com/watch?v=LRZZRhPu2m0" }],
         slots: ["R0098", "R0058", "R0060"],
         rune: { id: "P0084", required: true },
-        tip: "럭스의 찬란히 빛나는 지휘봉으로 초반 추종자를 챙기고 주문으로 여우불을 여럿 소환해 그림자의 사도로 비용을 줄이세요. 저렴하게 낸 영혼의 꽃 아리를 별에게 선택받은 자로 키워 압도와 재생으로 밀어붙이면 됩니다.",
+        tip: "엉뚱한 영감과 함께 사용하세요. 모험 중 사용하면 일회용 복사본을 만드는 비용 1 유닛을 찾으세요. 아리를 낸 뒤 0비용 복사본을 반복해서 내면 증강으로 공격력이 오릅니다.",
+      },
+      {
+        title: "바위의 위력 / 내면의 야수 / 사기 주사위",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0091", "R0080", "R0115"],
+        rune: { id: "P0857" },
+        communitySources: [zoePost(680516), zoePost(682887)],
+        tip: "주문을 쓰기 전에 여우불이 들어갈 자리를 비우세요. 영혼의 방어구로 늘어난 체력만큼 위엄의 타격 피해가 커지니 도전자로 약한 포로를 끌어내 압도로 마무리하세요.",
       },
     ],
     powers: [

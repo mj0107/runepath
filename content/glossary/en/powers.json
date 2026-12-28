@@ -1894,6 +1894,11 @@
     "effect": "Game Start: Summon a Warden's Prey.",
     "rarity": "Rare"
   },
+  "P0803": {
+    "name": "Windborne Remains",
+    "effect": "When you play a cost reduced unit, grant it +3|+3.",
+    "rarity": "Legendary"
+  },
   "P0819": {
     "name": "Complete the Cycle",
     "effect": "When a champion or Ephemeral ally kills an enemy, refill your spell mana.",

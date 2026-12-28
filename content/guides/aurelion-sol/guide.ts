@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -25,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "생성 카드를 먼저 사용하세요",
       intro:
@@ -54,9 +55,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "첫 손패에 챔피언과 무한 목도를 잡고 0비용 생성 주문부터 써서 아우렐리온 솔을 일찍 낸 뒤, 라운드 종료 전에 포로를 비우세요.",
         title: "별벼림 건틀릿 / 완성형 마공학 핵",
         condition: "서사급 추천 / 생성 주문 / 유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(2, 4, 104)],
         slots: ["R0082", "R0125", "R0086"],
         tip: "별벼림 건틀릿으로 시작 마나를 챙기고 완성형 마공학 핵과 주문술사의 교향곡이 만드는 무료 생성 카드를 연달아 쓰세요. 비용이 줄어든 아우렐리온 솔과 지원 챔피언을 첫 라운드부터 차례로 내기 좋습니다.",
       },
@@ -73,6 +78,16 @@ export default edition(
         priority: "accessible",
         slots: ["R0011", "R0031", "R0001"],
         tip: "아우렐리온 솔이 레벨 업하면 폭풍의 검으로 적을 모두 기절시키고 크라운가드 유산으로 결집합니다. 공격한 뒤에 아우렐리온 솔을 내면 한 번 더 공격할 수 있습니다. 환술사의 문장으로 받은 챔피언 주문은 이번 라운드에 비용이 0입니다.",
+      },
+      {
+        title: "주문술사의 교향곡 / 완성형 마공학 핵 / 세이렌의 부름",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "서사급 추천 / 10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0086", "R0125", "R0117"],
+        communitySources: [zoePost(682887)],
+        tip: "첫 손패에 챔피언과 무한 목도를 남기세요. 아군에게 마공학 핵 업그레이드를 쓰고 교향곡이 만든 주문을 이어 써서 손에 있는 이블린과 아우렐리온 솔의 비용을 줄이세요.",
       },
     ],
     powers: [

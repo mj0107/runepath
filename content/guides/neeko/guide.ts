@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "서로 다른 종족을 모으세요",
       intro:
@@ -45,10 +46,12 @@ export default edition(
       {
         title: "메아리치는 영혼 / 이글거리는 광휘",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "10성 조이 모험",
-        priority: "adventure",
+        priority: "consensus",
+        additionalSources: [zoeSource(3, 6, 523), zoePost(682887), zoePost(681154)],
         slots: ["R0061", "R0123", "R0052"],
-        tip: "메아리치는 영혼으로 덱에 니코를 늘리고 비용이 줄어든 챔피언 주문으로 형상 분리를 반복하세요. 니코가 계속 새로 소환되면서 수호자의 보주의 서사급 아이템이 덱 전체에 빠르게 쌓입니다.",
+        tip: "뽑기 주문과 저렴한 형상 분리로 니코를 반복 소환해 서사급 아이템을 쌓은 뒤, 아이템 붙은 아군으로 변신 챔피언과 포로를 먼저 끊으세요.",
       },
       {
         title: "메아리치는 영혼 / 공포분쇄 도끼",

@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "네 번째 주문을 미리 정하세요",
       intro:
@@ -55,6 +56,15 @@ export default edition(
         priority: "general",
         slots: ["R0061", "R0020", "R0048"],
         tip: "메아리치는 영혼과 대장군의 대책으로 비용이 줄어든 챔피언 주문을 매 라운드 이어 쓰세요. 3성이나 화학공학 복제기로 주문이 두 번 발동할 때는 카드 뽑기로 손패가 타지 않게 미리 공간을 비워 두는 편이 좋습니다.",
+      },
+      {
+        title: "메아리치는 영혼 / 사기 주사위 / 화학공학 복제기",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0115", "R0048"],
+        communitySources: [zoeSource(1, 3, 490)],
+        tip: "사기 주사위로 주문 능력을 찾고 마나 보석 6개부터 저렴해진 챔피언 주문을 복제해, 포로와 변신 챔피언을 끊으며 포착 불가로 밀어붙이세요.",
       },
     ],
     powers: [

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -25,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "예언한 유닛을 바로 뽑으세요",
       intro:
@@ -54,17 +55,24 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "예언으로 다음에 쓸 저비용 주문을 찾으세요. 생성된 주문으로 에코를 강화하면 증강과 운명이 함께 발동합니다. 공격력이 10에 이르면 도전자로 적 챔피언을 끌어오세요.",
         title: "이글거리는 광휘 / 메아리치는 영혼",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(3, 4, 155)],
         slots: ["R0123", "R0061", "R0058"],
         tip: "이글거리는 광휘로 비용이 줄고 카드 뽑기가 붙은 주문과 메아리치는 영혼의 챔피언 주문으로 예언을 계속 돌리세요. 생성 카드와 아군 지정 주문이 이어지면서 별에게 선택받은 자의 증강과 운명으로 에코의 능력치가 빠르게 올라갑니다.",
       },
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "예언에 주문 마나를 먼저 쓰고 에코를 내서 다시 채우세요. 에코가 레벨 업하기 전에도 주문 마나를 비워 두면 숨겨진 고서로 한 번 더 채워 포로를 상대할 주문을 쓸 수 있습니다.",
         title: "별에게 선택받은 자 / 숨겨진 고서",
         condition: "4성 추천 / 유물 슬롯 3개",
         stage: { star: 4, reason: "4성은 라운드 시작에만 주문 마나를 채웁니다. 숨겨진 고서가 있으면 주문 마나를 먼저 쓴 뒤 에코를 내거나 레벨 업할 때 다시 채울 수 있습니다." },
-        priority: "general",
+        priority: "consensus",
+        additionalSources: [zoePost(682887), zoeSource(2, 6, 156)],
         slots: ["R0058", "R0113", "R0061"],
         tip: "숨겨진 고서로 에코를 소환하거나 레벨 업할 때마다 주문 마나를 회복하세요. 메아리치는 영혼의 저렴한 챔피언 주문으로 예언과 아군 지정을 이어 가면 별에게 선택받은 자 조건도 금세 채워집니다.",
       },

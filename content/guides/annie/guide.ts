@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -25,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.3.0", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.3.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "공격 스킬로 적 방어 유닛을 먼저 끊으세요",
       intro:
@@ -92,27 +93,31 @@ export default edition(
       {
         title: "운명의 덱 / 이글거리는 광휘 / 메아리치는 영혼",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 광역 피해",
         priority: "adventure",
         slots: ["R0134", "R0123", "R0061"],
-        communitySources: [regional],
-        tip: "모험 중 다른 주문을 덱에서 빼서 이글거리는 광휘가 만능 카드를 강화할 확률을 높이세요. 조이가 포로를 여럿 소환하면 체력이 높은 적에게 먼저 뜨거운 붕괴를 쓰고 레드 카드로 한꺼번에 정리하세요.",
+        communitySources: [zoePost(682887), zoeSource(4, 6, 80, 81), regional],
+        tip: "상점에서 다른 주문을 빼 만능 카드 강화 확률을 높이고, 체력이 높은 적에게 뜨거운 붕괴를 건 뒤 레드 카드로 포로를 쓸어내세요.",
       },
       {
         title: "메아리치는 영혼 / 쌍둥이 용사냥개",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 정찰",
         priority: "adventure",
+        additionalSources: [zoeSource(1, 6, 77)],
         slots: ["R0061", "R0120", "R0050"],
         tip: "첫 공격에는 애니를 비롯한 정찰 유닛만 보내 공격 토큰을 다시 얻으세요. 두 번째 공격에도 애니를 보내면 쌍둥이 용사냥개가 모든 적에게 피해를 줘 포로를 정리할 수 있습니다.",
       },
       {
         title: "수호 천사 / 굶주린 히드라 / 드레드웨이 추격포",
         adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
         condition: "애니 3성 / 10성 조이 재소환",
         priority: "adventure",
         slots: ["R0007", "R0016", "R0021"],
-        additionalSources: [{ title: "YouTube", url: "https://www.youtube.com/watch?v=fIecNjQbbv4" }],
+        additionalSources: [zoeSource(1, 3, 72), { title: "YouTube", url: "https://www.youtube.com/watch?v=fIecNjQbbv4" }],
         tip: "포로가 여럿 나왔을 때 애니를 소환하세요. 굶주린 히드라가 모든 적에게 피해를 1 입히고 드레드웨이 추격포가 경고 사격 2장을 만듭니다. 애니가 방어하다 쓰러지면 수호 천사의 불사로 부활해 두 효과가 다시 발동합니다.",
       },
       {

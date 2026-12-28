@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     powers: [
       pickPower("P0069", "2성 효과와 겹쳐 거대 유닛을 낼 때마다 최약인 적을 두 번 타격해 폭풍의 인장과 50 피해 조건을 빠르게 채웁니다.", true),
       pickPower("P0327", "공격력·체력·비용이 8인 유닛을 +8|+8로 키워 소환 즉시 타격 피해량과 전장 장악력을 크게 끌어올립니다.", true),
@@ -58,12 +59,25 @@ export default edition(
         tip: "별벼림 건틀릿의 시작 마나와 그림자의 사도의 비용 감소로 볼리베어를 일찍 소환하세요. 그림자의 사도가 입히는 아군 전체 피해 3을 버틸 유닛이나 차원문 친구들로 얻은 대형 유닛으로 전장을 지키기 좋습니다.",
       },
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "포로를 처치해 폭풍의 인장을 쌓으세요. 공격력 10 이상인 볼리베어를 손에서 내면 정지 명령으로 최강인 적에게 도전하고 차원문 친구들로 얻은 유닛을 이어 낼 수 있습니다.",
         title: "정지 명령 / 별벼림 건틀릿",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [regional, zoePost(682887), zoePost(677810)],
         slots: ["R0108", "R0082", "R0066"],
         tip: "별벼림 건틀릿의 시작 마나로 초반부터 폭풍의 인장을 빠르게 쌓아 볼리베어를 일찍 소환하세요. 소환 즉시 정지 명령의 자유 공격으로 최강인 적을 정리하고 차원문 친구들로 얻은 대형 유닛까지 이어 낼 수 있습니다.",
+      },
+      {
+        title: "별벼림 건틀릿 / 차원문 친구들 / 속임수 덱",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0082", "R0066", "R0116"],
+        communitySources: [zoeSource(3, 6, 900), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/volibear/#build-zoe-adventure-specialist" }],
+        tip: "포로를 처치해 폭풍의 인장을 모으고 볼리베어를 일찍 내세요. 차원문 친구들로 받은 유닛 둘은 비용이 크게 줄어 같은 라운드에 수비를 보강하기 좋습니다.",
       },
     ],
   },

@@ -33,6 +33,10 @@
     {
       "condition": "",
       "tip": "Summon Jhin safely with Frozen Tomb, and make sure he comes back even if he dies with Guardian Angel. Once you reach 6 mana gems, Chemtech Duplicator copies Captive Audience and your damage spells twice to shut down enemy attacks."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Equip The Curator’s Gatebreaker before both Riptide Batteries. In the last fight, leave at most one enemy champion before playing Jhin so his Nexus strike triggers Plunder."
     }
   ],
   "notes": [
@@ -84,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.6"
 }

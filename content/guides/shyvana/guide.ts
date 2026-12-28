@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "용을 낼 때 처치할 적을 남기세요",
       intro: "소환 타격으로 약한 적을 정리하고 분노로 강해진 용 아군을 앞세우세요.",
@@ -57,6 +58,20 @@ export default edition(
         stage: { star: 3, reason: "소환 시 타격에 추적자의 검을 더해 레벨 업을 앞당기고 크라운가드 유산으로 추가 공격을 노리세요." },
         slots: ["R0020", "R0040", "R0001"],
         tip: "추적자의 검의 소환 타격만으로 바로 레벨 업할 상황이라면 공격 토큰을 먼저 쓰세요. 공격을 마친 뒤 쉬바나를 내야 크라운가드 유산의 결집을 온전히 활용할 수 있습니다.",
+      },
+      {
+        title: "메아리치는 영혼 / 천상의 지팡이 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0061", "R0153", "R0049"],
+        communitySources: [
+          zoeSource(2, 6, 597),
+          zoePost(682887),
+          { title: "YouTube", url: "https://www.youtube.com/watch?v=1g2r8QTDRk0" },
+        ],
+        tip: "레벨 업한 쉬바나로 공격한 뒤 공격 토큰이 없을 때 맹렬한 타격으로 포로를 처치하세요. 쉬바나가 피해를 버티고 체력을 회복하면 천상의 지팡이로 라운드마다 한 번 결집합니다.",
       },
     ],
     powers: [

@@ -31,7 +31,11 @@
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Use Lux's Incandescent Baton to develop early followers and summon several Fox-Fires with spells to discount Spirit Blossom Ahri via Disciple of Shadows. You can then grow her with Chosen by the Stars and push through with Overwhelm and Regeneration."
+      "tip": "Take Wild Inspiration and draft a 1-cost unit that creates a Fleeting copy of itself when played. Once Ahri is in play, repeatedly play the free copies to stack Augment."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Leave room for your summons before casting spells. Spirit Armor gives them extra Health for Formidable strikes, so challenge weak Poros to push Overwhelm damage through."
     }
   ],
   "notes": [
@@ -105,5 +109,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Petals of Fate at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.6"
 }

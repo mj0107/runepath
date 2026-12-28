@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -57,7 +58,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "타격과 아군 지정 주문을 같은 라운드에 쓰세요",
       intro:
@@ -86,9 +87,13 @@ const base = edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "매 라운드 마공학 핵 업그레이드를 아크샨에게 써서 증강과 운명을 함께 발동하세요. 공격력이 10에 이르면 도전자로 포로 뒤에 숨은 적 챔피언을 끌어내세요.",
         title: "완성형 마공학 핵 / 별에게 선택받은 자",
         condition: "유물 슬롯 3개",
-        priority: "general",
+        priority: "consensus",
+        additionalSources: [zoePost(682887), zoePost(681148), zoePost(677810), zoeSource(1, 6, 37)],
         slots: ["R0125", "R0058", "R0061"],
         tip: "완성형 마공학 핵이 매 라운드 만드는 마공학 핵 업그레이드로 아크샨의 운명과 증강을 함께 키우세요. 아군 지정 효과 덕분에 명소 초읽기도 빠르게 줄어듭니다.",
       },
@@ -98,6 +103,15 @@ const base = edition(
         priority: "accessible",
         slots: ["R0040", "R0001", "R0013"],
         tip: "추가 타격으로 초읽기를 끝내 레벨 업할 수 있다면 그 전에 공격 토큰부터 쓰세요. 레벨 업 시 크라운가드 유산으로 결집해 한 번 더 공격합니다.",
+      },
+      {
+        title: "메아리치는 영혼 / 별에게 선택받은 자 / 화학공학 복제기",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0058", "R0048"],
+        communitySources: [zoeSource(3, 6, 35)],
+        tip: "아크샨을 대상으로 강화 주문을 쓰면 운명이 발동하고 명소 초읽기도 줄어듭니다. 마나 보석이 6개라면 타격 주문으로 포로를 정리하세요.",
       },
     ],
   },
@@ -112,7 +126,7 @@ const base = edition(
   },
 );
 
-export default {
+const guide = {
   ...base,
   references: {
     ...base.references,
@@ -121,3 +135,5 @@ export default {
   powers,
   powersNote,
 };
+
+export default guide;

@@ -1,3 +1,4 @@
+import { zoeCarapacePatch, zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import type { PowerPick } from "../types";
 import { sources } from "@/content/sources";
@@ -58,7 +59,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.7", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "원소 주문으로 각성을 앞당기세요",
       intro:
@@ -93,6 +94,16 @@ const base = edition(
         slots: ["R0048", "R0007", "R0089"],
         tip: "마나 보석이 6개 이상 모이면 화학공학 복제기로 주문을 두 번 써서 적 유닛을 정리하세요. 애니비아가 수호 천사로 부활할 수 있도록 전장 한 칸은 비워 두세요.",
       },
+      {
+        title: "공허 태생 껍질 / 수호 천사 / 화학공학 복제기",
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0049", "R0007", "R0048"],
+        communitySources: [zoeCarapacePatch, zoeSource(3, 6, 67), zoePost(682887), { title: "YouTube", url: "https://www.youtube.com/watch?v=LVg8sIycbjY" }],
+        tip: "애니비아의 공격 스킬로 포로를 처치해 키워드를 얻으세요. 수호 천사의 불사는 한 번만 발동하니 애니비아가 쓰러질 때 알이 들어갈 자리를 남겨 두세요.",
+      },
     ],
   },
   {
@@ -106,7 +117,7 @@ const base = edition(
   },
 );
 
-export default {
+const guide = {
   ...base,
   references: {
     ...base.references,
@@ -115,3 +126,5 @@ export default {
   powers,
   powersNote,
 };
+
+export default guide;

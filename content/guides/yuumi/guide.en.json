@@ -40,6 +40,10 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Play allies that cost 1 or less for Spirit of the Buhru and discount Yuumi with Disciple of Shadows. Husks from Succubus's Brand also benefit. If Yuumi returns to hand when her host dies, attach her to another ally."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Attach Yuumi to grant Challenger, Overwhelm and Scout. Trigger Fated with Hex Core Upgrade, challenge a Poro on the Scout attack, then send the rest of your board on the second attack."
     }
   ],
   "notes": [
@@ -92,5 +96,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.6"
 }

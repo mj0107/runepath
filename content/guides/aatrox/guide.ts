@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import { sources, type SourceId } from "@/content/sources";
 import powerGlossary from "@/content/glossary/powers.generated.json";
@@ -65,7 +66,7 @@ export const references = {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     powers,
     powersNote,
     tooltipPowers: [{ id: "P0220", ...powerGlossary.P0220 }],
@@ -125,6 +126,16 @@ export default edition(
         priority: "general",
         slots: ["R0020", "R0159", "R0019"],
         tip: "대장군의 대책으로 매 라운드 얻는 챔피언 주문을 써서 교전을 반복하세요. 피해를 버틸 때마다 감시자의 판금과 광전사의 죔쇠가 발동해 능력치가 오르고 키워드도 함께 쌓입니다.",
+      },
+      {
+        title: "다르킨의 검 / 별벼림 건틀릿 / 내면의 야수",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0147", "R0082", "R0080"],
+        communitySources: [zoeSource(2, 6, 2), zoePost(682887), zoePost(681154)],
+        tip: "첫 라운드부터 저비용 유닛에 장비를 달아 타격하고, 다르킨을 내거나 변신시킬 때 터지는 타격으로 포로가 변신하기 전에 끊으세요.",
       },
     ],
   },

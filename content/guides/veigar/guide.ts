@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -21,7 +22,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "어둠을 키워 넥서스를 노리세요",
       intro:
@@ -50,11 +51,25 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        zoeTip: "얼음 무덤과 수호 천사로 베이가를 유지해 어둠 피해를 키운 뒤 마나 보석 여섯부터 어둠을 복제하세요. 즉발 어둠으로 포로와 적 챔피언부터 끊어야 남은 피해가 넥서스에 들어갑니다.",
         title: "얼음 무덤 / 화학공학 복제기",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(6, 6, 814), { title: "YouTube", url: "https://www.youtube.com/watch?v=wmGSJGc8g7I" }],
         slots: ["R0109", "R0048", "R0007"],
         tip: "얼음 무덤과 수호 천사로 베이가가 전장에 머무는 시간을 늘려 어둠 피해를 꾸준히 키우세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 어둠을 두 번씩 쏘아 적 넥서스를 빠르게 마무리할 수 있습니다.",
+      },
+      {
+        title: "얼음 무덤 / 화학공학 복제기 / 킨드레드의 표식",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0109", "R0048", "R0185"],
+        communitySources: [zoePost(682887), zoeSource(2, 6, 815)],
+        tip: "얼음 무덤에서 베이가가 나올 자리를 비워 두세요. 킨드레드의 표식으로 체력이 1이 된 적은 아군에게 맡기고 어둠으로 더 튼튼한 포로를 처치하세요.",
       },
     ],
     powers: [

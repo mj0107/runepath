@@ -32,7 +32,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "First damage Nexus with 6★ Parting Gift or Elusive unit. If the cost decreases due to Plunder, you can repeat Found Fortune by bringing Ahri back with Packed Powder for 0 cost.",
-      "reason": "Since the enemy Nexus is struck every time an ally returns, it is easy to fill in Packed Powder's Plunder condition again."
+      "reason": "Since the enemy Nexus is struck every time an ally returns, it is easy to fill in Packed Powder's Plunder condition again.",
+      "zoeTip": "In the final fight, remove all but one enemy champion before using a recall strike to trigger Plunder. Replay Ahri for 0 to trigger Found Fortune again."
     },
     {
       "condition": "",
@@ -42,6 +43,10 @@
       "condition": "Before 6★",
       "tip": "When you summon Ahri, you fill your spell mana with Lost Chapter and receive Redoubled Valor with Hymn of Valor. Double Ahri's Power, Recall her, then replay her.",
       "reason": "Recalling alone doesn't strike the Nexus. If you equip The Curator's Gatebreaker, you will Strike Nexus every time you summon Ahri again."
+    },
+    {
+      "condition": "6★ Ahri / 10★ Zoe adventure",
+      "tip": "Spend spell mana before playing Ahri. Recall and replay her to refill it with Hidden Tome and draw a 1-cost card to play for free with Found Fortune."
     }
   ],
   "notes": [
@@ -93,5 +98,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.3.0"
+  "sourceVersion": "1.3.2"
 }

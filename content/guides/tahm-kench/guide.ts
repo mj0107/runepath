@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/tahm-kench.json";
 import relicGuide from "@/content/sources/runeterra-relics/tahm-kench.json";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "삼켜도 탐 켄치가 버틸 적부터 고르세요",
       intro:
@@ -43,9 +44,12 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "피해를 버텨 능력치와 키워드를 쌓고 공격력 10을 넘겨 압도와 도전자를 여세요. 라운드 종료 전 도전자나 구속으로 포로를 먼저 삼키면 적 챔피언 증원을 막을 수 있습니다.",
         title: "감시자의 판금 / 잔인한 실험",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(1, 3, 735)],
         slots: ["R0159", "R0122", "R0058"],
         tip: "잔인한 실험의 피해 1과 약한 교전을 여러 번 버티면 3성의 +2|+2 강화와 감시자의 판금의 +3|+3 및 키워드가 함께 쌓입니다. 능력치가 크게 오른 탐 켄치에 별에게 선택받은 자까지 더해지면 재생과 도전자로 전장을 장악하기 쉽습니다.",
       },

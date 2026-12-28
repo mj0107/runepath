@@ -32,6 +32,14 @@
     {
       "condition": "",
       "tip": "Get extra mana for transformations with Lost Chapter, use your attack token first, and then level up. Once Tempest Blade stuns all enemies, Crownguard Inheritance's Rally lets you swing back immediately for a free finish."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Spend your attack token before leveling Nidalee. Tempest Blade stuns the Poros and Crownguard Inheritance lets you attack again."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Spend spell mana on Ambush before Nidalee levels and Hidden Tome refills it. With Nidalee on the board, kill Poros before they transform to take their keywords."
     }
   ],
   "notes": [
@@ -44,5 +52,5 @@
   "powersNote": "Avoid powers that turn allies Ephemeral or force random transformations. They interfere with Brush and can disrupt Nidalee's level up.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.3"
 }

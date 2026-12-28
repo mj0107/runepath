@@ -32,6 +32,18 @@
     {
       "condition": "",
       "tip": "Play Nasus when two Stalker's Blades can immediately kill enemies. His back-to-back strikes on summon stack Slays and stats right away, often chaining straight into his 10-damage level-up."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Drop discounted Nasus after Poros fill the backrow to sweep them toward 10 Power, then use Challenger to kill any surviving champion."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Nasus from hand with a Poro and a strong champion on the board. Scales of Judgment strikes the weakest enemy and then the strongest, so slaying the Poro can strengthen the next strike."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play small allies to discount Nasus. Bring him down before the Poros transform so he can take the keywords of any Poros killed by Wicked Harvest."
     }
   ],
   "notes": [
@@ -84,5 +96,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

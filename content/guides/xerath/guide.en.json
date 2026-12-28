@@ -27,7 +27,12 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Control when you destroy landmarks with the 0-cost card from Found Fortune and spell mana from Hidden Tome. As you keep targeting allies and playing created cards, Fated and Augment from Chosen by the Stars steadily grow Xerath's stats."
+      "tip": "Control when you destroy landmarks with the 0-cost card from Found Fortune and spell mana from Hidden Tome. As you keep targeting allies and playing created cards, Fated and Augment from Chosen by the Stars steadily grow Xerath's stats.",
+      "zoeTip": "Break landmarks after playing Xerath and push him to 10+ Power for Overwhelm and Challenger. Snipe spawning Poros with landmark damage before Round End."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Azir’s Staff of Office discounts Xerath because he is Ascended. Spend spell mana before playing him. Use the refill and Found Fortune’s free card to destroy landmarks and clear Poros."
     }
   ],
   "notes": [
@@ -76,5 +81,5 @@
       "One of Equinox Crystal / Alchemist's Incendiary / Farsight Alteration"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.4"
 }

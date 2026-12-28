@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Use the starting mana of Starforged Gauntlets to quickly bring out large units with a base cost of 6 or more. When the Elder Dragon appears, you can immediately cut off the strongest enemy with Cease and Desist and fill the board with two high-cost units with 0 cost created by Portal Pals."
+      "tip": "Use the starting mana of Starforged Gauntlets to quickly bring out large units with a base cost of 6 or more. When the Elder Dragon appears, you can immediately cut off the strongest enemy with Cease and Desist and fill the board with two high-cost units with 0 cost created by Portal Pals.",
+      "zoeTip": "Play Elder Dragon from hand at 10 or more Power to challenge the strongest enemy with Cease and Desist. Leave two spaces for the units from Portal Pals."
     },
     {
       "condition": "",
       "tip": "Restore spell mana with Lost Chapter and use the Redoubled Valor created by Hymn of Valor right away. When you collect more than 6 mana gems, the Redoubled Valor created by Chemtech Duplicator will be activated twice, quadrupling your Power."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Deploy 6+ cost allies early to push past Poros with Overwhelm, then drop 10+ Power Elder Dragon to Challenge and remove a champion."
     }
   ],
   "notes": [
@@ -84,5 +89,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

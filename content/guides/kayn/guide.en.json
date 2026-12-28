@@ -26,6 +26,7 @@
   ],
   "builds": [
     {
+      "zoeTip": "This 3★ run uses two strikes to level Kayn. Play him from hand with at least two Poros on the board. The Darkin Blade triggers on play and Stalker's Blade on summon, each striking the weakest enemy.",
       "condition": "",
       "tip": "Bring out Kayn early with Starforged Gauntlets' starting mana. Chaining the summon Strikes from The Darkin Blade and Stalker's Blade into his first attack hits two Strikes right away for a fast transform."
     },
@@ -46,5 +47,5 @@
   "powersNote": "Remove Barrier before trying to kill an enemy for the buff and heal. To summon two copies of Kayn with Duplicate, play him as your first card of the turn.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

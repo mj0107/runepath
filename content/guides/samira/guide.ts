@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "첫 피해 뒤에 비싼 카드를 쓰세요",
       intro:
@@ -46,7 +47,10 @@ export default edition(
         title: "별에게 선택받은 자 / 완성형 마공학 핵",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoePost(682887), regional],
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "마공학 핵 업그레이드를 사미라에게 써서 운명과 증강을 함께 발동하세요. 공격력 10을 채우면 도전자로 약한 포로를 끌어내 압도로 넥서스를 칠 수 있습니다.",
         slots: ["R0058", "R0125", "R0123"],
         tip: "완성형 마공학 핵과 이글거리는 광휘가 만들어 주는 저비용 카드로 사용 횟수를 빠르게 쌓으세요. 별에게 선택받은 자를 장착한 사미라와 다른 아군을 함께 키우기 좋습니다.",
       },
@@ -56,6 +60,15 @@ export default edition(
         priority: "general",
         slots: ["R0104", "R0065", "R0062"],
         tip: "스웨인의 까마귀 군대가 주는 시작 피해로 약탈이 켜지면 장전된 화약 덕분에 첫 라운드부터 사미라를 무료로 낼 수 있습니다. 찾아낸 행운으로 뽑은 0비용 카드를 바로 이어 써서 카드 사용 횟수를 채우세요.",
+      },
+      {
+        title: "장전된 화약 / 완성형 마공학 핵 / 주문술사의 교향곡",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0065", "R0125", "R0086"],
+        communitySources: [zoeSource(2, 6, 566)],
+        tip: "최종전 시작에는 약탈이 안 켜지므로 적 챔피언부터 깎아 넥서스를 친 뒤 사미라를 내고, 매 라운드 0비용 생성 주문들을 이어 결집하세요.",
       },
     ],
     powers: [

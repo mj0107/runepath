@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Attack with the Shark Chariot from Hecarim's Glaive and your Ephemeral allies. The Beast Within gives your team Overwhelm, while Death's Foil keeps Hecarim safe during the attack.",
-      "reason": "An Ephemeral copy of your first unit each round attacks immediately. Play Hecarim first so Death's Foil protects the copy during combat."
+      "reason": "An Ephemeral copy of your first unit each round attacks immediately. Play Hecarim first so Death's Foil protects the copy during combat.",
+      "zoeTip": "Stack Ephemeral attacks with your starting Shark Chariot, swing safely with Death's Foil and Overwhelm, and trade off Poros before Round End."
     },
     {
       "condition": "Recommended at 3★",
@@ -84,5 +85,5 @@
       "Miraculous Melody\nHallowed"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

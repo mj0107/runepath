@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -60,7 +61,7 @@ export const powersNote =
 
 const base = edition(
   {
-    revision: { version: "1.3.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.3.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "아리 오른쪽에 다시 쓸 아군을 두세요",
       intro:
@@ -100,10 +101,14 @@ const base = edition(
         tip: "아리를 소환하면 추적자의 검 두 개로 최약인 적을 두 번 타격합니다. 첫 타격으로 적을 처치하면 다음으로 약한 적을 타격합니다. 메아리치는 영혼으로 비용이 줄어든 매혹을 써서 아리를 귀환시킨 뒤 다시 소환하세요.",
       },
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "최종전에는 적 챔피언을 한 명 이하로 줄인 뒤 귀환 타격으로 약탈을 켜세요. 아리를 0마나로 다시 낼 때마다 찾아낸 행운으로 카드를 뽑습니다.",
         title: "메아리치는 영혼 / 찾아낸 행운",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "아군이 귀환할 때마다 적 넥서스를 타격하므로 장전된 화약의 약탈 조건을 다시 채우기 쉽습니다." },
         priority: "general",
+        additionalSources: [zoeSource(3, 6, 19)],
         slots: ["R0061", "R0062", "R0065"],
         tip: "6성 작별 선물이나 포착 불가 유닛으로 넥서스에 먼저 피해를 주세요. 약탈로 비용이 줄어들면 장전된 화약으로 아리를 0비용에 다시 내며 찾아낸 행운을 반복할 수 있습니다.",
       },
@@ -122,6 +127,18 @@ const base = edition(
         slots: ["R0037", "R0015", "R0038"],
         tip: "아리를 소환하면 사라진 양피지로 주문 마나를 채우고 용맹의 찬가로 배가된 용기를 받습니다. 아리의 공격력을 두 배로 키운 뒤 귀환시켜 다시 내세요.",
       },
+      {
+        title: "메아리치는 영혼 / 찾아낸 행운 / 숨겨진 고서",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "6성 아리 / 10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0062", "R0113"],
+        communitySources: [
+          zoePost(680509),
+          zoePost(682887)],
+        tip: "아리를 내기 전에 주문 마나부터 쓰세요. 아리를 귀환시켰다가 다시 내면 숨겨진 고서로 주문 마나를 채우고 찾아낸 행운으로 비용 1인 카드를 뽑아 무료로 쓸 수 있습니다.",
+      },
     ],
   },
   {
@@ -135,7 +152,7 @@ const base = edition(
   },
 );
 
-export default {
+const guide = {
   ...base,
   references: {
     ...base.references,
@@ -144,3 +161,5 @@ export default {
   powers,
   powersNote,
 };
+
+export default guide;

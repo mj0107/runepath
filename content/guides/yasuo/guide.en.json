@@ -42,6 +42,14 @@
       "condition": "Recommended at 6★",
       "tip": "Start with Yasuo's Windblade for extra mana to play Yasuo early. Use Echoing Spirit to discount Steel Tempest and keep Stunning enemies each round.",
       "reason": "Stunned enemies are Recalled at Round End. Whenever Yasuo damages them, Mischiefmaker's Flute plants Poison Puffcaps."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Use Everfrost's Stun to trigger Yasuo's leveled Tempest Blade board wipe early. Since Voidborne Carapace only copies dead followers, cut down stunned Poros first."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Time Yasuo's level-up for a full Poro board so Tempest Blade stuns every enemy. Kill Poros before they transform to gain their keywords with Voidborne Carapace."
     }
   ],
   "notes": [
@@ -91,5 +99,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.4"
 }

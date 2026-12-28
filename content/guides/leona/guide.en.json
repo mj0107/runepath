@@ -38,6 +38,10 @@
       "condition": "Recommended at 6★",
       "tip": "If the card drawn by Found Fortune drops to 0 cost, play it first next round. After Stunning enemies with Daybreak, attack with your highest-Health allies first.",
       "reason": "Triggering Daybreak twice lets Solari Shieldbearer and Shield of Daybreak push your allies' Health even higher. Pair that with Strength of Stone to convert Health into Formidable strike damage."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Since Plunder won't trigger at the final fight's start, trim enemy champions first, then hit the Nexus to discount Leona and draw a 0-cost card."
     }
   ],
   "notes": [
@@ -87,5 +91,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.4"
 }

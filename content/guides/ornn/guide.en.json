@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Use the starting mana of Starforged Gauntlets to advance the early game equipment development and protect Ornn from falling during his attack with Death's Foil. When Ornn attacks, leave a lot of space in the board so that copies of Spirit of the Ram and Spectral Scissors can all appear."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "This run used support Katarina. Stack Time and Dedication on an equipped ally, then rally with Katarina so it can attack again."
     }
   ],
   "notes": [
@@ -45,5 +49,5 @@
   "powersNote": "Ornn needs space to summon Spirit of the Ram and a Spectral Scissors copy on attack. Be careful with automatic summons at Round Start.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

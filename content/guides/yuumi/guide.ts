@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/yuumi.json";
 import relicGuide from "@/content/sources/runeterra-relics/yuumi.json";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "오래 살아남을 아군에게 밀착하세요",
       intro:
@@ -67,6 +68,16 @@ export default edition(
         priority: "general",
         slots: ["R0060", "R0053", "R0079"],
         tip: "부흐루의 영혼으로 강해진 비용 1 이하 아군을 깔아 두고 그림자의 사도로 유미를 싸게 소환하세요. 서큐버스의 낙인으로 소환되는 껍데기에도 부흐루의 영혼이 적용되며 밀착 대상이 쓰러져 유미가 손으로 돌아와도 다음 아군에게 바로 붙일 수 있습니다.",
+      },
+      {
+        title: "완성형 마공학 핵 / 완전한 채비 / 돌풍",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0125", "R0089", "R0050"],
+        communitySources: [zoeSource(3, 5, 964), zoePost(682887)],
+        tip: "유미를 아군에게 밀착해 도전자와 압도, 정찰을 부여하세요. 마공학 핵 업그레이드로 운명을 발동한 뒤 정찰 공격으로 포로를 끌어오고, 두 번째 공격에는 다른 아군도 함께 보내세요.",
       },
     ],
     powers: [

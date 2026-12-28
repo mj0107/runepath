@@ -32,6 +32,14 @@
     {
       "condition": "",
       "tip": "Play cheap allies first so you can play Thresh early with Disciple of Shadows while stacking allied deaths. Oath of the Guardians shuffles level 2 champions with doubled stats into your deck to pull out on Thresh's attack."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Thresh at 10 or more Power to launch a free attack against the strongest enemy. Choose a support champion with less Power than Thresh so Soul Lantern can summon a copy."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Forge Thresh until his Power exceeds your support champion's. If that champion is still in your deck, attacking can summon an attacking Ephemeral copy."
     }
   ],
   "notes": [
@@ -82,5 +90,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

@@ -37,6 +37,14 @@
       "condition": "Before 6★",
       "tip": "Start by stacking positive keywords on Kai'Sa with Full Build and Second Skin. The more keywords she has, the more projectiles she fires when attacking.",
       "reason": "Equipping two Luden's Tempests adds 2 damage for each hit of Kai'Sa's attack Skill."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Push Kai'Sa to 10 Power with Hex Core Upgrades and Second Skin, then pull Poros with Challenger and finish survivors with her attack skill."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Use Hex Core Upgrade each round to pick up missing keywords for Evolve. Once Kai'Sa levels, Scout first so her attack skill fires twice in one round."
     }
   ],
   "notes": [
@@ -86,5 +94,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.3"
+  "sourceVersion": "1.2.5"
 }

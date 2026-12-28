@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -13,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "적 유닛이 없어도 명소를 파괴하세요",
       intro:
@@ -42,11 +43,23 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "제라스 소환 뒤 주문 마나와 0비용 카드로 명소를 깨며 공격력을 10 이상 키워 압도와 도전자를 여세요. 명소 파괴 피해로 라운드 종료 전 포로부터 끊어 두면 운영이 편합니다.",
         title: "찾아낸 행운 / 별에게 선택받은 자",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(2, 6, 937, 940)],
         slots: ["R0062", "R0058", "R0113"],
         tip: "찾아낸 행운으로 뽑은 0비용 카드와 숨겨진 고서의 주문 마나로 명소 파괴 시점을 자유롭게 조절하세요. 대상 지정과 생성 카드가 이어지면 별에게 선택받은 자의 운명과 증강으로 제라스의 능력치도 함께 올라갑니다.",
+      },
+      {
+        title: "아지르의 권위 지팡이 / 숨겨진 고서 / 찾아낸 행운",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0148", "R0113", "R0062"],
+        communitySources: [zoeSource(3, 6, 929)],
+        tip: "초월체인 제라스는 지팡이 덕분에 비용이 1 줄어듭니다. 제라스를 내기 전에 주문 마나를 쓰고, 소환 후에는 찾아낸 행운으로 뽑은 카드와 회복한 마나로 명소를 파괴해 포로를 정리하세요.",
       },
     ],
     powers: [

@@ -28,12 +28,17 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Use Frozen Tomb to bring in another Lissandra. Attack with a large follower to Lissandra's right so Spectral Scissors summons an attacking Ephemeral copy.",
-      "reason": "When you start the game, each Frostguard Thrall gets two items attached. Copy the enhanced followers with Spectral Scissors and attack together."
+      "reason": "When you start the game, each Frostguard Thrall gets two items attached. Copy the enhanced followers with Spectral Scissors and attack together.",
+      "zoeTip": "Play Lissandra from hand to shuffle doubled champions, copy a large follower to her right on attack, and clear Poros with Ice Shard."
     },
     {
       "condition": "Recommended at 3★",
       "tip": "Play the 0-cost Warning Shots from Dreadway Chase Gun after placing your landmarks on the board. Each spell advances Countdowns by 2 rounds, hatching your large units quickly.",
       "reason": "Two Dreadway Chase Guns give you four Warning Shots to advance landmark Countdowns for 0 mana."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Let Tough allies survive Ice Shard to advance your landmarks with Watcher's Idol. Once Lissandra is out, she needs to lose Barrier before she can take damage and grow from Sentinel's Plate."
     }
   ],
   "notes": [
@@ -86,5 +91,5 @@
       "Stopwatch\nWhen I'm summoned, advance me 1."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

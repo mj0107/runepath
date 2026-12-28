@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-28" },
     powers: [
       pickPower("P0111", "매 라운드 주문 마나를 회복해 구르기를 부담 없이 써서 추가 공격을 이어 가기 좋습니다.", true),
       pickPower("P0112", "매 라운드 결집해 장비 장착 후 정찰과 구르기로 이어지는 공격 템포가 크게 빨라집니다.", true),
@@ -81,6 +82,16 @@ export default edition(
         priority: "accessible",
         slots: ["R0024", "R0023", "R0015"],
         tip: "로렌트가 무기 보관인의 도전자로 약한 적을 끌어내며 구르기로 반복 공격하세요. 사라진 양피지로 채운 주문 마나를 보태면 구인수의 격노검 능력치를 안정적으로 쌓을 수 있습니다.",
+      },
+      {
+        title: "죽음의 항거 / 숨겨진 고서 / 별에게 선택받은 자",
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0059", "R0113", "R0058"],
+        communitySources: [zoeSource(4, 6, 807), zoePost(682887), zoePost(677810), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/vayne/#build-optimal-aggression" }, { title: "YouTube", url: "https://www.youtube.com/watch?v=j1NJSlIznzE" }],
+        tip: "베인을 낸 뒤 숨겨진 고서로 회복한 주문 마나로 구르기를 쓰세요. 공격 중에는 베인이 피해를 받지 않으니 큰 포로가 막아도 안전합니다.",
       },
     ],
   },

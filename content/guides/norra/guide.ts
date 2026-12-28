@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "차원문이 열릴 자리를 비우세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        zoeTip: "숨겨진 고서로 마나를 채워 차원문을 계속 심되, 포로가 나온 뒤 손에서 챔피언을 내 심판의 저울 타격으로 약한 포로부터 끊어 두세요.",
         title: "숨겨진 고서 / 심판의 저울",
         condition: "6성 추천 / 유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(3, 6, 532), zoePost(682887), { title: "YouTube", url: "https://www.youtube.com/watch?v=SEGTwd17OM0" }, regional],
         stage: { star: 6, reason: "차원문에서 추종자 대신 2레벨 챔피언이 나와 유령 가위로 복사할 대상이 줄어듭니다. 숨겨진 고서로 주문 마나를 채워 차원문을 더 자주 심으세요." },
         slots: ["R0113", "R0127", "R0061"],
         tip: "메아리치는 영혼으로 덱에 노라를 늘리세요. 심판의 저울은 챔피언을 손에서 낼 때 최약인 적을 타격하게 합니다. 차원문에서 바로 소환된 챔피언은 타격하지 않습니다.",

@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "강화 주문을 공격 직전까지 아끼세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "저렴해진 챔피언 주문과 양면의 규율에 비밀 기술을 얹어 공격력 10을 먼저 넘긴 뒤, 도전자로 변신 챔피언을 끌어와 선제공격으로 끊으세요.",
         title: "별에게 선택받은 자 / 메아리치는 영혼",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(1, 3, 442), regional],
         slots: ["R0058", "R0061", "R0085"],
         tip: "양면의 규율 같은 강화 주문을 마스터 이에게 몰아주면 비밀 기술과 별에게 선택받은 자의 운명 효과가 겹칩니다. 공격력이 빠르게 10을 넘어 압도와 재생까지 켜지므로 한 번의 공격으로 레벨 업을 노리기 좋습니다.",
       },

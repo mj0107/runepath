@@ -26,12 +26,17 @@
   ],
   "builds": [
     {
+      "zoeTip": "Keep allies alive until you play the Evelynn from Siren's Call. Attack first, then consume a Husk to level her up, stun all the Poros and Rally.",
       "condition": "",
       "tip": "With Siren's Call, secure Evelynn for Mulligan and send an attack first just before leveling up. After absorbing a Husk and leveling up, stun all enemies with Tempest Blade and rally with Crownguard Inheritance to hit the unblocked Nexus again."
     },
     {
       "condition": "",
       "tip": "Swain's Raven Army deals damage to the enemy Nexus at the start of the game, playing Evelynn early with the reduced Plunder cost of Packed Powder. Time your level up when your opponent is preparing to attack and stun the entire enemy with Tempest Blade."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Summon a Husk before playing Evelynn. Attack as soon as her level-up stuns the enemy board and rallies you. Stunned Poros still transform at round end."
     }
   ],
   "notes": [
@@ -83,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

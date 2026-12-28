@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "다친 아군을 살려 두세요",
       intro:
@@ -55,6 +56,16 @@ export default edition(
         priority: "general",
         slots: ["R0122", "R0091", "R0082"],
         tip: "바위의 위력으로 소라카의 체력을 올려 거대함 조건을 채우면 별벼림 건틀릿의 시작 마나를 바로 챙길 수 있습니다. 체력이 넉넉한 아군을 일찍 펼쳐 잔인한 실험의 피해 1을 버티며 회복 성장을 쌓으세요.",
+      },
+      {
+        title: "천상의 지팡이 / 잔인한 실험 / 찾아낸 행운",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0153", "R0122", "R0062"],
+        communitySources: [zoeSource(2, 6, 618), zoePost(682887)],
+        tip: "체력 2 이상 아군에 잔인한 실험으로 압도를 달고 찾아낸 행운으로 0비용 카드를 뽑은 뒤, 수비 턴 회복 결집과 도전자로 변신 챔피언부터 끊으세요.",
       },
     ],
     powers: [

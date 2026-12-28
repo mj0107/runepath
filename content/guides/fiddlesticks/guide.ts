@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
@@ -17,9 +18,9 @@ function pickPower(id: string, reason: string, core = false): PowerPick {
 }
 
 export const revision = {
-  version: "1.1.3",
+  version: "1.1.5",
   patch: "7.12",
-  reviewedAt: "2026-12-24",
+  reviewedAt: "2026-12-28",
 };
 export const references = {
   overview: ["dcinsideRuneterra", "riotTpoc", "riotPowers"],
@@ -103,6 +104,17 @@ export const builds = [
     stage: { star: 3, reason: "서사급 유물이 없다면 Z-드라이브 시제품 두 개로 다시 받기 횟수를 늘려 넥서스에 피해를 주는 능력을 찾으세요." },
     tip: "다시 받기로 유닛을 소환하거나 주문을 사용할 때 적 넥서스에 피해를 주는 능력을 찾으세요. 초반에는 방어에 집중하고 피들스틱이 전장에 나온 뒤 마나 보석이 6개 이상일 때 광역 주문으로 역전하세요.",
     sources: ["runeterraRelicsFiddlesticks"],
+  },
+  {
+    id: "zoe",
+    title: "메아리치는 영혼 / 무해한 허수아비 / 화학공학 복제기",
+    adventures: ["zoe"],
+    zoeEvidence: "guides",
+    condition: "10성 조이 모험",
+    priority: "consensus",
+    slots: ["R0061", "R0121", "R0048"],
+    sources: [zoeSource(5, 6, 218), zoePost(682887), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/fiddlesticks/#build-crowstorm-control" }, { title: "YouTube", url: "https://www.youtube.com/watch?v=2cd7RhUxxHk" }],
+    tip: "비용 3 이상 카드로 공포 선사를 쌓고 마나 6 이후 주문 복제로 포로를 막아 내며, 적 덱을 15장 이하로 깎아 덱 소진을 노리세요.",
   },
 ] as const satisfies readonly Build[];
 export const acquisitionTitle = "보유 유물에 따른 대체 선택";

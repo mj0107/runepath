@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -25,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "기본 비용이 6 이상인 유닛을 먼저 찾으세요",
       intro:
@@ -54,9 +55,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "장로 드래곤의 공격력이 10 이상일 때 손에서 내면 정지 명령으로 최강인 적에게 도전합니다. 차원문 친구들로 얻은 유닛을 더 낼 수 있게 전장 두 칸을 비워 두세요.",
         title: "별벼림 건틀릿 / 정지 명령",
         condition: "유물 슬롯 3개",
-        priority: "general",
+        priority: "consensus",
+        additionalSources: [zoePost(682887), zoePost(681154), zoePost(677810)],
         slots: ["R0082", "R0108", "R0066"],
         tip: "별벼림 건틀릿의 시작 마나로 기본 비용이 6 이상인 대형 유닛을 일찍 꺼내세요. 장로 드래곤이 나오면 정지 명령으로 최강인 적을 바로 끊고 차원문 친구들이 만드는 0비용 고비용 유닛 둘로 전장을 채울 수 있습니다.",
       },
@@ -66,6 +71,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0015", "R0037", "R0048"],
         tip: "사라진 양피지로 주문 마나를 회복해 용맹의 찬가가 만든 배가된 용기를 바로 쓰세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 배가된 용기가 두 번 발동해 공격력이 네 배로 뛰어오릅니다.",
+      },
+      {
+        title: "별벼림 건틀릿 / 정지 명령 / 내면의 야수",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0082", "R0108", "R0080"],
+        communitySources: [zoeSource(3, 6, 175)],
+        tip: "시작 마나로 비용 6 이상 유닛을 일찍 펼쳐 압도로 포로를 뚫고, 공격력 10 이상 장로 드래곤의 자유 공격으로 적 챔피언을 자르세요.",
       },
     ],
     powers: [

@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Keep cycling cheap spells with Searing Brilliance and Echoing Spirit. The Grand General's Counterplan adds a champion spell each round so you can control the enemy board while racking up attacks."
+      "tip": "Keep cycling cheap spells with Searing Brilliance and Echoing Spirit. The Grand General's Counterplan adds a champion spell each round so you can control the enemy board while racking up attacks.",
+      "zoeTip": "Spam discounted Make it Rain and draw spells each round, pairing them with Miss Fortune's attack skill to wipe Poros before Round End."
     },
     {
       "condition": "",
@@ -88,5 +89,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.2"
 }

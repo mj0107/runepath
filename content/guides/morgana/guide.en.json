@@ -27,11 +27,13 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Lower your champion spell's cost with Echoing Spirit and refill it each round with The Grand General's Counterplan. Once you hit 6 mana gems, Chemtech Duplicator copies your spells twice to jack up the cost of the Shackles your opponent has to break."
+      "tip": "Lower your champion spell's cost with Echoing Spirit and refill it each round with The Grand General's Counterplan. Once you hit 6 mana gems, Chemtech Duplicator copies your spells twice to jack up the cost of the Shackles your opponent has to break.",
+      "zoeTip": "Use Morgana's champion spell each round to lock down a threat. At six mana gems the extra spell copy makes the enemy pay more to remove Shackles."
     },
     {
       "condition": "",
-      "tip": "Bank spell mana with Archangel's Staff and generate champion spells each round with The Grand General's Counterplan. After wiping the board with Wicked Harvest, lock down any newly summoned enemies with Shackles to hold steady."
+      "tip": "Bank spell mana with Archangel's Staff and generate champion spells each round with The Grand General's Counterplan. After wiping the board with Wicked Harvest, lock down any newly summoned enemies with Shackles to hold steady.",
+      "zoeTip": "Drop Morgana after Poros fill the backrow to clear them with Wicked Harvest before Round End, then lock down champions using Shackles."
     },
     {
       "condition": "Recommended at 6★",
@@ -87,5 +89,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.4"
 }

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "체력이 낮은 적부터 직접 처치하세요",
       intro:
@@ -55,6 +56,35 @@ export default edition(
         priority: "accessible",
         slots: ["R0040", "R0040", "R0020"],
         tip: "추적자의 검 두 개로 적을 바로 처치할 수 있는 시점에 나서스를 소환하세요. 소환 즉시 연속 타격으로 살해 횟수와 능력치가 오르며 10피해 레벨 업까지 한 번에 연결하기 좋습니다.",
+      },
+      {
+        title: "별에게 선택받은 자 / 그림자의 사도 / 사악한 수확",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0058", "R0060", "R0090"],
+        communitySources: [zoeSource(3, 6, 492)],
+        tip: "포로가 찼을 때 아군을 깔고 나서스를 저렴하게 내 사악한 수확으로 포로를 쓸어 공격력 10을 채운 뒤, 도전자로 남은 챔피언을 끊으세요.",
+      },
+      {
+        title: "메아리치는 영혼 / 이글거리는 광휘 / 심판의 저울",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0123", "R0127"],
+        communitySources: [zoePost(681148)],
+        tip: "포로와 강한 적 챔피언이 함께 있을 때 나서스를 손에서 사용하세요. 심판의 저울로 최약인 적과 최강인 적을 차례로 타격하니 포로를 처치해 다음 타격을 강화할 수 있습니다.",
+      },
+      {
+        title: "사악한 수확 / 공허 태생 껍질 / 그림자의 사도",
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0090", "R0049", "R0060"],
+        communitySources: [zoeSource(2, 5, 496), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/nasus/#build-zoe-sustain" }, { title: "YouTube", url: "https://www.youtube.com/watch?v=pMWjkXVPe6w" }],
+        tip: "작은 아군을 먼저 내서 나서스의 비용을 줄이세요. 포로가 변신하기 전에 나서스를 내면 사악한 수확으로 처치한 포로의 키워드를 흡수할 수 있습니다.",
       },
     ],
     powers: [

@@ -404,6 +404,11 @@
     "effect": "Power: Game Start: Grant a random spell from your deck an item with \"-1 cost and draw 1\". Create 4 copies of it in your deck.",
     "rarity": "Epic"
   },
+  "R0124": {
+    "name": "Starfire Spellblade",
+    "effect": "Power: If I'm Kayle, +1 Starting Mana.\nI have +1|+0 for each encounter you've won this adventure.",
+    "rarity": "Epic"
+  },
   "R0125": {
     "name": "Perfect Hex Core",
     "effect": "Power: Round Start: Create a Hex Core Upgrade in hand. Your Hex Core Upgrades have Stopwatch and can upgrade any ally.",
@@ -469,6 +474,11 @@
     "effect": "+0|+3 \nPower: When you play or transform a Darkin, it strikes the weakest enemy.",
     "rarity": "Epic"
   },
+  "R0148": {
+    "name": "Azir's Staff of Office",
+    "effect": "+1|+1\nIf I'm an Ascended, I cost 1 less.\nPlay: Advance your Buried Sun Disc 3 rounds.",
+    "rarity": "Epic"
+  },
   "R0150": {
     "name": "Queen's Embrace",
     "effect": "Spirit, Impact, Evolve.\nPower: Fearsome allies can only be blocked by units with 5+ Power.",
@@ -499,6 +509,11 @@
     "effect": "Power: Each round, the first time you play a 6+ cost spell, refill mana equal to its cost.",
     "rarity": "Epic"
   },
+  "R0162": {
+    "name": "Makeshift Mayhem",
+    "effect": "Play: Create 3 random cards in hand. They cost 1 and are Fleeting.",
+    "rarity": "Rare"
+  },
   "R0164": {
     "name": "Ranger's Command",
     "effect": "+1|+0 and Quick Attack.\nPower: Round Start: If you have the attack token, grant a random ally Scout.",
@@ -508,6 +523,11 @@
     "name": "Price of Retribution",
     "effect": "+2|+0 and Deathless.\nPower: When an ally dies, deal 1 to the enemy Nexus.",
     "rarity": "Epic"
+  },
+  "R0178": {
+    "name": "The Equalizer",
+    "effect": "Play: Shrink the strongest enemy to my stats.",
+    "rarity": "Rare"
   },
   "R0180": {
     "name": "Space Puppy!!!",

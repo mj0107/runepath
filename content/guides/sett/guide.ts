@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "동전으로 마나 소비를 이어 가세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "빛나는 구로 세트의 체력을 8 이상으로 맞춰 별벼림 건틀릿의 시작 마나를 받으세요. 마나 보석 6개부터는 동전을 복제해 한 라운드에 12마나를 쓰고 결집하세요.",
         title: "별벼림 건틀릿 / 빛나는 구",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(3, 5, 576), zoePost(682887), zoePost(677810), { title: "YouTube", url: "https://www.youtube.com/watch?v=3QtcQ5wFvJw" }, regional],
         slots: ["R0082", "R0026", "R0048"],
         tip: "빛나는 구로 거대함 조건을 채워 별벼림 건틀릿의 시작 마나를 챙기면 초반 전개가 빨라집니다. 마나 보석이 6개 이상 모인 뒤 화학공학 복제기로 동전을 두 번 써서 3성의 12마나 결집을 한 라운드에 터뜨리세요.",
       },

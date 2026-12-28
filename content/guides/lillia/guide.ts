@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.3.1", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.3.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "잠든 아군의 소환 효과를 다시 쓰세요",
       intro:
@@ -43,19 +44,23 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "저렴해진 수면 주문으로 릴리아를 재웠다가 적이 포로나 챔피언을 깔면 깨워 추적자의 검 두 번 타격으로 전장을 계속 정리하세요.",
         title: "메아리치는 영혼 / 추적자의 검",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(4, 6, 393), zoePost(677810), regional],
         slots: ["R0061", "R0040", "R0040"],
         tip: "상대 전장에 적이 둘 이상 남았을 때 수면에서 릴리아를 깨우세요. 추적자의 검 두 개가 연속으로 발동해 적을 한꺼번에 정리할 수 있습니다.",
       },
       {
         title: "메아리치는 영혼 / 수호자의 보주",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "10성 조이",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoePost(682887), zoeSource(3, 6, 392), regional],
         slots: ["R0061", "R0052", "R0052"],
         tip: "불필요한 카드를 줄여 덱을 가볍게 유지하세요. 릴리아가 깨어날 때마다 수호자의 보주 두 개의 서사급 아이템이 핵심 카드에 몰립니다.",
       },

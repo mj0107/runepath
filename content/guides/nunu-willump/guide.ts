@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "덱을 키운 다음 설인을 뽑으세요",
       intro:
@@ -55,6 +56,25 @@ export default edition(
         priority: "accessible",
         slots: ["R0045", "R0052", "R0013"],
         tip: "수호자의 보주로 덱에 서사급 아이템을 보태고 타락한 별 조각으로 강화된 추종자의 능력치와 키워드를 흡수하세요. 대천사의 지팡이로 매 라운드 채워지는 주문 마나는 눈덩이 팡팡팡 같은 주문에 아낌없이 쓰면 됩니다.",
+      },
+      {
+        title: "찾아낸 행운 / 유령 가위 / 타락한 별 조각",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0062", "R0092", "R0045"],
+        communitySources: [zoeSource(3, 6, 550)],
+        tip: "유령 가위를 타락한 별 조각보다 먼저 장착하세요. 누누와 윌럼프 오른쪽에 강화한 설인 추종자를 놓으면 공격할 때 하루살이 복사본을 먼저 만들고 원본의 능력치와 키워드를 흡수합니다.",
+      },
+      {
+        title: "메아리치는 영혼 / 공허 태생 껍질 / 이글거리는 광휘",
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0049", "R0123"],
+        communitySources: [zoePost(652161), zoePost(682887), zoePost(681174)],
+        tip: "누누와 윌럼프를 먼저 내고 포로가 챔피언으로 변하기 전에 처치해 키워드를 얻으세요. 설인을 낼 때마다 덱이 강화되니 카드 뽑기가 붙은 주문은 그 뒤에 쓰세요.",
       },
     ],
     powers: [

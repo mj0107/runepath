@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "Epic build / Created spells",
-      "tip": "Use the extra starting mana from Starforged Gauntlets and the free spells from Perfect Hex Core and Spellweaver’s Symphony to play your champions as early as round one."
+      "tip": "Use the extra starting mana from Starforged Gauntlets and the free spells from Perfect Hex Core and Spellweaver’s Symphony to play your champions as early as round one.",
+      "zoeTip": "Keep champions and Behold the Infinite, play free created spells first to discount Aurelion Sol, and clear Poros before Round End."
     },
     {
       "condition": "Epic build / Extra champions",
@@ -36,6 +37,10 @@
     {
       "condition": "Rare alternative",
       "tip": "When Aurelion Sol levels up, Tempest Blade stuns all enemies and Crownguard Inheritance lets you Rally. Play him after your first attack to attack again. The Deceiver’s Crest also gives you a champion spell that costs 0 this round."
+    },
+    {
+      "condition": "Epic relics / 10★ Zoe adventure",
+      "tip": "Keep champions and Behold the Infinite in your opening hand. Cast Hex Core Upgrade on an ally and use the spell from Spellweaver's Symphony to discount Evelynn and Aurelion Sol in hand."
     }
   ],
   "notes": [
@@ -50,5 +55,5 @@
   "powersNote": "Play cheap created cards before Round Start so generators don't crowd out your next draw. Adventure rules that increase the cost of created cards also slow Aurelion Sol down.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.2.3"
+  "sourceVersion": "1.2.5"
 }

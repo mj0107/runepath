@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Use the low-cost cards created by Perfect Hex Core and Searing Brilliance to quickly rack up card plays. Pair them with Chosen by the Stars to grow Samira and your other allies together."
+      "tip": "Use the low-cost cards created by Perfect Hex Core and Searing Brilliance to quickly rack up card plays. Pair them with Chosen by the Stars to grow Samira and your other allies together.",
+      "zoeTip": "Cast Hex Core Upgrade on Samira to trigger Fated and Augment together. At 10 Power, challenge a weak Poro and push Overwhelm damage through to the Nexus."
     },
     {
       "condition": "",
       "tip": "When Swain's Raven Army triggers Plunder with starting Nexus damage, Packed Powder lets you play Samira for free starting Round 1. Chain the 0-cost card drawn by Found Fortune right away to stack your card count."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Since Plunder won't turn on at the final fight's start, clear a champion to hit the Nexus before dropping Samira, then chain 0-cost spells to Rally."
     }
   ],
   "notes": [
@@ -81,5 +86,5 @@
       "Epic items +5%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

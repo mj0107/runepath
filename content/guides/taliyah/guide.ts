@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "초읽기가 끝나기 전에 복사하세요",
       intro:
@@ -66,6 +67,25 @@ export default edition(
         priority: "general",
         slots: ["R0109", "R0065", "R0104"],
         tip: "스웨인의 까마귀 군대의 시작 피해로 약탈을 켜면 장전된 화약 덕분에 탈리야를 3비용으로 일찍 낼 수 있습니다. 얼음 무덤이나 잠든 명소의 초읽기가 끝나기 전에 탈리야로 바로 복제해 전장을 넓히세요.",
+      },
+      {
+        title: "얼음 무덤 / 그림자의 사도 / 폭풍의 검",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0109", "R0060", "R0031"],
+        communitySources: [zoeSource(2, 6, 743)],
+        tip: "얼음 무덤이 만든 명소도 탈리야의 레벨 업에 포함됩니다. 작은 아군을 먼저 내서 탈리야의 비용을 줄이고, 레벨 업으로 적이 모두 기절한 틈에 공격하세요.",
+      },
+      {
+        title: "얼음 무덤 / 칠흑의 방패 / 숨겨진 고서",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0109", "R0114", "R0113"],
+        communitySources: [zoePost(681148)],
+        tip: "얼음 무덤의 초읽기가 끝나기 전에 탈리야를 손에서 사용해 첨탑을 복사하세요. 숨겨진 고서로 회복한 주문 마나는 포로의 공격을 막는 데 쓰세요.",
       },
     ],
     powers: [

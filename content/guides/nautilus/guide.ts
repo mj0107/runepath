@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "폐기와 뽑기로 침몰을 앞당기세요",
       intro:
@@ -43,17 +44,23 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        zoeTip: "시작 마나와 속임수 덱 체급으로 초반을 버티며 폐기로 침몰을 켠 뒤, 압도를 받은 대형 바다괴물로 포로와 챔피언을 정면 돌파하세요.",
         title: "속임수 덱 / 별벼림 건틀릿",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(4, 6, 507, 516), zoePost(677810), { title: "YouTube", url: "https://www.youtube.com/watch?v=1cmkmRWUhiY" }],
         slots: ["R0116", "R0082", "R0080"],
         tip: "별벼림 건틀릿의 시작 마나와 속임수 덱의 능력치 강화로 초반을 버티며 침몰 시점을 앞당기세요. 침몰 뒤에는 강해진 바다괴물에 내면의 야수의 압도와 종족 강화가 더해져 적 수비를 그대로 뚫고 마무리할 수 있습니다.",
       },
       {
         title: "별벼림 건틀릿 / 이글거리는 광휘",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "10성 조이 모험",
-        priority: "adventure",
+        priority: "consensus",
+        additionalSources: [zoeSource(2, 5, 506), zoePost(682887), regional],
         slots: ["R0082", "R0123", "R0080"],
         tip: "별벼림 건틀릿의 시작 마나로 전개를 앞당기고 이글거리는 광휘로 카드 뽑기가 붙은 저비용 주문을 돌려 침몰을 빠르게 켜세요. 내면의 야수의 압도와 종족 강화까지 겹치면 바다괴물 전체의 돌파력이 크게 올라갑니다.",
       },

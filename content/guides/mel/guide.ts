@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "체력이 낮은 적을 주문으로 마무리하세요",
       intro:
@@ -56,6 +57,25 @@ export default edition(
         priority: "accessible",
         slots: ["R0048", "R0015", "R0020"],
         tip: "사라진 양피지로 주문 마나를 채운 뒤 마나 보석이 6개에 닿으면 화학공학 복제기로 주문을 두 번씩 사용하세요. 첫 주문에 적이 바로 쓰러지면 두 번째 복제 주문이 대상을 잃을 수 있으니 체력이 넉넉한 적을 고르세요.",
+      },
+      {
+        title: "메아리치는 영혼 / 숨겨진 고서 / 이글거리는 광휘",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0113", "R0123"],
+        communitySources: [zoeSource(3, 6, 449)],
+        tip: "멜 소환으로 주문 마나를 채우고 뽑기 주문을 계속 돌리면서, 라운드 종료 전에 빛의 세례로 포로를 마무리해 연쇄 피해를 터뜨리세요.",
+      },
+      {
+        title: "대형 화기 / 이글거리는 광휘 / 대천사의 지팡이",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0111", "R0123", "R0013"],
+        communitySources: [zoePost(680508), zoePost(682887)],
+        tip: "대천사의 지팡이로 매 라운드 주문 마나를 채우세요. 대형 화기가 더하는 피해 1까지 계산해 체력이 낮은 포로를 저렴한 주문으로 처치하세요.",
       },
     ],
     powers: [

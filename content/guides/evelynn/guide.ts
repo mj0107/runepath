@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import { sources } from "@/content/sources";
 import powerGlossary from "@/content/glossary/powers.generated.json";
@@ -29,7 +30,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "껍데기를 한 번에 하나씩 쓰세요",
       intro:
@@ -61,6 +62,10 @@ export default edition(
         title: "세이렌의 부름 / 폭풍의 검",
         condition: "유물 슬롯 3개",
         priority: "general",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "세이렌의 부름으로 받은 이블린을 낼 때까지 아군을 살려 두세요. 공격한 뒤 껍데기를 흡수해 레벨 업하면 포로가 모두 기절하고 한 번 더 공격할 수 있습니다.",
+        additionalSources: [zoePost(682887)],
         slots: ["R0117", "R0031", "R0001"],
         tip: "세이렌의 부름으로 첫 손패에 이블린을 확정으로 챙기고 레벨 업 직전에 먼저 공격하세요. 이후 껍데기를 흡수해 레벨 업하면 폭풍의 검으로 적 전체가 기절하고 크라운가드 유산으로 결집해 수비 없는 넥서스를 한 번 더 칩니다.",
       },
@@ -70,6 +75,15 @@ export default edition(
         priority: "general",
         slots: ["R0104", "R0065", "R0031"],
         tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스에 피해를 줘 장전된 화약의 약탈 비용 감소로 이블린을 일찍 꺼냅니다. 상대가 공격을 준비할 때 레벨 업을 맞춰 폭풍의 검으로 적 전체를 기절시키세요.",
+      },
+      {
+        title: "그림자의 사도 / 크라운가드 유산 / 폭풍의 검",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0060", "R0001", "R0031"],
+        communitySources: [zoeSource(3, 5, 208)],
+        tip: "껍데기를 소환한 뒤 이블린을 내세요. 레벨 업으로 적이 모두 기절해도 포로는 라운드가 끝나면 변신하니 결집한 즉시 공격하세요.",
       },
     ],
     powers: [

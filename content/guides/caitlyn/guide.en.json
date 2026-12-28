@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Use Hextech Rifle to set traps from the beginning of the game and replant missed traps to reduce waste. After securing spell mana with Hidden Tome, cut down the enemy deck with Terrify from Harmless Scarecrow and advance Caught In My Trap.",
-      "reason": "If it's difficult to leave mana to use Ace in the Hole, fill your spell mana when you play Caitlyn with the Hidden Tome."
+      "reason": "If it's difficult to leave mana to use Ace in the Hole, fill your spell mana when you play Caitlyn with the Hidden Tome.",
+      "zoeTip": "Spend spell mana before playing Caitlyn. Use the refill from Hidden Tome to cast Ace in the Hole on an enemy champion and let Flashbomb Traps clear the Poros."
     },
     {
       "condition": "Before 6★",
@@ -37,6 +38,10 @@
     {
       "condition": "",
       "tip": "As soon as you summon Caitlyn with Stalker's Blade's Summon Strike, set up a Flashbomb Trap. The Grand General's Counterplan allows you to continue increasing the number of Strikes with champion spells given per round and Guardian Angel's Revive."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Wait for Poros to fill the board before forcing a draw so Flashbomb Traps have targets. Play cards costing 3 or more to Terrify. At 15 cards or fewer in the enemy deck, your allies get +2|+2 and Overwhelm."
     }
   ],
   "notes": [
@@ -89,5 +94,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.3"
 }

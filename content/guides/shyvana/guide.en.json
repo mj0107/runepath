@@ -34,6 +34,10 @@
       "condition": "Recommended at 3★",
       "tip": "If Stalker's Blade's summon strike is enough to level Shyvana immediately, spend your attack token first. Then play Shyvana afterward to get full value from Crownguard Inheritance's Rally.",
       "reason": "When summoning, add Stalker's Blade to Strike to speed up leveling up and aim for additional attacks with Crownguard Inheritance."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Attack with leveled Shyvana, then use Strafing Strike on a Poro while you have no attack token. If Shyvana survives and heals damage, Celestial Staff rallies you once per round."
     }
   ],
   "notes": [
@@ -84,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.6"
 }

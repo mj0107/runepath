@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Flood the board with created cards using Echoing Spirit and Perfect Hex Core to scale Augment stats quickly. Once your Power is high enough, double it with the Redoubled Valor created by Hymn of Valor to finish.",
-      "reason": "Use the generated spell and unit one more time. Not only the upgrade of Perfect Hex Core, but also Viktor made with Echoing Spirit one more time."
+      "reason": "Use the generated spell and unit one more time. Not only the upgrade of Perfect Hex Core, but also Viktor made with Echoing Spirit one more time.",
+      "zoeTip": "Grow Augment allies with Hex Core Upgrade and champion spells, then double stats via Redoubled Valor. Clear Poros with your keyworded board before Round End."
     },
     {
       "condition": "Recommended at 4★",
@@ -84,5 +85,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "보호막을 공격 순서에 맞추세요",
       intro: "쉔 오른쪽에 타격할 아군을 배치하고 보호막이 유지된 상태에서 교전하세요.",
@@ -54,6 +55,15 @@ export default edition(
         priority: "general",
         slots: ["R0080", "R0116", "R0114"],
         tip: "칠흑의 방패의 주문 방어막으로 핵심 아군을 처치하려는 적 주문을 막아 내세요. 3성 능력과 속임수 덱으로 키운 아군의 공격력을 내면의 야수의 압도로 적 넥서스에 밀어 넣기 좋습니다.",
+      },
+      {
+        title: "킨코우 전통 / 완성형 마공학 핵 / 숨겨진 고서",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0186", "R0125", "R0113"],
+        communitySources: [zoeSource(2, 6, 588)],
+        tip: "쉔을 내기 전에 주문 마나부터 쓰세요. 숨겨진 고서로 마나를 채운 뒤 포로를 막는 아군에게 보호막을 주면 킨코우 전통으로 마나 1을 돌려받습니다.",
       },
     ],
     powers: [

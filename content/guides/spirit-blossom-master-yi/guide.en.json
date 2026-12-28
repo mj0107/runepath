@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "After developing early followers with Lux's Incandescent Baton, double the stat buffs from ally-targeting spells with Secret Technique. Pair with The Beast Within's Overwhelm to break through blockers and push Nexus damage."
+      "tip": "After developing early followers with Lux's Incandescent Baton, double the stat buffs from ally-targeting spells with Secret Technique. Pair with The Beast Within's Overwhelm to break through blockers and push Nexus damage.",
+      "zoeTip": "Block the first wave with the follower drawn by the Baton. Cast stat buffs on Ephemeral allies to benefit from both Secret Technique and Secrets of the Spirits."
     },
     {
       "condition": "",
       "tip": "Damage the enemy Nexus first to activate Plunder discounts on both The Scourge's Stash and Packed Powder. This lets you play 8-cost Spirit Blossom Master Yi for 2 mana and spend the rest on ally buff spells."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Pick one ally to break through the Poros and cast buffs that target only that ally. Let SpellShield block the first removal spell and send excess damage through with Overwhelm."
     }
   ],
   "notes": [
@@ -106,5 +111,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Grief's Lesson at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -13,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "초읽기가 짧은 명소부터 깨우세요",
       intro:
@@ -42,10 +43,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "손에서 리산드라를 내 2레벨 챔피언을 덱에 섞고 공격 시 오른쪽 대형 추종자를 유령 가위로 복사하며, 얼음 파편으로 포로를 정리하세요.",
         title: "얼음 무덤 / 수호자의 서약",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "게임을 시작할 때 서리방패 노예마다 아이템이 두 개씩 붙습니다. 유령 가위로 강화된 추종자를 복사해 함께 공격하세요." },
         priority: "general",
+        additionalSources: [zoeSource(3, 6, 416)],
         slots: ["R0109", "R0064", "R0092"],
         tip: "얼음 무덤으로 리산드라를 보태고 공격할 때는 유령 가위를 낀 리산드라 오른쪽에 대형 추종자를 두세요. 하루살이 복사본이 공격 준비 상태로 함께 소환돼 전장을 빠르게 밀어붙일 수 있습니다.",
       },
@@ -56,6 +60,16 @@ export default edition(
         priority: "accessible",
         slots: ["R0021", "R0021", "R0007"],
         tip: "드레드웨이 추격포로 얻는 비용 0 경고 사격은 전장에 명소가 깔린 뒤 나눠 쓰세요. 주문마다 초읽기가 2라운드씩 줄어 거대 유닛을 빠르게 깨울 수 있습니다.",
+      },
+      {
+        title: "주시자의 우상 / 감시자의 판금 / 얼음 무덤",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0190", "R0159", "R0109"],
+        communitySources: [zoePost(682887), zoePost(684320), zoeSource(2, 6, 405)],
+        tip: "강인함을 가진 아군이 얼음 파편의 피해를 버티면 주시자의 우상이 아군 명소의 초읽기를 앞당깁니다. 리산드라가 나온 뒤에는 보호막이 사라져야 피해를 받아 판금으로 성장할 수 있습니다.",
       },
     ],
     powers: [

@@ -28,12 +28,17 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Protect the board by adding large allies with Portal Pals. With Galeforce's Scout on Tryndamere, you can attack and immediately summon units from your deck with 3★ Call to Arms.",
-      "reason": "The summoned ally's stats double for one round. Allies summoned by Portal Pals also become stronger, and Call to Arms triggers Rally."
+      "reason": "The summoned ally's stats double for one round. Allies summoned by Portal Pals also become stronger, and Call to Arms triggers Rally.",
+      "zoeTip": "Use Call to Arms with the attack token to try to summon Tryndamere. Scout first, then play the discounted units from Portal Pals before your second attack."
     },
     {
       "condition": "Recommended at 3★",
       "tip": "With The Chameleon's Necklace, increase your odds of drawing Tryndamere. Once you reach 6 mana gems, Chemtech Duplicator doubles the Redoubled Valor created by Hymn of Valor to greatly boost your Power.",
       "reason": "Increase your odds of drawing Tryndamere with The Chameleon's Necklace and cast your buff spell twice with Chemtech Duplicator."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "At 3★, you get Call to Arms at Round Start. If you have enough blockers for the Poros, hold it for a 2-cost discount next round. At six mana gems, Chemtech Duplicator casts it twice."
     }
   ],
   "notes": [
@@ -86,5 +91,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

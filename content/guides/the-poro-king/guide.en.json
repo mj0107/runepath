@@ -28,12 +28,17 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Spirit of the Buhru grants 1-cost Poros Overwhelm, Quick Attack, and Fury, making it easy to hit 4 keywords starting Round 1. Protect The Poro King with Black Shield's SpellShield while expanding your board with spells boosted by Searing Brilliance.",
-      "reason": "You get Special Snax every time you play a Poro, even without playing The Poro King. Buff your small Poros with Spirit of the Buhru."
+      "reason": "You get Special Snax every time you play a Poro, even without playing The Poro King. Buff your small Poros with Spirit of the Buhru.",
+      "zoeTip": "Play 1-cost SpellShielded Poros first to hit four keywords, then scale with Snax and discounted spells. Use Quick Attack Poros to trade into enemy Poros cleanly."
     },
     {
       "condition": "Before 6★",
       "tip": "Play 1-cost Poros buffed by Spirit of the Buhru first, then play The Poro King cheaply with Poro Nip. Once you reach 6 mana gems, Chemtech Duplicator doubles your Poro Snax to scale your whole board rapidly.",
       "reason": "If you want consistent Snax, The Poro King needs to be on board. Reduce his summoning cost with Poro Nip."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play a 1-cost Poro to get four keywords from Spirit of the Buhru and Black Shield. Buff its Power with spells and use Quick Attack to cut through enemy Poros."
     }
   ],
   "notes": [
@@ -85,5 +90,5 @@
       "Flame-Wreathed Soul\nPlay: Play two random Dragon Boons on me."
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

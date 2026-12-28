@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "첫 공격 전에 덱 위를 확인하세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "상점에서 카드를 사 속임수 덱을 키우며 주문 방어막과 압도로 매 라운드 잠복 공격을 넣고, 적이 모이면 파이크를 내 연쇄 타격으로 정리하세요.",
         title: "내면의 야수 / 속임수 덱",
         condition: "6성 추천 / 유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(2, 6, 564), zoePost(677810), regional],
         stage: { star: 6, reason: "잠복으로 추종자를 바로 소환할 수 있습니다. 파이크가 손에 없어도 내면의 야수와 칠흑의 방패로 공격에 나선 아군을 강화할 수 있습니다." },
         slots: ["R0080", "R0116", "R0114"],
         tip: "카드 뽑기가 끝난 뒤 예언으로 덱 맨 위를 잠복 카드로 맞추세요. 속임수 덱으로 능력치를 보태고 내면의 야수의 압도로 방어를 뚫으면 적 넥서스에 큰 피해를 줄 수 있습니다.",
@@ -54,8 +58,10 @@ export default edition(
       {
         title: "사악한 수확 / 공허 태생 껍질",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 모험",
         priority: "adventure",
+        additionalSources: [zoeSource(1, 4, 554)],
         slots: ["R0090", "R0049", "R0040"],
         tip: "사악한 수확의 광역 피해 3으로 적 체력을 먼저 깎아 두세요. 이어서 추적자의 검의 소환 타격으로 처치할 적을 남기면 공허 태생 껍질의 키워드 흡수와 연쇄 처치가 자연스럽게 이어집니다.",
       },

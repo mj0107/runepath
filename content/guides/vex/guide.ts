@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "우울을 여러 적에게 나누세요",
       intro:
@@ -48,6 +49,25 @@ export default edition(
         priority: "general",
         slots: ["R0115", "R0111", "R0109"],
         tip: "사기 주사위의 다시 받기로 광역 피해 능력을 찾고 얼음 무덤에서 벡스가 합류할 때까지 버티세요. 대형 화기의 추가 피해 1이 더해지면 주문 한 장으로 적 유닛 여럿에게 우울을 넓게 퍼뜨릴 수 있습니다.",
+      },
+      {
+        title: "운명의 덱 / 이글거리는 광휘 / 대형 화기",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0134", "R0123", "R0111"],
+        communitySources: [zoeSource(3, 6, 825)],
+        tip: "운명의 덱으로 추가된 만능 카드를 뽑으면 포로가 뒷줄을 채울 때까지 아껴 두세요. 레드 카드를 골라 대형 화기로 늘어난 피해만큼 모든 적 유닛에게 우울을 부여하세요.",
+      },
+      {
+        title: "대형 화기 / 사기 주사위 / 화학공학 복제기",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0111", "R0115", "R0048"],
+        communitySources: [zoePost(677810)],
+        tip: "다시 받기로 여러 적에게 피해를 주는 주문을 찾으세요. 마나 보석이 6개가 되면 화학공학 복제기로 주문을 복사해 포로 여럿에게 우울을 두 번 부여할 수 있습니다.",
       },
     ],
     powers: [

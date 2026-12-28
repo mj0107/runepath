@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -22,7 +23,7 @@ const pickPower = (id: string, core = false): PowerPick => ({
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "공격하기 전까지 촉수를 살려 두세요",
       intro:
@@ -51,11 +52,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "일라오이를 손에서 내면 촉수 소환을 2회 합니다. 포로가 일라오이를 막으면 최강인 아군 촉수가 그 포로를 타격합니다. 공격 중 레벨 업하면 결집으로 한 번 더 공격하세요.",
         title: "혹독한 가르침 / 크라운가드 유산",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(1, 6, 273)],
         slots: ["R0181", "R0001", "R0079"],
-        tip: "혹독한 가르침으로 소환 시 촉수 소환 2회를 챙기고 방어당할 때도 최강인 촉수가 대신 적을 타격하게 만드세요. 부흐루의 영혼으로 압도와 분노를 받은 촉수로 공격하면 첫 공격부터 레벨 업과 크라운가드 유산의 결집까지 이어집니다.",
+        tip: "일라오이를 손에서 내면 촉수 소환을 2회 합니다. 일라오이가 방어당하면 최강인 아군 촉수가 방어 유닛을 타격합니다. 부흐루의 영혼으로 압도와 분노를 받은 촉수로 공격하면 첫 공격부터 레벨 업과 크라운가드 유산의 결집까지 이어집니다.",
       },
       {
         title: "돌풍 / 크라운가드 유산",
@@ -63,6 +67,16 @@ export default edition(
         priority: "general",
         slots: ["R0050", "R0001", "R0059"],
         tip: "죽음의 항거로 공격 중 생존을 보장한 채 돌풍의 정찰로 촉수를 한 라운드에 두 번 키우세요. 곧바로 레벨 업해 크라운가드 유산의 결집 공격으로 마무리하면 됩니다.",
+      },
+      {
+        title: "기동대의 명령 / 부흐루의 영혼 / 칠흑의 방패",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0164", "R0079", "R0114"],
+        communitySources: [zoePost(682887), zoeSource(1, 6, 272)],
+        tip: "공격 토큰이 있는 라운드에 정찰을 얻은 아군만 먼저 보내 촉수를 키우세요. 두 번째 공격에 일라오이와 촉수를 함께 보내 압도로 포로를 뚫으세요.",
       },
     ],
     powers: [

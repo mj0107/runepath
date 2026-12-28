@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "희생할 아군과 돌아올 자리를 준비하세요",
       intro:
@@ -50,11 +51,24 @@ export default edition(
         tip: "모데카이저 오른쪽에 소환 효과가 좋은 아군을 두고 공격하세요. 타락한 별 조각으로 그 아군을 처치해 능력치와 키워드를 흡수한 뒤 모데카이저의 효과로 그대로 부활시킬 수 있습니다.",
       },
       {
+        adventures: ["zoe"],
+        zoeTip: "저비용 아군으로 모데카이저의 비용을 줄이세요. 소환하면 차원문 친구들이 만든 고비용 유닛 둘을 할인된 비용으로 내서 포로를 막을 수 있습니다.",
         title: "별벼림 건틀릿 / 그림자의 사도",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(1, 3, 474)],
         slots: ["R0082", "R0060", "R0066"],
         tip: "아군을 미리 펼쳐 두면 그림자의 사도 효과로 모데카이저의 비용을 크게 줄일 수 있습니다. 다만 사용 시 다른 모든 아군에게 피해를 3 입히므로 수비할 유닛이 한꺼번에 사라지지 않게 체력과 부활 자리를 확인하세요.",
+      },
+      {
+        title: "별벼림 건틀릿 / 속임수 덱 / 사기 주사위",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0082", "R0116", "R0115"],
+        communitySources: [zoePost(681152)],
+        tip: "사기 주사위로 능력을 다시 받아 진화를 노리세요. 덱이 30장이 되면 속임수 덱이 모든 아군에게 +1|+1을 주니 상점에서 초반에 쓸 유닛을 보충하세요.",
       },
     ],
     powers: [

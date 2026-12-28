@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Use the Hex Core Upgrade created each round by Perfect Hex Core to grow Akshan's Fated and Augment together. Since it targets an ally, your landmarks' Countdowns advance quickly too."
+      "tip": "Use the Hex Core Upgrade created each round by Perfect Hex Core to grow Akshan's Fated and Augment together. Since it targets an ally, your landmarks' Countdowns advance quickly too.",
+      "zoeTip": "Target Akshan with Hex Core Upgrade each round to trigger both Augment and Fated. At 10 Power, use Challenger to pull enemy champions out from behind the Poros."
     },
     {
       "condition": "",
       "tip": "If you can end the Countdown with an additional Strike to level up, use the attack token before that. When leveling up, rally with Crownguard Inheritance and attack again."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Target Akshan with buffs to trigger Fated and advance his landmark. At six mana gems, copy strike spells to clear Poros."
     }
   ],
   "notes": [
@@ -82,5 +87,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

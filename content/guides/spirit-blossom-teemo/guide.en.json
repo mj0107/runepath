@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Use Mischiefmaker's Flute and Hextech Rifle to load the top of the enemy deck with Poison Puffcaps and Flashbomb Traps. When your opponent draws a trapped card, your 3★ effect gives you a cheap Fleeting copy while Harmless Scarecrow's Terrify keeps the pressure up."
+      "tip": "Use Mischiefmaker's Flute and Hextech Rifle to load the top of the enemy deck with Poison Puffcaps and Flashbomb Traps. When your opponent draws a trapped card, your 3★ effect gives you a cheap Fleeting copy while Harmless Scarecrow's Terrify keeps the pressure up.",
+      "zoeTip": "Stack Poison Puffcaps and Flashbombs atop the enemy deck, then chain Terrify and stolen cards. Clear remaining Poros right after trap AoE to keep the board clean."
     },
     {
       "condition": "10★ Zoe adventure",
@@ -106,5 +107,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Yoink! at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.5"
+  "sourceVersion": "1.1.7"
 }

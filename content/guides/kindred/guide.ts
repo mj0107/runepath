@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -24,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "사냥감을 첫 희생에 쓰세요",
       intro:
@@ -53,9 +54,12 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "킨드레드를 내 표식으로 체력을 1로 깎고 소용돌이 칼날의 전체 피해 1로 바로 끊은 뒤, 저렴해진 챔피언 주문으로 포로와 변신 적을 정리하세요.",
         title: "킨드레드의 표식 / 소용돌이 칼날",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(2, 6, 369)],
         slots: ["R0185", "R0160", "R0061"],
         tip: "킨드레드의 표식으로 체력이 1이 된 가장 약한 적을 소용돌이 칼날의 전체 피해 1로 바로 정리하세요. 표식 처치와 3성 넥서스 피해를 한 번에 챙기고 메아리치는 영혼으로 킨드레드와 챔피언 주문을 꾸준히 뽑아 이어 가면 됩니다.",
       },
@@ -78,6 +82,16 @@ export default edition(
           },
         ],
         tip: "불사가 붙은 킨드레드에 챔피언 주문을 반복 사용해 선택한 소환 유물 효과를 여러 번 터뜨리세요.",
+      },
+      {
+        title: "킨드레드의 표식 / 추적자의 검 / 추적자의 검",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0185", "R0040", "R0040"],
+        communitySources: [zoePost(682887), zoeSource(1, 5, 366)],
+        tip: "포로가 나온 뒤 킨드레드를 소환하면 최약인 적의 체력을 1로 낮추고 추적자의 검 두 개로 연달아 타격합니다. 불사로 부활할 때도 소환 효과가 발동합니다.",
       },
     ],
     powers: [

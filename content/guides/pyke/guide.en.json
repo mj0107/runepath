@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "After drawing, Predict to put a Lurk card on top of your deck. Stack stats with Stacked Deck and break through blockers with The Beast Within's Overwhelm to deal massive Nexus damage.",
-      "reason": "Summon followers directly with Lurk. Even when Pyke isn't in hand, The Beast Within and Black Shield buff your attacking allies."
+      "reason": "Summon followers directly with Lurk. Even when Pyke isn't in hand, The Beast Within and Black Shield buff your attacking allies.",
+      "zoeTip": "Buy cards for Stacked Deck while attacking every round with SpellShield and Overwhelm Lurk, then drop Pyke into crowded boards to chain-clear."
     },
     {
       "condition": "10★ Zoe adventure",
@@ -86,5 +87,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.4"
 }

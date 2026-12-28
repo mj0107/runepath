@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "라운드가 끝날 때 키워드를 세세요",
       intro:
@@ -43,10 +44,17 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "주문 방어막을 두른 1비용 포로를 먼저 깔아 키워드 넷을 채운 뒤 간식과 강화 주문으로 키우세요. 매 라운드 생기는 적 포로는 선제공격 아군 포로로 손실 없이 끊어 주세요.",
         title: "부흐루의 영혼 / 칠흑의 방패",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "포로 왕을 내지 않아도 포로를 쓸 때마다 특별 간식을 얻습니다. 부흐루의 영혼으로 작은 포로부터 강화하세요." },
         priority: "general",
+        zoeEvidence: "guide",
+        additionalSources: [
+          { title: "Reddit", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1t0rs10/" },
+          zoeSource(2, 6, 754),
+        ],
         slots: ["R0079", "R0114", "R0123"],
         tip: "부흐루의 영혼으로 비용 1 포로들에게 압도와 선제공격, 분노를 주면 첫 라운드부터 키워드 4개 조건을 채우기 쉽습니다. 칠흑의 방패의 주문 방어막으로 포로 왕을 지키면서 이글거리는 광휘로 강화된 주문으로 전장을 계속 키우세요.",
       },
@@ -57,6 +65,16 @@ export default edition(
         priority: "general",
         slots: ["R0151", "R0079", "R0048"],
         tip: "부흐루의 영혼을 받은 비용 1 포로를 먼저 펼쳐 왕가의 간식으로 포로 왕을 저렴하게 내세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 포로 간식을 두 번씩 써서 아군 전체를 빠르게 키울 수 있습니다.",
+      },
+      {
+        title: "부흐루의 영혼 / 비밀 기술 / 칠흑의 방패",
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0079", "R0085", "R0114"],
+        communitySources: [zoePost(682887), zoePost(677810), zoeSource(1, 6, 753)],
+        tip: "비용 1인 포로를 내면 부흐루의 영혼과 칠흑의 방패로 키워드 넷을 갖춥니다. 강화 주문으로 공격력을 키운 뒤 선제공격으로 적 포로를 처치하세요.",
       },
     ],
     powers: [

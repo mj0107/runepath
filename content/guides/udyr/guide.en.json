@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "Stance Swap",
-      "tip": "Black Shield gives Udyr SpellShield when you summon him. Spend the spell mana from Hidden Tome on Stance Swap. Secret Technique doubles the stats it grants."
+      "tip": "Black Shield gives Udyr SpellShield when you summon him. Spend the spell mana from Hidden Tome on Stance Swap. Secret Technique doubles the stats it grants.",
+      "zoeTip": "Spend spell mana before playing Udyr. Use the refill from Hidden Tome on Stance Swap to double the stance's stat bonus with Secret Technique."
     },
     {
       "condition": "",
@@ -36,6 +37,10 @@
     {
       "condition": "",
       "tip": "Strengthen your Health with Luminous Orb to get the starting mana effect of Starforged Gauntlets and deploy your strong allies first. If you give that ally Stance Swap, which is doubled by Secret Technique, you can easily take control of the board."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Deploy allies to discount Udyr. Secret Technique doubles stat buffs from Stance Swap. Kill Poros while they are still followers to collect their keywords."
     }
   ],
   "notes": [
@@ -86,5 +91,5 @@
       "Mana Potion\n-1 cost"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.2"
 }

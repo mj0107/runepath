@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -24,7 +25,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "모래 병사가 나올 자리를 남기세요",
       intro:
@@ -53,10 +54,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "아지르를 소환해 2레벨 챔피언 다섯을 덱에 넣고 전장에 살려 둔 채 비용이 줄어든 챔피언과 모래 병사로 포로를 밀어내세요.",
         title: "수호자의 서약 / 별 보석",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "수호자의 서약으로 덱에 넣은 챔피언을 별 보석 두 개로 저렴하게 내세요. 6성 능력으로 게임을 시작할 때 덱에 들어오는 챔피언도 비용이 줄어듭니다." },
         priority: "general",
+        additionalSources: [zoeSource(5, 6, 121, 125), zoePost(682887), { title: "YouTube", url: "https://www.youtube.com/watch?v=xojfjYR6MvQ" }],
         slots: ["R0064", "R0043", "R0043"],
         tip: "수호자의 서약으로 덱에 섞은 2레벨 챔피언을 별 보석 두 개의 비용 감소로 저렴하게 전개하세요. 아지르를 전장에 살려 두면 비용 감소와 +2|+2 강화가 그대로 유지됩니다.",
       },

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "위협적인 적에게 족쇄를 겹치세요",
       intro:
@@ -46,13 +47,21 @@ export default edition(
         title: "메아리치는 영혼 / 화학공학 복제기",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoePost(682887), zoeSource(1, 5, 481)],
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "매 라운드 받는 모르가나의 챔피언 주문으로 위협적인 적을 묶으세요. 마나 보석이 6개가 되면 주문을 복사해 적이 족쇄를 풀 때 쓸 마나를 늘릴 수 있습니다.",
         slots: ["R0061", "R0048", "R0020"],
         tip: "메아리치는 영혼으로 챔피언 주문의 비용을 줄이고 대장군의 대책으로 매 라운드 보충하세요. 마나 보석이 6개가 되면 화학공학 복제기로 주문을 두 번씩 써서 적이 풀어야 할 족쇄 저주 비용을 크게 불릴 수 있습니다.",
       },
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        zoeTip: "적이 포로를 채운 뒤 모르가나를 내 사악한 수확으로 변신 전에 치우고, 매 라운드 채워지는 주문 마나와 챔피언 주문으로 적 챔피언을 묶으세요.",
         title: "대천사의 지팡이 / 대장군의 대책",
         condition: "유물 슬롯 3개",
         priority: "accessible",
+        additionalSources: [zoeSource(1, 5, 485), { title: "YouTube", url: "https://www.youtube.com/watch?v=04L2Zj9VFOg" }],
         slots: ["R0013", "R0020", "R0090"],
         tip: "대천사의 지팡이로 주문 마나를 확보하고 대장군의 대책으로 매 라운드 챔피언 주문을 받아 오세요. 사악한 수확으로 전장을 한 번 정리한 뒤 새로 나오는 적 유닛까지 계속 족쇄로 묶으면 안정적으로 버틸 수 있습니다.",
       },

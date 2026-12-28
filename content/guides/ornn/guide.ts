@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "장비를 든 아군 하나를 매 라운드 단련하세요",
       intro:
@@ -55,6 +56,15 @@ export default edition(
         priority: "general",
         slots: ["R0082", "R0059", "R0092"],
         tip: "별벼림 건틀릿의 시작 마나로 초반 장비 전개를 앞당기고 죽음의 항거로 오른이 공격 중 쓰러지지 않게 지키세요. 오른이 공격할 때 숫양의 정령과 유령 가위 복사본이 모두 나올 수 있도록 전장 빈칸을 여유 있게 남겨 두세요.",
+      },
+      {
+        title: "비밀 기술 / 사기 주사위 / 내면의 야수",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0085", "R0115", "R0080"],
+        communitySources: [zoeSource(1, 3, 553)],
+        tip: "이 기록의 지원 챔피언은 카타리나입니다. 장비를 단 아군에게 시간과 헌신을 집중하고, 카타리나의 결집으로 강화한 아군이 한 번 더 공격하게 하세요.",
       },
     ],
     powers: [

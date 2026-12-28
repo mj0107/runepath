@@ -40,6 +40,10 @@
     {
       "condition": "",
       "tip": "Chip the enemy Nexus early with cheap units, then discount Darius using Plunder from Packed Powder and The Scourge's Stash. When he lands, Portal Pals creates two discounted high-cost Noxus units so you can easily pass 15 total Power."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Use the seven extra rerolls to find Titanic Wake. At 3★, lead each round with a unit with at least 4 Power. If the first buff takes it to 8, Titanic Wake brings it to 16 for a solo Rally."
     }
   ],
   "notes": [
@@ -91,5 +95,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.3"
 }

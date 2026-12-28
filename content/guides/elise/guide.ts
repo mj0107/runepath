@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -25,7 +26,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "새끼거미를 공격에 계속 보내세요",
       intro:
@@ -68,6 +69,10 @@ export default edition(
         title: "여왕의 포옹 / 돌풍",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoePost(682887), zoePost(677810), zoeSource(1, 6, 197)],
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "엘리스로 먼저 정찰 공격을 한 뒤 새끼거미와 함께 다시 공격하세요. 3성부터는 새끼거미도 엘리스의 키워드를 얻어 포로가 막기 어려워집니다.",
         slots: ["R0150", "R0050", "R0061"],
         tip: "돌풍의 정찰로 엘리스를 내자마자 두 번 공격해 새끼거미 강화를 빠르게 쌓으세요. 3성 이상이면 여왕의 포옹에 붙은 영혼과 여파, 진화 키워드가 모든 새끼거미에게 옮겨가 화력이 크게 오릅니다.",
       },
@@ -77,6 +82,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0050", "R0052", "R0025"],
         tip: "돌풍으로 덱에 돌아간 엘리스를 매 라운드 다시 내면서 수호자의 보주로 덱에 서사급 아이템을 쌓으세요. 트롤 왕의 왕관으로 아군 전체에 압도가 붙어 능력치가 오른 새끼거미들이 방어 유닛을 뚫고 넥서스까지 피해를 줍니다.",
+      },
+      {
+        title: "공포분쇄 도끼 / 돌풍 / 요들의 꿈",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0097", "R0050", "R0096"],
+        communitySources: [zoeSource(5, 6, 184, 203)],
+        tip: "첫 공격에는 정찰 유닛만 보내세요. 두 번째 공격에도 엘리스를 보내면 공포분쇄 도끼가 또 발동해 새끼거미의 영혼과 여파가 한 번 더 쌓입니다.",
       },
     ],
     powers: [

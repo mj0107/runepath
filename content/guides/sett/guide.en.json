@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Meet the Titanic condition with Luminous Orb and gain extra starting mana from Starforged Gauntlets to speed up early board development. Once you reach 6 mana gems, Chemtech Duplicator doubles your Coins and spells so you can trigger your 3★ 12-mana Rally in a single round."
+      "tip": "Meet the Titanic condition with Luminous Orb and gain extra starting mana from Starforged Gauntlets to speed up early board development. Once you reach 6 mana gems, Chemtech Duplicator doubles your Coins and spells so you can trigger your 3★ 12-mana Rally in a single round.",
+      "zoeTip": "Reach 8 Health with Luminous Orb to activate Starforged Gauntlets. At six mana gems, double Coins to spend 12 mana in a round and Rally."
     }
   ],
   "notes": [
@@ -78,5 +79,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

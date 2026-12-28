@@ -28,6 +28,10 @@
     {
       "condition": "",
       "tip": "If you collect more than 6 mana gems, use Chemtech Duplicator to cast spells twice and clear enemy units. Leave one board slot empty so Anivia can revive with Guardian Angel."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Clear Poros with Anivia's attack skill to collect their keywords. Guardian Angel grants Deathless once, so leave room for Eggnivia when Anivia dies."
     }
   ],
   "notes": [
@@ -79,5 +83,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.7"
 }

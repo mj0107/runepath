@@ -1,5 +1,5 @@
 {
-  "sourceVersion": "1.1.3",
+  "sourceVersion": "1.1.5",
   "overview": {
     "headline": "Pick fights your allies can survive",
     "intro": "Use Challenger to pull in enemies with low Power. Every strike makes your allies stronger, even on rounds when you defend.",
@@ -34,6 +34,14 @@
       "condition": "Recommended at 3★",
       "reason": "Archangel's Staff refills your spell mana for the champion spell you get each round from The Grand General's Counterplan.",
       "tip": "Use Garen's champion spell to buff your team. Once you have six mana gems, Chemtech Duplicator copies both the champion spell and Single Combat."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "This run used support Fiora and Duplicate. Use Garen’s champion spell to have Fiora strike weak Poros. Keep her alive for four kills."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Once Barrier is gone, use Single Combat on a Poro whose strike Garen can survive. Surviving damage grants him +3|+3, and excess damage from his non-combat strikes hits the enemy Nexus."
     }
   ],
   "notes": [

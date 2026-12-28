@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -25,7 +26,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "하루살이가 사라지기 전에 공격하세요",
       intro:
@@ -51,10 +52,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "시작 상어 전차로 하루살이 공격을 쌓은 뒤 무적 상태로 공격하는 헤카림과 압도로 포로를 뚫고, 수비 전 남은 포로를 정리하세요.",
         title: "죽음의 항거 / 헤카림의 미늘창",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "라운드 첫 유닛의 하루살이 복사본이 바로 공격합니다. 헤카림을 먼저 내면 복사본도 죽음의 항거 덕분에 공격 중에는 죽지 않습니다." },
         priority: "general",
+        additionalSources: [zoeSource(3, 6, 255), zoePost(682887)],
         slots: ["R0059", "R0183", "R0080"],
         tip: "헤카림의 미늘창으로 게임 시작부터 소환되는 상어 전차와 하루살이 아군을 함께 공격에 보내세요. 내면의 야수가 주는 아군 전체 압도와 죽음의 항거 덕분에 헤카림이 피해 없이 안전하게 적 넥서스를 뚫습니다.",
       },

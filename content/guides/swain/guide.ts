@@ -1,11 +1,12 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import type { SourceId } from "@/content/sources";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { Build, PowerPick } from "../types";
 
 export const revision = {
-  version: "1.3.1",
+  version: "1.3.3",
   patch: "7.12",
-  reviewedAt: "2026-12-26",
+  reviewedAt: "2026-12-28",
 };
 export const references = {
   overview: ["dcinsideNoxus", "riotSet2", "riotPowers"],
@@ -48,23 +49,32 @@ export const builds = [
     id: "zoe",
     title: "조이 모험 첫 라운드 소환",
     adventures: ["zoe"],
+    zoeEvidence: "guides",
     condition: "10성 조이 / 시작 마나 3 이상",
     priority: "consensus",
     slots: ["R0104", "R0111", "R0065"],
     sources: [
+      zoePost(682887),
+      zoePost(677810),
+      zoeSource(3, 6, 721),
+      { title: "YouTube", url: "https://www.youtube.com/watch?v=va5G-enaVs0" },
       "dcinsideNoxus",
       { title: "RuneterraRelics 스웨인", url: "https://runeterrarelics.com/champions/swain/#build-zoe-specialized-10-star" },
     ],
-    tip: "적 넥서스의 강인함에 피해가 막히지 않도록 대형 화기로 주문과 스킬 피해를 높이세요. 시작 마나가 3이면 장전된 화약으로 비용이 줄어든 스웨인을 첫 라운드에 내고 주문 마나를 채울 수 있습니다.",
+    tip: "일반 전투에서는 까마귀 군대로 약탈을 켜고 3마나로 스웨인을 내세요. 최종전은 두 챔피언이 넥서스 피해를 막으니 대형 화기로 강화한 주문으로 적 챔피언부터 처치하세요.",
   },
   {
     id: "spell-burn",
     title: "만능 카드로 광역 피해",
     adventures: ["zoe"],
+    zoeEvidence: "guides",
     condition: "10성 조이 / 주문 피해",
     priority: "consensus",
     slots: ["R0123", "R0134", "R0111"],
     sources: [
+      zoePost(682887),
+      zoePost(677810),
+      zoeSource(1, 6, 730),
       "dcinsideNoxus",
       { title: "RuneterraRelics 스웨인", url: "https://runeterrarelics.com/champions/swain/#build-spell-burn" },
     ],
@@ -79,7 +89,6 @@ export const builds = [
     slots: ["R0038", "R0034", "R0012"],
     tip: "군단 파괴 공작원으로 적 넥서스에 먼저 피해를 주면 같은 라운드에 약탈 비용 감소와 역조 포대를 활용할 수 있습니다. 스웨인을 바로 내기 어렵다면 저비용 유닛으로 막으며 비전투 피해를 쌓으세요.",
   },
-
   {
     id: "budget",
     title: "희귀 유물로 1마나 소환",

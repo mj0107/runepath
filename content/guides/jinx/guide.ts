@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "버릴 카드도 피해로 계산하세요",
       intro:
@@ -80,6 +81,26 @@ export default edition(
         priority: "accessible",
         slots: ["R0017", "R0034", "R0034"],
         tip: "적 넥서스에 먼저 피해를 준 뒤 징크스를 내면 역조 포대 두 개의 포탄 세례가 연속으로 발동합니다. 루덴의 폭풍까지 더해져 모든 포탄과 주문 피해가 1씩 늘어납니다.",
+      },
+      {
+        title: "천벌자리의 보물 / 난폭한 말괄량이의 폭발력 / 수호 천사",
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0012", "R0036", "R0007"],
+        communitySources: [zoeSource(3, 3, 312), { title: "YouTube", url: "https://www.youtube.com/watch?v=rLzpYIDLLv4" }],
+        tip: "다시 받기로 완벽해를 찾아 빵야빵야의 피해를 높이세요. 최종전 첫 라운드에는 약탈 비용 감소를 기대하기 어려우니 징크스를 낼 마나를 남겨 두세요.",
+      },
+      {
+        title: "그림자의 사도 / 난폭한 말괄량이의 폭발력 / 수호 천사",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0060", "R0036", "R0007"],
+        communitySources: [zoePost(680510), zoePost(682887), zoeSource(1, 5, 315)],
+        tip: "게임 시작에 아군을 소환하는 능력을 골라 징크스의 비용을 줄이세요. 불사로 한 번 부활하면 손에 남은 카드를 다시 버리고 빵야빵야를 얻어 포로를 정리할 수 있습니다.",
       },
     ],
   },

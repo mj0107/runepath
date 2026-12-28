@@ -35,7 +35,7 @@
     },
     {
       "condition": "10★ Zoe",
-      "tip": "Use the Fleeting Falling Comet from Arcane Comet each round to Obliterate a dangerous enemy or landmark. Once you have 6 mana gems, Chemtech Duplicator casts Final Spark a second time."
+      "tip": "Use Falling Comet to obliterate the defensive landmark or a champion. At six mana gems, save your doubled Final Spark until the Nexus can take damage."
     },
     {
       "condition": "2★ or higher",
@@ -92,5 +92,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.4"
 }

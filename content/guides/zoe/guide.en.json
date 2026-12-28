@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Roll for cheap card creation powers with Loaded Dice's Rerolls, and cycle Zoe's spell often with Echoing Spirit. Invoking high-cost Celestial cards like The Skies Descend or Aurelion Sol's cards with Space Puppy!!! quickly checks off different card names.",
-      "reason": "The cost of cards you Invoke is halved. For example, a 7-cost card drops to 4, letting you play expensive Celestial cards early."
+      "reason": "The cost of cards you Invoke is halved. For example, a 7-cost card drops to 4, letting you play expensive Celestial cards early.",
+      "zoeTip": "Reroll for cheap card-creation powers and Invoke high-cost Celestials to level Zoe fast. Clear spawning Poros with Bubble or Invoke removal, then push with keywords."
     },
     {
       "condition": "",
@@ -42,6 +43,14 @@
     {
       "condition": "Spell removal",
       "tip": "Use the Falling Comet from Arcane Comet each round to Obliterate the most dangerous enemy. Renewing Power refunds the cost of the first spell you play each round that costs 6 or more. If an item reduces Falling Comet’s cost to 5 or less, it won’t refund any mana."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Zoe before buffing her so The Equalizer shrinks the strongest enemy to her stats. Prioritize differently named Fleeting cards from Makeshift Mayhem to level her faster."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Zoe from hand to Invoke a Celestial costing 7 or more. Use the spell mana you refill each round to play different spells, level Zoe and share keywords with your allies."
     }
   ],
   "notes": [
@@ -96,5 +105,5 @@
       "Mana Potion\n-1 cost"
     ]
   ],
-  "sourceVersion": "1.2.3"
+  "sourceVersion": "1.2.5"
 }

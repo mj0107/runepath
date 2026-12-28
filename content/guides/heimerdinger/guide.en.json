@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Use Disciple of Shadows to reduce Heimerdinger's cost by damaging your allies. After securing Tough for your Nexus with Defense Spending, spend your remaining mana on Falling Comet from Arcane Comet to summon your first Turret.",
-      "reason": "A Tech unit starts on the board; it also counts toward Disciple of Shadows' cost reduction."
+      "reason": "A Tech unit starts on the board; it also counts toward Disciple of Shadows' cost reduction.",
+      "zoeTip": "Play small allies to reduce Heimerdinger's cost. Obliterate a dangerous champion with the Falling Comet you get each round, then use the resulting turret to block Poros."
     },
     {
       "condition": "",
@@ -38,6 +39,10 @@
       "condition": "Before 5★",
       "tip": "Swain's Raven Army Drains the enemy Nexus at Game Start to trigger Plunder. Play Heimerdinger on round one, then cast cheap spells to make Turrets.",
       "reason": "Two copies of The Scourge's Stash reduce Heimerdinger's cost by 4 even when starting mana is limited."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Roll for mana powers, discount Heimerdinger with Disciple of Shadows, then cast 6+ cost spells to overrun Poros with Overwhelm Turrets."
     }
   ],
   "notes": [
@@ -87,5 +92,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.2.2"
+  "sourceVersion": "1.2.4"
 }

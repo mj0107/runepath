@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Boosting Soraka's Health with Strength of Stone helps meet the Titanic condition for Starforged Gauntlets' extra starting mana. Deploy high-Health allies early so they can shrug off Cruel Experiments' damage and rack up healing buffs."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Drop 2+ Health allies into Cruel Experiments with Found Fortune's 0-cost draw, heal Soraka on defense to Rally, and pull champions with Challenger."
     }
   ],
   "notes": [
@@ -81,5 +85,5 @@
       "Ardent Censer\nGrant the top ally in your deck +3|+3."
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

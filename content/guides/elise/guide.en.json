@@ -31,11 +31,16 @@
     },
     {
       "condition": "",
-      "tip": "Use Galeforce to attack twice as soon as you play Elise. At 3★ your Spiderlings also gain Spirit, Impact and Evolve from Queen's Embrace."
+      "tip": "Use Galeforce to attack twice as soon as you play Elise. At 3★ your Spiderlings also gain Spirit, Impact and Evolve from Queen's Embrace.",
+      "zoeTip": "Scout with Elise alone, then attack again with the Spiderlings. At 3★ they gain her keywords too, making them harder for Poros to block."
     },
     {
       "condition": "",
       "tip": "Galeforce shuffles Elise back into your deck. Replay her to stack Epic items with Guardian's Orb. Troll King's Crown lets buffed Spiderlings push excess damage through blockers."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Send only Scouts on the first attack. Attack with Elise again to boost Spirit and Impact on the Spiderlings a second time."
     }
   ],
   "notes": [
@@ -86,5 +91,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.2"
 }

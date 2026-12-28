@@ -32,12 +32,20 @@
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Cycle through cheap spells from Searing Brilliance and lead with high-Health allies boosted by Strength of Stone. Starforged Gauntlets lets you play Vi earlier and challenge dangerous enemies."
+      "tip": "Cycle the spell upgraded by Searing Brilliance. Strength of Stone gives Vi Formidable, so check her Health before challenging an enemy."
     },
     {
       "condition": "Before 6★",
       "tip": "Boosting Vi's Health with Luminous Orb and Strength of Stone helps her meet Starforged Gauntlets' Titanic condition. With high Health, pull weak enemies in with Challenger.",
       "reason": "Instead of waiting for her Power to scale, Strength of Stone lets her grant Formidable and strike with her Health."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Starfire Spellblade gives Vi 1 Power per battle won, but no starting mana. Play Vi at 10 or more Power to strike the weakest enemy and start a free attack challenging the strongest."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Build Vi up to 10 Power in hand before playing her. She strikes the weakest enemy and launches a free attack at the strongest. Death's Foil prevents damage while she attacks."
     }
   ],
   "notes": [
@@ -89,5 +97,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.3"
+  "sourceVersion": "1.2.5"
 }

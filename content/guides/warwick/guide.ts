@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "작은 피해를 여러 번 주세요",
       intro:
@@ -53,10 +54,21 @@ export default edition(
       {
         title: "사악한 수확 / 서큐버스의 낙인",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 모험",
         priority: "adventure",
         slots: ["R0090", "R0053", "R0122"],
         tip: "사악한 수확의 전체 3피해와 잔인한 실험으로 피해 횟수를 몰아 쌓고 체력이 낮은 적부터 정리하세요. 서큐버스의 낙인으로 만든 껍데기와 압도 아군을 보태면 워윅의 공격이 훨씬 강해집니다.",
+      },
+      {
+        title: "사악한 수확 / 서큐버스의 낙인 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0090", "R0053", "R0049"],
+        communitySources: [zoeSource(3, 5, 916), zoePost(682887)],
+        tip: "포로가 뒷줄을 채운 다음 워윅을 내세요. 사악한 수확으로 다른 모든 유닛에게 피해를 3 입힙니다. 포로가 챔피언으로 변하기 전에 처치해야 공허 태생 껍질로 키워드를 얻습니다.",
       },
     ],
     powers: [

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "아군만 지정하는 주문을 모으세요",
       intro:
@@ -43,9 +44,12 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "지휘봉으로 뽑은 추종자로 첫 공격을 막으세요. 하루살이 아군에게 능력치를 올려 주는 주문을 쓰면 비밀 기술과 영혼의 비밀이 함께 적용됩니다.",
         title: "비밀 기술 / 내면의 야수",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(4, 5, 669)],
         slots: ["R0085", "R0080", "R0098"],
         rune: { id: "P0891" },
         tip: "럭스의 찬란히 빛나는 지휘봉으로 초반 추종자를 확보한 뒤 비밀 기술로 아군 지정 주문의 능력치 증가를 두 배로 키우세요. 내면의 야수의 압도가 더해지면 상대 방어를 뚫고 넥서스에 큰 피해를 줄 수 있습니다.",
@@ -57,6 +61,16 @@ export default edition(
         slots: ["R0012", "R0065", "R0012"],
         rune: { id: "P0059", required: true },
         tip: "먼저 적 넥서스에 피해를 입혀 천벌자리의 보물 두 개와 장전된 화약의 약탈 비용 감소를 모두 켜세요. 8비용인 영혼의 꽃 마스터 이를 2비용으로 싸게 내고 아낀 마나로 아군 강화 주문을 이어 쓰기 좋습니다.",
+      },
+      {
+        title: "비밀 기술 / 칠흑의 방패 / 내면의 야수",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0085", "R0114", "R0080"],
+        communitySources: [zoePost(677810)],
+        tip: "포로를 뚫을 아군 하나를 정해 그 아군만 지정하는 강화 주문을 쓰세요. 칠흑의 방패로 첫 제거 주문을 막고 압도로 남은 피해를 넥서스에 보내세요.",
       },
     ],
     powers: [

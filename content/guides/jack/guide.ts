@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "마나를 먼저 쓴 뒤 동전을 나눠 쓰세요",
       intro: "공격 전에 마나를 여러 번 회복해 아군 전체의 공격력을 높이세요.",
@@ -54,6 +55,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0020", "R0014", "R0019"],
         tip: "광전사의 죔쇠로 피해를 버틸 때마다 잭에게 +2|+2를 쌓으세요. 동전으로 회복한 마나는 대장군의 대책 챔피언 주문과 무덤지기의 삽으로 뽑은 일회용 카드에 쏟아부으면 됩니다.",
+      },
+      {
+        title: "별에게 선택받은 자 / 숨겨진 고서 / 죽음의 항거",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0058", "R0113", "R0059"],
+        communitySources: [zoeSource(1, 3, 279)],
+        tip: "공격 중에는 잭이 피해를 입지 않으니 포로가 막아도 공격해 동전을 모으세요. 마나를 먼저 쓰고 동전으로 회복해 3성 광역 피해를 발동하세요.",
       },
     ],
     powers: [

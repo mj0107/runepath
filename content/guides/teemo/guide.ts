@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "공격으로 심고 타격으로 늘리세요",
       intro:
@@ -55,6 +56,16 @@ export default edition(
         priority: "general",
         slots: ["R0064", "R0043", "R0043"],
         tip: "1비용 티모를 낸 뒤 수호자의 서약으로 덱에 능력치가 두 배인 2레벨 챔피언을 섞으세요. 별 보석 두 개가 챔피언 비용을 4 줄여 주므로 뽑아 온 2레벨 챔피언들을 곧바로 쏟아낼 수 있습니다.",
+      },
+      {
+        title: "메아리치는 영혼 / 수호자의 보주 / 수호자의 보주",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0052", "R0052"],
+        communitySources: [zoeSource(1, 3, 747), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/teemo/#build-zoe-specialized" }],
+        tip: "티모를 소환할 때마다 수호자의 보주 두 개가 덱에 서사급 아이템을 붙입니다. 티모가 쓰러지면 메아리치는 영혼으로 늘어난 복사본을 다시 내세요.",
       },
     ],
     powers: [

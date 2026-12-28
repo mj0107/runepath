@@ -39,6 +39,10 @@
     {
       "condition": "",
       "tip": "Use the champion spell from The Grand General's Counterplan each round to keep fighting. Each time Aatrox survives damage, Sentinel's Plate and The Berserker's Buckle trigger together to stack stats and keywords."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Equip cheap allies on Round 1 to strike early, using Darkin play and transform strikes to pick off Poros before Round End."
     }
   ],
   "notes": [
@@ -90,5 +94,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.6"
 }

@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "복제할 때마다 타격하세요",
       intro:
@@ -45,6 +46,15 @@ export default edition(
         priority: "general",
         slots: ["R0058", "R0040", "R0040"],
         tip: "상대가 유닛을 전개한 뒤 르블랑을 내면 추적자의 검 두 개가 약한 적부터 타격해 레벨 업 조건을 단숨에 채웁니다. 별에게 선택받은 자로 공격력을 10 이상까지 키우면 압도와 재생, 도전자까지 붙어 2성 하루살이 르블랑 복제 공격만으로 전장을 쓸어 버립니다.",
+      },
+      {
+        title: "추적자의 검 / 추적자의 검 / 추적자의 검",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0040", "R0040", "R0040"],
+        communitySources: [zoeSource(1, 3, 376)],
+        tip: "적이 포로나 챔피언을 세운 뒤 르블랑을 내 추적자의 검 세 번 타격으로 레벨 업하고, 거울 환영으로 변신한 적을 연달아 끊으세요.",
       },
     ],
     powers: [

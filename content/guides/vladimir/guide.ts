@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "피해를 견딜 아군을 남기세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        zoeTip: "얼음 무덤이 열리기 전부터 포로의 공격을 버틸 수 있는 아군으로 방어해 강인함을 얻으세요. 블라디미르는 피해를 버틸 때마다 감시자의 판금으로 +3|+3을 얻습니다.",
         title: "감시자의 판금 / 주시자의 우상",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(4, 6, 880), zoePost(682887), zoePost(684320), { title: "YouTube", url: "https://www.youtube.com/watch?v=gAgMkH3Xb9Y" }],
         slots: ["R0159", "R0190", "R0109"],
         tip: "얼음 무덤으로 블라디미르가 안전하게 합류할 시간을 벌어 두세요. 주시자의 우상으로 아군에게 강인함을 붙이고 감시자의 판금으로 피해를 버티며 여러 아군을 함께 키울 수 있습니다.",
       },

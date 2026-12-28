@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "해오름 기절로 적 수비를 먼저 뚫으세요",
       intro:
@@ -52,9 +53,11 @@ export default edition(
       {
         title: "메아리치는 영혼 / 찾아낸 행운",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "4성 추천 / 10성 조이",
         stage: { star: 4, reason: "완성형 마공학 핵으로 매 라운드 아군을 지정하면 마나를 쓰지 않고 보호막을 줄 수 있습니다." },
-        priority: "adventure",
+        priority: "consensus",
+        additionalSources: [zoeSource(1, 6, 385), zoePost(682887)],
         slots: ["R0061", "R0062", "R0125"],
         tip: "해오름 기절로 시간을 벌면서 메아리치는 영혼으로 저렴해진 챔피언 주문과 완성형 마공학 핵의 마공학 핵 업그레이드로 아군을 키우세요. 찾아낸 행운으로 뽑는 0비용 서사급 카드까지 보태면 전장 전개 속도가 한층 빨라집니다.",
       },
@@ -65,6 +68,15 @@ export default edition(
         priority: "general",
         slots: ["R0133", "R0091", "R0062"],
         tip: "찾아낸 행운으로 뽑은 카드의 비용이 0이 되면 다음 라운드 첫 카드로 쓰세요. 해오름으로 적을 기절시킨 뒤 체력이 높은 아군부터 공격하세요.",
+      },
+      {
+        title: "스웨인의 까마귀 군대 / 장전된 화약 / 찾아낸 행운",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0104", "R0065", "R0062"],
+        communitySources: [zoeSource(2, 6, 379)],
+        tip: "최종전 시작에는 약탈이 안 켜지므로 해오름 기절과 초반 유닛으로 적 챔피언부터 줄인 뒤, 넥서스를 쳐 비용을 낮춘 레오나로 0비용 카드를 뽑으세요.",
       },
     ],
     powers: [

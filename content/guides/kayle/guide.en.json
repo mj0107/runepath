@@ -37,6 +37,14 @@
     {
       "condition": "SpellShield and Overwhelm",
       "tip": "Black Shield grants SpellShield to allies when you summon them. Cast buffs before attacking so Secret Technique doubles the stat gains. The Beast Within grants Overwhelm, sending excess damage through blockers to the enemy Nexus."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Use the seven extra rerolls to find support Fiora. With Kayle’s 6★ power, Fiora can kill Poros in succession and win even through Nexus immunity."
+    },
+    {
+      "condition": "6★ Kayle / 10★ Zoe adventure",
+      "tip": "Reroll for support Fiora. Use Starfire Spellblade’s extra mana to play her early. Double her stat buffs with Secret Technique so she can kill four Poros."
     }
   ],
   "notes": [
@@ -87,5 +95,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.2"
 }

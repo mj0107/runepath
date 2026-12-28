@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Survive the 1 damage from Cruel Experiments and take small trades. Stack the +2|+2 from your 3★ power with the +3|+3 and keywords from Sentinel's Plate. Chosen by the Stars adds Regeneration and Challenger as Tahm Kench grows."
+      "tip": "Survive the 1 damage from Cruel Experiments and take small trades. Stack the +2|+2 from your 3★ power with the +3|+3 and keywords from Sentinel's Plate. Chosen by the Stars adds Regeneration and Challenger as Tahm Kench grows.",
+      "zoeTip": "Survive damage to stack stats and keywords until Tahm Kench hits 10+ Power for Overwhelm and Challenger. Capture or pull Poros before Round End to stop transforms."
     },
     {
       "condition": "",
@@ -44,5 +45,5 @@
   "powersNote": "Too much Barrier can prevent allies from taking the damage needed for survival buffs. Instant kills also leave fewer enemies for Tahm Kench to Capture.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

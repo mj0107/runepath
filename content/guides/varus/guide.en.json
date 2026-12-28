@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "First apply a small buff with the spell mana from Hidden Tome, then keep casting the Redoubled Valor created by Hymn of Valor. Stacking Secret Technique with your 3★ copy effect skyrockets Varus's Power."
+      "tip": "First apply a small buff with the spell mana from Hidden Tome, then keep casting the Redoubled Valor created by Hymn of Valor. Stacking Secret Technique with your 3★ copy effect skyrockets Varus's Power.",
+      "zoeTip": "Play Varus first to refill spell mana, then chain buffs into Redoubled Valor for massive Power. Clear spawning Poros with your buffed allies before swinging through."
     },
     {
       "condition": "Monthly Challenge / Only the Strong",
       "tip": "Use the Redoubled Valor created by Hymn of Valor with spell mana refilled by Lost Chapter to boost Varus's Power. If he levels up on his first attack, Crownguard Inheritance triggers Rally so you can swing again to finish."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Reroll for Perfected Manaflow to play Varus early. Cast Redoubled Valor while he still has SpellShield and push through the Poros with Overwhelm once he levels up."
     }
   ],
   "notes": [
@@ -44,5 +49,5 @@
   "powersNote": "Before casting a single-target buff, check that Varus is your strongest ally so any extra copies go where you expect.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

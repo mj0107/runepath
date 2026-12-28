@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "주문 마나를 결집으로 바꾸세요",
       intro:
@@ -72,14 +73,19 @@ export default edition(
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 신비로운 유성 / 화학공학 복제기",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "10성 조이",
         priority: "consensus",
         slots: ["R0098", "R0046", "R0048"],
         communitySources: [
+          zoePost(682887),
+          zoePost(681236),
+          zoePost(677810),
+          zoeSource(4, 6, 424, 430),
           regional,
           { title: relicGuide.title, url: relicGuide.url + "#build-zoe-challenger" },
         ],
-        tip: "신비로운 유성이 매 라운드 주는 혜성 낙하로 까다로운 적이나 명소를 소멸시키세요. 마나 보석이 6개 이상이면 화학공학 복제기가 최후의 섬광을 한 번 더 사용합니다.",
+        tip: "혜성 낙하로 피해를 막는 명소나 적 챔피언을 소멸시키세요. 마나 보석이 6개 이상이면 최후의 섬광도 두 번 발동하니 넥서스가 무적에서 풀릴 때까지 아껴 두세요.",
       },
       {
         title: "럭스의 찬란히 빛나는 지휘봉 / 메아리치는 영혼 / 킨코우 전통",

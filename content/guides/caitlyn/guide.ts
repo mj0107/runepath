@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import { sources } from "@/content/sources";
 import powerGlossary from "@/content/glossary/powers.generated.json";
@@ -25,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "상대가 카드를 뽑기 전에 섬광탄 함정을 심으세요",
       intro:
@@ -54,11 +55,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "케이틀린을 내기 전에 주문 마나를 쓰세요. 숨겨진 고서로 채운 마나로 비장의 한 발을 써서 적 챔피언을 처치하고 섬광탄 함정으로 포로를 정리하세요.",
         title: "마법공학 소총 / 무해한 허수아비",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "비장의 한 발을 쓸 마나를 남기기 어렵다면 숨겨진 고서로 케이틀린을 낼 때 주문 마나를 채우세요." },
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [regional, zoePost(682887), zoePost(677810), zoeSource(2, 6, 134)],
         slots: ["R0107", "R0121", "R0113"],
         tip: "마법공학 소총으로 게임 시작부터 함정을 깔고 빗나간 함정도 다시 심어 낭비를 줄이세요. 숨겨진 고서로 주문 마나를 확보한 뒤 무해한 허수아비의 공포 선사로 적 덱을 깎아 함정 발동을 앞당기면 좋습니다.",
       },
@@ -79,6 +83,16 @@ export default edition(
         priority: "accessible",
         slots: ["R0020", "R0040", "R0007"],
         tip: "추적자의 검의 소환 타격으로 케이틀린을 내자마자 섬광탄 함정을 심으세요. 대장군의 대책이 매 라운드 주는 챔피언 주문과 수호 천사의 부활로 타격 횟수를 계속 늘릴 수 있습니다.",
+      },
+      {
+        title: "메아리치는 영혼 / 마법공학 소총 / 무해한 허수아비",
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0061", "R0107", "R0121"],
+        communitySources: [zoeSource(2, 4, 135), { title: "YouTube", url: "https://www.youtube.com/watch?v=NDI_O9uxy5A" }],
+        tip: "마법공학 소총으로 심은 섬광탄 함정이 포로를 맞히도록 적이 전장을 채운 뒤 카드를 뽑게 하세요. 비용 3 이상인 카드를 써서 적 덱을 15장 이하로 줄이면 아군이 +2|+2와 압도를 얻습니다.",
       },
     ],
     powers: [

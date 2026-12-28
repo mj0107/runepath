@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "야스오를 낸 뒤 기절을 이어 가세요",
       intro:
@@ -71,6 +72,26 @@ export default edition(
         priority: "general",
         slots: ["R0136", "R0103", "R0061"],
         tip: "야스오의 바람검으로 시작 마나를 늘려 야스오를 일찍 내세요. 메아리치는 영혼으로 강철 폭풍의 비용을 줄여 매 라운드 적을 기절시키세요.",
+      },
+      {
+        title: "폭풍의 검 / 공허 태생 껍질 / 만년서리",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "consensus",
+        slots: ["R0031", "R0049", "R0018"],
+        communitySources: [zoeSource(3, 3, 943), zoePost(680509)],
+        tip: "만년서리 기절로 레벨 업을 당겨 폭풍의 검 전체 기절과 야스오 타격을 한 번에 터뜨리세요. 쓰러진 추종자에게서만 키워드를 흡수하므로 기절한 포로부터 잘라 두는 게 좋습니다.",
+      },
+      {
+        title: "폭풍의 검 / 공허 태생 껍질 / 이글거리는 광휘",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0031", "R0049", "R0123"],
+        communitySources: [{ title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/yasuo/#build-zoe-adventure-specialist" }],
+        tip: "야스오가 레벨 업할 때 폭풍의 검이 적 전체를 기절시키니 포로가 전장에 모일 때를 노리세요. 포로가 변신하기 전에 처치하면 공허 태생 껍질로 키워드를 얻습니다.",
       },
     ],
     powers: [

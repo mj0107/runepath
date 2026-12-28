@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "",
-      "tip": "With Kindred's Mark, you can finish off the weakest enemy left at 1 Health with Whirling Blade's 1 AoE damage. Trigger your marks and 3★ Nexus damage at once, then keep drawing Kindred and their champion spell with Echoing Spirit."
+      "tip": "With Kindred's Mark, you can finish off the weakest enemy left at 1 Health with Whirling Blade's 1 AoE damage. Trigger your marks and 3★ Nexus damage at once, then keep drawing Kindred and their champion spell with Echoing Spirit.",
+      "zoeTip": "Drop the weakest enemy to 1 Health with Mark of the Kindred for Whirling Blade to finish, then cycle cheap champion spells on Poros and champions."
     },
     {
       "condition": "",
@@ -40,6 +41,10 @@
           "note": "Uses summon effects"
         }
       ]
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Summon Kindred after the Poros arrive to set the weakest enemy to 1 Health and strike twice with the two Stalker's Blades. The summon effects trigger again on revival from Deathless."
     }
   ],
   "notes": [
@@ -90,5 +95,5 @@
       "Otherworldly Armaments\nGrant targeted allies a Rare item."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

@@ -49,7 +49,7 @@
     },
     {
       "condition": "10★ Zoe / 3+ starting mana",
-      "tip": "Big Guns increases spell and Skill damage so you can get through Tough on the enemy Nexus. With 3 starting mana, use the discount from Packed Powder to play Swain on round one and refill your spell mana."
+      "tip": "In regular fights, Raven Army triggers Plunder for a 3-mana Swain. In the final fight, both champions protect the Nexus. Use spells boosted by Big Guns to remove a champion first."
     },
     {
       "condition": "10★ Zoe / Spell damage",
@@ -113,5 +113,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.3.1"
+  "sourceVersion": "1.3.3"
 }

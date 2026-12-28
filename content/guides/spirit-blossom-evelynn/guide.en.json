@@ -32,6 +32,14 @@
     {
       "condition": "",
       "tip": "Double your spell stat buffs with Secret Technique to power up stolen allies. Use Echoing Spirit to cast champion spells often and break through with The Beast Within's Overwhelm, discounting your next Beckoning Gaze along the way."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Draft a 1-cost unit that creates a Fleeting copy of itself on play. Wild Inspiration makes each copy free. Replay it to stack Augment, then attack with Overwhelm without challenging."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Use Beckoning Gaze to steal an enemy weakened by Siphoned Sorrow. Attack with healthy allies to push through Poro blockers with Formidable and Overwhelm."
     }
   ],
   "notes": [
@@ -108,5 +116,5 @@
       "Other Spirit Blossom champions have a 20% chance to create a 3-cost Beckoning Gaze at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "출전 명령을 쓸 시점을 고르세요",
       intro:
@@ -47,7 +48,10 @@ export default edition(
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "소환한 아군의 능력치가 한 라운드 동안 두 배가 됩니다. 차원문 친구들로 부른 아군도 강해지고 출전 명령을 쓰면 결집합니다." },
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoePost(682887), zoePost(677810), zoeSource(1, 6, 776), regional],
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "공격 토큰이 있을 때 출전 명령으로 트린다미어 소환을 노리세요. 정찰 공격을 먼저 하고 차원문 친구들로 받은 유닛을 낸 뒤 다시 공격하세요.",
         slots: ["R0061", "R0066", "R0050"],
         tip: "차원문 친구들로 대형 아군을 보태며 전장을 지키세요. 돌풍의 정찰이 붙은 트린다미어로 공격하면서 3성 출전 명령으로 덱의 유닛을 바로 소환할 수 있습니다.",
       },
@@ -58,6 +62,16 @@ export default edition(
         priority: "accessible",
         slots: ["R0048", "R0028", "R0037"],
         tip: "카멜레온의 목걸이로 덱의 트린다미어 비중을 높여 두세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 용맹의 찬가가 만든 배가된 용기를 두 번 써서 공격력을 크게 키울 수 있습니다.",
+      },
+      {
+        title: "별벼림 건틀릿 / 메아리치는 영혼 / 화학공학 복제기",
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0082", "R0061", "R0048"],
+        communitySources: [zoeSource(3, 6, 774), { title: "YouTube", url: "https://www.youtube.com/watch?v=Ub8L61cHXGs" }],
+        tip: "3성부터는 라운드 시작에 출전 명령을 받습니다. 포로를 막을 아군이 충분하다면 손에 남겨 다음 라운드에 비용을 2 줄이세요. 마나 보석 6개부터는 화학공학 복제기로 출전 명령을 두 번 쓸 수 있습니다.",
       },
     ],
     powers: [

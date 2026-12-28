@@ -27,7 +27,12 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Keep Veigar on the board longer with Frozen Tomb and Guardian Angel to steadily scale Darkness damage. Once you reach 6 mana gems, Chemtech Duplicator lets you fire Darkness twice to finish the enemy Nexus quickly."
+      "tip": "Keep Veigar on the board longer with Frozen Tomb and Guardian Angel to steadily scale Darkness damage. Once you reach 6 mana gems, Chemtech Duplicator lets you fire Darkness twice to finish the enemy Nexus quickly.",
+      "zoeTip": "Keep Veigar on board with Frozen Tomb and Guardian Angel to scale Darkness, then double-cast at 6 mana gems. Fire Burst Darkness at Poros and champions first."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Leave a slot open for Veigar to emerge from Frozen Tomb. Let allies handle the enemy that Mark of the Kindred leaves at 1 Health. Save Darkness for a tougher Poro."
     }
   ],
   "notes": [
@@ -79,5 +84,5 @@
       "Unstable Replicator\nAll of your spells and Skills deal 1 extra damage."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

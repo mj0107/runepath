@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "바이를 손에 두고 싼 카드부터 쓰세요",
       intro:
@@ -53,10 +54,12 @@ export default edition(
       {
         title: "이글거리는 광휘 / 바위의 위력",
         adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
         condition: "10성 조이 모험",
         priority: "adventure",
+        additionalSources: [zoeSource(1, 3, 842), { title: "YouTube", url: "https://www.youtube.com/watch?v=St_ILUD4Iy0" }],
         slots: ["R0123", "R0091", "R0082"],
-        tip: "이글거리는 광휘의 저비용 주문으로 손패를 돌리고 바위의 위력으로 체력이 오른 아군을 앞세우세요. 별벼림 건틀릿의 시작 마나까지 받으면 바이를 일찍 소환해 도전자로 까다로운 적을 정리하기 쉽습니다.",
+        tip: "이글거리는 광휘가 강화한 주문을 먼저 써서 손패를 보충하세요. 바위의 위력으로 위엄을 얻은 바이는 체력으로 타격하니 도전할 적을 고를 때 체력을 확인하세요.",
       },
       {
         title: "별벼림 건틀릿 / 빛나는 구 / 바위의 위력",
@@ -65,6 +68,25 @@ export default edition(
         priority: "general",
         slots: ["R0082", "R0026", "R0091"],
         tip: "빛나는 구와 바위의 위력으로 바이의 체력을 높이면 별벼림 건틀릿의 거대 조건을 채울 수 있습니다. 체력이 높을 때 도전자로 약한 적부터 끌어내세요.",
+      },
+      {
+        title: "정지 명령 / 심판의 저울 / 화염주문검",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0108", "R0127", "R0124"],
+        communitySources: [zoeSource(2, 5, 844)],
+        tip: "화염주문검은 바이에게 시작 마나를 주지 않지만 전투에서 이길 때마다 공격력을 1 올려 줍니다. 공격력이 10 이상일 때 바이를 내면 최약인 적을 타격하고 최강인 적에게 자유 공격을 걸 수 있습니다.",
+      },
+      {
+        title: "정지 명령 / 죽음의 항거 / 심판의 저울",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0108", "R0059", "R0127"],
+        communitySources: [zoePost(682887)],
+        tip: "손에서 바이의 공격력을 10까지 키운 뒤 내세요. 심판의 저울로 최약인 적을 타격하고 정지 명령으로 최강인 적을 자유 공격하는 동안에는 피해를 받지 않습니다.",
       },
     ],
     powers: [

@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import { sources } from "@/content/sources";
 import powerGlossary from "@/content/glossary/powers.generated.json";
@@ -29,7 +30,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "공격력이 0인 적은 잡지 말고 남겨 두세요",
       intro:
@@ -58,13 +59,16 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "동상으로 애쉬의 공격력을 키우며 교전으로 적 챔피언을 먼저 정리한 뒤, 넥서스 피해가 들어갈 때 애쉬를 내서 끝내세요.",
         title: "관리자의 관문 부수기 / 관리자의 관문 부수기",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "동상으로 깎은 공격력을 손에 든 아군에게 나눠 줍니다. 애쉬의 공격력이 오를수록 관리자의 관문 부수기 세 개로 주는 피해도 커집니다." },
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(3, 6, 84), zoePost(682887), zoePost(681174), zoePost(677810), regional],
         slots: ["R0038", "R0038", "R0038"],
-        tip: "6성 아바로사의 선물로 손에 든 애쉬의 공격력을 충분히 키운 뒤 소환하세요. 소환하자마자 관리자의 관문 부수기 세 개가 연달아 발동해 적 넥서스를 세 번 타격합니다.",
+        tip: "6성 아바로사의 선물로 손에 든 애쉬의 공격력을 충분히 키운 뒤 손에서 사용하세요. 그러면 관리자의 관문 부수기 세 개가 연달아 발동해 적 넥서스를 세 번 타격합니다.",
       },
       {
         title: "메아리치는 영혼 / 대장군의 대책",

@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Chain discounted champion spells every round with Echoing Spirit and The Grand General's Counterplan. When copying spells twice at 3★ or with Chemtech Duplicator, leave hand space open first so you don't burn cards on draws."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Reroll for spell powers, double cheap champion spells at 6 mana gems, and aim the duplicated damage at Poros and champions before swinging."
     }
   ],
   "notes": [
@@ -46,5 +50,5 @@
   "powersNote": "At 3★, copying your fourth spell alongside Echoing Spirit can fill your hand quickly. Make room before chaining draw spells so you don't lose key cards.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

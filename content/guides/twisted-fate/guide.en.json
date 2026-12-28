@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Cycle low-cost spells with Searing Brilliance and Echoing Spirit. Combining the Wild Cards from Deck of Destiny with your 3★ power lets you rack up draws quickly while protecting the board.",
-      "reason": "Since the Destiny cards are strengthened, it's better to use Wild Cards more often with Deck of Destiny."
+      "reason": "Since the Destiny cards are strengthened, it's better to use Wild Cards more often with Deck of Destiny.",
+      "zoeTip": "Cycle discounted draw spells first to dig for 1-cost Wild Cards. Wipe enemy Poros with Red Card before Round End and lock remaining champions with Gold Card."
     },
     {
       "condition": "Before 5★",
@@ -84,5 +85,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

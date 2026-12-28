@@ -28,6 +28,10 @@
     {
       "condition": "",
       "tip": "Play LeBlanc after your opponent deploys units so two Stalker's Blades strike weak enemies and immediately level her up. Once Chosen by the Stars pushes her to 10+ Power, she gains Overwhelm, Regeneration, and Challenger—letting your 2★ Ephemeral LeBlanc copies wipe the board on attack."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Wait until the foe plays Poros or champions before dropping LeBlanc for triple summon strikes, then use Mirror Image to sweep transformed threats."
     }
   ],
   "notes": [
@@ -41,5 +45,5 @@
   "powersNote": "An Ephemeral LeBlanc can't enter a full board. Leave one or two slots open before attacking, especially with Trifarian Might or Stabilize.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

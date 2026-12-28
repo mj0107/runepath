@@ -239,6 +239,10 @@
     "name": "Aurelion Sol",
     "effect": "Play: Invoke a Celestial card that costs 7 or more. Round Start: Create a random Celestial card in hand."
   },
+  "03MT015": {
+    "name": "Behold the Infinite",
+    "effect": "Invoke."
+  },
   "03MT086": {
     "name": "Spacey Sketcher",
     "effect": "Play: Discard 1 to Invoke a Celestial card that costs 3 or less."
@@ -250,10 +254,6 @@
   "03MT092": {
     "name": "Mountain Goat",
     "effect": "Strike: Create a Gem in hand."
-  },
-  "03MT015": {
-    "name": "Behold the Infinite",
-    "effect": "Invoke."
   },
   "04SH109": {
     "name": "Quicksand",
@@ -494,6 +494,10 @@
   "98SH001": {
     "name": "Lurking Nightmare",
     "effect": "Last Breath: Plant a Forgotten Terror in the enemy deck as a Nightmare."
+  },
+  "03MT009": {
+    "name": "Zoe",
+    "effect": "Nexus Strike: Create a Supercool Starchart in hand or, if you have one, reduce its cost by 1."
   },
   "01NX043": {
     "name": "Blade's Edge",
@@ -863,6 +867,10 @@
     "name": "Kindred",
     "effect": "Each round, the first time you slay a unit, I mark the weakest enemy. Round End: Kill units with my mark."
   },
+  "04SI004": {
+    "name": "The Wings and The Wave",
+    "effect": "Play: Play me as First Wave or Last Wind."
+  },
   "04SI004T2": {
     "name": "First Wave",
     "effect": "When I'm summoned, summon a Prey."
@@ -870,10 +878,6 @@
   "04SI004T1": {
     "name": "Last Wind",
     "effect": "To play me, kill an ally."
-  },
-  "04SI004": {
-    "name": "The Wings and The Wave",
-    "effect": "Play: Play me as First Wave or Last Wind."
   },
   "04SI003": {
     "name": "Fading Icon",
@@ -1627,10 +1631,6 @@
     "name": "Arachnoid Sentry",
     "effect": "Play: Stun an enemy."
   },
-  "03MT009": {
-    "name": "Zoe",
-    "effect": "Nexus Strike: Create a Supercool Starchart in hand or, if you have one, reduce its cost by 1."
-  },
   "09BC001": {
     "name": "Vex",
     "effect": "Attack: Grant the Strongest enemy Gloom."
@@ -1975,13 +1975,13 @@
     "name": "Ruinous Acolyte",
     "effect": "Play: Destroy an allied landmark to grant allied Ruinous Acolytes everywhere +1|+1."
   },
-  "05SH002": {
-    "name": "Waste Walker",
-    "effect": "When you destroy an allied landmark, grant me +1|+1."
-  },
   "98SH005": {
     "name": "Magus Codex",
     "effect": "Destroy a landmark to Manifest a Rite. It costs 0, is Fleeting and accelerated to Burst."
+  },
+  "05SH002": {
+    "name": "Waste Walker",
+    "effect": "When you destroy an allied landmark, grant me +1|+1."
   },
   "01IO002": {
     "name": "Will of Ionia",

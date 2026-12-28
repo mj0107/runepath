@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -25,7 +26,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.7", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "그웬을 두 번째에 놓으세요",
       intro:
@@ -68,6 +69,25 @@ export default edition(
         priority: "accessible",
         slots: ["R0040", "R0017", "R0001"],
         tip: "추적자의 검의 소환 타격으로 그웬의 레벨 업을 앞당기세요. 이어서 크라운가드 유산의 결집과 루덴의 폭풍이 더해져 같은 라운드에 한 번 더 흡수 공격을 넣을 수 있습니다.",
+      },
+      {
+        title: "그림자의 사도 / 찾아낸 행운 / 타락한 별 조각",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0060", "R0062", "R0045"],
+        communitySources: [zoeSource(2, 6, 250)],
+        tip: "신성 아군을 먼저 내서 그웬의 비용을 줄이세요. 그웬을 두 번째 공격자로 놓고 오른쪽에 능력치가 높은 추종자를 두면 타락한 별 조각으로 그 추종자의 능력치와 키워드를 얻습니다.",
+      },
+      {
+        title: "그림자의 사도 / 칠흑의 방패 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0060", "R0114", "R0049"],
+        communitySources: [zoePost(681152), zoeSource(1, 6, 245)],
+        tip: "체력이 낮은 아군이 여럿일 때 그웬을 싸게 내세요. 포로가 챔피언으로 변하기 전에 처치해 키워드를 얻고 그웬을 두 번째 공격자로 놓아 신성 효과를 받으세요.",
       },
     ],
     powers: [

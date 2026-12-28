@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "쓰레쉬가 볼 수 있게 교환하세요",
       intro:
@@ -55,6 +56,25 @@ export default edition(
         priority: "general",
         slots: ["R0139", "R0060", "R0064"],
         tip: "값싼 아군을 먼저 깔아 두면 그림자의 사도로 쓰레쉬를 일찍 내면서 동시에 아군 사망 횟수도 채울 수 있습니다. 수호자의 서약으로 덱에 능력치가 두 배인 2레벨 챔피언을 채워 영혼 랜턴으로 계속 불러내세요.",
+      },
+      {
+        title: "영혼 랜턴 / 정지 명령 / 공포분쇄 도끼",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0139", "R0108", "R0097"],
+        communitySources: [zoeSource(2, 6, 767)],
+        tip: "쓰레쉬를 낼 때 공격력이 10 이상이면 최강인 적에게 자유 공격을 합니다. 영혼 랜턴으로 불러올 지원 챔피언은 쓰레쉬보다 공격력이 낮아야 합니다.",
+      },
+      {
+        title: "살아있는 무기 / 영혼 랜턴 / 수호자의 보주",
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0112", "R0139", "R0052"],
+        communitySources: [zoePost(682887), zoePost(681152)],
+        tip: "단련으로 쓰레쉬의 공격력을 지원 챔피언보다 높이세요. 덱에 그 챔피언이 남아 있으면 공격할 때 영혼 랜턴으로 하루살이 복사본을 불러낼 수 있습니다.",
       },
     ],
     powers: [

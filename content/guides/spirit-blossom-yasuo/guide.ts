@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "폭풍 전달자가 된 카드를 확인하세요",
       intro:
@@ -54,10 +55,34 @@ export default edition(
       {
         title: "완성형 마공학 핵 / 주문술사의 교향곡",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 모험",
         priority: "adventure",
+        rune: { id: "P0224" },
+        additionalSources: [zoeSource(2, 4, 706)],
         slots: ["R0125", "R0086", "R0066"],
         tip: "완성형 마공학 핵과 주문술사의 교향곡이 만들어 주는 0비용 주문으로 폭풍 결집을 연달아 발동하세요. 영혼의 꽃 야스오를 일찍 낸 뒤에는 차원문 친구들로 뽑은 대형 아군을 앞세워 전장을 굳힐 수 있습니다.",
+      },
+      {
+        title: "완성형 마공학 핵 / 야스오의 바람검 / 운명의 덱",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        rune: { id: "P0803" },
+        slots: ["R0125", "R0103", "R0134"],
+        communitySources: [zoeSource(3, 5, 699)],
+        tip: "폭풍 결집으로 비용을 줄인 야스오를 내면 바람에 실린 유적으로 +3|+3을 얻습니다. 만능 카드로 레드 카드를 골라 포로를 정리하세요. 레벨 업한 야스오는 공격할 때 최강인 적을 소멸시킵니다.",
+      },
+      {
+        title: "완성형 마공학 핵 / 야스오의 바람검 / 별벼림 건틀릿",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "7성 영혼의 꽃 야스오 / 10성 조이 모험",
+        priority: "consensus",
+        rune: { id: "P0803" },
+        slots: ["R0125", "R0103", "R0082"],
+        communitySources: [zoePost(680516), zoePost(682887), zoePost(681146)],
+        tip: "게임 시작 전에 야스오를 거대로 만들어 별벼림 건틀릿의 추가 마나를 받으세요. 폭풍 전달자가 된 마공학 핵 업그레이드를 쓰고 비용이 줄어든 야스오를 내면 바람에 실린 유적으로 +3|+3을 얻습니다.",
       },
     ],
     powers: [

@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "두 번째 주문 강화를 공격에 맞추세요",
       intro:
@@ -55,6 +56,15 @@ export default edition(
         priority: "general",
         slots: ["R0082", "R0002", "R0125"],
         tip: "별벼림 건틀릿의 시작 마나와 완성형 마공학 핵의 업그레이드 주문으로 초반부터 주문 횟수를 빠르게 쌓으세요. 리 신이 공격하는 라운드에는 트롤 왕의 둔기의 압도를 살릴 수 있도록 주문 두 장 분량의 마나를 꼭 남겨 두세요.",
+      },
+      {
+        title: "숨겨진 고서 / 내면의 야수 / 비밀 기술",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0113", "R0080", "R0085"],
+        communitySources: [zoeSource(1, 3, 378)],
+        tip: "리 신 소환으로 주문 마나를 채운 뒤 한 라운드에 주문 둘을 써 공격력을 크게 키우고, 도전자로 변신 챔피언부터 끌어와 압도로 뚫으세요.",
       },
     ],
     powers: [

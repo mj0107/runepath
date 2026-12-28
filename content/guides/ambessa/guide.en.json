@@ -28,7 +28,8 @@
     {
       "condition": "Recommended at 6★",
       "tip": "Swain's Raven Army deals damage to the enemy Nexus at the start of the game, immediately meeting the Plunder condition for Packed Powder. Play discounted Ambessa early and start stacking buffs for same-named allies from the first attack.",
-      "reason": "At 10+ total attacking Power, 6★ Out of my way! kills the strongest backrow enemy. Use Packed Powder to play Ambessa early and add to the attack."
+      "reason": "At 10+ total attacking Power, 6★ Out of my way! kills the strongest backrow enemy. Use Packed Powder to play Ambessa early and add to the attack.",
+      "zoeTip": "Raven Army cannot trigger Plunder at the start of the final fight. Save enough mana to pay full price for Ambessa and follow up with the free card from Found Fortune."
     },
     {
       "condition": "10★ Zoe",
@@ -88,5 +89,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.3"
 }

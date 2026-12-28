@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "공격 전에 장비를 나눠 주세요",
       intro:
@@ -87,6 +88,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0001", "R0023", "R0025"],
         tip: "로렌트가 무기 보관인의 도전자로 단단한 적 방어 유닛을 옆으로 끌어내세요. 트롤 왕의 왕관의 전체 압도와 크라운가드 유산의 결집을 묶어 남은 아군들의 피해를 적 넥서스에 꽂으면 됩니다.",
+      },
+      {
+        title: "별에게 선택받은 자 / 완성형 마공학 핵 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0058", "R0125", "R0049"],
+        communitySources: [zoeSource(1, 3, 296)],
+        tip: "매 라운드 마공학 핵 업그레이드로 잭스 공격력을 10까지 키우면서 공격하고, 교전에서 쓰러진 포로의 키워드를 흡수해 돌파하세요.",
       },
     ],
   },

@@ -28,6 +28,14 @@
     {
       "condition": "",
       "tip": "Roll for area-of-effect damage with Loaded Dice's Rerolls and stall until Vex returns from Frozen Tomb. With the extra 1 damage from Big Guns, a single spell spreads Gloom across wide enemy boards."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Save Wild Cards from Deck of Destiny until the enemy bench fills with Poros. Pick Red Card to apply Gloom to all enemy units using the extra damage from Big Guns."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Reroll for spells that damage multiple enemies. At six mana gems, Chemtech Duplicator copies the spell so you can apply Gloom twice across the Poro board."
     }
   ],
   "notes": [
@@ -81,5 +89,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.6"
 }

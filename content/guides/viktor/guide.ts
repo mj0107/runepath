@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "생성된 카드는 증강 아군 뒤에 쓰세요",
       intro:
@@ -43,10 +44,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "마공학 핵 업그레이드와 챔피언 주문으로 증강 아군을 키운 뒤 배가된 용기로 공격력을 두 배 올리세요. 키워드가 쌓인 아군으로 라운드 종료 전에 포로부터 정리하고 밀어붙이세요.",
         title: "메아리치는 영혼 / 완성형 마공학 핵",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "생성한 주문과 유닛을 한 번 더 사용합니다. 완성형 마공학 핵의 업그레이드뿐 아니라 메아리치는 영혼으로 만든 빅토르도 한 번 더 사용합니다." },
         priority: "general",
+        additionalSources: [zoeSource(3, 6, 867), zoePost(682887)],
         slots: ["R0061", "R0125", "R0037"],
         tip: "메아리치는 영혼과 완성형 마공학 핵으로 생성 카드를 쏟아내 증강 능력치를 빠르게 키우세요. 공격력이 충분히 쌓이면 용맹의 찬가가 만든 배가된 용기로 두 배로 올려 마무리할 수 있습니다.",
       },

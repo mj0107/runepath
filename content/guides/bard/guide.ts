@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -29,7 +30,7 @@ const pickPower = (
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "손에서 강화한 유닛을 내세요",
       intro:
@@ -58,11 +59,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "빛나는 구의 날카로운 시야로 포착 불가 포로를 막아 내고, 메아리치는 영혼의 바드와 고대의 종으로 키운 아군으로 포로를 정리하세요.",
         title: "별벼림 건틀릿 / 빛나는 구 / 메아리치는 영혼",
         condition: "시작 마나 강화",
         priority: "consensus",
         slots: ["R0082", "R0026", "R0061"],
         communitySources: [
+          zoeSource(1, 3, 128),
           regional,
           { title: relicGuide.title, url: relicGuide.url + "#build-titanic-tempo" },
         ],

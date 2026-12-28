@@ -1,3 +1,4 @@
+import { zoePost } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-25" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "처치할 수 있는 적부터 타격하세요",
       intro:
@@ -46,6 +47,10 @@ export default edition(
         title: "다르킨의 검 / 별벼림 건틀릿",
         condition: "유물 슬롯 3개",
         priority: "general",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        additionalSources: [zoePost(681154)],
+        zoeTip: "3성 클리어 사례입니다. 포로가 둘 이상일 때 케인을 손에서 내세요. 다르킨의 검은 사용 시, 추적자의 검은 소환 시 최약인 적을 타격해 레벨 업에 필요한 두 번의 타격을 채울 수 있습니다.",
         slots: ["R0147", "R0082", "R0040"],
         tip: "별벼림 건틀릿의 시작 마나로 케인을 일찍 소환하세요. 다르킨의 검과 추적자의 검의 소환 타격에 첫 공격까지 이어지면 바로 두 번 타격을 채워 빠르게 변신할 수 있습니다.",
       },

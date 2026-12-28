@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "Extra starting mana",
-      "tip": "Luminous Orb brings Bard to 8 Health, activating the extra starting mana from Starforged Gauntlets. Echoing Spirit adds 7 copies of Bard to your deck so his Origin plants more Chimes each round. Play him early and attack for more Chimes."
+      "tip": "Luminous Orb brings Bard to 8 Health, activating the extra starting mana from Starforged Gauntlets. Echoing Spirit adds 7 copies of Bard to your deck so his Origin plants more Chimes each round. Play him early and attack for more Chimes.",
+      "zoeTip": "Use Sharpsight to block Elusive Poros while Echoing Spirit keeps Chimes chaining to outscale and clear Zoe's board before Round End."
     },
     {
       "condition": "",
@@ -50,5 +51,5 @@
   "powersNote": "Keep an ally in hand for Chimes to buff. Avoid discard-heavy builds and resist playing every unit early.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.1"
 }

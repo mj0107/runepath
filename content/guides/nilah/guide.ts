@@ -1,3 +1,4 @@
+import { zoePost } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "일회용부터 사용하세요",
       intro:
@@ -57,6 +58,10 @@ export default edition(
         title: "별에게 선택받은 자 / 감시자의 판금",
         condition: "유물 슬롯 3개",
         priority: "general",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        additionalSources: [zoePost(682082), zoePost(682055), zoePost(682046)],
+        zoeTip: "3성 클리어 사례입니다. 보호막이 사라진 뒤 닐라가 버틸 수 있을 때 단검을 닐라에게 쓰세요. 감시자의 판금으로 +3|+3을 얻고 공격력이 10에 이르면 도전자로 적 챔피언을 끌어올 수 있습니다.",
         slots: ["R0058", "R0159", "R0061"],
         tip: "메아리치는 영혼으로 저렴해진 챔피언 주문과 일회용 카드를 연달아 사용하세요. 별에게 선택받은 자의 운명과 증강에 감시자의 판금의 생존 강화까지 더해져 닐라의 능력치가 빠르게 올라갑니다.",
       },

@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Spread Spirit and Impact across several allies before attacking. When you attack, Fear-Cleaving Axe triggers Boost and powers up your entire board at once."
+      "tip": "Spread Spirit and Impact across several allies before attacking. When you attack, Fear-Cleaving Axe triggers Boost and powers up your entire board at once.",
+      "zoeTip": "Develop your Baton follower alongside Found Fortune's 0-cost draw, line up Support chains, and attack to Boost through Poros."
     },
     {
       "condition": "2★ or higher",
       "tip": "Cast Prismatic Barrier on Luminosprite before attacking, then place Lux immediately to its right. When Luminosprite Supports Lux on attack, it keeps its positive keywords and Lux also gains them, including Barrier, for the rest of the round. If both units gain Barrier, you refill 2 mana in total."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Lux, then use the card drawn by Found Fortune for free. Place the ally you want to support on the right and attack. When Lux levels up, Rally lets you attack again."
     }
   ],
   "notes": [
@@ -81,5 +86,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

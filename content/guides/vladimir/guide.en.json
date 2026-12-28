@@ -27,7 +27,8 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Give Vladimir time to come online safely with Frozen Tomb. Watcher's Idol gives allies Tough while Sentinel's Plate scales him whenever he survives damage."
+      "tip": "Give Vladimir time to come online safely with Frozen Tomb. Watcher's Idol gives allies Tough while Sentinel's Plate scales him whenever he survives damage.",
+      "zoeTip": "Before Frozen Tomb opens, block small Poros with allies that can survive the hit to gain Tough. Each time Vladimir survives damage, Sentinel’s Plate grants him +3|+3."
     },
     {
       "condition": "",
@@ -92,5 +93,5 @@
       "Crimson Disciple / Bloodletter's Veil \n Iron Legionary / Wicked Harvest"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

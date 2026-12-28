@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import { sources } from "@/content/sources";
 import powerGlossary from "@/content/glossary/powers.generated.json";
@@ -29,7 +30,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "저비용 카드로 어스름을 여세요",
       intro:
@@ -78,6 +79,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0089", "R0003", "R0003"],
         tip: "다른 카드를 먼저 써서 어스름 조건을 채운 다음 다이애나를 내세요. 도전자로 체력이 낮은 적을 끌어내면 압도로 더 큰 피해를 줄 수 있습니다.",
+      },
+      {
+        title: "별에게 선택받은 자 / 메아리치는 영혼 / 이글거리는 광휘",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0058", "R0061", "R0123"],
+        communitySources: [zoeSource(1, 3, 154)],
+        tip: "비용이 줄어든 주문부터 써서 어스름을 준비하고 다이애나를 내세요. 도전자로 포로를 끌어오면 선제공격으로 반격을 받기 전에 처치할 수 있습니다.",
       },
     ],
     powers: [

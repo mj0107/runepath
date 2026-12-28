@@ -31,7 +31,12 @@
     },
     {
       "condition": "",
-      "tip": "Use Starforged Gauntlets' starting mana to build Sigils of the Storm quickly and summon Volibear early. As soon as he drops, remove the strongest enemy with Cease and Desist's free attack and follow up with big units from Portal Pals."
+      "tip": "Use Starforged Gauntlets' starting mana to build Sigils of the Storm quickly and summon Volibear early. As soon as he drops, remove the strongest enemy with Cease and Desist's free attack and follow up with big units from Portal Pals.",
+      "zoeTip": "Kill Poros to stack Sigils of the Storm. Play Volibear from hand at 10 or more Power to challenge the strongest enemy with Cease and Desist, then play the units from Portal Pals."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Kill Poros for Sigils of the Storm to play Volibear early. The two discounted units from Portal Pals can reinforce your defenses in the same round."
     }
   ],
   "notes": [
@@ -80,5 +85,5 @@
       "Epic powers +5%"
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

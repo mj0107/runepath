@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "태세 전환을 쓸 대상을 먼저 정하세요",
       intro:
@@ -46,8 +47,15 @@ export default edition(
         title: "비밀 기술 / 숨겨진 고서 / 칠흑의 방패",
         condition: "태세 전환 강화",
         priority: "consensus",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "우디르를 내기 전에 주문 마나를 먼저 쓰세요. 숨겨진 고서로 다시 채운 마나로 태세 전환을 쓰면 비밀 기술로 능력치가 두 배만큼 오릅니다.",
         slots: ["R0085", "R0113", "R0114"],
         communitySources: [
+          zoePost(682887),
+          zoeSource(1,
+          6,
+          800),
           regional,
           { title: relicGuide.title, url: relicGuide.url + "#build-consistent-stance-mastery" },
         ],
@@ -66,6 +74,16 @@ export default edition(
         priority: "general",
         slots: ["R0082", "R0026", "R0085"],
         tip: "빛나는 구로 체력을 보강해 별벼림 건틀릿의 시작 마나 효과를 챙기고 튼튼한 아군을 먼저 전개하세요. 그 아군에게 비밀 기술로 두 배 강화되는 태세 전환을 몰아주면 전장을 쉽게 장악할 수 있습니다.",
+      },
+      {
+        title: "그림자의 사도 / 비밀 기술 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0060", "R0085", "R0049"],
+        communitySources: [zoeSource(2, 5, 798), { title: "YouTube", url: "https://www.youtube.com/watch?v=8oxSbiiteew" }],
+        tip: "아군을 먼저 내서 우디르 비용을 낮추세요. 태세 전환으로 능력치를 올리면 비밀 기술로 두 배가 됩니다. 포로는 챔피언으로 변하기 전에 처치해야 키워드를 얻습니다.",
       },
     ],
     powers: [

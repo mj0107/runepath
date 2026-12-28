@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/nidalee.json";
 import relicGuide from "@/content/sources/runeterra-relics/nidalee.json";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.1", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "매복 비용까지 남겨 두세요",
       intro:
@@ -56,6 +57,25 @@ export default edition(
         additionalSources: [regional],
         slots: ["R0031", "R0015", "R0001"],
         tip: "사라진 양피지로 변신 마나를 넉넉히 확보하고 공격 토큰을 먼저 쓴 뒤 레벨 업하세요. 적 전체가 폭풍의 검으로 기절한 상태에서 크라운가드 유산의 결집까지 바로 이어져 일방적으로 마무리할 수 있습니다.",
+      },
+      {
+        title: "폭풍의 검 / 크라운가드 유산 / Z-드라이브 시제품",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0031", "R0001", "R0008"],
+        communitySources: [zoeSource(1, 3, 530)],
+        tip: "첫 공격으로 공격 토큰을 쓴 뒤 니달리를 레벨 업하세요. 폭풍의 검으로 포로가 모두 기절하면 크라운가드 유산의 결집으로 한 번 더 공격하세요.",
+      },
+      {
+        title: "숨겨진 고서 / 칠흑의 방패 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0113", "R0114", "R0049"],
+        communitySources: [zoePost(681148)],
+        tip: "니달리가 레벨 업할 때 숨겨진 고서로 주문 마나가 차니 그 전에 매복 주문을 쓰세요. 니달리가 전장에 있을 때 포로가 변신하기 전에 처치해 키워드를 얻으세요.",
       },
     ],
     powers: [

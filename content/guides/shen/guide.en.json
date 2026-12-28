@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "Protect your core allies from removal with Black Shield's SpellShield. Then push through to the enemy Nexus with The Beast Within's Overwhelm, backed by your 3★ buffs and Stacked Deck."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Spend spell mana before playing Shen to refill it with Hidden Tome. Give Barrier to an ally blocking a Poro to recover 1 mana from Kinkou Tradition."
     }
   ],
   "notes": [
@@ -87,5 +91,5 @@
       "Spark of Brilliance\nRefill your spell mana."
     ]
   ],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

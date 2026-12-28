@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "After playing 1-cost Teemo, Oath of the Guardians shuffles level 2 champions with double stats into your deck. Two Star Gems reduce champion costs by 4, letting you drop those level 2 champions immediately."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Each Teemo summon triggers both Guardian’s Orbs. If Teemo dies blocking a Poro, play another copy from Echoing Spirit to add more Epic items."
     }
   ],
   "notes": [
@@ -45,5 +49,5 @@
   "powersNote": "Teemo has little Health. Pick up ways to remove Elusive blockers and protect him from enemy removal.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.4"
 }

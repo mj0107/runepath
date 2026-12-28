@@ -33,6 +33,14 @@
     {
       "condition": "",
       "tip": "Fill your spell mana with Lost Chapter, then once you reach 6 mana gems, copy spells twice with Chemtech Duplicator. If the first cast kills the target immediately, the second copy can fizzle, so aim at enemies with enough Health."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Refill spell mana with Mel and cycle cheap draw spells, finishing 1-cost Poros with Radiant Volley before Round End to trigger her AoE chain."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Refill spell mana each round with Archangel's Staff. Count the extra point of damage from Big Guns so you can finish weakened Poros with cheap spells."
     }
   ],
   "notes": [
@@ -84,5 +92,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.6"
 }

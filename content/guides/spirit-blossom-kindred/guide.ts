@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "표식을 확인한 뒤 교환하세요",
       intro:
@@ -45,16 +46,18 @@ export default edition(
       {
         title: "메아리치는 영혼 / 대장군의 대책",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "10성 조이 모험 주문 제어",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(3, 7, 665), zoePost(682887), zoePost(681146), regional],
         slots: ["R0061", "R0020", "R0080"],
         rune: { id: "P0084" },
-        tip: "대장군의 대책과 메아리치는 영혼으로 저렴한 챔피언 주문을 매 라운드 사용해 표식 처치를 빠르게 쌓으세요. 내면의 야수의 압도까지 더해지면 남은 아군으로도 적 넥서스에 큰 피해를 줄 수 있습니다.",
+        tip: "매 라운드 싼 챔피언 주문으로 표식 처치를 쌓은 뒤 비용이 줄어든 야수의 광기로 몰아치세요. 표식이 찍힌 포로부터 라운드가 끝나기 전에 끊어 적 증원을 막는 게 중요합니다.",
       },
       {
         title: "화학공학 복제기 / 얼음 무덤",
         adventures: ["zoe"],
+        zoeEvidence: "guide",
         condition: "10성 조이 모험 주문 복제",
         priority: "adventure",
         slots: ["R0048", "R0109", "R0080"],

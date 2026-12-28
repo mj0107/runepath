@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "강화 주문 한 장으로 두 명을 키우세요",
       intro:
@@ -43,9 +44,12 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "바루스를 먼저 소환해 주문 마나를 채운 뒤 작은 강화와 배가된 용기를 이어 걸어 공격력을 키우세요. 한 번 키운 아군과 압도 공격 전에 라운드마다 포로만 먼저 정리하면 됩니다.",
         title: "숨겨진 고서 / 비밀 기술",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(1, 3, 803)],
         slots: ["R0113", "R0085", "R0037"],
         tip: "숨겨진 고서로 채운 주문 마나로 작은 강화를 먼저 걸고 용맹의 찬가가 만든 배가된 용기를 이어 쓰세요. 비밀 기술과 3성 복사 효과가 겹치면서 바루스의 공격력이 크게 뛰어오릅니다.",
       },
@@ -55,6 +59,16 @@ export default edition(
         priority: "adventure",
         slots: ["R0037", "R0015", "R0001"],
         tip: "사라진 양피지로 채운 주문 마나로 용맹의 찬가가 만든 배가된 용기를 바로 써서 바루스 공격력을 키우세요. 첫 공격으로 레벨 업하면 크라운가드 유산의 결집이 발동해 한 번 더 공격하며 마무리할 수 있습니다.",
+      },
+      {
+        title: "비밀 기술 / 용맹의 찬가 / 칠흑의 방패",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0085", "R0037", "R0114"],
+        communitySources: [zoePost(681154)],
+        tip: "다시 받기로 완벽한 마나순환을 찾아 바루스를 일찍 내세요. 주문 방어막이 남아 있을 때 배가된 용기로 공격력을 키우고 레벨 업 후 압도로 포로를 뚫으세요.",
       },
     ],
     powers: [

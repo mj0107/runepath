@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -25,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "라운드 첫 아군에 압도를 실으세요",
       intro:
@@ -62,21 +63,25 @@ export default edition(
         tip: "녹서스의 실력자로 다리우스의 공격력을 8로 올려 거대 조건을 채우면 별벼림 건틀릿의 시작 마나 +1을 받습니다. 사기 주사위로 얻는 다시 받기 3회로 거대한 반향이나 트리파르의 힘을 먼저 노려 보세요.",
       },
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
         title: "속임수 덱 / 칠흑의 방패",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [regional, zoePost(682887), zoePost(677810)],
         slots: ["R0116", "R0114", "R0115"],
         tip: "고난도 모험에서 지원 챔피언을 중심으로 싸울 때 좋습니다. 세 유물 모두 다리우스를 내지 않아도 효과가 적용되니 사기 주사위로 거대한 반향이나 트리파르의 힘을 찾으면서 상점에서 공격력이 높은 저비용 유닛을 사 모으세요. 덱이 30장이 되면 속임수 덱으로 모든 아군이 +1|+1을 얻고 칠흑의 방패가 소환한 아군에게 주문 방어막을 달아 줘 안정적으로 밀어붙일 수 있습니다.",
       },
       {
         title: "사기 주사위 / 별벼림 건틀릿 / 유령 가위",
         adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
         condition: "10성 조이",
-        priority: "consensus",
+        priority: "adventure",
         slots: ["R0115", "R0082", "R0092"],
         communitySources: [
-          regional,
+          zoeSource(2, 5, 148),
+          { title: "YouTube", url: "https://www.youtube.com/watch?v=ihEvCg8QNoU" },
           { title: relicGuide.title, url: relicGuide.url + "#build-zoe-and-poro-king-support-carry" },
         ],
         tip: "유령 가위로 다리우스의 공격력이 8이 되면 별벼림 건틀릿으로 시작 마나를 1 더 받습니다. 사기 주사위로 첫 능력을 다시 받아 거대한 반향을 노리세요. 다리우스를 낼 때까지 기다리지 말고 비용 3~4인 지원 챔피언으로 먼저 공격하세요.",
@@ -87,6 +92,15 @@ export default edition(
         priority: "general",
         slots: ["R0065", "R0012", "R0066"],
         tip: "초반 저비용 유닛으로 적 넥서스에 피해를 준 뒤 장전된 화약과 천벌자리의 보물로 약탈 비용을 줄여 다리우스를 일찍 꺼내세요. 소환과 동시에 차원문 친구들이 비용이 줄어든 고비용 녹서스 유닛 둘을 생성해 줘 공격력 합계 15를 쉽게 넘깁니다.",
+      },
+      {
+        title: "사기 주사위 / Z-드라이브 시제품 / Z-드라이브 시제품",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0115", "R0008", "R0008"],
+        communitySources: [zoeSource(3, 6, 151)],
+        tip: "다시 받기 7회를 더 얻습니다. 거대한 반향을 찾았다면 매 라운드 공격력이 4 이상인 유닛부터 내세요. 3성 강화와 거대한 반향으로 공격력 8에 8을 더하면 혼자서도 결집할 수 있습니다.",
       },
     ],
     powers: [

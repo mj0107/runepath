@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "네 번째 주문과 스킬을 공격 전에 맞추세요",
       intro:
@@ -56,6 +57,16 @@ export default edition(
         priority: "general",
         slots: ["R0048", "R0109", "R0007"],
         tip: "얼음 무덤으로 진을 안전하게 소환하고 쓰러져도 수호 천사로 전장에 복귀할 여유를 챙기세요. 마나 보석 6개 이후에는 화학공학 복제기로 강제 관람과 피해 주문을 두 번씩 써서 적 공격을 끊으면 됩니다.",
+      },
+      {
+        title: "관리자의 관문 부수기 / 역조 포대 / 역조 포대",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0038", "R0034", "R0034"],
+        communitySources: [zoePost(677810), zoeSource(6, 3, 301, 309)],
+        tip: "관리자의 관문 부수기를 역조 포대 두 개보다 먼저 장착하세요. 최종전에는 적 챔피언을 한 명 이하로 줄이고 진을 내야 넥서스 타격으로 약탈을 발동할 수 있습니다.",
       },
     ],
     powers: [

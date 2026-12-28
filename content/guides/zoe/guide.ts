@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "서로 다른 이름의 카드를 사용하세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "다시 받기로 저렴한 카드 생성 능력을 찾고 고비용 천상 카드를 기원해 조이 레벨 업을 앞당기세요. 잠꾸러기 방울방울과 기원 제압기로 매 라운드 포로부터 지우고 키워드로 밀면 됩니다.",
         title: "메아리치는 영혼 / 우주 멍멍이!!!",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "기원한 카드의 비용이 절반으로 줄어듭니다. 예를 들어 비용이 7이면 4가 됩니다. 우주 멍멍이!!!로 비용이 높은 천상 카드를 골라도 일찍 쓸 수 있습니다." },
         priority: "general",
+        additionalSources: [zoeSource(1, 6, 974)],
         slots: ["R0061", "R0180", "R0115"],
         tip: "사기 주사위의 다시 받기로 저렴한 카드 생성 능력을 찾고 메아리치는 영혼으로 조이 주문을 자주 돌리세요. 우주 멍멍이!!!로 아우렐리온 솔 카드까지 포함한 고비용 천상 카드를 기원하면 서로 다른 이름의 카드를 빠르게 채울 수 있습니다.",
       },
@@ -71,6 +75,25 @@ export default edition(
         priority: "alternative",
         slots: ["R0046", "R0161", "R0013"],
         tip: "매 라운드 신비로운 유성으로 만든 혜성 낙하로 가장 위협적인 적을 소멸시키세요. 재생하는 힘은 라운드마다 처음 쓰는 비용 6 이상 주문의 마나를 돌려줍니다. 아이템으로 혜성 낙하의 비용이 5 이하로 줄면 마나를 돌려받지 못합니다.",
+      },
+      {
+        title: "이퀄라이저 미사일 / 임시 아수라장 / 대천사의 지팡이",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0178", "R0162", "R0013"],
+        communitySources: [zoeSource(3, 4, 983, 986)],
+        tip: "조이를 강화하기 전에 손에서 내서 최강인 적의 능력치를 조이만큼 낮추세요. 임시 아수라장으로 받은 일회용 카드 중 이름이 다른 카드부터 써서 레벨 업을 앞당기세요.",
+      },
+      {
+        title: "우주 멍멍이!!! / 내면의 야수 / 대천사의 지팡이",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0180", "R0080", "R0013"],
+        communitySources: [zoePost(682887), zoeSource(1, 6, 971)],
+        tip: "조이를 손에서 사용해 비용 7 이상인 천상 카드를 기원하세요. 매 라운드 회복하는 주문 마나로 서로 다른 주문을 써서 조이를 레벨 업시키고 아군에게 키워드를 나눠 주세요.",
       },
     ],
     powers: [

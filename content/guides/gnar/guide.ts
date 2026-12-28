@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -25,7 +26,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.2", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
     overview: {
       headline: "수비 라운드에도 넥서스를 노리세요",
       intro:
@@ -66,6 +67,15 @@ export default edition(
         priority: "accessible",
         slots: ["R0020", "R0013", "R0008"],
         tip: "대천사의 지팡이로 회복한 주문 마나로 대장군의 대책 챔피언 주문을 매 라운드 활용하세요. Z-드라이브 시제품의 다시 받기는 저비용 적 넥서스 피해 능력을 찾는 데 쓰면 좋습니다.",
+      },
+      {
+        title: "데마시아의 수호자 / 완성형 마공학 핵 / 화학공학 복제기",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0130", "R0125", "R0048"],
+        communitySources: [zoeSource(1, 3, 243)],
+        tip: "마공학 핵 업그레이드로 나르를 키우고 탐침용 막대기로 적 넥서스에 피해를 주세요. 나르가 레벨 업하면 데마시아의 수호자로 다음 챔피언을 확보합니다.",
       },
     ],
     powers: [

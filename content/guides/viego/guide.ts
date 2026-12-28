@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import wiki from "@/content/sources/wiki/viego.json";
 import relicGuide from "@/content/sources/runeterra-relics/viego.json";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "양쪽 전장에서 처치를 따로 챙기세요",
       intro:
@@ -43,9 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "초반 아군으로 비에고 비용을 줄여 내고 공격할 때 유령 가위로 잠식하는 안개를 복사해 빠르게 키우세요. 커진 안개로 매 라운드 포로부터 교환해 적 챔피언 증원을 막으세요.",
         title: "별벼림 건틀릿 / 유령 가위",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(3, 6, 851), zoePost(682887), { title: "YouTube", url: "https://www.youtube.com/watch?v=5PZ6WbFnl2Y" }],
         slots: ["R0082", "R0092", "R0060"],
         tip: "별벼림 건틀릿의 시작 마나와 그림자의 사도의 비용 감소로 비에고를 일찍 소환하세요. 공격할 때 유령 가위로 잠식하는 안개를 복사하면 안개 소환 횟수가 한 번 더 늘어납니다.",
       },

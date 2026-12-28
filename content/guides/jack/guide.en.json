@@ -32,6 +32,10 @@
     {
       "condition": "",
       "tip": "The Berserker's Buckle grants Jack +2|+2 every time he survives damage. Spend mana refilled with Coins on your champion spell from The Grand General's Counterplan and the Fleeting cards drawn by The Gravedigger's Spade."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Jack takes no damage on attack, so attack into Poros to earn Coins. Spend mana before cashing in your Coins to trigger his 3★ board damage."
     }
   ],
   "notes": [
@@ -45,5 +49,5 @@
   "powersNote": "Spend mana on units or spells before using Coins. Refilling mana in several steps gets more value than using all your Coins at full mana.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.2"
+  "sourceVersion": "1.1.3"
 }

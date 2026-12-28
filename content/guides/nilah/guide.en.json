@@ -31,6 +31,7 @@
     },
     {
       "condition": "",
+      "zoeTip": "This 3★ build uses Sentinel's Plate. Once Barrier wears off, cast Blade's Edge on Nilah if she can survive the hit. She gains +3|+3 and can challenge enemy champions at 10 Power.",
       "tip": "Chain discounted champion spells from Echoing Spirit with Fleeting cards. Chosen by the Stars gives Nilah Fated and Augment, while Sentinel's Plate helps her survive."
     },
     {
@@ -50,5 +51,5 @@
   "powersNote": "Fleeting cards expire at Round End if you can't pay for them. Balance card draw with discounts or extra mana.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.2.0"
+  "sourceVersion": "1.2.2"
 }

@@ -40,6 +40,10 @@
     {
       "condition": "",
       "tip": "With Laurent Bladerack's Challenger, draw in weak enemies and repeat attacks with Tumble. Add the spell mana filled with Lost Chapter to stabilize the stats of Guinsoo's Rageblade."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Vayne, then spend the spell mana from Hidden Tome on Tumble. Death’s Foil keeps her safe on attack even if a large Poro blocks."
     }
   ],
   "notes": [
@@ -92,5 +96,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.3"
 }

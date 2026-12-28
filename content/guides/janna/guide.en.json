@@ -26,12 +26,17 @@
   ],
   "builds": [
     {
+      "zoeTip": "Start with the discounted spell from Searing Brilliance to reduce the cost of cards on top of your deck. Play several cheap cards before using Howling Gale on the most dangerous Poro.",
       "condition": "",
       "tip": "Keep triggering your 3★ cost reduction by casting 0-1 mana spells back-to-back with Searing Brilliance and Echoing Spirit. Combine that with Attune and Divine Grace from Gale Gauntlet to scale your whole board's stats quickly."
     },
     {
       "condition": "",
       "tip": "After playing Janna, deploy discounted champions back-to-back with Oath of the Guardians and Star Gem. Stacking two Star Gems heavily discounts level 2 champions and keeps your 3★ cost reduction going."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Lead with a spell discounted by Searing Brilliance to discount more cards in hand. Pick Red Card from Wild Cards to finish low-health Poros."
     }
   ],
   "notes": [
@@ -82,5 +87,5 @@
       "Howling Gale / Stopwatch\nDivine Whirlwind / Jeweled Gauntlets"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }

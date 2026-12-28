@@ -34,6 +34,14 @@
       "condition": "Recommended at 3★",
       "tip": "Stalker's Blade helps Gwen level up early. Rally with Crownguard Inheritance and attack again to Drain more with Luden's Tempest.",
       "reason": "The summon strike can let Gwen level up during her first attack and immediately Rally."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Hallowed allies to discount Gwen. Attack with Gwen second and a large follower immediately to her right. Corrupted Star Fragment sacrifices that follower and grants Gwen its stats and keywords."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "Play Gwen at a discount while you have several small allies. Kill Poros before they transform to take their keywords, then attack with Gwen second for the Hallowed bonus."
     }
   ],
   "notes": [
@@ -85,5 +93,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.7"
 }

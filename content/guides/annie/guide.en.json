@@ -44,7 +44,7 @@
     },
     {
       "condition": "10★ Zoe Area damage",
-      "tip": "Cut other spells during the adventure so Searing Brilliance is more likely to upgrade Wild Card. When Zoe fills the board with Poros, cast Disintegrate on enemies that would survive Red Card, then play Red Card."
+      "tip": "Cut extra spells so Searing Brilliance upgrades Wild Card, then pair Disintegrate on big targets with Red Card to wipe Poros."
     },
     {
       "condition": "10★ Zoe Scout",
@@ -108,5 +108,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.3.0"
+  "sourceVersion": "1.3.2"
 }

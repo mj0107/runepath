@@ -27,12 +27,14 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Continue Predicting with spells that reduce costs with Searing Brilliance and have card draw attached, and with champion spells of Echoing Spirit. As created cards and ally-targeting spells continue, the power of Ekko rises rapidly with the Augment and Fated from Chosen by the Stars."
+      "tip": "Continue Predicting with spells that reduce costs with Searing Brilliance and have card draw attached, and with champion spells of Echoing Spirit. As created cards and ally-targeting spells continue, the power of Ekko rises rapidly with the Augment and Fated from Chosen by the Stars.",
+      "zoeTip": "Predict a cheap spell. A created buff on Ekko triggers both Augment and Fated. At 10 Power, challenge an enemy champion."
     },
     {
       "condition": "Recommended at 4★",
       "tip": "Recover spell mana every time you summon or level up Ekko with Hidden Tome. If you continue your Predict and ally targeting with Echoing Spirit's cheap champion spell, the Chosen by the Stars condition will be filled quickly.",
-      "reason": "4★ only fills spell mana at the beginning of the round. If you have a Hidden Tome, you can use spell mana first and then refill it when you play Ekko or level up."
+      "reason": "4★ only fills spell mana at the beginning of the round. If you have a Hidden Tome, you can use spell mana first and then refill it when you play Ekko or level up.",
+      "zoeTip": "Spend spell mana on Predict before playing Ekko to refill it. Spend it again before he levels up so Hidden Tome gives you another refill for spells against the Poros."
     },
     {
       "condition": "Recommended at 6★",
@@ -89,5 +91,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.1"
+  "sourceVersion": "1.2.3"
 }

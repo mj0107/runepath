@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "비용이 줄어든 카드를 쓰고 다음 장을 뽑으세요",
       intro: "덱 위 카드의 비용이 줄어든 뒤 뽑기를 사용해 비용 감소를 이어 가세요.",
@@ -45,6 +46,10 @@ export default edition(
         title: "메아리치는 영혼 / 이글거리는 광휘",
         condition: "유물 슬롯 3개",
         priority: "general",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "이글거리는 광휘로 비용이 줄어든 주문부터 써서 덱 위 카드의 비용을 낮추세요. 싼 카드를 여러 장 쓴 뒤 울부짖는 돌풍으로 가장 위협적인 포로를 처치하세요.",
+        additionalSources: [zoePost(682887), zoeSource(2, 6, 285)],
         slots: ["R0061", "R0123", "R0182"],
         tip: "이글거리는 광휘와 메아리치는 영혼으로 0~1마나 주문을 연달아 써서 3성 비용 감소를 계속 발동하세요. 돌풍 건틀릿의 조율과 신성한 은혜까지 더해지면 아군 전체의 능력치가 빠르게 올라갑니다.",
       },
@@ -55,6 +60,16 @@ export default edition(
         additionalSources: [regional],
         slots: ["R0064", "R0043", "R0043"],
         tip: "잔나를 낸 뒤 수호자의 서약과 별 보석으로 비용이 줄어든 챔피언들을 연달아 사용하세요. 별 보석 두 개가 겹치면 2레벨 챔피언을 훨씬 가볍게 꺼내며 3성 비용 감소까지 이어 갈 수 있습니다.",
+      },
+      {
+        title: "운명의 덱 / 이글거리는 광휘 / 메아리치는 영혼",
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0134", "R0123", "R0061"],
+        communitySources: [zoeSource(3, 3, 284, 287), { title: "YouTube", url: "https://www.youtube.com/watch?v=7XRc7m_xM-I" }],
+        tip: "이글거리는 광휘로 비용이 줄어든 주문을 먼저 써서 손패의 다른 카드 비용도 줄이세요. 만능 카드로 레드 카드를 골라 체력이 낮은 포로를 한 번에 정리하세요.",
       },
     ],
     powers: [

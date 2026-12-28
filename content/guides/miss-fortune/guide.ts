@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "작은 공격도 빠뜨리지 마세요",
       intro:
@@ -43,10 +44,13 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guideVideo",
+        zoeTip: "매 라운드 저렴해진 총알은 비를 타고와 뽑기 주문을 몰아치며, 미스 포츈 공격 스킬과 함께 라운드 종료 전에 포로부터 쓸어 버리세요.",
         title: "메아리치는 영혼 / 이글거리는 광휘",
         condition: "유물 슬롯 3개",
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(2, 6, 464), zoePost(682887), { title: "YouTube", url: "https://www.youtube.com/watch?v=GlL-eBqIflg" }, regional],
         slots: ["R0061", "R0123", "R0020"],
         tip: "이글거리는 광휘와 메아리치는 영혼으로 저렴한 주문을 계속 돌리세요. 대장군의 대책이 매 라운드 챔피언 주문까지 보태 주므로 공격 횟수를 쌓는 동안 적 전장을 깔끔하게 견제할 수 있습니다.",
       },

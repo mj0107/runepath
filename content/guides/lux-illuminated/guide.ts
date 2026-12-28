@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "지원받을 아군을 오른쪽에 놓으세요",
       intro:
@@ -43,9 +44,12 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeTip: "지휘봉 추종자와 찾아낸 행운의 0비용 카드로 전장을 빨리 채운 뒤, 지원 순서를 맞춰 공격해 가속 강화로 포로부터 돌파하세요.",
         title: "럭스의 찬란히 빛나는 지휘봉 / 공포분쇄 도끼",
         condition: "유물 슬롯 3개",
         priority: "general",
+        additionalSources: [zoeSource(3, 5, 435)],
         slots: ["R0098", "R0097", "R0062"],
         tip: "공격 전에 영혼과 여파를 여러 아군에게 미리 붙여 두세요. 공격 시 공포분쇄 도끼의 가속 효과가 발동해 전장의 아군 전체가 한꺼번에 강해집니다.",
       },
@@ -58,6 +62,16 @@ export default edition(
           { title: "Reddit", url: "https://www.reddit.com/r/LegendsOfRuneterra/comments/1ypya1n/comment/19uiw8l87sl8g/" },
         ],
         tip: "공격 전에 광명 요정에게 프리즘 보호막을 쓰고 요정 바로 오른쪽에 럭스를 놓으세요. 공격할 때 요정이 럭스를 지원하면 이번 라운드에 럭스도 요정의 보호막과 다른 이로운 키워드를 얻습니다. 두 유닛이 각각 보호막을 얻으면 마나를 총 2 회복합니다.",
+      },
+      {
+        title: "럭스의 찬란히 빛나는 지휘봉 / 찾아낸 행운 / 크라운가드 유산",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0098", "R0062", "R0001"],
+        communitySources: [zoePost(652160), zoePost(682887), zoeSource(2, 6, 433)],
+        tip: "럭스를 내고 찾아낸 행운으로 뽑은 카드를 비용 없이 쓰세요. 지원받을 아군을 오른쪽에 놓고 공격해 럭스가 레벨 업하면 결집으로 한 번 더 공격하세요.",
       },
     ],
     powers: [

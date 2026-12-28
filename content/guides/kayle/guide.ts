@@ -1,3 +1,4 @@
+import { zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.0", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.2.2", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "강화된 유닛을 여럿 보내세요",
       intro: "공격력이 오른 아군으로 공격을 반복해 손에 있는 케일을 키우세요.",
@@ -66,6 +67,25 @@ export default edition(
           { title: relicGuide.title, url: relicGuide.url + "#build-standard-scaling-and-protection" },
         ],
         tip: "칠흑의 방패를 장착하면 소환하는 아군마다 주문 방어막을 얻습니다. 공격 전에 강화 주문을 쓰면 비밀 기술로 능력치 증가량이 두 배가 됩니다. 내면의 야수가 부여한 압도로 방어 유닛의 체력을 넘는 피해가 넥서스에 들어갑니다.",
+      },
+      {
+        title: "사기 주사위 / Z-드라이브 시제품 / Z-드라이브 시제품",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0115", "R0008", "R0008"],
+        communitySources: [zoeSource(1, 6, 351)],
+        tip: "다시 받기 7회를 지원 챔피언 피오라를 찾는 데 쓰세요. 6성 케일의 효과로 피오라가 포로를 연달아 처치하면 적 넥서스가 무적일 때도 승리할 수 있습니다.",
+      },
+      {
+        title: "화염주문검 / 사기 주사위 / 비밀 기술",
+        adventures: ["zoe"],
+        zoeEvidence: "video",
+        condition: "6성 케일 / 10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0124", "R0115", "R0085"],
+        communitySources: [zoeSource(3, 6, 356), { title: "YouTube", url: "https://www.youtube.com/watch?v=AcVL5OSWNcw" }],
+        tip: "지원 챔피언을 다시 받아 피오라를 찾으세요. 화염주문검의 추가 마나로 피오라를 일찍 내고, 비밀 기술로 강화 주문의 효과를 두 배로 늘려 포로 네 마리를 처치하세요.",
       },
     ],
     powers: [

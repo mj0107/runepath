@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -19,7 +20,7 @@ function pickPower(id: string, note: string, core = false): PowerPick {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "아군이 살아남을 수 있는 적부터 타격하세요",
       intro:
@@ -61,6 +62,25 @@ export default edition(
         priority: "accessible",
         slots: ["R0013", "R0048", "R0020"],
         tip: "대천사의 지팡이로 주문 마나를 확보해 대장군의 대책이 매 라운드 주는 챔피언 주문으로 아군을 강화하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 챔피언 주문과 일대일 결투가 두 번씩 발동해 전장을 순식간에 밀어붙입니다.",
+      },
+      {
+        title: "칠흑의 방패 / 대장군의 대책 / 공허 태생 껍질",
+        adventures: ["zoe"],
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0114", "R0020", "R0049"],
+        communitySources: [zoeSource(1, 3, 227)],
+        tip: "이 기록은 지원 챔피언 피오라와 복제를 함께 썼습니다. 가렌의 챔피언 주문으로 피오라가 약한 포로를 타격하게 하고 네 번 처치할 때까지 피오라를 지키세요.",
+      },
+      {
+        title: "감시자의 판금 / 데마시아의 의지 / 내면의 야수",
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        condition: "10성 조이 모험",
+        priority: "adventure",
+        slots: ["R0159", "R0184", "R0080"],
+        communitySources: [zoePost(652160), zoePost(682887)],
+        tip: "보호막이 사라진 뒤에도 가렌이 살아남을 수 있는 포로에게 일대일 결투를 쓰세요. 가렌이 피해를 버티면 +3|+3을 얻고 비전투 타격의 초과 피해는 적 넥서스로 들어갑니다.",
       },
     ],
     powers: [

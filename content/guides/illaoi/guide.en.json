@@ -27,11 +27,16 @@
   "builds": [
     {
       "condition": "",
-      "tip": "Harsh Lesson lets you Spawn 2 on summon and have your strongest Tentacle strike the enemy when blocked. Attacking with a Tentacle that has Overwhelm and Fury from Spirit of the Buhru chains straight from the first attack into leveling up and Crownguard Inheritance's Rally."
+      "tip": "Harsh Lesson lets you Spawn 2 on play and have your strongest Tentacle strike the enemy when blocked. Attacking with a Tentacle that has Overwhelm and Fury from Spirit of the Buhru chains straight from the first attack into leveling up and Crownguard Inheritance's Rally.",
+      "zoeTip": "Play Illaoi from hand to Spawn 2, let your Buhru-buffed Tentacle clear Poro blockers on strike, and Rally on level up to finish the Nexus."
     },
     {
       "condition": "",
       "tip": "Stay alive on attack with Death's Foil and grow your Tentacle twice in a round with Scout from Galeforce. Level up immediately and finish with Crownguard Inheritance's Rally attack."
+    },
+    {
+      "condition": "10★ Zoe adventure",
+      "tip": "When you have the attack token, send only Scouts on the first attack to grow your Tentacle. Attack again with Illaoi and the Tentacle to push Overwhelm damage through Poros."
     }
   ],
   "notes": [
@@ -83,5 +88,5 @@
       "Stopwatch\nWhen I'm summoned, advance me 1."
     ]
   ],
-  "sourceVersion": "1.1.1"
+  "sourceVersion": "1.1.3"
 }

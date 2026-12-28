@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import type { PowerPick } from "../types";
@@ -14,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-24" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "세 번째 카드까지 마나를 남기세요",
       intro:
@@ -43,11 +44,14 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guides",
+        zoeTip: "비용이 줄어든 뽑기 주문을 먼저 돌려 패를 순환시키고 1비용 만능 카드를 계속 찾으세요. 레드 카드로 라운드 종료 전 포로를 쓸고 골드 카드로 남은 챔피언을 묶으면 됩니다.",
         title: "운명의 덱 / 이글거리는 광휘",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "운명 카드가 강화되므로 운명의 덱으로 만능 카드를 더 자주 쓰는 편이 좋습니다." },
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(2, 6, 783), zoePost(682887), zoePost(677810), regional],
         slots: ["R0134", "R0123", "R0061"],
         tip: "이글거리는 광휘와 메아리치는 영혼으로 비용이 낮은 주문을 계속 돌리세요. 운명의 덱으로 얻은 만능 카드와 3성 능력까지 겹치면 전장을 지키면서 뽑기 횟수를 빠르게 채울 수 있습니다.",
       },

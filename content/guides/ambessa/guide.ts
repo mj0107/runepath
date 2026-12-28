@@ -1,3 +1,4 @@
+import { zoePost, zoeSource } from "@/content/adventures/zoe-source";
 import { edition } from "../edition";
 import powerGlossary from "@/content/glossary/powers.generated.json";
 import { sources } from "@/content/sources";
@@ -58,7 +59,7 @@ const powersNote =
 
 export default edition(
   {
-    revision: { version: "1.2.1", patch: "7.12", reviewedAt: "2026-12-26" },
+    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "같은 이름의 유닛을 모아 공격하세요",
       intro:
@@ -87,19 +88,24 @@ export default edition(
     ],
     builds: [
       {
+        adventures: ["zoe"],
+        zoeEvidence: "guide",
+        zoeTip: "마지막 전투에서는 까마귀 군대로 약탈을 발동할 수 없습니다. 암베사를 원래 비용으로 낼 마나를 모으고 찾아낸 행운으로 뽑은 카드를 바로 쓰세요.",
         title: "스웨인의 까마귀 군대 / 장전된 화약",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "공격력 합계가 10 이상이면 적 뒷줄에서 가장 강한 유닛을 처치합니다. 장전된 화약으로 암베사를 일찍 내서 공격에 보태세요." },
         priority: "consensus",
-        additionalSources: [regional],
+        additionalSources: [zoeSource(3, 6, 49), regional],
         slots: ["R0104", "R0065", "R0062"],
         tip: "스웨인의 까마귀 군대가 게임 시작 시 적 넥서스에 피해를 줘 장전된 화약의 약탈 조건을 바로 채웁니다. 비용이 줄어든 암베사를 일찍 꺼내 첫 공격부터 같은 이름 강화를 쌓으세요.",
       },
       {
         title: "별벼림 건틀릿 / 챔피언의 지갑 / 유령 가위",
         adventures: ["zoe"],
+        zoeEvidence: "guides",
         condition: "10성 조이",
         priority: "consensus",
+        additionalSources: [zoePost(682887), zoeSource(2, 6, 51)],
         slots: ["R0082", "R0135", "R0092"],
         communitySources: [
           regional,

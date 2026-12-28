@@ -27,8 +27,9 @@
   "builds": [
     {
       "condition": "Recommended at 6★",
-      "tip": "After fully increasing Ashe's Power with the 6★ Gift of Avarosa in your hand, summon her. As soon as you summon her, three copies of The Curator's Gatebreaker will activate in succession, striking the enemy Nexus three times.",
-      "reason": "It distributes the Power drained by Frostbite among allies in hand. The more Ashe's Power increases, the greater the damage dealt with three copies of The Curator's Gatebreaker."
+      "tip": "Use Gift of Avarosa at 6★ to build up Ashe's Power in hand. Play her from hand to strike the enemy Nexus three times with The Curator's Gatebreaker.",
+      "reason": "It distributes the Power drained by Frostbite among allies in hand. The more Ashe's Power increases, the greater the damage dealt with three copies of The Curator's Gatebreaker.",
+      "zoeTip": "Stack Power onto Ashe with Frostbite while clearing enemy champions first, then drop Ashe to burst the Nexus with three strikes."
     },
     {
       "condition": "Recommended at 4★",
@@ -83,5 +84,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.3"
+  "sourceVersion": "1.1.5"
 }
