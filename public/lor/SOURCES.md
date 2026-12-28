@@ -115,18 +115,18 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 
 | 지역 | 프로젝트 파일 | 원본 PNG |
 | --- | --- | --- |
-| 데마시아 | [Demacia.png](regions/Demacia.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-demacia.png) |
-| 녹서스 | [Noxus.png](regions/Noxus.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-noxus.png) |
-| 아이오니아 | [Ionia.png](regions/Ionia.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-ionia.png) |
-| 프렐요드 | [Freljord.png](regions/Freljord.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-freljord.png) |
-| 필트오버 & 자운 | [PiltoverZaun.png](regions/PiltoverZaun.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-piltoverzaun.png) |
-| 빌지워터 | [Bilgewater.png](regions/Bilgewater.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-bilgewater.png) |
-| 그림자 군도 | [ShadowIsles.png](regions/ShadowIsles.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-shadowisles.png) |
-| 타곤 | [Targon.png](regions/Targon.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-targon.png) |
-| 슈리마 | [Shurima.png](regions/Shurima.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-shurima.png) |
-| 밴들 시티 | [BandleCity.png](regions/BandleCity.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-bandlecity.png) |
-| 룬테라 | [Runeterra.png](regions/Runeterra.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-runeterra.png) |
-| 영혼의 꽃 | [SpiritBlossom.png](regions/SpiritBlossom.png) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-spiritblossom.png) |
+| 데마시아 | [Demacia.webp](regions/Demacia.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-demacia.png) |
+| 녹서스 | [Noxus.webp](regions/Noxus.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-noxus.png) |
+| 아이오니아 | [Ionia.webp](regions/Ionia.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-ionia.png) |
+| 프렐요드 | [Freljord.webp](regions/Freljord.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-freljord.png) |
+| 필트오버 & 자운 | [PiltoverZaun.webp](regions/PiltoverZaun.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-piltoverzaun.png) |
+| 빌지워터 | [Bilgewater.webp](regions/Bilgewater.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-bilgewater.png) |
+| 그림자 군도 | [ShadowIsles.webp](regions/ShadowIsles.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-shadowisles.png) |
+| 타곤 | [Targon.webp](regions/Targon.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-targon.png) |
+| 슈리마 | [Shurima.webp](regions/Shurima.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-shurima.png) |
+| 밴들 시티 | [BandleCity.webp](regions/BandleCity.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-bandlecity.png) |
+| 룬테라 | [Runeterra.webp](regions/Runeterra.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-runeterra.png) |
+| 영혼의 꽃 | [SpiritBlossom.webp](regions/SpiritBlossom.webp) | [Riot Core](https://dd.b.pvp.net/7_12_0/core/ko_kr/img/regions/icon-spiritblossom.png) |
 
 ## 스웨인 상세 공략
 
@@ -136,111 +136,111 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 
 | 항목 | 프로젝트 파일 | 원본 PNG |
 | --- | --- | --- |
-| 스웨인 | [02NX007.png](cards/02NX007.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007.png) |
-| 스웨인 레벨 업 | [02NX007T2.png](cards/02NX007T2.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007T2.png) |
-| 마나순환 | [P0067.png](powers/P0067.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0067.png) |
-| 습격대 | [P0085.png](powers/P0085.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0085.png) |
-| 약자를 짓밟아라 II | [P0410.png](powers/P0410.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0410.png) |
-| 무고한 희생자 | [P0411.png](powers/P0411.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0411.png) |
-| 약자를 짓밟아라 | [P0412.png](powers/P0412.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0412.png) |
-| 악의 승천 | [P0471.png](powers/P0471.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0471.png) |
-| 천벌자리의 보물 | [R0012.png](relics/R0012.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0012.png) |
-| 역조 포대 | [R0034.png](relics/R0034.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0034.png) |
-| 관리자의 관문 부수기 | [R0038.png](relics/R0038.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0038.png) |
-| 장전된 화약 | [R0065.png](relics/R0065.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0065.png) |
-| 스웨인의 까마귀 군대 | [R0104.png](relics/R0104.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0104.png) |
-| 스웨인 별자리 | [swain.png](constellations/swain.png) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/Swain_TPoC_Constellation.png) |
-| 발끝 회전 | [07NX014.png](cards/07NX014.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07NX014.png) |
-| 야스오 | [01IO015.png](cards/01IO015.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO015.png) |
-| 거미 보초 | [01NX046.png](cards/01NX046.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX046.png) |
-| 군단 파괴 공작원 | [01NX040.png](cards/01NX040.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX040.png) |
-| 집거미 | [01NX055.png](cards/01NX055.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX055.png) |
-| 포탄 세례 | [02BW028T1.png](cards/02BW028T1.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW028T1.png) |
-| 죽음의 손길 | [02NX008.png](cards/02NX008.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX008.png) |
-| 리 신 | [02IO006.png](cards/02IO006.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02IO006.png) |
-| 성난 화염불꽃 | [08NX003.png](cards/08NX003.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08NX003.png) |
-| 유목민의 메달 | [I0079.png](items/I0079.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0079.png) |
-| 불점술의 반향 | [I0116.png](items/I0116.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0116.png) |
-| 집중의 수정 | [I0067.png](items/I0067.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0067.png) |
-| 요들 차원문 | [I0063.png](items/I0063.png) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0063.png) |
+| 스웨인 | [02NX007.webp](cards/02NX007.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007.png) |
+| 스웨인 레벨 업 | [02NX007T2.webp](cards/02NX007T2.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX007T2.png) |
+| 마나순환 | [P0067.webp](powers/P0067.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0067.png) |
+| 습격대 | [P0085.webp](powers/P0085.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0085.png) |
+| 약자를 짓밟아라 II | [P0410.webp](powers/P0410.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0410.png) |
+| 무고한 희생자 | [P0411.webp](powers/P0411.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0411.png) |
+| 약자를 짓밟아라 | [P0412.webp](powers/P0412.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0412.png) |
+| 악의 승천 | [P0471.webp](powers/P0471.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/powers/P0471.png) |
+| 천벌자리의 보물 | [R0012.webp](relics/160/R0012.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0012.png) |
+| 역조 포대 | [R0034.webp](relics/160/R0034.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0034.png) |
+| 관리자의 관문 부수기 | [R0038.webp](relics/160/R0038.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0038.png) |
+| 장전된 화약 | [R0065.webp](relics/160/R0065.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0065.png) |
+| 스웨인의 까마귀 군대 | [R0104.webp](relics/160/R0104.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/relics/R0104.png) |
+| 스웨인 별자리 | [swain.webp](constellations/swain.webp) | [LoR Wiki](https://wiki.leagueoflegends.com/en-us/images/Swain_TPoC_Constellation.png) |
+| 발끝 회전 | [07NX014.webp](cards/07NX014.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set7/ko_kr/img/cards/07NX014.png) |
+| 야스오 | [01IO015.webp](cards/01IO015.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO015.png) |
+| 거미 보초 | [01NX046.webp](cards/01NX046.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX046.png) |
+| 군단 파괴 공작원 | [01NX040.webp](cards/01NX040.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX040.png) |
+| 집거미 | [01NX055.webp](cards/01NX055.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX055.png) |
+| 포탄 세례 | [02BW028T1.webp](cards/02BW028T1.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW028T1.png) |
+| 죽음의 손길 | [02NX008.webp](cards/02NX008.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02NX008.png) |
+| 리 신 | [02IO006.webp](cards/02IO006.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02IO006.png) |
+| 성난 화염불꽃 | [08NX003.webp](cards/08NX003.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set8/ko_kr/img/cards/08NX003.png) |
+| 유목민의 메달 | [I0079.webp](items/I0079.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0079.png) |
+| 불점술의 반향 | [I0116.webp](items/I0116.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0116.png) |
+| 집중의 수정 | [I0067.webp](items/I0067.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0067.png) |
+| 요들 차원문 | [I0063.webp](items/I0063.webp) | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/adventure/ko_kr/img/items/I0063.png) |
 
 공략 자동 수집 이미지의 버전과 원본 주소는 [Data Dragon 출처 목록](dragon-sources.json)에서 관리합니다.
 
 ### 피들스틱 PvE 전용 이미지
 
-- [기본 카드](cards/98RU004.png) / [Riot Data Dragon TPoC](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98RU004.png)
-- [레벨 업 카드](cards/98RU004T1.png) / [Riot Data Dragon TPoC](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98RU004T1.png)
-- [별자리](constellations/fiddlesticks.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Fiddlesticks_TPoC_Constellation.png)
+- [기본 카드](cards/98RU004.webp) / [Riot Data Dragon TPoC](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98RU004.png)
+- [레벨 업 카드](cards/98RU004T1.webp) / [Riot Data Dragon TPoC](https://dd.b.pvp.net/7_12_0/tpoc/ko_kr/img/cards/98RU004T1.png)
+- [별자리](constellations/fiddlesticks.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Fiddlesticks_TPoC_Constellation.png)
 
 ### 챔피언의 길 재화와 보상 아이콘
 
 #### 파편
 
-- [챔피언 파편](currencies/fragments/Champion_Fragment.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Champion_Fragment_icon.png)
-- [만능 파편](currencies/fragments/Wild_Fragment.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Wild_Fragment_icon.png)
+- [챔피언 파편](currencies/fragments/Champion_Fragment.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Champion_Fragment_icon.png)
+- [만능 파편](currencies/fragments/Wild_Fragment.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Wild_Fragment_icon.png)
 
 #### 별자리
 
-- [보석](currencies/constellation/Gemstone.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gemstone_icon.png)
-- [노바 수정](currencies/constellation/Nova_Crystal.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Crystal_icon.png)
-- [노바 파편](currencies/constellation/Nova_Shard.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Shard_icon.png)
-- [별 수정](currencies/constellation/Star_Crystal.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Star_Crystal_icon.png)
+- [보석](currencies/constellation/Gemstone.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gemstone_icon.png)
+- [노바 수정](currencies/constellation/Nova_Crystal.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Crystal_icon.png)
+- [노바 파편](currencies/constellation/Nova_Shard.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Shard_icon.png)
+- [별 수정](currencies/constellation/Star_Crystal.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Star_Crystal_icon.png)
 
 #### 상점
 
-- [코인](currencies/shop/Coin.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Coin_icon.png)
-- [영광](currencies/shop/Glory.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Glory_icon.png)
-- [녹색 파편](currencies/shop/Shard.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Shard_icon.png)
-- [별가루](currencies/shop/Stardust.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Stardust_icon.png)
+- [코인](currencies/shop/Coin.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Coin_icon.png)
+- [영광](currencies/shop/Glory.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Glory_icon.png)
+- [녹색 파편](currencies/shop/Shard.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Shard_icon.png)
+- [별가루](currencies/shop/Stardust.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Stardust_icon.png)
 
 #### 모험
 
-- [골드](currencies/adventure/Gold_Coin.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Coin_icon.png)
-- [다시 받기](currencies/adventure/Reroll.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Reroll_icon.png)
-- [부활](currencies/adventure/Revive.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Revive_icon.png)
+- [골드](currencies/adventure/Gold_Coin.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Coin_icon.png)
+- [다시 받기](currencies/adventure/Reroll.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Reroll_icon.png)
+- [부활](currencies/adventure/Revive.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Revive_icon.png)
 
 #### 룬
 
-- [Rune](currencies/runes/Rune.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_icon.png)
-- [Rune Common](currencies/runes/Rune_Common.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Common_icon.png)
-- [Rune Legendary](currencies/runes/Rune_Legendary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Legendary_icon.png)
-- [Rune Rare](currencies/runes/Rune_Rare.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Rare_icon.png)
-- [Rune Shard](currencies/runes/Rune_Shard.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Shard_icon.png)
-- [Rune Star](currencies/runes/Rune_Star.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Star_icon.png)
+- [Rune](currencies/runes/Rune.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_icon.png)
+- [Rune Common](currencies/runes/Rune_Common.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Common_icon.png)
+- [Rune Legendary](currencies/runes/Rune_Legendary.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Legendary_icon.png)
+- [Rune Rare](currencies/runes/Rune_Rare.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Rare_icon.png)
+- [Rune Shard](currencies/runes/Rune_Shard.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Shard_icon.png)
+- [Rune Star](currencies/runes/Rune_Star.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Rune_Star_icon.png)
 
 #### 성장
 
-- [Challenge XP](currencies/progression/Challenge_XP.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Challenge_XP_icon.png)
-- [Legend Level](currencies/progression/Legend_Level.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Legend_Level_icon.png)
-- [Legend Points](currencies/progression/Legend_Points.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Legend_Points_icon.png)
+- [Challenge XP](currencies/progression/Challenge_XP.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Challenge_XP_icon.png)
+- [Legend Level](currencies/progression/Legend_Level.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Legend_Level_icon.png)
+- [Legend Points](currencies/progression/Legend_Points.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/Legend_Points_icon.png)
 
 #### 금고
 
-- [Bronze Vault](rewards/vaults/Bronze_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Bronze_Vault_icon.png)
-- [Diamond Vault](rewards/vaults/Diamond_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Diamond_Vault_icon.png)
-- [Gold Vault](rewards/vaults/Gold_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Vault_icon.png)
-- [Platinum Vault](rewards/vaults/Platinum_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Platinum_Vault_icon.png)
-- [Silver Vault](rewards/vaults/Silver_Vault.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Vault_icon.png)
+- [Bronze Vault](rewards/vaults/Bronze_Vault.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Bronze_Vault_icon.png)
+- [Diamond Vault](rewards/vaults/Diamond_Vault.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Diamond_Vault_icon.png)
+- [Gold Vault](rewards/vaults/Gold_Vault.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Vault_icon.png)
+- [Platinum Vault](rewards/vaults/Platinum_Vault.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Platinum_Vault_icon.png)
+- [Silver Vault](rewards/vaults/Silver_Vault.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Vault_icon.png)
 
 #### 성물함
 
-- [Bronze Reliquary](rewards/reliquaries/Bronze_Reliquary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Bronze_Reliquary_icon.png)
-- [Gold Reliquary](rewards/reliquaries/Gold_Reliquary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Reliquary_icon.png)
-- [Silver Reliquary](rewards/reliquaries/Silver_Reliquary.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Reliquary_icon.png)
+- [Bronze Reliquary](rewards/reliquaries/Bronze_Reliquary.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Bronze_Reliquary_icon.png)
+- [Gold Reliquary](rewards/reliquaries/Gold_Reliquary.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Reliquary_icon.png)
+- [Silver Reliquary](rewards/reliquaries/Silver_Reliquary.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Reliquary_icon.png)
 
 #### 보상 용기
 
-- [Gold Star Vessel](rewards/vessels/Gold_Star_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Star_Vessel_icon.png)
-- [Major Gemstone Vessel](rewards/vessels/Major_Gemstone_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Major_Gemstone_Vessel_icon.png)
-- [Minor Gemstone Vessel](rewards/vessels/Minor_Gemstone_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Minor_Gemstone_Vessel_icon.png)
-- [Nova Crystal Vessel](rewards/vessels/Nova_Crystal_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Crystal_Vessel_icon.png)
-- [Silver Star Vessel](rewards/vessels/Silver_Star_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Star_Vessel_icon.png)
-- [Spirit Blossom Runic Vessel](rewards/vessels/Spirit_Blossom_Runic_Vessel.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Runic_Vessel_icon.png)
+- [Gold Star Vessel](rewards/vessels/Gold_Star_Vessel.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Gold_Star_Vessel_icon.png)
+- [Major Gemstone Vessel](rewards/vessels/Major_Gemstone_Vessel.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Major_Gemstone_Vessel_icon.png)
+- [Minor Gemstone Vessel](rewards/vessels/Minor_Gemstone_Vessel.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Minor_Gemstone_Vessel_icon.png)
+- [Nova Crystal Vessel](rewards/vessels/Nova_Crystal_Vessel.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Nova_Crystal_Vessel_icon.png)
+- [Silver Star Vessel](rewards/vessels/Silver_Star_Vessel.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Silver_Star_Vessel_icon.png)
+- [Spirit Blossom Runic Vessel](rewards/vessels/Spirit_Blossom_Runic_Vessel.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Runic_Vessel_icon.png)
 
 #### 상자
 
-- [Spirit Blossom Chest](rewards/chests/Spirit_Blossom_Chest.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Chest_icon.png)
-- [Superior Spirit Blossom Chest](rewards/chests/Superior_Spirit_Blossom_Chest.png) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Superior_Spirit_Blossom_Chest_icon.png)
+- [Spirit Blossom Chest](rewards/chests/Spirit_Blossom_Chest.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Spirit_Blossom_Chest_icon.png)
+- [Superior Spirit Blossom Chest](rewards/chests/Superior_Spirit_Blossom_Chest.webp) / [LoR 위키 원본](https://wiki.leagueoflegends.com/en-us/images/PoC_Superior_Spirit_Blossom_Chest_icon.png)
 - [constellations/gwen.png](https://wiki.leagueoflegends.com/en-us/images/Gwen_TPoC_Constellation.png) / LoR 위키
 - [constellations/gnar.png](https://wiki.leagueoflegends.com/en-us/images/Gnar_TPoC_Constellation.png) / LoR 위키
 - [constellations/nami.png](https://wiki.leagueoflegends.com/en-us/images/Nami_TPoC_Constellation.png) / LoR 위키
@@ -330,17 +330,17 @@ Riot Core 한국어판의 iconAbsolutePath 원본입니다.
 
 ### Data Dragon 7.12 미수록 아이템 아이콘
 
-Data Dragon 7_12_0 한국어 번들에 없는 아이템 2종은 LoR 위키 원본 PNG를 512×512로 축소해 로컬에 저장해 사용한다. 공식 데이터가 추가되면 교체한다.
+Data Dragon 7_12_0 한국어 번들에 없는 아이템 2종은 LoR 위키 원본 PNG를 160×160 WebP로 변환해 로컬에 저장해 사용한다. 공식 데이터가 추가되면 교체한다.
 
 | 항목 | 구분 | 프로젝트 파일 | 원본 PNG |
 | --- | --- | --- | --- |
-| 무시무시한 얼굴 (I0150) | 아이템 아이콘 | [I0150.png](items/I0150.png) | [LoR 위키](https://wiki.leagueoflegends.com/en-us/images/I0150.png) |
-| 필트오버의 보안관 | 아이템 아이콘 | [The_Sheriff_of_Piltover.png](items/The_Sheriff_of_Piltover.png) | [LoR 위키](https://wiki.leagueoflegends.com/en-us/images/The_Sheriff_of_Piltover_LoR_item.png) |
+| 무시무시한 얼굴 (I0150) | 아이템 아이콘 | [I0150.webp](items/I0150.webp) | [LoR 위키](https://wiki.leagueoflegends.com/en-us/images/I0150.png) |
+| 필트오버의 보안관 | 아이템 아이콘 | [The_Sheriff_of_Piltover.webp](items/The_Sheriff_of_Piltover.webp) | [LoR 위키](https://wiki.leagueoflegends.com/en-us/images/The_Sheriff_of_Piltover_LoR_item.png) |
 
 ## 모험 월드맵
 
 - 라이엇 [룬테라 지도](https://map.leagueoflegends.com/en_US)의 [지형](https://map.leagueoflegends.com/assets/images/tiles/terrain_z1.jpg)과 [바다 마스크](https://map.leagueoflegends.com/assets/images/tiles/ocean_z1.jpg)를 사용한다. 악몽 모험의 붉은 색조는 CSS로 적용한다.
 - LoR 위키의 [타곤 배경](https://wiki.leagueoflegends.com/en-us/images/Targon_PoC_Map.png)은 너비 1600px WebP로 변환했다.
 - CommunityDragon에서 제공하는 게임 원본 중 [모험 표식 바탕](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/worldadv_pin_backing_256x256.png), [테두리](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/worldadv_pin_frame_256x256.png), [별](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/worldadv_pin_starframe_256x128.png), [위치 표시](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/worldmap/sprites/pinplacementbase.png), [악몽 아이콘](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/adventure/ui/textures/maplayericons/maplayericon_hard.png), [악몽 외곽 프레임](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/adventure/ui/textures/maplayerframes/hardmode_frame.png), [상단 모서리 프레임](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/primarynav_corner_frame_256x256.png), [지역 표식 바탕](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/worldmap/sprites/regionpinbg_128x128.png), [뒤로가기 아이콘](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/worldmaphud/worldmaphud_backbutton_icon.png), [확대 아이콘](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/adventure/hud%20sprites/zoom_plus.png), [축소 아이콘](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/adventure/hud%20sprites/zoom_minus.png), [지도 초기화 아이콘](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/hud_findadventure_128x128.png), [월드맵 구름 클러스터](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/labs/maps/power4/bilgewater/textures/power4_bilgewater_clouds_tx.png), [타곤 구름](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/labs/maps/power4/targon/vfx/power4_map_mttargon_cloud_color_tx.png)을 사용한다.
-- 타곤의 반짝임에는 Kenney의 [Particle Pack 1.1](https://github.com/Calinou/kenney-particle-pack/tree/ab7086639ee73be31abd87feb21bf1402d4e8144/addons/kenney_particle_pack)에서 가져온 `star_04.png`를 사용한다. [CC0 라이선스](https://github.com/Calinou/kenney-particle-pack/blob/ab7086639ee73be31abd87feb21bf1402d4e8144/addons/kenney_particle_pack/LICENSE.txt)가 적용된다.
+- 타곤의 반짝임에는 Kenney의 [Particle Pack 1.1](https://github.com/Calinou/kenney-particle-pack/tree/ab7086639ee73be31abd87feb21bf1402d4e8144/addons/kenney_particle_pack)에서 가져온 `star_04.png`를 WebP로 변환해 사용한다. [CC0 라이선스](https://github.com/Calinou/kenney-particle-pack/blob/ab7086639ee73be31abd87feb21bf1402d4e8144/addons/kenney_particle_pack/LICENSE.txt)가 적용된다.
 - 지역 표식의 나침반 테두리(`region-bezel.svg`)는 룬패스에서 직접 제작했다.

@@ -196,7 +196,7 @@ export function createGlossary(
       kind: "item",
       name,
       description: effect,
-      src: "/lor/items/" + id + ".png",
+      src: "/lor/items/" + id + ".webp",
     });
   }
   for (const [id, { name, effect }] of Object.entries(

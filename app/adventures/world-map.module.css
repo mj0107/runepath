@@ -116,13 +116,13 @@
   filter: blur(1px) saturate(0.7);
   mix-blend-mode: screen;
   background:
-    url("/lor/maps/power4_bilgewater_clouds_tx.png") 22% 40% / 12% 10%,
-    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 51% 34% / 14% 7%,
-    url("/lor/maps/power4_bilgewater_clouds_tx.png") 73% 39% / 13% 11%,
-    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 38% 54% / 10% 5%,
-    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 9% 59% / 16% 8%,
-    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 61% 53% / 13% 6.5%,
-    url("/lor/maps/power4_map_mttargon_cloud_color_tx.png") 70% 69% / 18% 9%;
+    url("/lor/maps/power4_bilgewater_clouds_tx.webp") 22% 40% / 12% 10%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.webp") 51% 34% / 14% 7%,
+    url("/lor/maps/power4_bilgewater_clouds_tx.webp") 73% 39% / 13% 11%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.webp") 38% 54% / 10% 5%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.webp") 9% 59% / 16% 8%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.webp") 61% 53% / 13% 6.5%,
+    url("/lor/maps/power4_map_mttargon_cloud_color_tx.webp") 70% 69% / 18% 9%;
   background-repeat: no-repeat;
   transition:
     opacity 0.22s,
@@ -154,7 +154,7 @@
   border: solid transparent;
   border-width: clamp(6px, 0.7cqw, 10px) clamp(11px, 1.3cqw, 18px)
     clamp(42px, 8cqh, 72px) clamp(11px, 1.3cqw, 18px);
-  border-image: url("/lor/maps/hardmode_frame.png") 20 34 128 34 stretch;
+  border-image: url("/lor/maps/hardmode_frame.webp") 20 34 128 34 stretch;
 }
 .world::before,
 .viewport::before {
@@ -163,7 +163,7 @@
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: url("/lor/maps/primarynav_corner_frame_256x256.png") no-repeat
+  background: url("/lor/maps/primarynav_corner_frame_256x256.webp") no-repeat
     top left;
   background-size: clamp(64px, 9cqw, 128px);
 }
@@ -324,7 +324,7 @@
   aspect-ratio: 1;
   background:
     url("/lor/maps/region-bezel.svg") center/contain no-repeat,
-    url("/lor/maps/regionpinbg_128x128.png") center/78% 78% no-repeat;
+    url("/lor/maps/regionpinbg_128x128.webp") center/78% 78% no-repeat;
   filter: drop-shadow(0 4px 6px #000b);
 }
 .crest img {
@@ -446,7 +446,7 @@
   width: var(--pin);
   aspect-ratio: 1;
   position: relative;
-  background: url("/lor/maps/worldadv_pin_backing_256x256.png") center/contain
+  background: url("/lor/maps/worldadv_pin_backing_256x256.webp") center/contain
     no-repeat;
   display: grid;
   place-items: center;
@@ -475,7 +475,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: url("/lor/maps/worldadv_pin_frame_256x256.png") center/contain
+  background: url("/lor/maps/worldadv_pin_frame_256x256.webp") center/contain
     no-repeat;
 }
 .rank {
@@ -497,14 +497,14 @@
   left: 50%;
   top: calc(var(--pin) * -0.13);
   transform: translateX(-50%);
-  background: url("/lor/maps/worldadv_pin_starframe_256x128.png") center/contain
+  background: url("/lor/maps/worldadv_pin_starframe_256x128.webp") center/contain
     no-repeat;
 }
 .rank::after {
   content: "";
   position: absolute;
   inset: -0.4rem -0.45rem calc(var(--pin) * -0.27);
-  background: url("/lor/maps/pinplacementbase.png") center bottom/contain
+  background: url("/lor/maps/pinplacementbase.webp") center bottom/contain
     no-repeat;
   z-index: -1;
 }
@@ -517,7 +517,7 @@
   width: 7cqh;
   aspect-ratio: 1;
   pointer-events: none;
-  background: url("/lor/maps/star_04.png") center/contain no-repeat;
+  background: url("/lor/maps/star_04.webp") center/contain no-repeat;
   animation: glint 1.6s 0.42s 2 both;
 }
 @keyframes glint {

@@ -116,28 +116,36 @@ for (const row of [...used.values()].sort((a, b) => a.id.localeCompare(b.id))) {
     continue;
   }
   if (!/^[A-Za-z0-9]+$/.test(id) || !src) throw Error("Invalid asset " + id);
-  const isPower = kind === "power";
-  const path = "public/lor/" + kind + "s/" + id + (isPower ? ".webp" : ".png");
-  const webpPath = "public/lor/" + kind + "s/" + id + ".webp";
+  const path =
+    kind === "relic"
+      ? `public/lor/relics/160/${id}.webp`
+      : `public/lor/${kind}s/${id}.webp`;
   sources[path] = src;
   const prevSrc =
-    previous[path] ?? previous[path.replace(/\.webp$/, ".png")];
-  if (
-    (!existsSync(path) && !existsSync(webpPath)) ||
-    refresh ||
-    (prevSrc && prevSrc !== src)
-  ) {
+    previous[path] ??
+    previous[`public/lor/${kind}s/${id}.png`] ??
+    previous[`public/lor/${kind}s/${id}.webp`];
+  if (!existsSync(path) || refresh || (prevSrc && prevSrc !== src)) {
     const cached = ".cache/lor/" + src.split("dd.b.pvp.net/")[1];
     const available = existsSync(cached) && !refresh;
     if (offline && !available) throw Error("Missing " + path);
     const raw = available ? readFileSync(cached) : download(src);
     if (raw.toString("hex", 0, 8) !== "89504e470d0a1a0a") throw Error(src);
-    const image = isPower
-      ? await sharp(raw)
-          .resize(512, 512, { fit: "contain", background: "transparent" })
-          .webp({ quality: 85 })
-          .toBuffer()
-      : raw;
+    const image =
+      kind === "power"
+        ? await sharp(raw)
+            .resize(512, 512, { fit: "contain", background: "transparent" })
+            .webp({ quality: 85 })
+            .toBuffer()
+        : kind === "item" || kind === "relic"
+          ? await sharp(raw)
+              .resize(160, 160, { fit: "contain", background: "transparent" })
+              .webp({ quality: 85 })
+              .toBuffer()
+          : await sharp(raw)
+              .resize({ width: 512, withoutEnlargement: true })
+              .webp({ quality: 85 })
+              .toBuffer();
     save(path, image);
   }
   if (kind === "item" || kind === "relic" || kind === "power") {
@@ -156,7 +164,6 @@ for (const { folder, cards, preview } of guides) {
 for (const [key, value] of Object.entries(generated))
   output(root + "/" + key + ".generated.json", value);
 output(manifest, { version, sources });
-await import("./sync-relic-thumbnails.mjs");
 console.log(
   version,
   data.cards.length,

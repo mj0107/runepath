@@ -29,7 +29,7 @@ export const regionIcons: Record<string, string> = regions;
 
 export const championThumbnail = (id: string, width: 240 | 384 | 400 | 640) =>
   `/lor/champions/${width}/${id}.webp`;
-export const regionLogo = (icon: string) => `/lor/regions/${icon}.png`;
+export const regionLogo = (icon: string) => `/lor/regions/${icon}.webp`;
 
 const CHOSEONG = [
   "ㄱ",

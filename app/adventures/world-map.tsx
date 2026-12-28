@@ -237,7 +237,7 @@ export default function WorldMap() {
               onClick={reset}
             >
               <Image
-                src="/lor/maps/worldmaphud_backbutton_icon.png"
+                src="/lor/maps/worldmaphud_backbutton_icon.webp"
                 alt=""
                 width={18}
                 height={22}
@@ -246,7 +246,7 @@ export default function WorldMap() {
             </a>
           )}
           <Image
-            src="/lor/maps/maplayericon_hard.png"
+            src="/lor/maps/maplayericon_hard.webp"
             alt=""
             width={52}
             height={52}
@@ -270,7 +270,7 @@ export default function WorldMap() {
             }
           >
             <Image
-              src="/lor/maps/zoom_plus.png"
+              src="/lor/maps/zoom_plus.webp"
               alt=""
               width={16}
               height={17}
@@ -293,7 +293,7 @@ export default function WorldMap() {
             }}
           >
             <Image
-              src="/lor/maps/zoom_minus.png"
+              src="/lor/maps/zoom_minus.webp"
               alt=""
               width={16}
               height={4}
@@ -309,7 +309,7 @@ export default function WorldMap() {
             }}
           >
             <Image
-              src="/lor/maps/hud_findadventure_128x128.png"
+              src="/lor/maps/hud_findadventure_128x128.webp"
               alt=""
               width={20}
               height={20}

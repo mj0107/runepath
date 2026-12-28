@@ -68,7 +68,7 @@ function Profile({ profile }: { profile: ChampionProfile }) {
         </h1>
         <p className="mt-1.5 flex items-center gap-1 text-sm text-[#dfd6ca] lg:justify-center">
           <Image
-            src={`/lor/regions/${profile.region}.png`}
+            src={`/lor/regions/${profile.region}.webp`}
             width={22}
             height={22}
             alt=""

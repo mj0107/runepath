@@ -7,7 +7,7 @@
     "build": "node scripts/champion-og.mjs && node scripts/champion-og.mjs --en && next build",
     "start": "next start",
     "lint": "eslint",
-    "sync:thumbnails": "node scripts/sync-champion-thumbnails.mjs && node scripts/sync-relic-thumbnails.mjs",
+    "sync:thumbnails": "node scripts/sync-champion-thumbnails.mjs",
     "sync:constellations": "python3 scripts/constellations.py && node scripts/sync-lor.mjs",
     "check:i18n": "node scripts/check-i18n.mjs",
     "sync:en": "node scripts/sync-en.mjs",
