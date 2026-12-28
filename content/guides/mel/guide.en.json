@@ -36,7 +36,7 @@
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Refill spell mana with Mel and cycle cheap draw spells, finishing 1-cost Poros with Radiant Volley before Round End to trigger her AoE chain."
+      "tip": "Hidden Tome refills spell mana when you play or level up any champion, including your support champion. Cycle cheap draw spells and finish off Poros with Radiant Volley before Round End to trigger her AoE chain."
     },
     {
       "condition": "10★ Zoe adventure",
@@ -92,5 +92,5 @@
       "XP +75%"
     ]
   ],
-  "sourceVersion": "1.1.6"
+  "sourceVersion": "1.1.7"
 }

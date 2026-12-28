@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "6마나 주문 뒤에 유닛을 내세요",
       intro:
@@ -50,9 +50,9 @@ export default edition(
         additionalSources: [regional, zoePost(682887), zoeSource(1, 6, 290)],
         adventures: ["zoe"],
         zoeEvidence: "guide",
-        zoeTip: "매 라운드 첫 6비용 이상 주문으로 포로를 정리하고 돌려받은 마나로 아군을 내세요. 마나 보석을 여섯 개 모으면 화학공학 복제기로 주문을 한 번 더 쓸 수 있습니다.",
+        zoeTip: "매 라운드 첫 6비용 이상 주문으로 포로를 정리하고 돌려받은 마나로 아군을 내세요. 제이스가 전장에 있고 마나 보석이 6개 이상이면 화학공학 복제기로 주문을 한 번 더 쓸 수 있습니다.",
         slots: ["R0105", "R0048", "R0161"],
-        tip: "재생하는 힘으로 첫 6비용 이상 주문의 마나를 그대로 돌려받고 제이스의 마법공학 배터리로 레벨 업 시 마나 6까지 추가로 확보하세요. 마나 보석 6개 이후에는 화학공학 복제기로 주문을 두 번씩 써서 전장을 제압하면 됩니다.",
+        tip: "재생하는 힘은 매 라운드 처음 쓰는 비용 6 이상 주문의 마나를 돌려줍니다. 제이스가 전장에서 레벨 업하면 제이스의 마법공학 배터리로 마나를 6 회복합니다. 제이스가 전장에 있고 마나 보석이 6개 이상이면 화학공학 복제기가 주문을 한 번 더 사용합니다.",
       },
       {
         title: "화학공학 복제기 / 대천사의 지팡이",
@@ -69,7 +69,7 @@ export default edition(
         priority: "adventure",
         slots: ["R0105", "R0115", "R0048"],
         communitySources: [zoeSource(3, 6, 289), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/jayce/#build-zoe-challenger" }, { title: "YouTube", url: "https://www.youtube.com/watch?v=pj8VK7hbLiE" }],
-        tip: "사기 주사위로 마나 능력을 찾고 제이스 레벨 업 시 돌아오는 마나 6과 마나 6 이후 주문 복제를 묶어 대형 주문으로 포로를 정리하세요.",
+        tip: "사기 주사위로 마나 능력을 찾으세요. 제이스가 전장에서 레벨 업하면 마나를 6 회복합니다. 제이스가 전장에 있고 마나 보석이 6개 이상이면 화학공학 복제기로 광역 주문을 한 번 더 써서 포로를 정리하세요.",
       },
     ],
     powers: [

@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.7", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "체력이 낮은 적을 주문으로 마무리하세요",
       intro:
@@ -65,7 +65,7 @@ export default edition(
         priority: "adventure",
         slots: ["R0061", "R0113", "R0123"],
         communitySources: [zoeSource(3, 6, 449)],
-        tip: "멜 소환으로 주문 마나를 채우고 뽑기 주문을 계속 돌리면서, 라운드 종료 전에 빛의 세례로 포로를 마무리해 연쇄 피해를 터뜨리세요.",
+        tip: "지원 챔피언을 포함해 챔피언을 내거나 레벨 업하면 숨겨진 고서가 주문 마나를 채워 줍니다. 뽑기 주문을 이어 쓰고 라운드 종료 전에 빛의 세례로 포로를 마무리해 연쇄 피해를 터뜨리세요.",
       },
       {
         title: "대형 화기 / 이글거리는 광휘 / 대천사의 지팡이",

@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.2.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "야스오를 낸 뒤 기절을 이어 가세요",
       intro:

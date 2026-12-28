@@ -31,7 +31,7 @@
     },
     {
       "condition": "10★ Zoe adventure / Spell duplication",
-      "tip": "Summon The Taker safely to the board with Frozen Tomb. When you collect more than 6 mana gems, it's good to use Beast's Frenzy, which costs less with a Chemtech Duplicator, and cast the spell twice to push your opponent."
+      "tip": "Summon The Taker with Frozen Tomb. Let allies die to reduce the cost of Beast's Frenzy. Cast it with at least 6 mana gems so Chemtech Duplicator casts it a second time."
     }
   ],
   "notes": [
@@ -107,5 +107,5 @@
       "Other Spirit Blossom champions have a 20% chance to create Unleashed Frenzy at Game Start."
     ]
   ],
-  "sourceVersion": "1.1.5"
+  "sourceVersion": "1.1.6"
 }

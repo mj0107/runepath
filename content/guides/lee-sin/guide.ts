@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.3", patch: "7.12", reviewedAt: "2026-12-27" },
+    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "두 번째 주문 강화를 공격에 맞추세요",
       intro:
@@ -64,7 +64,7 @@ export default edition(
         priority: "adventure",
         slots: ["R0113", "R0080", "R0085"],
         communitySources: [zoeSource(1, 3, 378)],
-        tip: "리 신 소환으로 주문 마나를 채운 뒤 한 라운드에 주문 둘을 써 공격력을 크게 키우고, 도전자로 변신 챔피언부터 끌어와 압도로 뚫으세요.",
+        tip: "지원 챔피언을 포함해 챔피언을 내거나 레벨 업하면 숨겨진 고서가 주문 마나를 채워 줍니다. 리 신을 낸 라운드에 주문 두 장으로 공격력을 키운 뒤 도전자로 변신 챔피언부터 끌어와 압도로 뚫으세요.",
       },
     ],
     powers: [

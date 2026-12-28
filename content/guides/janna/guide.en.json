@@ -36,7 +36,7 @@
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Lead with a spell discounted by Searing Brilliance to discount more cards in hand. Pick Red Card from Wild Cards to finish low-health Poros."
+      "tip": "Lead with a spell discounted by Searing Brilliance to discount the top card of your deck. At 3★, the top two cards each cost 1 less. Pick Red Card from Wild Card to finish low-health Poros."
     }
   ],
   "notes": [
@@ -87,5 +87,5 @@
       "Howling Gale / Stopwatch\nDivine Whirlwind / Jeweled Gauntlets"
     ]
   ],
-  "sourceVersion": "1.1.5"
+  "sourceVersion": "1.1.6"
 }

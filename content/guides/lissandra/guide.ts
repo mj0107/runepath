@@ -14,7 +14,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "초읽기가 짧은 명소부터 깨우세요",
       intro:
@@ -44,7 +44,7 @@ export default edition(
     builds: [
       {
         adventures: ["zoe"],
-        zoeTip: "손에서 리산드라를 내 2레벨 챔피언을 덱에 섞고 공격 시 오른쪽 대형 추종자를 유령 가위로 복사하며, 얼음 파편으로 포로를 정리하세요.",
+        zoeTip: "손에서 리산드라를 내면 능력치가 두 배인 2레벨 챔피언 5장을 덱에 섞고 그중 1장을 뽑습니다. 얼음 파편으로 포로를 정리한 뒤 리산드라 바로 오른쪽에 대형 추종자를 두고 공격하세요. 유령 가위가 그 추종자에게 하루살이를 부여하고 복사본도 함께 공격합니다.",
         title: "얼음 무덤 / 수호자의 서약",
         condition: "6성 추천 / 유물 슬롯 3개",
         stage: { star: 6, reason: "게임을 시작할 때 서리방패 노예마다 아이템이 두 개씩 붙습니다. 유령 가위로 강화된 추종자를 복사해 함께 공격하세요." },

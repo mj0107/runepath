@@ -28,7 +28,7 @@
     {
       "condition": "",
       "tip": "First apply a small buff with the spell mana from Hidden Tome, then keep casting the Redoubled Valor created by Hymn of Valor. Stacking Secret Technique with your 3★ copy effect skyrockets Varus's Power.",
-      "zoeTip": "Play Varus first to refill spell mana, then chain buffs into Redoubled Valor for massive Power. Clear spawning Poros with your buffed allies before swinging through."
+      "zoeTip": "Hidden Tome refills spell mana when you play or level up any champion, including your support champion. Play Varus, then chain buffs into Redoubled Valor for massive Power. Clear Poros each round with your buffed allies, then push Nexus damage with Overwhelm."
     },
     {
       "condition": "Monthly Challenge / Only the Strong",
@@ -49,5 +49,5 @@
   "powersNote": "Before casting a single-target buff, check that Varus is your strongest ally so any extra copies go where you expect.",
   "acquisition": "Builds adapted from RuneterraRelics. Strategy and progression reflect patch data and community guides.",
   "bonus": [],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.5"
 }

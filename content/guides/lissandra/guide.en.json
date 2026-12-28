@@ -29,7 +29,7 @@
       "condition": "Recommended at 6★",
       "tip": "Use Frozen Tomb to bring in another Lissandra. Attack with a large follower to Lissandra's right so Spectral Scissors summons an attacking Ephemeral copy.",
       "reason": "When you start the game, each Frostguard Thrall gets two items attached. Copy the enhanced followers with Spectral Scissors and attack together.",
-      "zoeTip": "Play Lissandra from hand to shuffle doubled champions, copy a large follower to her right on attack, and clear Poros with Ice Shard."
+      "zoeTip": "Play Lissandra from hand to shuffle five level 2 champions with doubled stats into your deck and draw one of them. Clear Poros with Ice Shard, then attack with a large follower immediately to her right. Spectral Scissors gives it Ephemeral and summons an attacking copy."
     },
     {
       "condition": "Recommended at 3★",
@@ -91,5 +91,5 @@
       "Stopwatch\nWhen I'm summoned, advance me 1."
     ]
   ],
-  "sourceVersion": "1.1.4"
+  "sourceVersion": "1.1.5"
 }

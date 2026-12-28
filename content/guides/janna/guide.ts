@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "비용이 줄어든 카드를 쓰고 다음 장을 뽑으세요",
       intro: "덱 위 카드의 비용이 줄어든 뒤 뽑기를 사용해 비용 감소를 이어 가세요.",
@@ -69,7 +69,7 @@ export default edition(
         priority: "adventure",
         slots: ["R0134", "R0123", "R0061"],
         communitySources: [zoeSource(3, 3, 284, 287), { title: "YouTube", url: "https://www.youtube.com/watch?v=7XRc7m_xM-I" }],
-        tip: "이글거리는 광휘로 비용이 줄어든 주문을 먼저 써서 손패의 다른 카드 비용도 줄이세요. 만능 카드로 레드 카드를 골라 체력이 낮은 포로를 한 번에 정리하세요.",
+        tip: "이글거리는 광휘로 비용이 줄어든 주문을 먼저 써서 덱 맨 위 카드의 비용을 낮추세요. 3성부터는 맨 위 두 장의 비용이 각각 1씩 줄어듭니다. 만능 카드로 레드 카드를 골라 체력이 낮은 포로를 한 번에 정리하세요.",
       },
     ],
     powers: [

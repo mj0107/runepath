@@ -26,7 +26,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.2.3", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.2.4", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "라운드 첫 아군에 압도를 실으세요",
       intro:
@@ -70,6 +70,7 @@ export default edition(
         priority: "consensus",
         additionalSources: [regional, zoePost(682887), zoePost(677810)],
         slots: ["R0116", "R0114", "R0115"],
+        zoeTip: "상점에서 공격력이 높은 저비용 유닛을 사서 다음 전투를 덱 30장으로 시작하면 속임수 덱으로 모든 아군이 +1|+1을 얻습니다. 다리우스를 기다리지 말고 지원 챔피언과 함께 포로가 변신하기 전에 공격하세요.",
         tip: "고난도 모험에서 지원 챔피언을 중심으로 싸울 때 좋습니다. 세 유물 모두 다리우스를 내지 않아도 효과가 적용되니 사기 주사위로 거대한 반향이나 트리파르의 힘을 찾으면서 상점에서 공격력이 높은 저비용 유닛을 사 모으세요. 덱이 30장이 되면 속임수 덱으로 모든 아군이 +1|+1을 얻고 칠흑의 방패가 소환한 아군에게 주문 방어막을 달아 줘 안정적으로 밀어붙일 수 있습니다.",
       },
       {

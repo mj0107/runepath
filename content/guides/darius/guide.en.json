@@ -31,6 +31,7 @@
     },
     {
       "condition": "",
+      "zoeTip": "Buy cheap, high-Power units at shops to reach 30 cards. Stacked Deck then gives all allies +1|+1 at Game Start. Attack with your support champion before the Poros transform instead of waiting for Darius.",
       "tip": "Great for tough adventures where your support champion leads the attack. All three relics work without ever playing Darius, so use Loaded Dice to look for Titanic Wake or Trifarian Might while buying cheap, high-Power units at shops. At 30 cards, Stacked Deck grants all allies +1|+1, and Black Shield gives each summoned ally SpellShield for safer attacks."
     },
     {
@@ -95,5 +96,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.3"
+  "sourceVersion": "1.2.4"
 }

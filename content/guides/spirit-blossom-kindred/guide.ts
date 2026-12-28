@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "표식을 확인한 뒤 교환하세요",
       intro:
@@ -62,7 +62,7 @@ export default edition(
         priority: "adventure",
         slots: ["R0048", "R0109", "R0080"],
         rune: { id: "P0819" },
-        tip: "얼음 무덤으로 데려가는 자를 안전하게 전장에 소환하세요. 마나 보석이 6개 이상 모이면 화학공학 복제기로 비용이 줄어든 야수의 광기와 주문을 두 번씩 써서 상대를 몰아붙이기 좋습니다.",
+        tip: "얼음 무덤으로 데려가는 자를 소환하세요. 아군이 죽어 야수의 광기 비용이 줄면 마나 보석이 6개 이상일 때 사용하세요. 화학공학 복제기가 같은 주문을 한 번 더 사용합니다.",
       },
     ],
     powers: [

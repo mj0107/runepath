@@ -45,7 +45,7 @@
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Use Everfrost's Stun to trigger Yasuo's leveled Tempest Blade board wipe early. Since Voidborne Carapace only copies dead followers, cut down stunned Poros first."
+      "tip": "Use Everfrost to Stun an enemy and level Yasuo sooner. Tempest Blade then Stuns all enemies, triggering Yasuo's strikes. Kill stunned Poros first, since Voidborne Carapace only grants keywords from followers that die."
     },
     {
       "condition": "10★ Zoe adventure",
@@ -99,5 +99,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.2.4"
+  "sourceVersion": "1.2.5"
 }

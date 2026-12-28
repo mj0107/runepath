@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "피해를 견딜 아군을 남기세요",
       intro:
@@ -46,7 +46,7 @@ export default edition(
       {
         adventures: ["zoe"],
         zoeEvidence: "guideVideo",
-        zoeTip: "얼음 무덤이 열리기 전부터 포로의 공격을 버틸 수 있는 아군으로 방어해 강인함을 얻으세요. 블라디미르는 피해를 버틸 때마다 감시자의 판금으로 +3|+3을 얻습니다.",
+        zoeTip: "얼음 무덤에서 블라디미르가 나오면 포로의 공격을 견딜 아군으로 막으세요. 피해를 받고 살아남은 아군은 주시자의 우상으로 강인함을 얻습니다. 이미 강인함이 있다면 대신 +1|+1을 얻고 아군 명소가 1라운드 진행됩니다. 블라디미르는 피해를 버틸 때마다 감시자의 판금으로 +3|+3을 얻습니다.",
         title: "감시자의 판금 / 주시자의 우상",
         condition: "유물 슬롯 3개",
         priority: "consensus",

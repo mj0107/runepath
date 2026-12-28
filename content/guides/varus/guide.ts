@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.4", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "강화 주문 한 장으로 두 명을 키우세요",
       intro:
@@ -45,7 +45,7 @@ export default edition(
     builds: [
       {
         adventures: ["zoe"],
-        zoeTip: "바루스를 먼저 소환해 주문 마나를 채운 뒤 작은 강화와 배가된 용기를 이어 걸어 공격력을 키우세요. 한 번 키운 아군과 압도 공격 전에 라운드마다 포로만 먼저 정리하면 됩니다.",
+        zoeTip: "지원 챔피언을 포함해 챔피언을 내거나 레벨 업하면 숨겨진 고서가 주문 마나를 채워 줍니다. 바루스를 낸 뒤 저비용 강화 주문과 배가된 용기를 차례로 쓰세요. 매 라운드 강화한 아군으로 포로를 정리하고 압도로 넥서스를 노리세요.",
         title: "숨겨진 고서 / 비밀 기술",
         condition: "유물 슬롯 3개",
         priority: "general",

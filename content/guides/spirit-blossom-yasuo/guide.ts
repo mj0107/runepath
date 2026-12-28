@@ -15,7 +15,7 @@ const pickPower = (id: string, note: string, core = false): PowerPick => {
 
 export default edition(
   {
-    revision: { version: "1.1.5", patch: "7.12", reviewedAt: "2026-12-28" },
+    revision: { version: "1.1.6", patch: "7.12", reviewedAt: "2026-12-28" },
     overview: {
       headline: "폭풍 전달자가 된 카드를 확인하세요",
       intro:
@@ -61,7 +61,7 @@ export default edition(
         rune: { id: "P0224" },
         additionalSources: [zoeSource(2, 4, 706)],
         slots: ["R0125", "R0086", "R0066"],
-        tip: "완성형 마공학 핵과 주문술사의 교향곡이 만들어 주는 0비용 주문으로 폭풍 결집을 연달아 발동하세요. 영혼의 꽃 야스오를 일찍 낸 뒤에는 차원문 친구들로 뽑은 대형 아군을 앞세워 전장을 굳힐 수 있습니다.",
+        tip: "완성형 마공학 핵과 주문술사의 교향곡이 만들어 주는 0비용 주문으로 폭풍 결집을 연달아 발동하세요. 영혼의 꽃 야스오를 일찍 낸 뒤에는 차원문 친구들이 생성한 고비용 유닛 둘을 앞세워 전장을 굳힐 수 있습니다.",
       },
       {
         title: "완성형 마공학 핵 / 야스오의 바람검 / 운명의 덱",

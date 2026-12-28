@@ -26,9 +26,9 @@
   ],
   "builds": [
     {
-      "zoeTip": "Clear Poros with your first 6+ cost spell each round and spend the refunded mana on allies. At six mana gems, Chemtech Duplicator copies your spells.",
+      "zoeTip": "Clear Poros with your first 6+ cost spell each round and spend the refunded mana on allies. With Jayce in play and at least 6 mana gems, Chemtech Duplicator copies your spells.",
       "condition": "",
-      "tip": "Hextech Battery refunds the mana for your first 6+ cost spell and grants an extra 6 mana when Jayce levels up. Once you reach 6 mana gems, lock down the board by copying spells twice with Chemtech Duplicator."
+      "tip": "Renewing Power refunds the cost of your first 6+ cost spell each round. Jayce's Hextech Battery refills 6 mana when he levels up in play. With Jayce in play and at least 6 mana gems, Chemtech Duplicator casts each spell a second time."
     },
     {
       "condition": "",
@@ -36,7 +36,7 @@
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Roll for mana powers, refill six mana when Jayce levels, and copy 6+ cost spells at 6+ mana to clear Poros and push lethal."
+      "tip": "Use Loaded Dice to reroll for mana powers. Jayce refills 6 mana when he levels up in play. With Jayce in play and at least 6 mana gems, use Chemtech Duplicator to copy area spells and clear Poros."
     }
   ],
   "notes": [
@@ -88,5 +88,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.5"
+  "sourceVersion": "1.1.6"
 }

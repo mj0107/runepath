@@ -18,7 +18,7 @@ function pickPower(id: string, reason: string, core = false): PowerPick {
 }
 
 export const revision = {
-  version: "1.1.5",
+  version: "1.1.6",
   patch: "7.12",
   reviewedAt: "2026-12-28",
 };
@@ -114,7 +114,7 @@ export const builds = [
     priority: "consensus",
     slots: ["R0061", "R0121", "R0048"],
     sources: [zoeSource(5, 6, 218), zoePost(682887), { title: "RuneterraRelics", url: "https://runeterrarelics.com/champions/fiddlesticks/#build-crowstorm-control" }, { title: "YouTube", url: "https://www.youtube.com/watch?v=2cd7RhUxxHk" }],
-    tip: "비용 3 이상 카드로 공포 선사를 쌓고 마나 6 이후 주문 복제로 포로를 막아 내며, 적 덱을 15장 이하로 깎아 덱 소진을 노리세요.",
+    tip: "비용이 3 이상인 카드를 써서 공포 선사를 발동하세요. 피들스틱이 전장에 있고 마나 보석이 6개 이상이면 주문을 복제해 포로를 막으세요. 적 덱이 15장 이하로 줄면 아군이 +2|+2와 압도를 얻으니 공격을 이어 가며 덱 소진을 노리세요.",
   },
 ] as const satisfies readonly Build[];
 export const acquisitionTitle = "보유 유물에 따른 대체 선택";

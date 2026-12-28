@@ -29,7 +29,7 @@
       "condition": "Recommended at 6★",
       "tip": "Deploy Level 2 champions mixed into your deck with Oath of the Guardians at a low cost with two Star Gem cost reductions. If you keep Azir on the board, the cost reduction and +2|+2 buffs remain intact.",
       "reason": "Get champions you put in your deck with Oath of the Guardians for a cheap price with two Star Gems. Champions that enter your deck when you start the game with a 6★ ability also cost less.",
-      "zoeTip": "Play Azir to shuffle five level 2 champions into your deck, keep him alive for the cost discount, and overrun Poros with Sand Soldiers."
+      "zoeTip": "Play Azir from hand to shuffle five level 2 champions with doubled stats into your deck and draw one. Keep him alive for the cost discount, and overrun Poros with Sand Soldiers."
     },
     {
       "condition": "Recommended at 6★",
@@ -90,5 +90,5 @@
       "Studded Leather\n+1|+1"
     ]
   ],
-  "sourceVersion": "1.2.5"
+  "sourceVersion": "1.2.6"
 }

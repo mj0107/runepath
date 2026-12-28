@@ -48,12 +48,12 @@
     },
     {
       "condition": "3★ recommended / Two Z-Drive Prototypes",
-      "tip": "When summoning units or using spells using rerolls, look for abilities that deal damage to enemy Nexus. Focus on defense in the early game and turn the tide with area spells when you have more than 6 mana gems after Fiddlesticks appears on the board.",
+      "tip": "Reroll for powers that damage the enemy Nexus when you summon units or cast spells. Defend early, then copy area spells once Fiddlesticks is in play and you have at least 6 mana gems.",
       "reason": "If there is no epic-level relic, increase your rerolls with two Z-Drive Prototypes and find the ability that damages Nexus."
     },
     {
       "condition": "10★ Zoe adventure",
-      "tip": "Trigger Terrify with 3+ cost cards and copy removal at 6+ mana to hold off Poros while milling Zoe down to an empty deck."
+      "tip": "Play cards that cost 3 or more to trigger Terrify. With Fiddlesticks in play and at least 6 mana gems, copy spells to hold off Poros. Once Zoe has 15 or fewer cards in her deck, your allies gain +2|+2 and Overwhelm. Keep attacking as you mill the rest of her deck."
     }
   ],
   "notes": [
@@ -103,5 +103,5 @@
       "XP +100%"
     ]
   ],
-  "sourceVersion": "1.1.5"
+  "sourceVersion": "1.1.6"
 }
