@@ -2,7 +2,13 @@ import type { SourceId } from "@/content/sources";
 import type { relics } from "@/content/glossary/relics";
 import type { constellation } from "./stars";
 
-export type Reference = SourceId | { url: string; title: string };
+export type Reference =
+  | SourceId
+  | {
+      url: string;
+      title: string;
+      zoeSample?: { players: number; stars: number };
+    };
 type RelicId = keyof typeof relics;
 export type RelicChoice = {
   pick: number;
@@ -42,6 +48,8 @@ export type Build = {
   priority: keyof typeof buildPriority;
   id: string;
   title: string;
+  zoeTip?: string;
+  zoeEvidence?: "guides" | "guideVideo" | "guide" | "video";
   adventures?: readonly "zoe"[];
   condition: string;
   stage?: {

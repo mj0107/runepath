@@ -35,6 +35,11 @@ for (const [, id, slug] of guides) {
     ok(copy.powersNote?.trim(), slug + " missing powersNote");
   if (powerNotes.length > 0 && /\bpowers\s*:/.test(guideSrc))
     ok(copy.notes.length > 0, slug + " missing power notes");
+  strictEqual(
+    copy.builds.filter((build) => build.zoeTip?.trim()).length,
+    [...guideSrc.matchAll(/\bzoeTip:/g)].length,
+    slug + " Zoe tip count mismatch",
+  );
   for (const line of [
     ...Object.values(copy.overview),
     ...copy.growth.flat(),

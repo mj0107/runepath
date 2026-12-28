@@ -25,7 +25,7 @@ export async function getChampionBuilds(en: boolean) {
       if (!en) return { champion, slug, builds };
       const {
         default: copy,
-      }: { default: { builds: { condition: string; tip: string }[] } } =
+      }: { default: { builds: { condition: string; tip: string; zoeTip?: string }[] } } =
         await import(`../../content/guides/${slug}/guide.en.json`);
       return {
         champion,
@@ -34,6 +34,7 @@ export async function getChampionBuilds(en: boolean) {
           ...build,
           condition: copy.builds[i].condition,
           tip: copy.builds[i].tip,
+          zoeTip: copy.builds[i].zoeTip,
         })),
       };
     }),

@@ -15,10 +15,21 @@ import {
 } from "@/app/relics/helpers";
 import { relicThumbnail } from "@/content/glossary/relics";
 
+const evidenceLabels = {
+  guides: { ko: "여러 조이 공략에서 추천", en: "Multiple Zoe guides" },
+  guideVideo: { ko: "조이 공략과 클리어 영상 일치", en: "Zoe guide and matching clear video" },
+  guide: { ko: "조이 공략", en: "Zoe guide" },
+  video: { ko: "조이 클리어 영상", en: "Zoe clear video" },
+  sheet: { ko: "조이 클리어 기록", en: "Reported Zoe clear" },
+};
+
 export type AdventureBuildItem = {
   id: string;
   condition: string;
   tip: string;
+  evidence: keyof typeof evidenceLabels;
+  sample?: { players: number; stars: number };
+  references: React.ReactNode;
   relics: { id: string; name: string; rarity: RelicRarity }[];
   rune?: { id: string; name: string; required: boolean };
 };
@@ -96,6 +107,11 @@ export function AdventureBuilds({
           )}
         </div>
 
+        <p className="text-sm leading-6 text-muted">
+          {en
+            ? "Builds from multiple Zoe guides come first, followed by guides with clear videos, then individual guides or videos. Sheet counts show distinct players per build as of Dec 27, 2026. Stars are examples."
+            : "여러 조이 공략에서 추천한 조합을 먼저 소개합니다. 다음은 공략과 클리어 영상이 일치하는 조합, 개별 공략이나 영상, 공략표 기록 순입니다. 2026년 12월 27일 공략표에서 같은 조합을 쓴 사람은 한 번씩만 셌습니다. 별 등급은 사용 예시입니다."}
+        </p>
         <RegionFilter
           region={region}
           onChange={setRegion}
@@ -247,6 +263,15 @@ export function AdventureBuilds({
                     <p className="mt-3 text-sm leading-6 text-parchment/95 sm:text-[0.9375rem]">
                       {build.tip}
                     </p>
+                    <p className="mt-2 text-sm text-muted">
+                      {en ? evidenceLabels[build.evidence].en : evidenceLabels[build.evidence].ko}
+                      {build.sample && (
+                        en
+                          ? ` / ${build.sample.players} player${build.sample.players === 1 ? "" : "s"} on sheet / ${build.sample.stars}★ example`
+                          : ` / 공략표 ${build.sample.players}명 / ${build.sample.stars}성 사례`
+                      )}
+                    </p>
+                    {build.references}
                   </section>
                 ))}
               </div>

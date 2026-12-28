@@ -17,6 +17,8 @@ type Recommendation = {
   choices?: Build["choices"];
   rune?: { id: PowerId; required?: boolean };
   title: string;
+  zoeTip?: string;
+  zoeEvidence?: Build["zoeEvidence"];
   adventures?: Build["adventures"];
   condition: string;
   tip: string;

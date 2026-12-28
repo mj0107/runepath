@@ -1,3 +1,4 @@
+import { References } from "@/app/_components/references";
 import adventure from "@/content/adventures/zoe.json";
 import { regionIcons } from "@/app/catalog";
 import { regionName } from "@/app/ui";
@@ -16,6 +17,9 @@ import {
   AdventureBuilds,
   type AdventureChampionGroup,
 } from "./adventure-builds";
+
+// 공략의 독립성과 조이 전용 여부는 원문을 읽고 지정한다.
+const evidenceOrder = { guides: 0, guideVideo: 1, guide: 2, video: 2, sheet: 3 };
 
 export default async function AdventurePage({ en = false }: { en?: boolean }) {
   const guides = await getChampionBuilds(en);
@@ -43,14 +47,19 @@ export default async function AdventurePage({ en = false }: { en?: boolean }) {
             .filter((region) => champion.icons.includes(regionIcons[region]))
             .map((region) => (en ? regionName(region) : region))
             .join(" / "),
-          builds: matching.map(({ id, slots, condition, tip, rune }) => ({
+          builds: matching.map(({ id, slots, condition, tip, zoeTip, rune, sources, zoeEvidence }) => ({
+            evidence: zoeEvidence ?? ("sheet" as const),
+            sample: sources.flatMap((source) =>
+              typeof source === "string" || !source.zoeSample ? [] : [source.zoeSample],
+            )[0],
+            references: <References en={en} ids={sources} />,
             id,
             condition: condition
               .replace(en ? /10★ Zoe(?: adventure)?/ : /10성 조이(?: 모험)?/, "")
               .replace(/\s{2,}/g, " ")
               .replace(/^\s*\/|\/\s*$/g, "")
               .trim(),
-            tip,
+            tip: zoeTip ?? tip,
             relics: slots.map((slotId) => ({
               id: slotId,
               name: names[slotId].name,
@@ -61,7 +70,11 @@ export default async function AdventurePage({ en = false }: { en?: boolean }) {
               required: rune.required,
               name: en ? runes[rune.id].name : rune.name,
             },
-          })),
+          })).sort((a, b) => {
+            const order = evidenceOrder[a.evidence] - evidenceOrder[b.evidence];
+            if (order || a.evidence !== "sheet") return order;
+            return (b.sample?.players ?? 0) - (a.sample?.players ?? 0);
+          }),
         },
       ];
     })
