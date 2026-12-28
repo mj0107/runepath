@@ -109,6 +109,13 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
               en: "We added builds after comparing Zoe guides and clear videos. Builds recommended by multiple guides appear first, and each build now shows what supports it.",
             },
           },
+          {
+            kind: "수정",
+            text: {
+              ko: "잔나가 비용을 줄이는 카드와 숨겨진 고서가 주문 마나를 채우는 조건을 바로잡았어요. 다리우스 공략에는 지원 챔피언으로 포로를 상대하는 방법을 추가했어요.",
+              en: "We corrected which cards Janna discounts and when Hidden Tome refills spell mana. The Darius guide now explains how to fight Poros with your support champion.",
+            },
+          },
         ],
         links: [{ href: "/adventures/zoe", label: { ko: "조이 모험", en: "Zoe adventure" } }],
       },
