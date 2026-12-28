@@ -97,6 +97,54 @@ const revisions: Partial<Record<string, Localized<Revision>>> = {
 
 export const updates: { date: string; sections: UpdateSection[] }[] = [
   {
+    date: "2026-12-28",
+    sections: [
+      {
+        title: { ko: "조이 모험 추천 순서를 바꿨어요", en: "Updated Zoe build recommendations" },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "조이 모험 공략과 클리어 영상을 대조해 조합을 추가했어요. 여러 공략에서 추천한 조합을 먼저 보여 주고, 조합마다 어떤 자료를 참고했는지 표시했어요.",
+              en: "We added builds after comparing Zoe guides and clear videos. Builds recommended by multiple guides appear first, and each build now shows what supports it.",
+            },
+          },
+        ],
+        links: [{ href: "/adventures/zoe", label: { ko: "조이 모험", en: "Zoe adventure" } }],
+      },
+    ],
+  },
+  {
+    date: "2026-12-27",
+    sections: [
+      {
+        title: {
+          ko: "챔피언 90명의 조이 모험 공략을 모았어요",
+          en: "10★ Zoe builds for all 90 champions",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "조이 모험에서 유물 조합 108개와 운영법을 확인할 수 있어요. 조합마다 출처를 달고 커뮤니티 공략표에 기록이 있으면 사용 인원과 별 등급 예시도 표시했어요.",
+              en: "Browse 108 relic builds with tips and sources. Builds from the community sheet also show how many players reported them and an example star level.",
+            },
+          },
+          {
+            kind: "수정",
+            text: {
+              ko: "7.12 패치 이후 공허 태생 껍질로 챔피언 자신의 불사를 다시 얻을 수 없어요. 쉬바나, 그웬, 누누와 윌럼프, 케이틀린, 벡스는 반복 부활에 의존하지 않는 조합으로 교체했어요. 애니비아는 수호 천사의 부활 조건을 명시했어요.",
+              en: "Since patch 7.12, Voidborne Carapace can no longer copy the champion’s own Deathless. We replaced five builds for Shyvana, Gwen, Nunu & Willump, Caitlyn and Vex, and clarified how Guardian Angel works for Anivia.",
+            },
+          },
+        ],
+        links: [
+          { href: "/adventures/zoe", label: { ko: "10성 조이 모험", en: "10★ Zoe adventure" } },
+        ],
+      },
+    ],
+  },
+  {
     date: "2026-12-26",
     sections: [
       {
