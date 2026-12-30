@@ -46,3 +46,5 @@ next-env.d.ts
 # Generated champion share images
 /public/og/champions/
 /public/og/en/
+/.update.lock
+/.failed-image
