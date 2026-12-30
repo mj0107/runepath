@@ -38,8 +38,8 @@ export default function RootLayout({
         <LocaleProvider locale={lang} messages={lang === "en" ? en : ko}>
           {children}
         </LocaleProvider>
-        <Analytics />
-        <SpeedInsights />
+        {process.env.RUNEPATH_STANDALONE !== "1" && <Analytics />}
+        {process.env.RUNEPATH_STANDALONE !== "1" && <SpeedInsights />}
       </body>
     </html>
   );

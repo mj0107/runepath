@@ -1,0 +1,12 @@
+.git
+.github
+.next
+.cache
+node_modules
+_workspace
+.env*
+.vercel
+*.pem
+*.tsbuildinfo
+public/og/en
+public/og/champions
