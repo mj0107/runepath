@@ -28,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entries("/relics", "2026-12-21"),
     ...entries("/adventures", updates[0].date),
     ...entries("/adventures/zoe", updates[0].date),
+    ...entries("/beginner", "2027-01-01"),
     ...entries("/updates", updates[0].date),
     ...guides.flat(),
   ];

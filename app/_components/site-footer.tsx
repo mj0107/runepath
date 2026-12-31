@@ -30,6 +30,7 @@ export function SiteFooter() {
           aria-label={t("resources")}
           className="flex shrink-0 flex-wrap items-center gap-x-5 text-[0.8125rem] font-medium text-[#e7c48a] [&_a]:py-2 [&_a]:underline-offset-4 [&_a]:transition-colors [&_a]:duration-150 [&_a]:hover:text-title [&_a]:hover:underline"
         >
+          <Link href={localPath("/beginner", en)}>{t("beginner")}</Link>
           <Link href={localPath("/updates", en)}>{t("updates")}</Link>
           <a
             href={`https://playruneterra.com/en-us/news/game-updates/${currentPatch.replace(".", "-")}-patch-notes`}

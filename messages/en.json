@@ -135,5 +135,7 @@
   "previous": "Before",
   "next": "After",
   "viewPowers": "recommended powers →",
-  "menu": "Main menu"
+  "menu": "Main menu",
+  "beginner": "Beginner",
+  "beginnerContents": "Beginner guide sections"
 }

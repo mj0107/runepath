@@ -8,7 +8,7 @@ import Link from "next/link";
 import { Brand } from "./brand";
 
 type Props = {
-  active?: "champions" | "relics" | "adventures" | "updates";
+  active?: "champions" | "relics" | "adventures" | "beginner" | "updates";
   onReset?: () => void;
 };
 
@@ -47,7 +47,7 @@ export function SiteHeader({ active, onReset }: Props) {
 
         <nav
           aria-label={t("menu")}
-          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[700px]:gap-1 max-[700px]:[&>*]:px-1.5 max-[540px]:w-full max-[540px]:justify-between max-[350px]:[&>*]:px-0.5"
+          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[700px]:gap-1 max-[700px]:[&>*]:px-1.5 max-[540px]:w-full max-[540px]:justify-between max-[440px]:gap-0.5 max-[440px]:[&>*]:px-1 max-[440px]:[&>*]:text-xs"
         >
           {active === "champions" ? (
             <button
@@ -78,8 +78,20 @@ export function SiteHeader({ active, onReset }: Props) {
             </Link>
           )}
           {active === "adventures" && onReset ? (
-            <a href="#world" onClick={onReset} aria-current="page" className={activeClass}>
-              {en ? "Adventures" : "모험"}
+            <a
+              href="#world"
+              onClick={onReset}
+              aria-current="page"
+              className={activeClass}
+            >
+              {en ? (
+                <>
+                  <span className="max-[360px]:hidden">Adventures</span>
+                  <span className="hidden max-[360px]:inline">Map</span>
+                </>
+              ) : (
+                "모험"
+              )}
             </a>
           ) : (
             <Link
@@ -87,9 +99,26 @@ export function SiteHeader({ active, onReset }: Props) {
               aria-current={active === "adventures" ? "page" : undefined}
               className={active === "adventures" ? activeClass : inactiveClass}
             >
-              {en ? "Adventures" : "모험"}
+              {en ? (
+                <>
+                  <span className="max-[360px]:hidden">Adventures</span>
+                  <span className="hidden max-[360px]:inline">Map</span>
+                </>
+              ) : (
+                "모험"
+              )}
             </Link>
           )}
+          <Link
+            href={localPath("/beginner", en)}
+            aria-current={active === "beginner" ? "page" : undefined}
+            className={active === "beginner" ? activeClass : inactiveClass}
+          >
+            <span className="max-[440px]:hidden">{t("beginner")}</span>
+            <span className="hidden max-[440px]:inline">
+              {en ? "Guide" : "뉴비"}
+            </span>
+          </Link>
           <Link
             href={localPath("/updates", en)}
             aria-label={t("updates")}
