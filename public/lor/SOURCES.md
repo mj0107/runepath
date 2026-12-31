@@ -344,3 +344,21 @@ Data Dragon 7_12_0 한국어 번들에 없는 아이템 2종은 LoR 위키 원�
 - CommunityDragon에서 제공하는 게임 원본 중 [모험 표식 바탕](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/worldadv_pin_backing_256x256.png), [테두리](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/worldadv_pin_frame_256x256.png), [별](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/worldadv_pin_starframe_256x128.png), [위치 표시](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/worldmap/sprites/pinplacementbase.png), [악몽 아이콘](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/adventure/ui/textures/maplayericons/maplayericon_hard.png), [악몽 외곽 프레임](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/adventure/ui/textures/maplayerframes/hardmode_frame.png), [상단 모서리 프레임](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/primarynav_corner_frame_256x256.png), [지역 표식 바탕](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/worldmap/sprites/regionpinbg_128x128.png), [뒤로가기 아이콘](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/worldmaphud/worldmaphud_backbutton_icon.png), [확대 아이콘](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/adventure/hud%20sprites/zoom_plus.png), [축소 아이콘](https://explore.communitydragon.org/lor/latest/assets/art/ui/visdstyle/adventure/hud%20sprites/zoom_minus.png), [지도 초기화 아이콘](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/ui/worldmap/textures/hud_findadventure_128x128.png), [월드맵 구름 클러스터](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/labs/maps/power4/bilgewater/textures/power4_bilgewater_clouds_tx.png), [타곤 구름](https://explore.communitydragon.org/lor/latest/assets/assetlibrary/labs/maps/power4/targon/vfx/power4_map_mttargon_cloud_color_tx.png)을 사용한다.
 - 타곤의 반짝임에는 Kenney의 [Particle Pack 1.1](https://github.com/Calinou/kenney-particle-pack/tree/ab7086639ee73be31abd87feb21bf1402d4e8144/addons/kenney_particle_pack)에서 가져온 `star_04.png`를 WebP로 변환해 사용한다. [CC0 라이선스](https://github.com/Calinou/kenney-particle-pack/blob/ab7086639ee73be31abd87feb21bf1402d4e8144/addons/kenney_particle_pack/LICENSE.txt)가 적용된다.
 - 지역 표식의 나침반 테두리(`region-bezel.svg`)는 룬패스에서 직접 제작했다.
+- 상시 모험 목록, 보상, 클리어 조건은 LoR 위키의 [LoR:World_Adventures](https://wiki.leagueoflegends.com/en-us/LoR:World_Adventures)와 [LoR:Nightmare_Adventures](https://wiki.leagueoflegends.com/en-us/LoR:Nightmare_Adventures)를 참고한다.
+- 조이 모험 칭호(`친구`, `초월체`)는 라이엇 [7.3 패치노트](https://playruneterra.com/ko-kr/news/game-updates/7-3-patch-notes)를 참고한다.
+- 나가카보로스 모험 한국어 이름(`파도 아래 심연의 목소리`)은 라이엇 [7.6 패치노트](https://playruneterra.com/ko-kr/news/game-updates/7-6-patch-notes)를 참고한다.
+
+### 보스 초상화 8장
+
+Riot LoR Data Dragon 7_12_0 한국어 일반 세트의 `fullAbsolutePath` 원화(2048×1024)를 가로 초점 기준으로 5:4 비율(1280×1024)로 잘라 폭 240px WebP(품질 80)로 변환했다. 나머지 19개 모험(고유 18종)은 `champions/240/` 파일을 그대로 사용한다.
+
+| 보스 | 프로젝트 파일 | 가로 초점 | 원본 PNG |
+| --- | --- | --- | --- |
+| 제드 | [01IO009.webp](adventures/bosses/01IO009.webp) | 10% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01IO009-full.png) |
+| 드레이븐 | [01NX020.webp](adventures/bosses/01NX020.webp) | 92% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01NX020-full.png) |
+| 이즈리얼 / 타락한 이즈리얼 | [01PZ036.webp](adventures/bosses/01PZ036.webp) | 12% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set1/ko_kr/img/cards/01PZ036-full.png) |
+| 갱플랭크 | [02BW032.webp](adventures/bosses/02BW032.webp) | 55% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW032-full.png) |
+| 피즈 | [02BW046.webp](adventures/bosses/02BW046.webp) | 50% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set2/ko_kr/img/cards/02BW046-full.png) |
+| 룰루 | [03IO002.webp](adventures/bosses/03IO002.webp) | 65% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set3/ko_kr/img/cards/03IO002-full.png) |
+| 갈리오 | [05DE009.webp](adventures/bosses/05DE009.webp) | 75% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set5/ko_kr/img/cards/05DE009-full.png) |
+| 나가카보로스 | [06BW011.webp](adventures/bosses/06BW011.webp) | 50% | [Riot Data Dragon](https://dd.b.pvp.net/7_12_0/set6/ko_kr/img/cards/06BW011-full.png) |
