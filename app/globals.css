@@ -10,6 +10,17 @@
   --color-highlight: #f0ca80;
   --color-parchment: #efe4cd;
   --color-copy: #ccc9ca;
+  --color-status-ok-bg: #153126;
+  --color-status-ok-text: #9be8c1;
+  --color-status-ok-border: #67c499;
+  --color-status-warn-bg: #2c2214;
+  --color-status-warn-text: #f3d49b;
+  --color-status-danger-bg: #40161c;
+  --color-status-danger-text: #ffd4cb;
+  --color-status-danger-border: #e07a5f;
+  --color-status-info-bg: #142a40;
+  --color-status-info-text: #c7e2ff;
+  --color-status-info-border: #6fa8dc;
 
   --breakpoint-desktop: 781px;
 }
@@ -48,7 +59,7 @@
     -webkit-tap-highlight-color: transparent;
   }
 
-  :is(button, a, input, select):focus-visible {
+  :is(button, a, input, select, summary):focus-visible {
     @apply outline-3 outline-offset-3 outline-title;
   }
 

@@ -3,7 +3,7 @@
   isolation: isolate;
   container-type: size;
   height: calc(100svh - var(--header-h));
-  min-height: 31rem;
+  min-height: 30rem;
   overflow: clip;
   color: #fff1d5;
   background: #090d16;
@@ -19,15 +19,6 @@
 .viewport[data-zoomed="false"] {
   touch-action: pan-y pinch-zoom;
 }
-@media (any-pointer: coarse) {
-  .world::after {
-    content: "";
-    position: absolute;
-    inset: auto 0 0;
-    height: 4rem;
-    touch-action: pan-y pinch-zoom;
-  }
-}
 .viewport:active {
   cursor: grabbing;
 }
@@ -39,7 +30,7 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: max(108cqw, 145cqh);
+  width: max(116cqw, 145cqh);
   aspect-ratio: 1;
   transition: translate 0.52s cubic-bezier(0.25, 0.05, 0.15, 1);
 }
@@ -50,17 +41,22 @@
   background: #08060a;
   position: absolute;
   inset: 0;
-  transform-origin: 40% 69%;
   transition: scale 0.54s cubic-bezier(0.25, 0.05, 0.15, 1);
 }
 .land::before {
+  background:
+    linear-gradient(#12243644, #0a142033),
+    url("/lor/maps/terrain_z1.jpg") center/cover;
+  filter: saturate(1.08) brightness(0.84) contrast(1.08);
+  transition: filter 0.35s ease-out;
+}
+.world[data-campaign="nightmare"] .land::before {
   background:
     linear-gradient(#73242d66, #a9452655),
     url("/lor/maps/terrain_z1.jpg") center/cover;
   filter: sepia(0.45) saturate(1.5) hue-rotate(-20deg) brightness(0.65)
     contrast(1.14);
 }
-
 .land::before,
 .aura::before {
   content: "";
@@ -103,16 +99,15 @@
     #dbc5ff99
   );
 }
-.world[data-focused="true"] .aura {
+.world[data-focused="true"][data-region="targon"] .aura {
   opacity: 1;
   transition-delay: 0.22s;
 }
 .mist {
-  transform-origin: 40% 69%;
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.38;
+  opacity: 0.34;
   filter: blur(1px) saturate(0.7);
   mix-blend-mode: screen;
   background:
@@ -147,13 +142,15 @@
   z-index: 1;
   pointer-events: none;
   background:
-    linear-gradient(#374450e0, transparent 34%, transparent 81%, #090c1b85),
+    linear-gradient(#263646cc, transparent 28%, transparent 80%, #090c1b85),
     radial-gradient(ellipse, transparent 54%, #07051166);
   background-origin: border-box;
   background-clip: border-box;
   border: solid transparent;
   border-width: clamp(6px, 0.7cqw, 10px) clamp(11px, 1.3cqw, 18px)
-    clamp(42px, 8cqh, 72px) clamp(11px, 1.3cqw, 18px);
+    clamp(32px, 5cqh, 54px) clamp(11px, 1.3cqw, 18px);
+}
+.world[data-campaign="nightmare"] .viewport::after {
   border-image: url("/lor/maps/hardmode_frame.webp") 20 34 128 34 stretch;
 }
 .world::before,
@@ -165,34 +162,51 @@
   pointer-events: none;
   background: url("/lor/maps/primarynav_corner_frame_256x256.webp") no-repeat
     top left;
-  background-size: clamp(64px, 9cqw, 128px);
+  background-size: clamp(56px, 8cqw, 112px);
 }
 .viewport::before {
   transform: scaleX(-1);
 }
-.heading,
-.bottom,
+.topLeftHud,
 .controls {
   position: absolute;
-  z-index: 3;
+  z-index: 10;
   display: flex;
-  align-items: center;
+}
+.topLeftHud {
+  inset-inline-start: clamp(0.75rem, 2.5vw, 2.25rem);
+  top: clamp(0.65rem, 2.4cqh, 1.5rem);
+  max-width: calc(
+    100% - clamp(0.75rem, 2.5vw, 2.25rem) - clamp(0.65rem, 1.8vw, 1.5rem) - 3.5rem
+  );
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  pointer-events: none;
 }
 .heading {
-  left: clamp(1rem, 3vw, 3rem);
-  top: clamp(0.75rem, 3cqh, 2rem);
-  max-width: calc(100% - 2rem);
-  gap: min(1rem, 3vw);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: min(0.75rem, 2.5vw);
   overflow-wrap: anywhere;
   text-shadow: 0 2px 5px #000;
+  pointer-events: auto;
 }
-.heading > img,
+.hudActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  pointer-events: auto;
+}
 .heading a,
+.heading button.campaignButton,
 .controls button {
   display: grid;
   place-items: center;
   flex: none;
-  width: clamp(48px, 12vw, 3.25rem);
+  width: clamp(44px, 10vw, 3rem);
   aspect-ratio: 1;
   height: auto;
   background: linear-gradient(#334b70, #132030 80%);
@@ -202,10 +216,21 @@
     inset 0 0 0 3px #142032,
     0 3px 8px #0008;
 }
-.heading > img {
+.heading button.campaignButton {
   border-color: #55d8fc;
-  box-shadow: 0 0 18px #00c9ff88;
+  box-shadow:
+    inset 0 0 0 3px #142032,
+    0 0 18px #00c9ff88,
+    0 3px 8px #0008;
   padding: 3px;
+}
+.heading button.campaignButton img {
+  width: 68%;
+  height: 68%;
+  object-fit: contain;
+}
+.world[data-campaign="nightmare"] .heading button.campaignButton {
+  background: linear-gradient(#4a2330, #1c0f18 82%);
 }
 .heading a img {
   width: 36%;
@@ -213,20 +238,25 @@
   transform: translateX(-1px);
 }
 .heading span {
-  font-size: 0.9rem;
+  display: block;
+  font-size: 0.8125rem;
   color: #f4cb86;
   font-weight: 700;
 }
 .heading h1 {
-  font-size: clamp(1rem, 1.5vw, 1.45rem);
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 .controls {
-  right: clamp(0.75rem, 3vw, 3rem);
-  top: 23%;
+  inset-inline-end: clamp(0.65rem, 1.8vw, 1.5rem);
+  top: 1.5rem;
+  align-items: center;
   flex-direction: column;
   gap: 0;
+}
+.world[data-panel-open="true"] .controls {
+  display: none;
 }
 .controls button {
   color: #fff0cb;
@@ -238,7 +268,7 @@
     inset 0 0 0 2px #111822,
     inset 0 0 0 3px #82705766,
     0 3px 8px #0006;
-  width: clamp(44px, 10vw, 2.8rem);
+  width: clamp(44px, 10vw, 2.75rem);
   height: auto;
 }
 .controls button:first-of-type {
@@ -250,77 +280,67 @@
   border-top: none;
 }
 .controls button:last-child {
-  margin-top: 1rem;
+  margin-top: 0.75rem;
 }
-.controls button[aria-disabled="true"] {
+.controls button:disabled {
   cursor: default;
   color: #848a93;
 }
-.controls button[aria-disabled="true"] img {
+.controls button:disabled img {
   opacity: 0.35;
 }
-.controls button:not([aria-disabled="true"]):hover,
-.heading a:hover {
-  border-color: #fff0c2;
-  filter: brightness(1.24);
+@media (hover: hover) {
+  .controls button:not(:disabled):hover,
+  .heading a:hover,
+  .heading button.campaignButton:hover {
+    border-color: #fff0c2;
+    filter: brightness(1.24);
+  }
 }
 .controls button:focus-visible,
 .heading a:focus-visible,
+.heading button.campaignButton:focus-visible,
 .region:focus-visible,
 .boss:focus-visible {
   outline: 2px solid #ffe6a8;
-  outline-offset: 4px;
+  outline-offset: 3px;
 }
-.controls button:not([aria-disabled="true"]):active img {
-  scale: 0.9;
+.heading button.campaignButton:active {
+  scale: 0.96;
 }
-.region,
-.boss {
+.controls button:not(:disabled):active img {
+  scale: 0.96;
+}
+
+/* 전체 지도 지역 핀 */
+.region {
   position: absolute;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
+  transform: translate(-50%, -50%);
   text-shadow:
     0 2px 4px #000,
-    0 0 12px #000,
-    0 0 4px #000;
+    0 0 10px #000;
   z-index: 2;
-  width: max-content;
-  max-width: calc(100cqw - 24px);
-  overflow-wrap: anywhere;
-  text-wrap: balance;
-}
-.heading > div {
-  text-shadow: 0 2px 5px black;
-}
-.caption {
-  display: grid;
-  line-height: 1.35;
-  max-width: 100%;
-}
-.region {
-  left: 40%;
-  top: 69%;
-  transform: translate(-50%, -50%);
   cursor: pointer;
+  transition: opacity 0.2s, filter 0.2s;
 }
-.region .caption {
-  position: absolute;
-  right: calc(100% + 12px);
-  top: 50%;
-  translate: 0 -50%;
-  white-space: nowrap;
+.region[data-empty="true"] {
+  opacity: 0.36;
+  filter: grayscale(0.75);
 }
-.region strong,
-.boss strong {
-  font-size: clamp(0.95rem, 1.4vw, 1.25rem);
+.region[data-complete="true"] .crest {
+  filter: drop-shadow(0 0 6px #5bd39b88);
 }
-
+.region[data-zoe="true"] .crest {
+  filter: drop-shadow(0 0 10px #ffcf5a99);
+}
 .crest {
   display: grid;
   place-items: center;
-  width: clamp(3.25rem, 11cqh, 5.75rem);
+  width: clamp(2.6rem, 8.2cqh, 4.4rem);
   aspect-ratio: 1;
   background:
     url("/lor/maps/region-bezel.svg") center/contain no-repeat,
@@ -331,71 +351,91 @@
   width: 52%;
   height: auto;
 }
-.region:is(:hover, :focus-visible) .crest,
-.boss:is(:hover, :focus-visible) .pin {
-  filter: drop-shadow(0 0 12px #ffcb43) brightness(1.2);
+@media (hover: hover) {
+  .region:hover .crest,
+  .region:focus-visible .crest {
+    filter: drop-shadow(0 0 12px #ffcb43) brightness(1.18);
+  }
 }
-.bottom {
-  bottom: clamp(1rem, 4vh, 3rem);
-  left: clamp(1rem, 3vw, 3rem);
-  max-width: calc(100% - 2rem);
-  overflow-wrap: anywhere;
-}
-.shortcut {
+.regionLabel {
+  margin-top: -0.15rem;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: min(0.8rem, 3vw);
-  font-size: 0.875rem;
-  background: linear-gradient(95deg, #101925, #142538ef);
-  padding: 0 min(1.5rem, 4vw) 0 0;
-  border: 1px solid #ab8047;
-  border-radius: 3rem 0.2rem 0.2rem 3rem;
+  gap: 0.15rem;
+  border-radius: 3px;
+  background: #0a121ed9;
+  border: 1px solid rgba(214, 173, 102, 0.58);
+  padding: 0.18rem 0.45rem;
+  white-space: nowrap;
 }
-.shortcut img {
-  flex: none;
-  width: min(4.5rem, 20vw);
-  height: min(4.5rem, 20vw);
-  border-radius: 50%;
-  border: 3px solid #e9bc61;
-  object-fit: cover;
-  margin: -0.45rem 0 -0.45rem -0.25rem;
-  box-shadow:
-    0 0 0 3px #111b26,
-    0 0 0 4px #bd9450;
+.regionLabel strong {
+  font-size: clamp(0.7rem, 1.05vw, 0.85rem);
+  line-height: 1.2;
 }
-.shortcut strong {
-  display: block;
-  font-size: 1.15rem;
+.regionMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.6875rem;
+  line-height: 1.1;
+  color: #f0ca80;
+  font-variant-numeric: tabular-nums;
 }
-.shortcut small {
-  color: #ffcc72;
+.rewardDots {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
 }
-.shortcut:hover {
-  border-color: #ffe392;
-  box-shadow: 0 0 13px #ffdc6929;
+.rewardDots img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
 }
-.world[data-focused="true"] .bottom {
-  display: none;
-}
+
+/* 지역 확대 시 보스 클러스터 및 타곤 배경 */
 .summit {
   position: absolute;
   inset: 0;
-  display: grid;
-  place-items: center;
-  --dome: min(42cqw, 55cqh);
-  --center: 43%;
-  --pin: clamp(76px, 16cqh, 138px);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: max(clamp(7rem, 15cqh, 8.75rem), calc(var(--hud-h, 0px) + 1rem))
+    clamp(0.75rem, 3vw, 2.5rem) 2.25rem;
+  pointer-events: none;
 }
-.world[data-near="false"] .summit {
-  --dome: min(25cqw, 32cqh);
-  --center: 49%;
+/* RewardPanel과 MapFilters 드로어의 md(768px) 레이아웃 전환 기준과 일치시킨다. */
+@media (width >= 768px) {
+  .world[data-panel-open="true"] .summit {
+    padding-inline-end: min(92vw, 440px);
+  }
+  .world[data-panel-open="true"] .topLeftHud {
+    max-width: calc(
+      100% - min(92vw, 440px) - clamp(0.75rem, 2.5vw, 2.25rem) - 1rem
+    );
+  }
+  .world[data-drawer-open="true"] .summit {
+    padding-inline-start: calc(min(90vw, 380px) + 1rem);
+  }
+  .world[data-drawer-open="true"] .topLeftHud {
+    inset-inline-start: calc(min(90vw, 380px) + 1rem);
+    max-width: calc(
+      100% - min(90vw, 380px) - 1rem - clamp(0.65rem, 1.8vw, 1.5rem) - 3.5rem
+    );
+  }
+}
+@media (width < 768px) {
+  .world[data-panel-open="true"] .summit {
+    padding-inline-end: 0.75rem;
+    padding-bottom: 58%;
+  }
 }
 .mountain {
-  width: var(--dome);
-  aspect-ratio: 1.35;
   position: absolute;
-  top: var(--center);
-  translate: 0 -50%;
+  width: min(52cqw, 62cqh);
+  aspect-ratio: 1.35;
   border-radius: 50%;
   border: 3px solid #eed081;
   box-shadow:
@@ -404,45 +444,50 @@
     0 12px 22px #160922aa,
     inset 0 0 22px #18072a;
   background:
-    linear-gradient(#54181d80, #11042399),
+    linear-gradient(#54181d66, #110423aa),
     url("/lor/maps/targon.webp") 100% 0% / 217% auto;
-  transition:
-    width 0.5s,
-    top 0.5s,
-    scale 0.32s 0.32s cubic-bezier(0.2, 0.8, 0.32, 1.2);
+  pointer-events: none;
+  opacity: 0.72;
 }
-.mountain::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 16%;
-  translate: -50% -50%;
-  width: 12%;
-  aspect-ratio: 1.5;
-  border: 3px solid #90edff;
-  border-radius: 50%;
-  box-shadow:
-    0 0 10px #46caff,
-    inset 0 0 8px #46caff;
+.bossCluster {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(0.75rem, 2.2vw, 1.75rem);
+  width: 100%;
+  max-width: 54rem;
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.5rem 0.25rem 1rem;
 }
 .boss {
-  left: 50%;
-  top: calc(var(--center) - var(--dome) * 0.25);
-  translate: -50% -100%;
-  font-weight: 600;
-  transition:
-    top 0.5s,
-    opacity 0.18s 0.24s,
-    transform 0.3s 0.24s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  width: clamp(8.5rem, 17vw, 10.5rem);
+  text-align: center;
+  text-shadow:
+    0 2px 4px #000,
+    0 0 10px #000;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+  padding: 0.25rem;
+  border-radius: 6px;
 }
-.boss .caption {
-  position: absolute;
-  top: calc(100% + var(--dome) * 0.66);
-  width: max-content;
-  max-width: 80cqw;
-  transition: top 0.5s;
+.boss[data-selected="true"] .bossCard {
+  border-color: #fff1be;
+  box-shadow: 0 0 0 2px #ffdd8b55, 0 8px 18px #000b;
 }
 .pin {
+  --pin: clamp(68px, 11cqh, 96px);
   width: var(--pin);
   aspect-ratio: 1;
   position: relative;
@@ -450,20 +495,10 @@
     no-repeat;
   display: grid;
   place-items: center;
-  margin-bottom: calc(var(--pin) * 0.44);
+  margin-bottom: calc(var(--pin) * 0.16);
 }
-@starting-style {
-  .boss {
-    opacity: 0;
-    transform: translateY(-16px);
-  }
-  .mountain {
-    scale: 0.05;
-  }
-}
-
 .pin img {
-  object-position: 50% 32%;
+  object-position: 50% 30%;
   width: 68%;
   height: 68%;
   object-fit: cover;
@@ -478,107 +513,259 @@
   background: url("/lor/maps/worldadv_pin_frame_256x256.webp") center/contain
     no-repeat;
 }
+.boss[data-zoe="true"] .pin {
+  filter: drop-shadow(0 0 12px #ffca4a) drop-shadow(0 0 22px #f0b133aa);
+}
+.boss[data-zoe="true"] .bossCard {
+  border-color: #ffdd8b;
+  background: linear-gradient(180deg, #3c2d10ee, #171209f2);
+}
+@media (hover: hover) {
+  .boss:hover .pin,
+  .boss:focus-visible .pin {
+    filter: drop-shadow(0 0 12px #ffcb43) brightness(1.16);
+  }
+}
 .rank {
   position: absolute;
-  top: 81%;
+  top: 76%;
   z-index: 2;
-  font-size: max(0.875rem, calc(var(--pin) * 0.16));
+  font-size: 0.8125rem;
+  font-weight: 700;
   line-height: 1.2;
-  padding: calc(var(--pin) * 0.15) 0.45em 0.12em;
+  padding: 0.12rem 0.45rem;
   background: #171721;
   border: 1px solid #b1935d;
   border-radius: 0 0 45% 45%;
+  font-variant-numeric: tabular-nums;
 }
-.rank::before {
-  content: "";
-  position: absolute;
-  width: calc(var(--pin) * 0.64);
-  height: calc(var(--pin) * 0.32);
-  left: 50%;
-  top: calc(var(--pin) * -0.13);
-  transform: translateX(-50%);
-  background: url("/lor/maps/worldadv_pin_starframe_256x128.webp") center/contain
-    no-repeat;
+.boss[data-nightmare="true"] .rank {
+  background: #3a1118;
+  border-color: #e07a5f;
+  color: #ffd5cd;
 }
-.rank::after {
-  content: "";
-  position: absolute;
-  inset: -0.4rem -0.45rem calc(var(--pin) * -0.27);
-  background: url("/lor/maps/pinplacementbase.webp") center bottom/contain
-    no-repeat;
-  z-index: -1;
+.bossCard {
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid rgba(214, 173, 102, 0.58);
+  background: #0c1522e6;
+  padding: 0.35rem 0.45rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  user-select: text;
+}
+.bossCard strong {
+  font-size: 0.875rem;
+  line-height: 1.25;
+  color: #fff1d5;
+  overflow-wrap: break-word;
+}
+.bossNameSub {
+  font-size: 0.75rem;
+  line-height: 1.35;
+  color: #cfc7b8;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.bossBadges {
+  margin-top: 0.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.2rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+.badgeGuide {
+  border-radius: 2px;
+  border: 1px solid #ffdd8b;
+  background: #523b12;
+  color: #fff1be;
+  padding: 0 0.3rem;
+}
+.badgeNightmare {
+  border-radius: 2px;
+  border: 1px solid #e07a5f;
+  background: #40161c;
+  color: #ffd4cb;
+  padding: 0 0.3rem;
+}
+.badgeProgress {
+  border-radius: 2px;
+  border: 1px solid rgba(214, 173, 102, 0.58);
+  background: #142235;
+  color: #ffdd8b;
+  padding: 0 0.3rem;
+  font-variant-numeric: tabular-nums;
+}
+.badgeDone {
+  border-radius: 2px;
+  border: 1px solid #5bd39b88;
+  background: #143226;
+  color: #a8f0c9;
+  padding: 0 0.3rem;
+}
+.emptyRegion {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  user-select: text;
+  max-width: 24rem;
+  text-align: center;
+  border-radius: 4px;
+  border: 1px solid #b9995c77;
+  background: #0d1624eb;
+  padding: 1rem 1.25rem;
 }
 
-.summit::after {
-  content: "";
-  position: absolute;
-  top: 60%;
-  left: 65%;
-  width: 7cqh;
-  aspect-ratio: 1;
-  pointer-events: none;
-  background: url("/lor/maps/star_04.webp") center/contain no-repeat;
-  animation: glint 1.6s 0.42s 2 both;
-}
-@keyframes glint {
-  0%,
-  100% {
-    opacity: 0;
-    scale: 0.4;
-  }
-  50% {
-    opacity: 0.9;
-    scale: 1;
-  }
-}
 @container (aspect-ratio < 1/1) {
   .terrain {
     width: 138cqh;
   }
-  .summit {
-    --dome: 72cqw;
-    --center: 49%;
-    --pin: min(25cqw, 14cqh);
-  }
-  .world[data-near="false"] .summit {
-    --dome: 46cqw;
-    --center: 53%;
+  .topLeftHud {
+    top: 0.5rem;
+    inset-inline-start: 0.65rem;
+    gap: 0.35rem;
+    max-width: calc(100% - 1.3rem);
   }
   .controls {
-    top: 16%;
-    right: 8px;
+    top: auto;
+    bottom: 0.75rem;
+    inset-inline-end: 0.5rem;
+    flex-direction: row;
+    gap: 0;
+  }
+  .controls button:first-of-type {
+    border-radius: 50% 0 0 50%;
+    border-bottom: 1px solid #c9a86f;
+    border-inline-end: 1px solid #62616a;
+  }
+  .controls button:nth-of-type(2) {
+    border-radius: 0 50% 50% 0;
+    border-top: 1px solid #c9a86f;
+    border-inline-start: none;
+  }
+  .controls button:last-child {
+    margin-top: 0;
+    margin-inline-start: 0.5rem;
   }
   .heading {
     gap: 8px;
   }
-  .heading > img,
-  .heading a {
+  .heading a,
+  .heading button.campaignButton {
     width: 44px;
   }
-  .bottom {
-    bottom: 1.5rem;
+  .crest {
+    width: 2.35rem;
   }
-  .shortcut img {
-    width: 50px;
-    height: 50px;
+  .regionLabel strong {
+    font-size: 0.75rem;
   }
-  .shortcut {
-    font-size: 0.8rem;
+  .regionMeta {
+    font-size: 0.6875rem;
   }
-  .shortcut strong {
-    font-size: 1rem;
-  }
-}
-@container (height < 600px) {
-  .summit {
-    --center: 49%;
-    --pin: 74px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .summit::after {
+  .rewardDots {
     display: none;
   }
+  .summit {
+    padding: max(7.25rem, calc(var(--hud-h, 0px) + 1rem)) 0.75rem 4.25rem;
+    justify-content: flex-start;
+  }
+  .bossCluster {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  .boss {
+    width: 100%;
+  }
+  .pin {
+    --pin: 64px;
+  }
+  .mountain {
+    width: 82cqw;
+    top: 18%;
+  }
+}
+
+@media (max-height: 480px) and (min-width: 500px) {
+  .topLeftHud {
+    top: 0.25rem;
+    inset-inline-start: 0.5rem;
+    gap: 0.35rem;
+  }
+  .heading {
+    gap: 0.4rem;
+  }
+  .heading a,
+  .heading button.campaignButton {
+    width: 44px;
+  }
+  .heading span {
+    font-size: 0.6875rem;
+    line-height: 1.15;
+  }
+  .heading h1 {
+    font-size: 1.0625rem;
+    line-height: 1.15;
+  }
+  .filterButton {
+    padding-inline: 0.625rem;
+  }
+  .compactHide {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mountain {
+    transition: scale 0.28s cubic-bezier(0.2, 0, 0, 1);
+  }
+  .panelEnter,
+  .drawerEnter {
+    transition:
+      opacity 0.2s ease-out,
+      translate 0.22s cubic-bezier(0.2, 0, 0, 1);
+  }
+  .campaignEnter {
+    transition: opacity 0.18s ease-out;
+  }
+  @starting-style {
+    .mountain {
+      scale: 0.94;
+    }
+    .panelEnter,
+    .drawerEnter {
+      opacity: 0;
+      translate: 0 12px;
+    }
+    .campaignEnter {
+      opacity: 0;
+    }
+  }
+  @media (width >= 768px) {
+    @starting-style {
+      .drawerEnter {
+        translate: -16px 0;
+      }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
   .world *,
   .world *::before,
   .world *::after {
