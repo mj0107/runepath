@@ -47,100 +47,79 @@ export function SiteHeader({ active, onReset }: Props) {
 
         <nav
           aria-label={t("menu")}
-          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[700px]:gap-1 max-[700px]:[&>*]:px-1.5 max-[540px]:w-full max-[540px]:justify-between max-[440px]:gap-0.5 max-[440px]:[&>*]:px-1 max-[440px]:[&>*]:text-xs"
+          className="flex max-w-full shrink-0 flex-wrap items-center gap-1.5 max-[542px]:w-full max-[542px]:flex-col max-[542px]:items-stretch"
         >
-          {active === "champions" ? (
-            <button
-              type="button"
-              aria-current="page"
-              onClick={onReset}
-              className={activeClass}
-            >
-              {t("champions")}
-            </button>
-          ) : (
-            <Link href={localPath("/", en)} className={inactiveClass}>
-              {t("champions")}
-            </Link>
-          )}
-          {active === "relics" ? (
-            <button
-              type="button"
-              aria-current="page"
-              onClick={onReset}
-              className={activeClass}
-            >
-              {t("directory")}
-            </button>
-          ) : (
-            <Link href={localPath("/relics", en)} className={inactiveClass}>
-              {t("directory")}
-            </Link>
-          )}
-          {active === "adventures" && onReset ? (
-            <a
-              href="#world"
-              onClick={onReset}
-              aria-current="page"
-              className={activeClass}
-            >
-              {en ? (
-                <>
-                  <span className="max-[360px]:hidden">Adventures</span>
-                  <span className="hidden max-[360px]:inline">Map</span>
-                </>
-              ) : (
-                "모험"
-              )}
-            </a>
-          ) : (
+          <div className="flex flex-wrap items-center gap-1.5 max-[700px]:gap-1 max-[700px]:[&>*]:px-1.5 max-[440px]:gap-0.5 max-[440px]:[&>*]:px-1 max-[440px]:[&>*]:text-xs">
+            {active === "beginner" ? (
+              <Link
+                href={localPath("/beginner", en)}
+                aria-current="page"
+                className={activeClass}
+              >
+                {t("beginner")}
+              </Link>
+            ) : (
+              <Link href={localPath("/beginner", en)} className={inactiveClass}>
+                {t("beginner")}
+              </Link>
+            )}
+            {active === "champions" ? (
+              <button
+                type="button"
+                aria-current="page"
+                onClick={onReset}
+                className={activeClass}
+              >
+                {t("champions")}
+              </button>
+            ) : (
+              <Link href={localPath("/", en)} className={inactiveClass}>
+                {t("champions")}
+              </Link>
+            )}
+            {active === "adventures" && onReset ? (
+              <a
+                href="#world"
+                onClick={onReset}
+                aria-current="page"
+                className={activeClass}
+              >
+                {en ? "Adventures" : "모험"}
+              </a>
+            ) : (
+              <Link
+                href={localPath("/adventures", en)}
+                aria-current={active === "adventures" ? "page" : undefined}
+                className={active === "adventures" ? activeClass : inactiveClass}
+              >
+                {en ? "Adventures" : "모험"}
+              </Link>
+            )}
+            {active === "relics" ? (
+              <button
+                type="button"
+                aria-current="page"
+                onClick={onReset}
+                className={activeClass}
+              >
+                {t("directory")}
+              </button>
+            ) : (
+              <Link href={localPath("/relics", en)} className={inactiveClass}>
+                {t("directory")}
+              </Link>
+            )}
+          </div>
+          <div className="flex shrink-0 items-center gap-1.5 min-[542px]:ms-auto max-[542px]:self-end">
             <Link
-              href={localPath("/adventures", en)}
-              aria-current={active === "adventures" ? "page" : undefined}
-              className={active === "adventures" ? activeClass : inactiveClass}
+              href={localPath("/updates", en)}
+              aria-current={active === "updates" ? "page" : undefined}
+              className={active === "updates" ? activeClass : inactiveClass}
             >
-              {en ? (
-                <>
-                  <span className="max-[360px]:hidden">Adventures</span>
-                  <span className="hidden max-[360px]:inline">Map</span>
-                </>
-              ) : (
-                "모험"
-              )}
+              {t("updates")}
             </Link>
-          )}
-          <Link
-            href={localPath("/beginner", en)}
-            aria-current={active === "beginner" ? "page" : undefined}
-            className={active === "beginner" ? activeClass : inactiveClass}
-          >
-            <span className="max-[440px]:hidden">{t("beginner")}</span>
-            <span className="hidden max-[440px]:inline">
-              {en ? "Guide" : "뉴비"}
-            </span>
-          </Link>
-          <Link
-            href={localPath("/updates", en)}
-            aria-label={t("updates")}
-            title={t("updates")}
-            aria-current={active === "updates" ? "page" : undefined}
-            className={active === "updates" ? activeClass : inactiveClass}
-          >
-            <svg
-              aria-hidden="true"
-              className="size-4 sm:hidden"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinejoin="round"
-              strokeLinecap="round"
-            >
-              <path d="M3 9v6h4l13 5V4L7 9H3ZM7 9v6m-3 0 2 6h4l-2-5" />
-            </svg>
-            <span className="hidden sm:inline">{t("updates")}</span>
-          </Link>
-          <LanguageLink />
+            <LanguageLink />
+          </div>
         </nav>
       </div>
     </header>

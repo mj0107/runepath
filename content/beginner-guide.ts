@@ -28,16 +28,16 @@ export const guideSections: readonly { id: GuideSectionId; label: L }[] = [
 
 export const beginnerMeta = {
   title: {
-    ko: "뉴비 가이드",
-    en: "Beginner Guide",
+    ko: "초보자 가이드",
+    en: "New Player Guide",
   },
   description: {
     ko: "챔피언의 길 입문자를 위해 초반 진행 순서, 지역별 추천 챔피언, 상점 구매 우선순위, 핵심 유물과 줄임말을 정리했습니다.",
     en: "A scannable Path of Champions starter guide covering progression order, F2P champions per region, Glory Store and Emporium priorities, core relics, and shorthand.",
   },
   heading: {
-    ko: "챔피언의 길 뉴비 가이드",
-    en: "Path of Champions Beginner Guide",
+    ko: "챔피언의 길 초보자 가이드",
+    en: "Path of Champions New Player Guide",
   },
   lead: {
     ko: `${currentPatch} 패치 기준으로 무과금과 소과금 입문자가 헤매지 않고 세계 모험과 영광 상점까지 가는 길을 한눈에 정리했습니다.`,

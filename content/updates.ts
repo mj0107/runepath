@@ -101,8 +101,26 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
-          ko: "처음 시작하는 분을 위한 뉴비 가이드가 생겼어요",
-          en: "New Beginner Guide for new players",
+          ko: "초보자 가이드 메뉴를 더 쉽게 찾을 수 있어요",
+          en: "Find the New Player Guide more easily",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "초보자 가이드를 주요 메뉴 첫 번째에 두고, 좁은 화면에서도 메뉴 이름 전체가 보이도록 정리했어요.",
+              en: "The New Player Guide is now first in the main menu, and its full name stays visible on narrow screens.",
+            },
+          },
+        ],
+        links: [
+          { href: "/beginner", label: { ko: "초보자 가이드", en: "New Player Guide" } },
+        ],
+      },
+      {
+        title: {
+          ko: "처음 시작하는 분을 위한 초보자 가이드가 생겼어요",
+          en: "A beginner's guide for new players",
         },
         changes: [
           {
@@ -115,13 +133,13 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
           {
             kind: "추가",
             text: {
-              ko: "월드맵에 챔피언 2성 캠페인 12종을 추가했어요. 뉴비 가이드의 챔피언 이름을 누르면 해당 캠페인과 확정 유물 보상으로 바로 이동해요.",
-              en: "The world map now includes 12 champion 2-star campaigns. Select a champion name in the Beginner Guide to jump to its campaign and guaranteed relic reward.",
+              ko: "월드맵에 챔피언 2성 캠페인 12종을 추가했어요. 초보자 가이드의 챔피언 이름을 누르면 해당 캠페인과 확정 유물 보상으로 바로 이동해요.",
+              en: "The world map now includes 12 champion 2-star campaigns. Select a champion name in the New Player Guide to jump to its campaign and guaranteed relic reward.",
             },
           },
         ],
         links: [
-          { href: "/beginner", label: { ko: "뉴비 가이드", en: "Beginner Guide" } },
+          { href: "/beginner", label: { ko: "초보자 가이드", en: "New Player Guide" } },
           { href: "/adventures", label: { ko: "월드맵", en: "World map" } },
         ],
       },
