@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
-import { Compass, Globe } from "lucide-react";
+import { BookOpen, Compass, Globe } from "lucide-react";
 import type {
   AdventureFilterState,
   CampaignProgressSummary,
@@ -16,6 +16,7 @@ interface CampaignSelectorProps {
   currentCampaign: AdventureFilterState["campaign"];
   worldSummary: CampaignProgressSummary;
   nightmareSummary: CampaignProgressSummary;
+  championSummary: CampaignProgressSummary;
   totalAdventures: number;
   onSelect: (campaign: AdventureFilterState["campaign"]) => void;
   onClose: () => void;
@@ -32,6 +33,7 @@ export function CampaignSelector({
   currentCampaign,
   worldSummary,
   nightmareSummary,
+  championSummary,
   totalAdventures,
   onSelect,
   onClose,
@@ -55,6 +57,12 @@ export function CampaignSelector({
     nightmareSummary.fixedTotalSteps > 0
       ? Math.round(
           (nightmareSummary.fixedClaimedSteps / nightmareSummary.fixedTotalSteps) * 100,
+        )
+      : 0;
+  const championPct =
+    championSummary.fixedTotalSteps > 0
+      ? Math.round(
+          (championSummary.fixedClaimedSteps / championSummary.fixedTotalSteps) * 100,
         )
       : 0;
 
@@ -109,6 +117,27 @@ export function CampaignSelector({
         currentCampaign === "nightmare"
           ? "border-[#ffdd8b] shadow-[0_0_0_1px_#ffdd8b66,0_16px_40px_#000b]"
           : "border-[#c96a5b]/70 hover:border-[#ffb3a3]",
+    },
+    {
+      id: "champion" as const,
+      title: en ? "Champion Campaigns" : "챔피언 캠페인",
+      countLabel: en
+        ? enCount(championSummary.adventureCount, "adventure", "adventures")
+        : `${championSummary.adventureCount}개 모험`,
+      image: "/lor/champions/640/01PZ040.webp",
+      imagePos: "object-top",
+      progressPct: championPct,
+      progressText: `${championSummary.fixedClaimedSteps}/${championSummary.fixedTotalSteps}`,
+      progressSrLabel: en
+        ? `${championSummary.fixedClaimedSteps} of ${championSummary.fixedTotalSteps} rewards claimed`
+        : `보상 ${championSummary.fixedTotalSteps}개 중 ${championSummary.fixedClaimedSteps}개 획득`,
+      icon: (
+        <BookOpen aria-hidden="true" className="size-6 text-[#ffdd8b]" />
+      ),
+      accentClass:
+        currentCampaign === "champion"
+          ? "border-[#ffdd8b] shadow-[0_0_0_1px_#ffdd8b66,0_16px_40px_#000b]"
+          : "border-[#6fa8dc]/70 hover:border-[#9bc8f0]",
     },
   ];
 
@@ -186,8 +215,8 @@ export function CampaignSelector({
             {en ? "Available campaigns" : "상시 캠페인"}
           </h3>
 
-          {/* sm 이상 2열에서는 subgrid 3행(아트워크/제목/한 줄 진행도 푸터)을 gap-y-0으로 공유해 같은 y좌표로 맞춘다. */}
-          <div className="mt-3 grid grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-2 sm:gap-y-0">
+          {/* lg 이상 3열에서는 subgrid 3행(아트워크/제목/한 줄 진행도 푸터)을 gap-y-0으로 공유해 같은 y좌표로 맞춘다. */}
+          <div className="mt-3 grid grid-cols-1 gap-x-4 gap-y-4 lg:grid-cols-3 lg:gap-y-0">
             {cards.map((card) => {
               const active = currentCampaign === card.id;
               return (
@@ -197,7 +226,7 @@ export function CampaignSelector({
                   aria-pressed={active}
                   onClick={() => onSelect(card.id)}
                   data-campaign-card={card.id}
-                  className={`group relative grid grid-rows-[auto_auto_auto] overflow-hidden rounded-[6px] border-2 bg-[#0d1624] text-start transition-[border-color,box-shadow,scale] duration-150 ease-out active:scale-[0.98] sm:row-span-3 sm:grid-rows-subgrid ${card.accentClass}`}
+                  className={`group relative grid grid-rows-[auto_auto_auto] overflow-hidden rounded-[6px] border-2 bg-[#0d1624] text-start transition-[border-color,box-shadow,scale] duration-150 ease-out active:scale-[0.98] lg:row-span-3 lg:grid-rows-subgrid ${card.accentClass}`}
                 >
                   <Image
                     src={card.image}
@@ -256,7 +285,9 @@ export function CampaignSelector({
                           className={`h-full transition-[width] duration-200 ease-out ${
                             card.id === "nightmare"
                               ? "bg-linear-to-r from-[#c95645] to-[#f49d6e]"
-                              : "bg-linear-to-r from-[#b88635] to-[#ffdd8b]"
+                              : card.id === "champion"
+                                ? "bg-linear-to-r from-[#4b83b8] to-[#9bc8f0]"
+                                : "bg-linear-to-r from-[#b88635] to-[#ffdd8b]"
                           }`}
                           style={{ width: `${card.progressPct}%` }}
                         />

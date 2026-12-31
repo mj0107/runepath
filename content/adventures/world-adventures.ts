@@ -2,12 +2,54 @@ import {
   REGION_CODE_BY_KO,
   makeRewardItem,
   type RegionCode,
+  type RewardItem,
   type RewardStep,
 } from "./rewards";
+import enRelics from "@/content/glossary/en/relics.json";
+import { relics, relicThumbnail } from "@/content/glossary/relics";
 import zoeMeta from "./zoe.json";
 import { zoeRewards } from "./zoe-rewards";
 
-export type AdventureCampaign = "world" | "nightmare";
+export type AdventureCampaign = "world" | "nightmare" | "champion";
+
+const koRelicMap = relics as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+const enRelicMap = enRelics as Record<
+  string,
+  { name: string; effect: string; rarity: string }
+>;
+
+function makeCampaignRelic(
+  id: string,
+  fallback?: {
+    ko: string;
+    en: string;
+    koTip: string;
+    enTip: string;
+  },
+): RewardItem {
+  const ko = koRelicMap[id];
+  const en = enRelicMap[id];
+  return makeRewardItem("relic", 1, {
+    customIcon: relicThumbnail(id),
+    customLabel: {
+      ko: ko?.name ?? fallback?.ko ?? id,
+      en: en?.name ?? fallback?.en ?? id,
+    },
+    koTip: ko?.effect ?? fallback?.koTip,
+    enTip: en?.effect ?? fallback?.enTip,
+  });
+}
+
+export interface RequiredChampion {
+  slug: string;
+  id: string;
+  ko: string;
+  en: string;
+  stars: number;
+}
 
 export type MapRegionId =
   | "Freljord"
@@ -53,6 +95,7 @@ export interface WorldAdventure {
   xp?: number;
   xpAlt?: number;
   specialRules?: readonly string[];
+  requiredChampion?: RequiredChampion;
   clearConditions: readonly ClearCondition[];
   rewards: readonly RewardStep[];
   variableSlots?: boolean;
@@ -993,5 +1036,412 @@ export const WORLD_ADVENTURES: readonly WorldAdventure[] = [
     variableSlots: true,
     guideSlug: "zoe",
     sourceUrl: "https://wiki.leagueoflegends.com/en-us/LoR:Nightmare_Adventures/With_Friends_Like_These...",
+  },
+  // 출처: LoR Wiki (LoR:Champion_Campaigns 및 각 하위 페이지), Riot Data Dragon 7.12
+  {
+    id: "garen-campaign-2",
+    wikiId: "garenCampaign2",
+    campaign: "champion",
+    mapRegion: "PiltoverZaun",
+    regions: ["PiltoverZaun"],
+    name: { ko: "전사의 심장", en: "The Heart of a Warrior" },
+    boss: {
+      id: "01PZ040",
+      ko: "징크스",
+      en: "Jinx",
+      portrait: "/lor/champions/240/01PZ040.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "garen",
+      id: "01DE012",
+      ko: "가렌",
+      en: "Garen",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0036"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Heart_of_a_Warrior",
+  },
+  {
+    id: "jinx-campaign-2",
+    wikiId: "jinxCampaign2",
+    campaign: "champion",
+    mapRegion: "Noxus",
+    regions: ["Noxus"],
+    name: { ko: "난폭한 말괄량이 (2부)", en: "The Loose Cannon (Pt. 2)" },
+    boss: {
+      id: "01NX038",
+      ko: "다리우스",
+      en: "Darius",
+      portrait: "/lor/champions/240/01NX038.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "jinx",
+      id: "01PZ040",
+      ko: "징크스",
+      en: "Jinx",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0040"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Loose_Cannon_(Pt._2)",
+  },
+  {
+    id: "darius-campaign-2",
+    wikiId: "dariusCampaign2",
+    campaign: "champion",
+    mapRegion: "Ionia",
+    regions: ["Ionia"],
+    name: { ko: "녹서스의 힘", en: "The Might of Noxus" },
+    boss: {
+      id: "01IO041",
+      ko: "카르마",
+      en: "Karma",
+      portrait: "/lor/adventures/bosses/01IO041.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "darius",
+      id: "01NX038",
+      ko: "다리우스",
+      en: "Darius",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0001"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Might_of_Noxus",
+  },
+  {
+    id: "vi-campaign-2",
+    wikiId: "viCampaign2",
+    campaign: "champion",
+    mapRegion: "Noxus",
+    regions: ["Noxus"],
+    name: { ko: "폭력 교환 프로그램", en: "The Beatdown Exchange Program" },
+    boss: {
+      id: "02NX007",
+      ko: "스웨인",
+      en: "Swain",
+      portrait: "/lor/champions/240/02NX007.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "vi",
+      id: "02PZ008",
+      ko: "바이",
+      en: "Vi",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0020"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Beatdown_Exchange_Program",
+  },
+  {
+    id: "miss-fortune-campaign-2",
+    wikiId: "missFortuneCampaign2",
+    campaign: "champion",
+    mapRegion: "Ionia",
+    regions: ["Ionia"],
+    name: { ko: "바람을 따라서", en: "Following the Wind" },
+    boss: {
+      id: "01IO015",
+      ko: "야스오",
+      en: "Yasuo",
+      portrait: "/lor/champions/240/01IO015.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "miss-fortune",
+      id: "02BW022",
+      ko: "미스 포츈",
+      en: "Miss Fortune",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0031"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/Following_the_Wind",
+  },
+  {
+    id: "lux-campaign-2",
+    wikiId: "luxCampaign2",
+    campaign: "champion",
+    mapRegion: "PiltoverZaun",
+    regions: ["PiltoverZaun"],
+    name: { ko: "마법사의 짐 (2부)", en: "A Mage's Burden (Pt. 2)" },
+    boss: {
+      id: "01PZ036",
+      ko: "이즈리얼",
+      en: "Ezreal",
+      portrait: "/lor/adventures/bosses/01PZ036.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "lux",
+      id: "01DE042",
+      ko: "럭스",
+      en: "Lux",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0017"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/A_Mage%27s_Burden_(Pt._2)",
+  },
+  {
+    id: "jhin-campaign-2",
+    wikiId: "jhinCampaign2",
+    campaign: "champion",
+    mapRegion: "Ionia",
+    regions: ["Ionia"],
+    name: { ko: "간섭과 살인", en: "The Meddlers, The Murder" },
+    boss: {
+      id: "06IO003",
+      ko: "무대 담당자",
+      en: "The Stagehand",
+      portrait: "/lor/adventures/bosses/06IO003.webp",
+    },
+    stars: 2,
+    xp: 1005,
+    requiredChampion: {
+      slug: "jhin",
+      id: "06RU002",
+      ko: "진",
+      en: "Jhin",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0013"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Meddlers,_The_Murder",
+  },
+  {
+    id: "yasuo-campaign-2",
+    wikiId: "yasuoCampaign2",
+    campaign: "champion",
+    mapRegion: "Bilgewater",
+    regions: ["Bilgewater"],
+    name: { ko: "편지", en: "The Letter" },
+    boss: {
+      id: "02BW032",
+      ko: "갱플랭크",
+      en: "Gangplank",
+      portrait: "/lor/adventures/bosses/02BW032.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "yasuo",
+      id: "01IO015",
+      ko: "야스오",
+      en: "Yasuo",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0034"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Letter",
+  },
+  {
+    id: "lee-sin-campaign-2",
+    wikiId: "leeSinCampaign2",
+    campaign: "champion",
+    mapRegion: "Bilgewater",
+    regions: ["Bilgewater"],
+    name: { ko: "방랑하는 영혼", en: "The Spirit Wanders" },
+    boss: {
+      id: "02BW046",
+      ko: "피즈",
+      en: "Fizz",
+      portrait: "/lor/adventures/bosses/02BW046.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "lee-sin",
+      id: "02IO006",
+      ko: "리 신",
+      en: "Lee Sin",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0012"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Spirit_Wanders",
+  },
+  {
+    id: "bard-campaign-2",
+    wikiId: "bardCampaign2",
+    campaign: "champion",
+    mapRegion: "Bilgewater",
+    regions: ["Bilgewater"],
+    name: { ko: "룬테라의 노래", en: "Song of Runeterra" },
+    boss: {
+      id: "03BW004",
+      ko: "탐 켄치",
+      en: "Tahm Kench",
+      portrait: "/lor/champions/240/03BW004.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "bard",
+      id: "06RU001",
+      ko: "바드",
+      en: "Bard",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0037"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/Song_of_Runeterra",
+  },
+  {
+    id: "illaoi-campaign-2",
+    wikiId: "illaoiCampaign2",
+    campaign: "champion",
+    mapRegion: "Demacia",
+    regions: ["Demacia"],
+    name: { ko: "부흐루의 부름 (2부)", en: "The Buhru's Calling (Pt. 2)" },
+    boss: {
+      id: "04SI055",
+      ko: "비에고",
+      en: "Viego",
+      portrait: "/lor/champions/240/04SI055.webp",
+    },
+    stars: 2,
+    xp: 985,
+    requiredChampion: {
+      slug: "illaoi",
+      id: "06BW006",
+      ko: "일라오이",
+      en: "Illaoi",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [makeCampaignRelic("R0014"), makeRewardItem("wildFragment", 5)],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/The_Buhru%27s_Calling_(Pt._2)",
+  },
+  {
+    id: "annie-campaign-2",
+    wikiId: "annieCampaign2",
+    campaign: "champion",
+    mapRegion: "Ionia",
+    regions: ["Ionia"],
+    name: { ko: "동쪽으로 간 애니", en: "Annie Goes East" },
+    boss: {
+      id: "03IO002",
+      ko: "룰루",
+      en: "Lulu",
+      portrait: "/lor/adventures/bosses/03IO002.webp",
+    },
+    stars: 2,
+    xp: 860,
+    xpAlt: 985,
+    requiredChampion: {
+      slug: "annie",
+      id: "06NX012",
+      ko: "애니",
+      en: "Annie",
+      stars: 2,
+    },
+    clearConditions: [{ region: "Any", count: 1 }],
+    rewards: [
+      {
+        id: "s01",
+        items: [
+          makeCampaignRelic("R0041", {
+            ko: "녹색숲 그늘잎",
+            en: "Greenglade Shadeleaf",
+            koTip:
+              "지원: 이 유닛으로부터 지원을 받는 아군에게 포착 불가 효과를 부여합니다.",
+            enTip: "Support: Grant my supported ally Elusive.",
+          }),
+          makeRewardItem("wildFragment", 5),
+        ],
+        legendPoints: 3000,
+      },
+    ],
+    sourceUrl:
+      "https://wiki.leagueoflegends.com/en-us/LoR:Champion_Campaigns/Annie_Goes_East",
   },
 ];

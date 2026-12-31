@@ -109,11 +109,11 @@ export function MapFilters({
         }`}
       >
         <div
-          className={`z-10 border-b border-ornament/35 bg-[#0e1928]/95 backdrop-blur-sm md:sticky md:top-0 md:px-4 md:pt-3.5 md:pb-3 ${
-            isShortMobile ? "px-3 pt-2 pb-2" : "px-3.5 pt-2.5 pb-2.5"
+          className={`z-10 border-b border-ornament/35 bg-[#0e1928]/95 backdrop-blur-sm md:sticky md:top-0 md:px-5 md:pt-5 md:pb-3.5 ${
+            isShortMobile ? "px-3.5 pt-3 pb-2.5" : "px-4 pt-4 pb-3"
           }`}
         >
-          <div className="flex items-start justify-between gap-2">
+          <div className="flex items-center justify-between gap-2">
             <div className="min-w-0 flex-1">
               <h2 id={titleId} className="text-base leading-tight font-bold text-balance text-title">
                 {en ? "Filters & adventures" : "필터 및 모험 목록"}
@@ -128,7 +128,7 @@ export function MapFilters({
                   : `모험 ${results.length}/${totalAdventures}개 (남은 보상 ${totalRemainingSteps}개)`}
               </p>
             </div>
-            <div className="flex shrink-0 items-center gap-1">
+            <div className="-me-2 flex shrink-0 items-center gap-1">
               {hasActiveFilter && (
                 <button
                   type="button"
@@ -152,7 +152,7 @@ export function MapFilters({
           </div>
         </div>
 
-        <div className="space-y-4 p-3.5 md:p-4">
+        <div className="space-y-4 p-4 md:p-5">
           <div className="space-y-2.5">
             <div className="grid gap-2">
               <label className="flex flex-wrap items-center justify-between gap-2 text-[0.8125rem] text-muted">
@@ -390,6 +390,14 @@ export function MapFilters({
                                 {en ? "Guide" : "공략"}
                               </span>
                             )}
+                            {adventure.campaign === "champion" &&
+                              adventure.requiredChampion && (
+                                <span className="shrink-0 rounded-[2px] border border-[#6fa8dc]/70 bg-[#142840] px-1 text-[0.6875rem] leading-tight font-semibold text-[#cde8ff]">
+                                  {en
+                                    ? `${adventure.requiredChampion.en} ${adventure.requiredChampion.stars}★`
+                                    : `${adventure.requiredChampion.ko} ${adventure.requiredChampion.stars}성`}
+                                </span>
+                              )}
                           </span>
                           <span className="flex flex-wrap items-center gap-1 text-xs text-muted">
                             {mapRegion && (

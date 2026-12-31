@@ -594,6 +594,13 @@
   color: #ffd4cb;
   padding: 0 0.3rem;
 }
+.badgeChampion {
+  border-radius: 2px;
+  border: 1px solid #6fa8dc;
+  background: #142840;
+  color: #cde8ff;
+  padding: 0 0.3rem;
+}
 .badgeProgress {
   border-radius: 2px;
   border: 1px solid rgba(214, 173, 102, 0.58);

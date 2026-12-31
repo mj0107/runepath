@@ -6,7 +6,7 @@ import { StructuredData } from "@/app/_components/structured-data";
 export const metadata = pageMetadata(
   "/adventures",
   "모험 월드맵",
-  "룬테라 월드맵에서 상시 모험 29개의 난이도와 보상, 클리어 조건을 확인하고 획득 여부를 기록하세요.",
+  "룬테라 월드맵에서 상시 모험 41개의 난이도와 보상, 클리어 조건을 확인하고 획득 여부를 기록하세요.",
   false,
 );
 

@@ -10,7 +10,7 @@ import {
 } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import Image from "next/image";
-import { Compass, Filter, Globe, RotateCcw, X } from "lucide-react";
+import { BookOpen, Compass, Filter, Globe, RotateCcw, X } from "lucide-react";
 import { SiteHeader } from "@/app/_components/site-header";
 import { SiteFooter } from "@/app/_components/site-footer";
 import { useUi } from "@/app/_components/locale";
@@ -63,7 +63,11 @@ function subscribeHash(change: () => void) {
 function parseFilterParams(params: URLSearchParams): AdventureFilterState {
   const rawCampaign = params.get("campaign");
   const campaign: AdventureFilterState["campaign"] =
-    rawCampaign === "world" || rawCampaign === "nightmare" ? rawCampaign : "all";
+    rawCampaign === "world" ||
+    rawCampaign === "nightmare" ||
+    rawCampaign === "champion"
+      ? rawCampaign
+      : "all";
 
   const rawCurrency = params.get("currency") ?? "";
   const currency: CurrencyFilterId | "" = validCurrencies.has(
@@ -126,11 +130,21 @@ export default function WorldMap() {
   const focused = Boolean(focusedRegion);
 
   const searchString = searchParams.toString();
+  const adventureParam = searchParams.get("adventure");
   const filter = useMemo(
     () => parseFilterParams(new URLSearchParams(searchString)),
     [searchString],
   );
-  const [selectedAdventureId, setSelectedAdventureId] = useState<string | null>(null);
+  const [selectedAdventureId, setSelectedAdventureId] = useState<string | null>(
+    () => adventureParam,
+  );
+  const [prevAdventureParam, setPrevAdventureParam] = useState<string | null>(
+    adventureParam,
+  );
+  if (adventureParam !== prevAdventureParam) {
+    setPrevAdventureParam(adventureParam);
+    if (adventureParam) setSelectedAdventureId(adventureParam);
+  }
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [campaignOpen, setCampaignOpen] = useState(false);
   const [zoom, setZoom] = useState(1);
@@ -171,6 +185,29 @@ export default function WorldMap() {
       );
     }
   }, [pathname, searchString]);
+
+  const stripAdventureParam = useCallback(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    if (!params.has("adventure")) return;
+    params.delete("adventure");
+    const qs = params.toString();
+    window.history.replaceState(
+      null,
+      "",
+      `${pathname}${qs ? `?${qs}` : ""}${window.location.hash}`,
+    );
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!adventureParam || typeof window === "undefined") return;
+    const targetAdv = WORLD_ADVENTURES.find((adv) => adv.id === adventureParam);
+    if (!targetAdv) return;
+    const expectedHash = `#${targetAdv.mapRegion.toLowerCase()}`;
+    if (window.location.hash.toLowerCase() !== expectedHash) {
+      window.location.hash = expectedHash;
+    }
+  }, [adventureParam]);
 
   const updateFilter = useCallback(
     (patch: Partial<AdventureFilterState>) => {
@@ -226,6 +263,11 @@ export default function WorldMap() {
     [progress.claimed],
   );
 
+  const championCampaignSummary = useMemo(
+    () => summarizeCampaignProgress(WORLD_ADVENTURES, "champion", progress.claimed),
+    [progress.claimed],
+  );
+
   const filteredResults = useMemo(
     () => filterAdventures(WORLD_ADVENTURES, filter, progress.claimed),
     [filter, progress.claimed],
@@ -270,10 +312,11 @@ export default function WorldMap() {
   }, [focusedRegion, selectedAdventureId]);
 
   const closePanel = useCallback(() => {
-    const triggerId = lastTriggerRef.current;
+    const triggerId = lastTriggerRef.current ?? selectedAdventureId;
     pendingRestoreFocusRef.current = triggerId ? { bossId: triggerId } : "back";
     setSelectedAdventureId(null);
-  }, []);
+    stripAdventureParam();
+  }, [selectedAdventureId, stripAdventureParam]);
 
   const openDrawer = useCallback(() => {
     setSelectedAdventureId(null);
@@ -323,7 +366,8 @@ export default function WorldMap() {
     setCampaignOpen(false);
     setDrawerOpen(false);
     setSelectedAdventureId(null);
-  }, []);
+    stripAdventureParam();
+  }, [stripAdventureParam]);
 
   // 자식 모달/드로어/패널의 inert cleanup 이후에 포커스를 복원해 BODY 유실을 방지한다.
   useEffect(() => {
@@ -366,16 +410,20 @@ export default function WorldMap() {
     regionRefs.current.get(regionId)?.focus({ preventScroll: true });
   }, [focused]);
 
-  const openRegion = useCallback((regionId: MapRegionId) => {
-    const target = MAP_REGIONS.find((region) => region.id === regionId);
-    if (!target) return;
-    pendingRestoreFocusRef.current = "back";
-    setDrawerOpen(false);
-    setSelectedAdventureId(null);
-    if (window.location.hash.toLowerCase() !== `#${target.hash}`) {
-      window.location.hash = target.hash;
-    }
-  }, []);
+  const openRegion = useCallback(
+    (regionId: MapRegionId) => {
+      const target = MAP_REGIONS.find((region) => region.id === regionId);
+      if (!target) return;
+      pendingRestoreFocusRef.current = "back";
+      setDrawerOpen(false);
+      setSelectedAdventureId(null);
+      stripAdventureParam();
+      if (window.location.hash.toLowerCase() !== `#${target.hash}`) {
+        window.location.hash = target.hash;
+      }
+    },
+    [stripAdventureParam],
+  );
 
   const openAdventureFromFilter = useCallback(
     (regionId: MapRegionId, adventureId: string) => {
@@ -384,11 +432,12 @@ export default function WorldMap() {
       setDrawerOpen(false);
       lastTriggerRef.current = adventureId;
       setSelectedAdventureId(adventureId);
+      stripAdventureParam();
       if (window.location.hash.toLowerCase() !== `#${target.hash}`) {
         window.location.hash = target.hash;
       }
     },
-    [],
+    [stripAdventureParam],
   );
 
   useEffect(() => {
@@ -467,13 +516,17 @@ export default function WorldMap() {
       ? en
         ? "Nightmare"
         : "악몽"
-      : filter.campaign === "world"
+      : filter.campaign === "champion"
         ? en
-          ? "World Adventures"
-          : "세계 모험"
-        : en
-          ? "All campaigns"
-          : "전체 캠페인";
+          ? "Champion Campaigns"
+          : "챔피언 캠페인"
+        : filter.campaign === "world"
+          ? en
+            ? "World Adventures"
+            : "세계 모험"
+          : en
+            ? "All campaigns"
+            : "전체 캠페인";
 
   return (
     <div className="catalog-shell @container/adventure">
@@ -729,6 +782,7 @@ export default function WorldMap() {
                           setDrawerOpen(false);
                           lastTriggerRef.current = adventure.id;
                           setSelectedAdventureId(adventure.id);
+                          stripAdventureParam();
                         }}
                         className={styles.boss}
                       >
@@ -765,6 +819,14 @@ export default function WorldMap() {
                                 {en ? "Nightmare" : "악몽"}
                               </span>
                             )}
+                            {adventure.campaign === "champion" &&
+                              adventure.requiredChampion && (
+                                <span className={styles.badgeChampion}>
+                                  {en
+                                    ? `${adventure.requiredChampion.en} ${adventure.requiredChampion.stars}★`
+                                    : `${adventure.requiredChampion.ko} ${adventure.requiredChampion.stars}성`}
+                                </span>
+                              )}
                             {entry.isComplete ? (
                               <span className={styles.badgeDone}>
                                 {en ? "Cleared" : "완료"}
@@ -833,6 +895,8 @@ export default function WorldMap() {
                   height={28}
                   unoptimized
                 />
+              ) : filter.campaign === "champion" ? (
+                <BookOpen aria-hidden="true" className="size-6 text-[#ffdd8b]" />
               ) : filter.campaign === "world" ? (
                 <Compass aria-hidden="true" className="size-6 text-[#9fe8ff]" />
               ) : (
@@ -1060,6 +1124,7 @@ export default function WorldMap() {
           currentCampaign={filter.campaign}
           worldSummary={worldCampaignSummary}
           nightmareSummary={nightmareCampaignSummary}
+          championSummary={championCampaignSummary}
           totalAdventures={WORLD_ADVENTURES.length}
           onSelect={selectCampaign}
           onClose={closeCampaignSelector}

@@ -329,72 +329,80 @@ export function RewardPanel({
         } ${isZoe ? "border-[#ffdd8b]" : "border-ornament/75"}`}
       >
         <div
-          className={`z-10 border-b border-ornament/35 bg-[#0e1928]/95 backdrop-blur-sm md:sticky md:top-0 md:px-4 md:pt-3.5 md:pb-3 ${
-            isShortMobile ? "px-3 pt-2 pb-2" : "px-3.5 pt-2.5 pb-2.5"
+          className={`z-10 border-b border-ornament/35 bg-[#0e1928]/95 backdrop-blur-sm md:sticky md:top-0 md:px-5 md:pt-5 md:pb-4 ${
+            isShortMobile ? "px-3.5 pt-3 pb-2.5" : "px-4 pt-4 pb-3.5"
           }`}
         >
-        <div className="flex items-start gap-2.5 md:gap-3">
-          <Image
-            src={adventure.boss.portrait}
-            alt=""
-            width={60}
-            height={60}
-            unoptimized
-            className={`shrink-0 rounded-full object-cover object-top ${
-              isShortMobile ? "size-10" : "size-14"
-            } ${
-              isZoe
-                ? "border-2 border-[#ffdd8b] shadow-[0_0_16px_#ffca4a66]"
-                : "border-2 border-ornament/80"
-            }`}
-          />
-          <div className="min-w-0 flex-1">
-            <div className="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
-              <span
-                className={`rounded-[2px] border px-1.5 py-0.5 ${
-                  adventure.campaign === "nightmare"
-                    ? "border-status-danger-border/70 bg-status-danger-bg text-status-danger-text"
-                    : "border-status-info-border/60 bg-status-info-bg text-status-info-text"
-                }`}
-              >
-                {adventure.campaign === "nightmare"
-                  ? en
-                    ? "Nightmare"
-                    : "악몽"
-                  : en
-                    ? "World"
-                    : "세계 모험"}
-              </span>
-              <span className="inline-flex items-center gap-1 rounded-[2px] border border-[#ffbf68]/50 bg-[#2b2012] px-1.5 py-0.5 text-title tabular-nums">
-                <Star
-                  aria-hidden="true"
-                  className="size-3 fill-[#f47745] text-[#ffbf68]"
-                />
-                <span className="sr-only">{en ? "Difficulty " : "난이도 "}</span>
-                {adventure.stars}
-              </span>
-              {isZoe && (
-                <span className="rounded-[2px] border border-[#ffdd8b]/80 bg-[#4d3812] px-1.5 py-0.5 font-bold text-title">
-                  {en ? "Endgame guide" : "조이 공략"}
+        <div className="flex items-start justify-between gap-2">
+          <div className="flex min-w-0 flex-1 items-center gap-3 md:gap-3.5">
+            <Image
+              src={adventure.boss.portrait}
+              alt=""
+              width={64}
+              height={64}
+              unoptimized
+              className={`shrink-0 rounded-full object-cover object-top ${
+                isShortMobile ? "size-11" : "size-16"
+              } ${
+                isZoe
+                  ? "border-2 border-[#ffdd8b] shadow-[0_0_16px_#ffca4a66]"
+                  : "border-2 border-ornament/80"
+              }`}
+            />
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center gap-1.5 text-xs leading-none font-semibold">
+                <span
+                  className={`rounded-[2px] border px-1.5 py-1 ${
+                    adventure.campaign === "nightmare"
+                      ? "border-status-danger-border/70 bg-status-danger-bg text-status-danger-text"
+                      : adventure.campaign === "champion"
+                        ? "border-[#6fa8dc]/70 bg-[#142840] text-[#cde8ff]"
+                        : "border-status-info-border/60 bg-status-info-bg text-status-info-text"
+                  }`}
+                >
+                  {adventure.campaign === "nightmare"
+                    ? en
+                      ? "Nightmare"
+                      : "악몽"
+                    : adventure.campaign === "champion"
+                      ? en
+                        ? "Champion Campaign"
+                        : "챔피언 캠페인"
+                      : en
+                        ? "World"
+                        : "세계 모험"}
                 </span>
-              )}
+                <span className="inline-flex items-center gap-1 rounded-[2px] border border-[#ffbf68]/50 bg-[#2b2012] px-1.5 py-1 text-title tabular-nums">
+                  <Star
+                    aria-hidden="true"
+                    className="size-3 fill-[#f47745] text-[#ffbf68]"
+                  />
+                  <span className="sr-only">{en ? "Difficulty " : "난이도 "}</span>
+                  {adventure.stars}
+                </span>
+                {isZoe && (
+                  <span className="rounded-[2px] border border-[#ffdd8b]/80 bg-[#4d3812] px-1.5 py-1 font-bold text-title">
+                    {en ? "Endgame guide" : "조이 공략"}
+                  </span>
+                )}
+              </div>
+              <h2
+                id={titleId}
+                className="mt-1.5 text-lg leading-snug font-bold text-balance text-title"
+              >
+                {en ? adventure.name.en : adventure.name.ko}
+              </h2>
+              <p className="mt-0.5 text-sm leading-snug text-parchment">
+                {en ? adventure.boss.en : adventure.boss.ko}
+              </p>
             </div>
-            <h2
-              id={titleId}
-              className="mt-1 text-lg leading-tight font-bold text-balance text-title"
-            >
-              {en ? adventure.name.en : adventure.name.ko}
-            </h2>
-            <p className="mt-0.5 text-sm text-parchment">
-              {en ? adventure.boss.en : adventure.boss.ko}
-            </p>
           </div>
           <button
             ref={closeRef}
             type="button"
             onClick={onClose}
             aria-label={en ? "Close reward panel" : "보상 패널 닫기"}
-            className="grid size-10 shrink-0 place-items-center rounded-[2px] border border-transparent text-muted transition-colors hover:border-ornament/50 hover:bg-white/5 hover:text-title focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-title"
+            className="-me-2 -mt-1.5 grid size-10 shrink-0 place-items-center rounded-[2px] border border-transparent text-muted transition-colors hover:border-ornament/50 hover:bg-white/5 hover:text-title focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-title"
           >
             <X aria-hidden="true" className="size-5" />
           </button>
@@ -410,7 +418,7 @@ export function RewardPanel({
         >
           <div
             className={`flex flex-wrap items-center gap-1.5 text-xs text-muted ${
-              isShortMobile ? "" : "mt-2.5"
+              isShortMobile ? "" : "mt-3.5"
             }`}
           >
             <span className="font-semibold text-parchment">
@@ -436,16 +444,38 @@ export function RewardPanel({
 
           <div className={isShortMobile ? "flex items-center gap-2" : "mt-3"}>
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-              <span className="font-semibold text-parchment tabular-nums">
+              <span
+                className={`inline-flex items-center gap-1 font-semibold tabular-nums ${
+                  isComplete ? "text-status-ok-text" : "text-parchment"
+                }`}
+              >
+                {isComplete && (
+                  <CheckCircle2 aria-hidden="true" className="size-3.5 shrink-0" />
+                )}
                 {adventure.variableSlots
                   ? en
                     ? `${enCount(claimedCount, "reward", "rewards")} claimed (variable, excl. repeat)`
                     : `보상 ${claimedCount}개 획득 (총횟수 가변, 반복 제외)`
-                  : en
-                    ? `${claimedCount} / ${totalSteps} claimed (${progressPct}%)`
-                    : `${claimedCount} / ${totalSteps} 획득 (${progressPct}%)`}
+                  : isComplete
+                    ? en
+                      ? `All claimed (${claimedCount}/${totalSteps})`
+                      : `모든 보상 획득 (${claimedCount}/${totalSteps})`
+                    : en
+                      ? `${claimedCount} / ${totalSteps} claimed (${progressPct}%)`
+                      : `${claimedCount} / ${totalSteps} 획득 (${progressPct}%)`}
               </span>
-              <div className="flex items-center gap-1">
+              <div className="-me-1.5 flex items-center gap-1">
+                {activeUndo && (
+                  <button
+                    ref={undoBtnRef}
+                    type="button"
+                    onClick={handleUndoClear}
+                    className="inline-flex min-h-9 items-center gap-1 px-1.5 text-xs font-semibold text-title underline underline-offset-4 hover:text-[#fff3cc]"
+                  >
+                    <Undo2 aria-hidden="true" className="size-3" />
+                    {en ? "Undo" : "되돌리기"}
+                  </button>
+                )}
                 {!adventure.variableSlots && claimedCount < totalSteps && (
                   <button
                     ref={checkAllBtnRef}
@@ -497,35 +527,17 @@ export function RewardPanel({
           )}
         </div>
 
-        <div role="status" aria-live="polite">
-          {activeUndo && (
-            <div className="mt-2 flex flex-wrap items-center justify-between gap-2 rounded-[2px] border border-edge bg-[#23211a] px-2.5 py-1.5 text-xs text-[#f5e6c8]">
-              <span className="tabular-nums">
-                {en
-                  ? `Cleared ${enCount(activeUndo.stepIds.length, "check", "checks")}.`
-                  : `체크 ${activeUndo.stepIds.length}개를 해제했습니다.`}
-              </span>
-              <button
-                ref={undoBtnRef}
-                type="button"
-                onClick={handleUndoClear}
-                className="inline-flex min-h-9 items-center gap-1 rounded-[2px] border border-highlight/70 bg-[#3a3019] px-2.5 font-semibold text-title hover:bg-[#4a3d20]"
-              >
-                <Undo2 aria-hidden="true" className="size-3.5" />
-                {en ? "Undo" : "되돌리기"}
-              </button>
-            </div>
-          )}
+        <div role="status" aria-live="polite" className="sr-only">
+          {activeUndo
+            ? en
+              ? `Cleared ${enCount(activeUndo.stepIds.length, "check", "checks")}.`
+              : `체크 ${activeUndo.stepIds.length}개를 해제했습니다.`
+            : isComplete
+              ? en
+                ? "All rewards claimed."
+                : "모든 보상을 획득했습니다."
+              : ""}
         </div>
-
-        {isComplete && (
-          <div className="mt-2 flex items-center gap-2 rounded-[2px] border border-status-ok-border/60 bg-status-ok-bg px-2.5 py-1.5 text-xs font-semibold text-status-ok-text">
-            <CheckCircle2 aria-hidden="true" className="size-4 shrink-0" />
-            <span>
-              {en ? "All rewards claimed." : "모든 보상을 획득했습니다."}
-            </span>
-          </div>
-        )}
 
         {/* 조이 전용 공략 버튼 (세로 모바일/데스크톱) */}
         {isZoe && !isShortMobile && (
@@ -541,7 +553,7 @@ export function RewardPanel({
         )}
       </div>
 
-      <div className={isShortMobile ? "space-y-2.5 px-3 py-2.5" : "space-y-4 px-4 py-4"}>
+      <div className={isShortMobile ? "space-y-2.5 px-3.5 py-3" : "space-y-4 px-4 py-4 md:px-5 md:py-5"}>
         {/* 클리어 조건 (챔피언 지역) */}
         <details
           key={`${adventure.id}-${isShortMobile}`}
@@ -550,16 +562,52 @@ export function RewardPanel({
         >
           <summary className="flex min-h-10 cursor-pointer list-none items-center justify-between gap-2 py-1 text-sm font-bold text-heading [&::-webkit-details-marker]:hidden">
             <span>
-              {en
-                ? "Clear conditions (champion regions)"
-                : "클리어 조건 (챔피언 지역)"}
+              {adventure.requiredChampion
+                ? en
+                  ? "Clear condition (required champion)"
+                  : "클리어 조건 (필수 챔피언)"
+                : en
+                  ? "Clear conditions (champion regions)"
+                  : "클리어 조건 (챔피언 지역)"}
             </span>
             <ChevronDown
               aria-hidden="true"
               className="size-4 shrink-0 text-accent transition-transform group-open:rotate-180"
             />
           </summary>
-          {adventure.variableSlots ? (
+          {adventure.requiredChampion ? (
+            <div className="mt-2 flex items-center justify-between gap-2.5 rounded-[3px] border border-[#6fa8dc]/55 bg-[#122033] px-3 py-2">
+              <div className="flex min-w-0 items-center gap-2.5">
+                <Image
+                  src={`/lor/champions/240/${adventure.requiredChampion.id}.webp`}
+                  alt=""
+                  width={36}
+                  height={36}
+                  unoptimized
+                  className="size-9 shrink-0 rounded-full border border-[#dfb866] object-cover object-top"
+                />
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-bold text-title">
+                    {en
+                      ? adventure.requiredChampion.en
+                      : adventure.requiredChampion.ko}
+                  </p>
+                  <p className="text-xs font-semibold text-[#cde8ff] tabular-nums">
+                    {en
+                      ? `${adventure.requiredChampion.stars}★ required`
+                      : `${adventure.requiredChampion.stars}성 필수`}
+                  </p>
+                </div>
+              </div>
+              <Link
+                href={localPath(`/champions/${adventure.requiredChampion.slug}`, en)}
+                className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-[2px] border border-ornament/55 bg-[#1a2b42] px-2.5 text-xs font-semibold text-accent transition-colors hover:border-highlight hover:text-title"
+              >
+                <span>{en ? "Guide" : "공략"}</span>
+                <ArrowUpRight aria-hidden="true" className="size-3.5" />
+              </Link>
+            </div>
+          ) : adventure.variableSlots ? (
             <p className="mt-1.5 text-xs leading-relaxed text-parchment/90">
               {en
                 ? "Each champion with a full constellation has a reward slot. Your first win with each one earns the next reward. The region shown on a reward belongs to the reward, not the champion."
@@ -603,7 +651,7 @@ export function RewardPanel({
               href={adventure.sourceUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-9 items-center gap-1 px-1 text-xs text-accent underline underline-offset-4 hover:text-title"
+              className="-me-1 inline-flex min-h-9 items-center gap-1 px-1 text-xs text-accent underline underline-offset-4 hover:text-title"
             >
               {en ? "LoR Wiki source" : "LoR 위키 출처"}
               <ArrowUpRight aria-hidden="true" className="size-3.5" />
@@ -644,12 +692,12 @@ export function RewardPanel({
                     {step.repeatable ? (
                       <span
                         title={en ? "Repeatable reward" : "반복 보상"}
-                        className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-[2px] border border-ornament/45 bg-[#192434] text-accent"
+                        className="mt-[3px] grid size-5 shrink-0 place-items-center rounded-[2px] border border-ornament/45 bg-[#192434] text-accent"
                       >
                         <Repeat2 aria-hidden="true" className="size-3.5" />
                       </span>
                     ) : (
-                      <span className="relative mt-0.5 flex size-5 shrink-0 items-center justify-center">
+                      <span className="relative mt-[3px] flex size-5 shrink-0 items-center justify-center">
                         <input
                           ref={(el) => {
                             if (el) checkboxRefs.current.set(step.id, el);
@@ -667,7 +715,7 @@ export function RewardPanel({
                       </span>
                     )}
 
-                    <span className="w-10 shrink-0 pt-0.5 text-xs font-bold text-accent tabular-nums">
+                    <span className="mt-[5px] w-8 shrink-0 text-xs leading-4 font-bold text-accent tabular-nums">
                       {stepNumber}
                     </span>
 
@@ -705,6 +753,7 @@ export function RewardPanel({
                           item.kind === "novaCrystal" ||
                           item.kind === "gemstone";
 
+                        const iconSrc = item.customIcon ?? meta.icon;
                         return (
                           <span
                             key={`${step.id}-${item.kind}-${itemIdx}`}
@@ -713,9 +762,9 @@ export function RewardPanel({
                               matchedItem ? "text-title" : "text-parchment"
                             }`}
                           >
-                            {meta.icon ? (
+                            {iconSrc ? (
                               <Image
-                                src={meta.icon}
+                                src={iconSrc}
                                 alt=""
                                 width={26}
                                 height={26}
@@ -791,16 +840,20 @@ export function RewardPanel({
                       })}
 
                       {step.legendPoints && (
-                        <span className="flex items-center gap-1 text-xs text-muted tabular-nums">
-                          <Image
-                            src={resourceIcons.progression.Legend_Points}
-                            alt=""
-                            width={14}
-                            height={16}
-                            unoptimized
-                            className="h-4 w-3.5 shrink-0 object-contain"
-                          />
-                          +{step.legendPoints.toLocaleString(en ? "en-US" : "ko-KR")} LP
+                        <span className="flex items-center gap-2 text-[0.8125rem] font-semibold text-parchment tabular-nums">
+                          <span className="grid size-6.5 shrink-0 place-items-center">
+                            <Image
+                              src={resourceIcons.progression.Legend_Points}
+                              alt=""
+                              width={16}
+                              height={18}
+                              unoptimized
+                              className="h-4.5 w-4 object-contain"
+                            />
+                          </span>
+                          <span>
+                            +{step.legendPoints.toLocaleString(en ? "en-US" : "ko-KR")} LP
+                          </span>
                         </span>
                       )}
                     </span>

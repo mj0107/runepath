@@ -49,6 +49,7 @@ export type RewardKind =
   | "gemstone"
   | "stardust"
   | "glory"
+  | "relic"
   | "title";
 
 export interface RewardMeta {
@@ -68,6 +69,7 @@ export interface RewardItem {
   region?: RegionCode;
   championSlug?: string;
   championName?: { ko: string; en: string };
+  customIcon?: string;
   customLabel?: { ko: string; en: string };
   koTip?: string;
   enTip?: string;
@@ -412,7 +414,7 @@ export const REWARD_META: Record<RewardKind, RewardMeta> = {
     icon: icons.shop.Stardust,
     ko: "별가루",
     en: "Stardust",
-    koTip: "엠포리움에서 유물함과 용기 등으로 교환할 수 있습니다.",
+    koTip: "별가루 상점에서 유물함과 용기 등으로 교환할 수 있습니다.",
     enTip: "Spend Stardust in the Emporium for reliquaries and vessels.",
     currencies: ["stardust"],
     currencyGrants: { stardust: "guaranteed" },
@@ -426,6 +428,16 @@ export const REWARD_META: Record<RewardKind, RewardMeta> = {
     enTip: "Spend Glory in the Glory Store.",
     currencies: ["glory"],
     currencyGrants: { glory: "guaranteed" },
+    certainty: "guaranteed",
+  },
+  relic: {
+    icon: icons.reliquaries.Silver_Reliquary,
+    ko: "희귀 유물",
+    en: "Rare Relic",
+    koTip: "지정된 유물을 확정으로 얻습니다.",
+    enTip: "Grants the specified relic.",
+    currencies: ["relic"],
+    currencyGrants: { relic: "guaranteed" },
     certainty: "guaranteed",
   },
   title: {

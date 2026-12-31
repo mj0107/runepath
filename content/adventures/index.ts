@@ -23,6 +23,7 @@ import {
   type ClearCondition,
   type MapRegion,
   type MapRegionId,
+  type RequiredChampion,
   type WorldAdventure,
 } from "./world-adventures";
 import { localPath } from "@/app/ui";
@@ -46,6 +47,7 @@ export {
   type MapRegion,
   type MapRegionId,
   type RegionCode,
+  type RequiredChampion,
   type RewardItem,
   type RewardKind,
   type RewardMeta,
@@ -54,7 +56,7 @@ export {
 };
 
 export interface AdventureFilterState {
-  campaign: "all" | "world" | "nightmare";
+  campaign: "all" | "world" | "nightmare" | "champion";
   currency: CurrencyFilterId | "";
   rewardRegion: RegionCode | "";
   champion: string;
@@ -372,6 +374,23 @@ function getDedicatedFragmentHref(
     champion: championSlug,
   });
   return `${localPath(`/adventures?${params.toString()}`, en)}#${regionHash}`;
+}
+
+export function getChampionCampaignHref(
+  championSlug: string,
+  en: boolean,
+): string | null {
+  const adv = WORLD_ADVENTURES.find(
+    (entry) =>
+      entry.campaign === "champion" &&
+      entry.requiredChampion?.slug === championSlug,
+  );
+  if (!adv) return null;
+  const params = new URLSearchParams({
+    campaign: "champion",
+    adventure: adv.id,
+  });
+  return `${localPath(`/adventures?${params.toString()}`, en)}#${adv.mapRegion.toLowerCase()}`;
 }
 
 export function getConstellationCurrencyHref(
