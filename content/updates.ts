@@ -101,6 +101,48 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "처음 시작하는 분을 위한 뉴비 가이드가 생겼어요",
+          en: "New Beginner Guide for new players",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "초반에 무엇부터 키울지, 지역별 추천 챔피언, 상점에서 살 것과 아낄 것, 핵심 유물과 커뮤니티 줄임말을 한 페이지에 정리했어요.",
+              en: "One page covers what to build first, starter champions by region, what to buy or save in the shops, core relics, and community shorthand.",
+            },
+          },
+          {
+            kind: "추가",
+            text: {
+              ko: "월드맵에 챔피언 2성 캠페인 12종을 추가했어요. 뉴비 가이드의 챔피언 이름을 누르면 해당 캠페인과 확정 유물 보상으로 바로 이동해요.",
+              en: "The world map now includes 12 champion 2-star campaigns. Select a champion name in the Beginner Guide to jump to its campaign and guaranteed relic reward.",
+            },
+          },
+        ],
+        links: [
+          { href: "/beginner", label: { ko: "뉴비 가이드", en: "Beginner Guide" } },
+          { href: "/adventures", label: { ko: "월드맵", en: "World map" } },
+        ],
+      },
+      {
+        title: {
+          ko: "모험 보상 패널을 더 보기 편하게 다듬었어요",
+          en: "Polished the adventure reward panel",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "상단 여백과 초상화, 우측 정렬을 맞췄어요. 보상을 모두 체크하거나 해제해도 아래 내용이 밀리지 않아요.",
+              en: "Header spacing, portrait, and right-edge alignment are cleaner, and checking or clearing rewards no longer shifts the content below.",
+            },
+          },
+        ],
+        links: [{ href: "/adventures", label: { ko: "월드맵", en: "World map" } }],
+      },
+      {
+        title: {
           ko: "월드맵에서 모험 보상을 확인하고 기록할 수 있어요",
           en: "Explore and track rewards on the world map",
         },
