@@ -97,6 +97,54 @@ const revisions: Partial<Record<string, Localized<Revision>>> = {
 
 export const updates: { date: string; sections: UpdateSection[] }[] = [
   {
+    date: "2027-01-01",
+    sections: [
+      {
+        title: {
+          ko: "월드맵에서 모험 보상을 확인하고 기록할 수 있어요",
+          en: "Explore and track rewards on the world map",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "왼쪽 위 아이콘을 눌러 세계 모험 24개와 악몽 5개를 골라 보세요. 지역을 확대하고 보스를 누르면 클리어 조건과 단계별 보상을 볼 수 있어요.",
+              en: "Use the icon in the top left to switch between 24 World Adventures and 5 Nightmares. Select a region and a boss to see the clear requirements and rewards for each step.",
+            },
+          },
+          {
+            kind: "추가",
+            text: {
+              ko: "받은 보상을 체크하면 이 브라우저에 기록이 남아요. 재화와 보상 지역을 선택하거나 아직 받지 않은 보상만 모아 볼 수 있어요.",
+              en: "Check off rewards to save your progress in this browser. Filter by resource or reward region, or show only unclaimed rewards.",
+            },
+          },
+          {
+            kind: "추가",
+            text: {
+              ko: "챔피언 별자리에서 재화를 누르면 해당 재화를 얻을 수 있는 모험을 찾을 수 있어요.",
+              en: "Select a resource in a champion's constellation to find adventures that offer it.",
+            },
+          },
+        ],
+        links: [{ href: "/adventures", label: { ko: "월드맵", en: "World map" } }],
+      },
+      {
+        title: { ko: "조이 모험의 칭호 보상을 고쳤어요", en: "Corrected Zoe's title rewards" },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "챔피언 3명으로 클리어하면 만능 파편 500개와 친구 칭호를 함께 받아요. 챔피언 61명으로 클리어하면 초월체 칭호를 받아요.",
+              en: "Clear the adventure with 3 champions to earn the Friend title and 500 Wild Fragments. Clear it with 61 champions to earn the Ascended title.",
+            },
+          },
+        ],
+        links: [{ href: "/adventures/zoe", label: { ko: "조이 모험", en: "Zoe adventure" } }],
+      },
+    ],
+  },
+  {
     date: "2026-12-31",
     sections: [
       {
