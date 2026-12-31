@@ -5,6 +5,7 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useMemo,
   useState,
   type ReactNode,
@@ -42,6 +43,27 @@ export function GuideProvider({
     [cards, aliases, powers, en, recommendedPowers, tooltipPowers],
   );
   const [selected, select] = useState(0);
+  useEffect(() => {
+    function showLinkedPower() {
+      const hash = window.location.hash;
+      const star = /^#star-power-(\d+)$/.exec(hash);
+      if (star) {
+        const index = Number(star[1]) - 1;
+        if (!powers[index]) return;
+        select(index);
+        document.getElementById("constellation")?.scrollIntoView({ behavior: "instant" });
+      } else if (hash.startsWith("#power-")) {
+        const target = document.getElementById(hash.slice(1));
+        const details = target?.closest("details");
+        if (details) details.open = true;
+        target?.focus({ preventScroll: true });
+        target?.scrollIntoView({ behavior: "instant" });
+      }
+    }
+    showLinkedPower();
+    window.addEventListener("hashchange", showLinkedPower);
+    return () => window.removeEventListener("hashchange", showLinkedPower);
+  }, [powers]);
   const value = useMemo(
     () => ({ glossary, powers, selected, select }),
     [glossary, powers, selected],

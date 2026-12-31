@@ -3,6 +3,7 @@ import preview from "./preview.generated.json";
 import { championProfile } from "../edition";
 export const profile = championProfile({
   cards,
+  aliases: { 안개: "잠식하는 안개" },
   preview,
   ...({
     slug: "viego",

@@ -5,9 +5,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
+import { CatalogSearch, EmptyResults } from "@/app/_components/catalog-controls";
+import { GuideParts } from "@/app/_components/guide-text";
+import { Term } from "@/app/_components/guide-text/term";
+import { PowerTerm, type AdventurePower } from "./adventure-power";
+import type { GuidePart } from "@/content/glossary/match";
 import { RegionFilter } from "@/app/_components/region-filter";
-import { championThumbnail, regionIcons, regionLogo } from "@/app/catalog";
-import { localPath } from "@/app/ui";
+import { championThumbnail, matchesChampionQuery, regionIcons, regionLogo } from "@/app/catalog";
 import {
   rarityLabels,
   rarityTextColors,
@@ -25,20 +29,22 @@ const evidenceLabels = {
 
 export type AdventureBuildItem = {
   id: string;
-  condition: string;
-  tip: string;
+  condition: GuidePart[];
+  tip: GuidePart[];
   evidence: keyof typeof evidenceLabels;
   sample?: { players: number; stars: number };
   references: React.ReactNode;
-  relics: { id: string; name: string; rarity: RelicRarity }[];
-  rune?: { id: string; name: string; required: boolean };
+  relics: { id: string; name: string; effect: string; rarity: RelicRarity }[];
+  rune?: AdventurePower & { required: boolean };
 };
 
 export type AdventureChampionGroup = {
   slug: string;
+  guidePath: string;
   championId: string;
   focus: number;
   name: string;
+  alternateName: string;
   icons: string[];
   regions: string;
   builds: AdventureBuildItem[];
@@ -52,6 +58,7 @@ export function AdventureBuilds({
   champions: AdventureChampionGroup[];
 }) {
   const { en, t } = useUi();
+  const [query, setQuery] = useState("");
   const [region, setRegion] = useState("");
   const headingRef = useRef<HTMLHeadingElement>(null);
 
@@ -66,9 +73,11 @@ export function AdventureBuilds({
     return disabled;
   }, [champions]);
 
-  const matches = region
-    ? champions.filter((champ) => champ.icons.includes(regionIcons[region]))
-    : champions;
+  const matches = champions.filter(
+    (champ) =>
+      (!region || champ.icons.includes(regionIcons[region])) &&
+      matchesChampionQuery(champ, query),
+  );
   const buildCount = matches.reduce((sum, champ) => sum + champ.builds.length, 0);
 
   return (
@@ -112,6 +121,12 @@ export function AdventureBuilds({
             ? "Builds from multiple Zoe guides come first, followed by guides with clear videos, then individual guides or videos. Sheet counts show distinct players per build as of Dec 27, 2026. Stars are examples."
             : "여러 조이 공략에서 추천한 조합을 먼저 소개합니다. 다음은 공략과 클리어 영상이 일치하는 조합, 개별 공략이나 영상, 공략표 기록 순입니다. 2026년 12월 27일 공략표에서 같은 조합을 쓴 사람은 한 번씩만 셌습니다. 별 등급은 사용 예시입니다."}
         </p>
+        <CatalogSearch
+          query={query}
+          onQuery={setQuery}
+          label={t("searchLabel")}
+          placeholder={t("search")}
+        />
         <RegionFilter
           region={region}
           onChange={setRegion}
@@ -120,22 +135,16 @@ export function AdventureBuilds({
       </div>
 
       {!matches.length ? (
-        <div className="mt-6 rounded-md border border-ornament/40 bg-[#101c2a] px-5 py-8 text-center">
-          <p className="text-parchment">
-            {en
-              ? "No adventure builds for this region yet."
-              : "이 지역에 등록된 공략이 아직 없습니다."}
-          </p>
-          <button
-            type="button"
-            className="game-button mt-4 min-h-11 px-4 py-2 text-title"
-            onClick={() => {
+        <div className="mt-6">
+          <EmptyResults
+            message={en ? "No matching champion builds." : "조건에 맞는 챔피언 공략이 없습니다."}
+            action={t("showAll")}
+            onReset={() => {
+              setQuery("");
               setRegion("");
               headingRef.current?.focus();
             }}
-          >
-            {en ? "Show all regions" : "전체 지역 보기"}
-          </button>
+          />
         </div>
       ) : (
         <div className="mt-6 flex flex-col gap-4">
@@ -186,7 +195,7 @@ export function AdventureBuilds({
                   </div>
                 </div>
                 <Link
-                  href={localPath("/champions/" + champ.slug + "#relics", en)}
+                  href={champ.guidePath + "#relics"}
                   aria-label={
                     en
                       ? `Full guide for ${champ.name}`
@@ -202,66 +211,72 @@ export function AdventureBuilds({
               <div className="divide-y divide-ornament/25">
                 {champ.builds.map((build, idx) => (
                   <section key={build.id} className="pt-4 not-last:pb-4">
-                    {(build.condition || champ.builds.length > 1) && (
+                    {(build.condition.length > 0 || champ.builds.length > 1) && (
                       <h4 className="mb-3 text-sm font-bold text-heading">
-                        {build.condition ||
-                          (en ? `Build ${idx + 1}` : `조합 ${idx + 1}`)}
+                        {build.condition.length > 0 ? (
+                          <GuideParts parts={build.condition} guidePath={champ.guidePath} />
+                        ) : en ? `Build ${idx + 1}` : `조합 ${idx + 1}`}
                       </h4>
                     )}
 
                     <ul className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                       {build.relics.map((relic, relicIdx) => (
                         <li key={`${relic.id}-${relicIdx}`} className="min-w-0">
-                          <Link
-                            href={localPath("/relics?relic=" + relic.id, en)}
-                            className={`flex min-h-14 items-center gap-2.5 rounded-sm border border-ornament/25 bg-[#0c1420]/85 px-2.5 py-2 text-sm font-medium transition-colors hover:border-ornament/70 hover:bg-[#172538] ${rarityTextColors[relic.rarity]}`}
-                          >
-                            <Image
-                              unoptimized
-                              src={relicThumbnail(relic.id)}
-                              width={44}
-                              height={44}
-                              alt=""
-                              className="size-11 shrink-0"
-                            />
-                            <span className="min-w-0 leading-snug">
-                              <span className="block">{relic.name}</span>
-                              <span className="mt-0.5 block text-xs font-normal text-muted">
-                                {en ? relic.rarity : rarityLabels[relic.rarity]}
-                              </span>
-                            </span>
-                          </Link>
+                          <Term
+                            entry={{
+                              kind: "relic",
+                              id: relic.id,
+                              name: relic.name,
+                              description: relic.effect,
+                              src: relicThumbnail(relic.id),
+                            }}
+                            triggerClassName={`flex min-h-14 w-full cursor-help items-center gap-2.5 rounded-sm border border-ornament/25 bg-[#0c1420]/85 px-2.5 py-2 text-start text-sm font-medium transition-colors hover:border-ornament/70 hover:bg-[#172538] focus-visible:outline-2 focus-visible:outline-accent ${rarityTextColors[relic.rarity]}`}
+                            label={
+                              <>
+                                <Image
+                                  unoptimized
+                                  src={relicThumbnail(relic.id)}
+                                  width={44}
+                                  height={44}
+                                  alt=""
+                                  className="size-11 shrink-0"
+                                />
+                                <span className="min-w-0 leading-snug">
+                                  <span className="block">{relic.name}</span>
+                                  <span className="mt-0.5 block text-xs font-normal text-muted">
+                                    {en ? relic.rarity : rarityLabels[relic.rarity]}
+                                  </span>
+                                </span>
+                              </>
+                            }
+                          />
                         </li>
                       ))}
                     </ul>
 
                     {build.rune && (
-                      <p className="mt-3 flex flex-wrap items-center gap-2 text-sm font-medium text-accent">
-                        <Image
-                          unoptimized
-                          src={`/lor/powers/${build.rune.id}.webp`}
-                          alt=""
-                          width={28}
-                          height={28}
-                          className="size-7 shrink-0"
-                        />
-                        <span
-                          className={
-                            build.rune.required
-                              ? "rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold text-[#ffdc90]"
-                              : "rounded border border-[#8eb2cf55] bg-[#19394f66] px-1.5 py-0.5 text-xs font-bold text-[#c9d8e4]"
+                      <div className="mt-3">
+                        <PowerTerm
+                          power={build.rune}
+                          badge={
+                            <span
+                              className={
+                                build.rune.required
+                                  ? "rounded border border-[#fcd57e66] bg-[#fcd57e18] px-1.5 py-0.5 text-xs font-bold text-[#ffdc90]"
+                                  : "rounded border border-[#8eb2cf55] bg-[#19394f66] px-1.5 py-0.5 text-xs font-bold text-[#c9d8e4]"
+                              }
+                            >
+                              {build.rune.required
+                                ? t("requiredRune")
+                                : t("recommendedRune")}
+                            </span>
                           }
-                        >
-                          {build.rune.required
-                            ? t("requiredRune")
-                            : t("recommendedRune")}
-                        </span>
-                        <span className="text-parchment">{build.rune.name}</span>
-                      </p>
+                        />
+                      </div>
                     )}
 
                     <p className="mt-3 text-sm leading-6 text-parchment/95 sm:text-[0.9375rem]">
-                      {build.tip}
+                      <GuideParts parts={build.tip} guidePath={champ.guidePath} />
                     </p>
                     <p className="mt-2 text-sm text-muted">
                       {en ? evidenceLabels[build.evidence].en : evidenceLabels[build.evidence].ko}

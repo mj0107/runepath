@@ -97,6 +97,24 @@ const revisions: Partial<Record<string, Localized<Revision>>> = {
 
 export const updates: { date: string; sections: UpdateSection[] }[] = [
   {
+    date: "2026-12-31",
+    sections: [
+      {
+        title: { ko: "조이 모험에서 챔피언을 검색할 수 있어요", en: "Search for champions in the Zoe adventure" },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "지역을 고른 뒤 챔피언 이름이나 초성으로 공략을 찾아보세요. 능력 / 유물 / 룬의 효과는 물론 운영 팁에 나오는 카드와 아이템도 마우스를 올리거나 터치해서 확인할 수 있어요.",
+              en: "Search by champion name, initials or alias and filter by region. Hover over or tap powers, relics, runes, cards and items in the guide to see their effects.",
+            },
+          },
+        ],
+        links: [{ href: "/adventures/zoe", label: { ko: "조이 모험", en: "Zoe adventure" } }],
+      },
+    ],
+  },
+  {
     date: "2026-12-28",
     sections: [
       {

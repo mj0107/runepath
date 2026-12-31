@@ -4,7 +4,7 @@ import { useUi } from "@/app/_components/locale";
 
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { Entry } from "@/content/glossary";
 
 import { EffectText, KeywordIcon } from "./keyword-icon";
@@ -14,13 +14,17 @@ let closeActive: (() => void) | null = null;
 export function Term({
   entry,
   label,
-  showIcon,
+  showIcon = false,
+  triggerClassName,
   onSelectPower,
+  guidePath,
 }: {
   entry: Entry;
-  label: string;
-  showIcon: boolean;
+  label: ReactNode;
+  showIcon?: boolean;
+  triggerClassName?: string;
   onSelectPower?: (index: number) => void;
+  guidePath?: string;
 }) {
   const { en, t } = useUi();
   const id = useId();
@@ -32,7 +36,9 @@ export function Term({
   const isPower = entry.kind === "power";
   const isRecommendedPower = entry.kind === "recommendedPower";
   const isInteractive =
-    isRelic || (isPower && Boolean(onSelectPower)) || isRecommendedPower;
+    isRelic || (isPower && Boolean(onSelectPower || guidePath)) || isRecommendedPower;
+
+  const canHoverPreview = isInteractive || entry.kind === "tooltipPower";
 
   const [position, setPosition] = useState<{
     left: number;
@@ -103,11 +109,13 @@ export function Term({
     if (!position) return;
     const escape = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        e.preventDefault();
+        e.stopPropagation();
         const focusInside = containerRef.current?.contains(
           document.activeElement,
         );
-        close();
         if (focusInside) buttonRef.current?.focus();
+        close();
       }
     };
     const outside = (e: PointerEvent) => {
@@ -129,12 +137,12 @@ export function Term({
       }
       close();
     };
-    window.addEventListener("keydown", escape);
+    window.addEventListener("keydown", escape, true);
     window.addEventListener("pointerdown", outside);
     window.addEventListener("scroll", onScrollOrResize, true);
     window.addEventListener("resize", onScrollOrResize);
     return () => {
-      window.removeEventListener("keydown", escape);
+      window.removeEventListener("keydown", escape, true);
       window.removeEventListener("pointerdown", outside);
       window.removeEventListener("scroll", onScrollOrResize, true);
       window.removeEventListener("resize", onScrollOrResize);
@@ -147,7 +155,10 @@ export function Term({
         ref={buttonRef}
         id={id}
         type="button"
-        className="cursor-help text-[#f4d49a] underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-white focus-visible:outline-2"
+        className={
+          triggerClassName ??
+          "cursor-help text-[#f4d49a] underline decoration-dotted decoration-[#cfac72aa] underline-offset-4 hover:text-white focus-visible:outline-2"
+        }
         aria-describedby={
           !isInteractive && position ? id + "-preview" : undefined
         }
@@ -161,7 +172,7 @@ export function Term({
         }}
         onPointerLeave={(e) => {
           if (e.pointerType === "mouse") {
-            if (isInteractive) {
+            if (canHoverPreview) {
               scheduleClose();
             } else {
               close();
@@ -199,13 +210,13 @@ export function Term({
           aria-label={isInteractive ? entry.name : undefined}
           style={position}
           onPointerEnter={(e) => {
-            if (isInteractive && e.pointerType === "mouse") {
+            if (canHoverPreview && e.pointerType === "mouse") {
               hoveredRef.current = true;
               cancelClose();
             }
           }}
           onPointerLeave={(e) => {
-            if (isInteractive && e.pointerType === "mouse") {
+            if (canHoverPreview && e.pointerType === "mouse") {
               scheduleClose();
             }
           }}
@@ -219,7 +230,7 @@ export function Term({
           }}
           className={
             "fixed z-50 block text-center text-sm leading-relaxed font-normal drop-shadow-xl " +
-            (isInteractive ? "" : "pointer-events-none ") +
+            (canHoverPreview ? "" : "pointer-events-none ") +
             (entry.kind !== "card"
               ? "overflow-y-auto overscroll-contain rounded-md border border-[#b49259] bg-[#101925] p-3 text-[#eee4d4]"
               : "")
@@ -276,12 +287,13 @@ export function Term({
               <ArrowRight aria-hidden="true" size="1em" className="inline-block shrink-0 align-middle" />
             </Link>
           )}
-          {isPower && onSelectPower && (
+          {isPower && (onSelectPower || guidePath) && (
             <a
-              href="#constellation"
+              href={guidePath ? `${guidePath}#star-power-${entry.star}` : "#constellation"}
               onClick={(e) => {
-                e.preventDefault();
                 close();
+                if (!onSelectPower) return;
+                e.preventDefault();
                 onSelectPower(entry.index);
               }}
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
@@ -292,7 +304,7 @@ export function Term({
           )}
           {isRecommendedPower && (
             <a
-              href={`#power-${entry.id}`}
+              href={`${guidePath ?? ""}#power-${entry.id}`}
               onClick={close}
               className="mt-2.5 inline-flex min-h-9 items-center justify-center gap-1 rounded-[2px] border border-edge bg-[#182233] px-3 py-1.5 text-[0.8125rem] font-semibold text-[#ffdc90] transition-[background-color,border-color] duration-150 ease-out hover:border-highlight hover:bg-[#23375c]"
             >

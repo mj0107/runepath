@@ -64,6 +64,14 @@ const commonCards: Cards = {
     id: "98BW003",
     description: "운명 카드 1장을 사용합니다.",
   },
+  "붉은색 카드": {
+    id: "02BW026T4",
+    description: "모든 적 유닛과 적 넥서스에 피해를 1 입힙니다.",
+  },
+  "황금색 카드": {
+    id: "02BW026T5",
+    description: "최강인 적에게 피해를 2 입히고 기절시킵니다.",
+  },
   "배가된 용기": {
     id: "01DE044",
     description:
@@ -128,6 +136,7 @@ for (const entry of Object.values(commonCards)) {
   }
 }
 for (const plural of [
+  "Wild Card",
   "Poison Puffcap",
   "Flashbomb Trap",
   "Hex Core Upgrade",
@@ -226,7 +235,14 @@ export function createGlossary(
         : { kind: "keyword", name, description },
     );
   }
-  for (const [alias, name] of Object.entries(aliases)) {
+  const commonAliases = english
+    ? { "Raven Army": "Swain's Raven Army" }
+    : {
+        "까마귀 군대": "스웨인의 까마귀 군대",
+        "레드 카드": "붉은색 카드",
+        "골드 카드": "황금색 카드",
+      };
+  for (const [alias, name] of Object.entries({ ...commonAliases, ...aliases })) {
     const entry = entries.get(name);
     if (!entry) throw new Error("알 수 없는 용어 " + name);
     entries.set(alias, entry);

@@ -1,3 +1,4 @@
+import { sharedPowerConfig } from "../shared-powers";
 import { References } from "@/app/_components/references";
 import koPowers from "@/content/glossary/powers.generated.json";
 import enPowers from "@/content/glossary/en/powers.json";
@@ -138,11 +139,6 @@ function Heading({ children }: { children: string }) {
     </h2>
   );
 }
-
-const sharedPowerConfig = [
-  { id: "P0074", tip: "duplicatePriority" },
-  { id: "P0075", tip: "manaflowPriority" },
-] as const;
 
 type ListedPower = PowerPick & { priorityTip?: string };
 

@@ -103,7 +103,7 @@ const championAliases: Record<string, readonly string[]> = {
 };
 
 export function matchesChampionQuery(
-  champion: Pick<CatalogChampion, "name" | "slug">,
+  champion: Pick<CatalogChampion, "name" | "slug" | "alternateName">,
   rawQuery: string,
 ): boolean {
   const term = normalize(rawQuery);
@@ -111,6 +111,9 @@ export function matchesChampionQuery(
 
   const normName = normalize(champion.name);
   if (normName.includes(term)) return true;
+  if (champion.alternateName && normalize(champion.alternateName).includes(term)) {
+    return true;
+  }
 
   const choseongOnly = isChoseong(term);
   if (choseongOnly && extractChoseong(normName).includes(term)) {
@@ -166,11 +169,7 @@ export function filterChampions(
     (c) =>
       (!filters.region ||
         (icon ? c.icons.includes(icon) : c.region === filters.region)) &&
-      (matchesChampionQuery(c, filters.query) ||
-        Boolean(
-          c.alternateName &&
-          normalize(c.alternateName).includes(normalize(filters.query)),
-        )),
+      matchesChampionQuery(c, filters.query),
   );
 
   return [...filtered].sort((a, b) => {

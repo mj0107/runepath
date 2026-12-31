@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { GuideText } from "@/app/_components/guide-text";
+import { PowerTerm } from "./adventure-power";
 import Link from "next/link";
 import { ChevronLeft, Star } from "lucide-react";
 import { regionLogo, regionIcons } from "@/app/catalog";
@@ -25,23 +27,11 @@ export function AdventureIntro({ en }: { en: boolean }) {
   const powerList = (ids: string[]) => (
     <ul className="space-y-2.5">
       {ids.map((id) => (
-        <li key={id} className="flex items-start gap-2.5">
-          <Image
-            src={`/lor/powers/${id}.webp`}
-            alt=""
-            width={36}
-            height={36}
-            unoptimized
-            className="mt-0.5 size-9 shrink-0"
-          />
-          <div className="min-w-0">
-            <strong className="block text-[0.9375rem] font-bold leading-snug text-title">
-              {glossary[id].name}
-            </strong>
-            <p className="mt-0.5 text-[0.84375rem] leading-[1.45] text-parchment/90">
-              {glossary[id].effect}
-            </p>
-          </div>
+        <li key={id}>
+          <PowerTerm power={{ id, ...glossary[id] }} />
+          <p className="pl-[2.875rem] text-[0.84375rem] leading-[1.45] text-parchment/90">
+            <GuideText text={glossary[id].effect} preferKeywords />
+          </p>
         </li>
       ))}
     </ul>
@@ -118,9 +108,13 @@ export function AdventureIntro({ en }: { en: boolean }) {
             {en ? "Core strategy" : "핵심 공략"}
           </h2>
           <p className="mt-0.5 text-[0.875rem] leading-[1.5] text-parchment">
-            {en
-              ? "Use area damage to clear Poros before Round End so they can’t turn into champions. Leave the enemy with at most one champion before hitting their Nexus."
-              : "포로가 챔피언으로 변하기 전에 광역 피해로 정리하세요. 적 챔피언을 한 명 이하로 줄여야 넥서스에 피해를 줄 수 있습니다."}
+            <GuideText
+              text={
+                en
+                  ? "Use area damage to clear Poros before Round End so they can’t turn into champions. Leave the enemy with at most one champion before hitting their Nexus."
+                  : "포로가 챔피언으로 변하기 전에 광역 피해로 정리하세요. 적 챔피언을 한 명 이하로 줄여야 넥서스에 피해를 줄 수 있습니다."
+              }
+            />
           </p>
         </section>
 

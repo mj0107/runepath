@@ -1,4 +1,6 @@
 import english from "@/content/glossary/en/relics.json";
+import { loadGuide } from "@/app/champions/load-guide";
+import { loadGuide as loadEnglishGuide } from "@/app/en/champions/data";
 import { championNames } from "@/app/en/i18n";
 import { regionName } from "@/app/ui";
 import { roster } from "@/app/catalog";
@@ -7,36 +9,14 @@ import { relics } from "@/content/glossary/relics";
 import { rankedBuilds, type Build } from "@/content/guides/types";
 import type { RelicBuildSummary, RelicEntry, RelicRarity } from "./helpers";
 
-type GuideModule = {
-  builds?: readonly Build[];
-  default?: { builds: readonly Build[] };
-};
-
-export async function getChampionBuilds(en: boolean) {
+export async function getChampionGuides(en: boolean) {
+  const load = en ? loadEnglishGuide : loadGuide;
   return Promise.all(
     roster.map(async (champion) => {
       const slug = publishedGuides[champion.id];
       if (!slug) return null;
-
-      const mod: GuideModule = await import(
-        `../../content/guides/${slug}/guide`
-      );
-      const builds = mod.builds ?? mod.default?.builds ?? [];
-      if (!en) return { champion, slug, builds };
-      const {
-        default: copy,
-      }: { default: { builds: { condition: string; tip: string; zoeTip?: string }[] } } =
-        await import(`../../content/guides/${slug}/guide.en.json`);
-      return {
-        champion,
-        slug,
-        builds: builds.map((build, i) => ({
-          ...build,
-          condition: copy.builds[i].condition,
-          tip: copy.builds[i].tip,
-          zoeTip: copy.builds[i].zoeTip,
-        })),
-      };
+      const { guide, sky, profile } = await load(slug);
+      return { champion, slug, guide, sky, profile };
     }),
   );
 }
@@ -59,11 +39,11 @@ export async function getRelicDirectory(en = false): Promise<{
     });
   }
 
-  const guides = await getChampionBuilds(en);
+  const guides = await getChampionGuides(en);
 
   for (const guide of guides) {
     if (!guide) continue;
-    const { champion, slug, builds } = guide;
+    const { champion, slug, guide: { builds } } = guide;
     const profile = {
       id: champion.id,
       slug,

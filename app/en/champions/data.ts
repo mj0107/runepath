@@ -17,6 +17,7 @@ type Copy = {
   builds: {
     condition: string;
     tip: string;
+    zoeTip?: string;
     reason?: string;
     choices?: {
       note?: string;
@@ -53,7 +54,7 @@ export async function loadGuide(slug: string) {
     copy.tactics.length !== guide.tactics.length ||
     copy.growth.length !== guide.growth.length ||
     copy.builds.length !== guide.builds.length ||
-    copy.notes.length !== guide.powers?.length ||
+    copy.notes.length !== (guide.powers?.length ?? 0) ||
     guide.powers?.some(
       (power, i) =>
         Boolean(power.note.trim()) !== Boolean(copy.notes[i]?.trim()),
@@ -116,6 +117,7 @@ export async function loadGuide(slug: string) {
         title: "Build " + (i + 1),
         condition: row.condition,
         tip: row.tip,
+        zoeTip: row.zoeTip,
         stage: b.stage && { ...b.stage, reason: row.reason ?? "" },
         rune: b.rune && { ...b.rune, ...powerData[b.rune.id] },
         choices: b.choices?.map((choice, j) => {

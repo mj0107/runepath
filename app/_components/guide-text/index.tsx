@@ -1,4 +1,5 @@
 "use client";
+import { matchGuideText, type GuidePart } from "@/content/glossary/match";
 import { Term } from "./term";
 import type { createGlossary } from "@/content/glossary";
 import { useCommon } from "./keyword-icon";
@@ -17,37 +18,48 @@ export function GuideText({
   onSelectPower?: (index: number) => void;
 }) {
   const common = useCommon();
-  const { terms, entries, isIgnoredMatch } = glossary ?? common;
-  const parts = text.split(terms);
+  const parts = matchGuideText(
+    text,
+    glossary ?? common,
+    preferKeywords ? common.entries : undefined,
+    excludePower,
+  );
+  return (
+    <GuideParts
+      parts={parts}
+      showIcon={preferKeywords}
+      onSelectPower={onSelectPower}
+    />
+  );
+}
+
+export function GuideParts({
+  parts,
+  showIcon,
+  onSelectPower,
+  guidePath,
+}: {
+  parts: GuidePart[];
+  showIcon?: boolean;
+  onSelectPower?: (index: number) => void;
+  guidePath?: string;
+}) {
   return (
     <>
-      {parts.map((part, i) => {
-        const keyword = preferKeywords ? common.entries.get(part) : undefined;
-        const matched =
-          keyword?.kind === "keyword" ? keyword : entries.get(part);
-        const entry =
-          (matched?.kind === "power" &&
-            (excludePower === "*" || excludePower === matched.name)) ||
-          (matched?.kind === "recommendedPower" &&
-            excludePower === matched.name) ||
-          (((!preferKeywords && matched?.kind === "keyword") ||
-            matched?.kind === "recommendedPower" ||
-            matched?.kind === "tooltipPower") &&
-            isIgnoredMatch(parts, i))
-            ? undefined
-            : matched;
-        return entry ? (
+      {parts.map(({ label, entry }, i) =>
+        entry ? (
           <Term
-            key={part + i}
+            key={label + i}
             entry={entry}
-            label={part}
-            showIcon={preferKeywords}
+            label={label}
+            showIcon={showIcon}
             onSelectPower={onSelectPower}
+            guidePath={guidePath}
           />
         ) : (
-          part
-        );
-      })}
+          label
+        ),
+      )}
     </>
   );
 }

@@ -1747,6 +1747,18 @@
     "name": "Black Market Merchant",
     "effect": "When you draw an enemy card, reduce its cost by 1. Plunder: Nab 1."
   },
+  "02BW026T2": {
+    "name": "Blue Card",
+    "effect": "Refill 1 spell mana. Draw 1."
+  },
+  "02BW026T4": {
+    "name": "Red Card",
+    "effect": "Deal 1 to all enemies and the enemy Nexus."
+  },
+  "02BW026T5": {
+    "name": "Gold Card",
+    "effect": "Deal 2 and Stun the strongest enemy."
+  },
   "05FR017": {
     "name": "Inner Beast",
     "effect": "Give an ally +1|+1 this round. Create a Stance Swap in hand."

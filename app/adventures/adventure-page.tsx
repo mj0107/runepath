@@ -1,18 +1,22 @@
+import { createGlossary } from "@/content/glossary";
+import { matchGuideText } from "@/content/glossary/match";
+import { sharedPowerConfig } from "@/app/champions/shared-powers";
 import { References } from "@/app/_components/references";
 import adventure from "@/content/adventures/zoe.json";
 import { regionIcons } from "@/app/catalog";
-import { regionName } from "@/app/ui";
+import { localPath, regionName } from "@/app/ui";
 import { AdventureIntro } from "./adventure-intro";
 import { SiteHeader } from "@/app/_components/site-header";
 import { SiteFooter } from "@/app/_components/site-footer";
 import type { RelicRarity } from "@/app/relics/helpers";
 import { championNames } from "@/app/en/i18n";
-import { getChampionBuilds } from "@/app/relics/data";
+import { getChampionGuides } from "@/app/relics/data";
 import { ui } from "@/app/translations";
 import { rankedBuilds } from "@/content/guides/types";
 import { relics } from "@/content/glossary/relics";
 import english from "@/content/glossary/en/relics.json";
-import powers from "@/content/glossary/en/powers.json";
+import englishPowers from "@/content/glossary/en/powers.json";
+import powers from "@/content/glossary/powers.generated.json";
 import {
   AdventureBuilds,
   type AdventureChampionGroup,
@@ -22,26 +26,47 @@ import {
 const evidenceOrder = { guides: 0, guideVideo: 1, guide: 2, video: 2, sheet: 3 };
 
 export default async function AdventurePage({ en = false }: { en?: boolean }) {
-  const guides = await getChampionBuilds(en);
-  const names: Record<string, { name: string; rarity: string }> = en
-    ? english
-    : relics;
-  const runes: Record<string, { name: string }> = powers;
+  const guides = await getChampionGuides(en);
+  const names: Record<string, { name: string; rarity: string; effect: string }> =
+    en ? english : relics;
+  const powerData: Record<string, { name: string; effect: string }> =
+    en ? englishPowers : powers;
+  const adventurePowers = [
+    ...adventure.rules,
+    ...adventure.bossPowers,
+    ...adventure.recommended,
+  ].map((id) => ({ id, ...powerData[id] }));
+  const sharedPowers = sharedPowerConfig.map(({ id }) => ({ id, ...powerData[id] }));
 
   const champions: AdventureChampionGroup[] = guides
-    .flatMap((guide): AdventureChampionGroup[] => {
-      if (!guide) return [];
-      const { champion, slug, builds } = guide;
-      const matching = rankedBuilds(builds).filter((build) =>
+    .flatMap((item): AdventureChampionGroup[] => {
+      if (!item) return [];
+      const { champion, slug, guide, profile, sky } = item;
+      const matching = rankedBuilds(guide.builds).filter((build) =>
         build.adventures?.some((item) => item === adventure.slug),
       );
       if (!matching.length) return [];
+      const { powers, tooltipPowers } = guide;
+      const glossary = createGlossary(
+        profile.cards,
+        profile.aliases,
+        sky.powers,
+        en,
+        powers?.length ? [...powers, ...sharedPowers] : [],
+        [
+          ...adventurePowers,
+          ...matching.flatMap(({ rune }) => (rune ? [rune] : [])),
+          ...(tooltipPowers ?? []),
+        ],
+      );
       return [
         {
           slug,
+          guidePath: localPath("/champions/" + slug, en),
           championId: champion.id,
           focus: champion.focus,
           name: en ? championNames[champion.id] : champion.name,
+          alternateName: en ? champion.name : championNames[champion.id],
           icons: champion.icons,
           regions: Object.keys(regionIcons)
             .filter((region) => champion.icons.includes(regionIcons[region]))
@@ -54,22 +79,22 @@ export default async function AdventurePage({ en = false }: { en?: boolean }) {
             )[0],
             references: <References en={en} ids={sources} />,
             id,
-            condition: condition
-              .replace(en ? /10★ Zoe(?: adventure)?/ : /10성 조이(?: 모험)?/, "")
-              .replace(/\s{2,}/g, " ")
-              .replace(/^\s*\/|\/\s*$/g, "")
-              .trim(),
-            tip: zoeTip ?? tip,
+            condition: matchGuideText(
+              condition
+                .replace(en ? /10★ Zoe(?: adventure)?/ : /10성 조이(?: 모험)?/, "")
+                .replace(/\s{2,}/g, " ")
+                .replace(/^\s*\/|\/\s*$/g, "")
+                .trim(),
+              glossary,
+            ),
+            tip: matchGuideText(zoeTip ?? tip, glossary),
             relics: slots.map((slotId) => ({
               id: slotId,
               name: names[slotId].name,
+              effect: names[slotId].effect,
               rarity: names[slotId].rarity as RelicRarity,
             })),
-            rune: rune && {
-              id: rune.id,
-              required: rune.required,
-              name: en ? runes[rune.id].name : rune.name,
-            },
+            rune,
           })).sort((a, b) => {
             const order = evidenceOrder[a.evidence] - evidenceOrder[b.evidence];
             if (order || a.evidence !== "sheet") return order;
