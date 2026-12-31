@@ -340,6 +340,7 @@ export function ChampionGuide({
                 sky={sky}
                 viewport={profile.viewport}
                 slug={profile.slug}
+                region={profile.region}
               />
               <h3 className="mt-7 text-lg font-bold text-heading">
                 {t("progression")}

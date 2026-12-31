@@ -1,6 +1,13 @@
 "use client";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
+import { regionName } from "@/app/ui";
+import { regionIcons } from "@/app/catalog";
+import {
+  getConstellationCurrencyHref,
+  type ConstellationCurrencyKey,
+} from "@/content/adventures";
 
 import { ConstellationMap } from "./constellation-map";
 import { EffectText } from "@/app/_components/guide-text/keyword-icon";
@@ -33,34 +40,80 @@ const currencies = {
   gemstones: { name: "보석", icon: resourceIcons.constellation.Gemstone },
 } as const;
 
-function UnlockCost({ cost }: { cost: Sky["nodes"][number]["cost"] }) {
+function UnlockCost({
+  cost,
+  region,
+  slug,
+}: {
+  cost: Sky["nodes"][number]["cost"];
+  region: string;
+  slug: string;
+}) {
   const { en, t } = useUi();
+  const regionKo =
+    Object.keys(regionIcons).find((key) => regionIcons[key] === region) ??
+    region;
+  const regionEn = regionName(region);
+  const regionDisplay = en ? regionEn : regionKo;
+
   return (
     <div className="@container mt-4 flex flex-wrap items-center gap-3 border-t border-[#d6ad6633] pt-3 text-sm">
       <span className="text-muted">{t("cost")}</span>
-      {(Object.keys(currencies) as (keyof typeof currencies)[]).map(
-        (key) =>
-          cost[key] !== undefined && (
+      {(Object.keys(currencies) as ConstellationCurrencyKey[]).map((key) => {
+        if (cost[key] === undefined) return null;
+        const label = en ? currencyNames[key] : currencies[key].name;
+        const href = getConstellationCurrencyHref(key, region, slug, en);
+        const content = (
+          <>
+            <Image
+              unoptimized
+              src={currencies[key].icon}
+              width={24}
+              height={24}
+              alt=""
+              className="size-6 object-contain"
+            />
+            <span className="sr-only @[310px]:not-sr-only">{label}</span>{" "}
+            <b className="tabular-nums">{cost[key]}</b>
+          </>
+        );
+
+        if (!href) {
+          return (
             <span
               key={key}
-              title={en ? currencyNames[key] : currencies[key].name}
-              className="inline-flex items-center gap-1 whitespace-nowrap text-[#ffe2aa]"
+              title={label}
+              className="inline-flex min-h-9 items-center gap-1 px-1 whitespace-nowrap text-[#ffe2aa]"
             >
-              <Image
-                unoptimized
-                src={currencies[key].icon}
-                width={24}
-                height={24}
-                alt=""
-                className="size-6 object-contain"
-              />
-              <span className="sr-only @[310px]:not-sr-only">
-                {en ? currencyNames[key] : currencies[key].name}
-              </span>{" "}
-              <b className="tabular-nums">{cost[key]}</b>
+              {content}
             </span>
-          ),
-      )}
+          );
+        }
+
+        const isRegional =
+          key === "starCrystals" ||
+          key === "novaCrystals" ||
+          key === "gemstones";
+        const linkTitle = isRegional
+          ? en
+            ? `Find ${regionDisplay} ${label} sources on the world map`
+            : `월드맵에서 ${regionDisplay} ${label} 획득처 보기`
+          : en
+            ? `Find ${label} sources on the world map`
+            : `월드맵에서 ${label} 획득처 보기`;
+
+        return (
+          <Link
+            key={key}
+            href={href}
+            title={linkTitle}
+            aria-label={`${label} ${cost[key]} / ${linkTitle}`}
+            className="inline-flex min-h-9 items-center gap-1 rounded-[2px] px-1 whitespace-nowrap text-[#ffe2aa] underline decoration-ornament underline-offset-4 transition-colors hover:bg-white/5 hover:text-title hover:decoration-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            {content}
+          </Link>
+        );
+      })}
     </div>
   );
 }
@@ -69,10 +122,12 @@ export function Constellation({
   sky,
   slug,
   viewport,
+  region,
 }: {
   sky: Sky;
   slug: string;
   viewport: Profile["viewport"];
+  region: string;
 }) {
   const { en, t } = useUi();
   const { powers, nodes } = sky;
@@ -224,7 +279,7 @@ export function Constellation({
               </p>
             ))}
           </div>
-          <UnlockCost cost={node.cost} />
+          <UnlockCost cost={node.cost} region={region} slug={slug} />
           <a
             href={sky.source}
             target="_blank"
