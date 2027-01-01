@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useEffect, useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useUi } from "@/app/_components/locale";
 import { regionName } from "@/app/ui";
@@ -138,6 +139,34 @@ export function Constellation({
   const wide = width > height * 1.5;
   const [selected, select] = useSelectedStar();
   const node = nodes[selected];
+  const heading = useRef<HTMLHeadingElement>(null);
+  const description = useRef<HTMLParagraphElement>(null);
+
+  useEffect(() => {
+    let frame = 0;
+    function showBonus() {
+      cancelAnimationFrame(frame);
+      const hash = window.location.hash;
+      if (!hash.startsWith("#bonus-")) return;
+      const index = nodes.findIndex(
+        (item) => "key" in item && hash === "#bonus-" + encodeURIComponent(item.key),
+      );
+      if (index < 0) return;
+      select(index);
+      frame = requestAnimationFrame(() => {
+        heading.current?.focus({ preventScroll: true });
+        document.getElementById("constellation")?.scrollIntoView({ behavior: "instant" });
+        // 좁은 화면에서는 효과까지 보이는 만큼만 지도를 위로 밀어 올린다.
+        description.current?.scrollIntoView({ block: "nearest", behavior: "instant" });
+      });
+    }
+    showBonus();
+    window.addEventListener("hashchange", showBonus);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", showBonus);
+    };
+  }, [nodes, select]);
 
   return (
     <div
@@ -256,7 +285,12 @@ export function Constellation({
                     ? t("bonusStar")
                     : t("celestial")}
           </p>
-          <h3 className="mt-1 text-xl font-bold text-balance text-[#ffe2aa]">
+          <h3
+            ref={heading}
+            tabIndex={-1}
+            aria-describedby="selected-star-effect"
+            className="mt-1 text-xl font-bold text-balance text-[#ffe2aa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
             <GuideText text={node.name} inConstellation />
           </h3>
           {/* 같은 칸에 겹쳐 현재 화면에서 가장 긴 설명만큼 공간을 확보한다. */}
@@ -264,10 +298,12 @@ export function Constellation({
             {nodes.map(({ effect }, i) => (
               <p
                 key={i}
+                ref={i === selected ? description : undefined}
+                id={i === selected ? "selected-star-effect" : undefined}
                 aria-hidden={i !== selected}
                 className={
                   i === selected
-                    ? "col-start-1 row-start-1"
+                    ? "col-start-1 row-start-1 scroll-mb-6"
                     : "invisible col-start-1 row-start-1"
                 }
               >

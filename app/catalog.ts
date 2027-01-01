@@ -1,3 +1,7 @@
+import type {
+  SharedBonus,
+  SharedBonusEffect,
+} from "@/content/guides/shared-bonuses";
 import champions from "./champions.json";
 import regions from "./regions.json";
 
@@ -6,6 +10,7 @@ export const roster = champions;
 export type Champion = (typeof champions)[number];
 export type CatalogChampion = Champion & {
   slug?: string;
+  bonuses?: readonly SharedBonus[];
   alternateName?: string;
   difficulty: 1 | 2 | 3 | 4;
   style: string;
@@ -13,13 +18,32 @@ export type CatalogChampion = Champion & {
 
 export type CatalogSort = "name" | "new" | "easy" | "hard";
 
+export const bonusLabels = {
+  all: ["공용 보너스 전체", "All shared bonuses"],
+  reroll: ["다시 받기", "Rerolls"],
+  xp: ["경험치", "XP"],
+  gold: ["시작 골드", "Starting Gold"],
+  health: ["넥서스 체력", "Nexus Health"],
+  regen: ["재생", "Regen"],
+  revive: ["부활", "Revive"],
+  vision: ["시야 / 예지력", "Vision"],
+  epicItem: ["서사급 아이템 확률", "Epic item chance"],
+  epicPower: ["서사급 능력 확률", "Epic power chance"],
+  gift: ["저편에서 온 선물", "Gifts From Beyond"],
+  global: ["모든 챔피언 대상", "Applies to all champions"],
+} satisfies Record<SharedBonusEffect | "all" | "global", [string, string]>;
+
+export type BonusFilter = keyof typeof bonusLabels;
+
 export type CatalogFilters = {
+  bonus: BonusFilter | "";
   query: string;
   region: string;
   sort: CatalogSort;
 };
 
 export const defaultCatalogFilters: CatalogFilters = {
+  bonus: "",
   query: "",
   region: "",
   sort: "name",
@@ -111,7 +135,10 @@ export function matchesChampionQuery(
 
   const normName = normalize(champion.name);
   if (normName.includes(term)) return true;
-  if (champion.alternateName && normalize(champion.alternateName).includes(term)) {
+  if (
+    champion.alternateName &&
+    normalize(champion.alternateName).includes(term)
+  ) {
     return true;
   }
 
@@ -160,6 +187,19 @@ function comparePatch(a?: string, b?: string): number {
   return 0;
 }
 
+export function matchingBonuses(
+  champion: CatalogChampion,
+  { bonus, region }: Pick<CatalogFilters, "bonus" | "region">,
+) {
+  if (!bonus) return [];
+  return (champion.bonuses ?? []).filter(
+    ({ regions, effect }) =>
+      (bonus === "all" ||
+        (bonus === "global" ? !regions.length : effect === bonus)) &&
+      (!region || !regions.length || regions.includes(region)),
+  );
+}
+
 export function filterChampions(
   items: readonly CatalogChampion[],
   filters: CatalogFilters,
@@ -167,9 +207,11 @@ export function filterChampions(
   const icon = filters.region ? regionIcons[filters.region] : undefined;
   const filtered = items.filter(
     (c) =>
-      (!filters.region ||
-        (icon ? c.icons.includes(icon) : c.region === filters.region)) &&
-      matchesChampionQuery(c, filters.query),
+      matchesChampionQuery(c, filters.query) &&
+      (filters.bonus
+        ? matchingBonuses(c, filters).length > 0
+        : !filters.region ||
+          (icon ? c.icons.includes(icon) : c.region === filters.region)),
   );
 
   return [...filtered].sort((a, b) => {
@@ -197,16 +239,20 @@ export function parseCatalogParams(
   params: Pick<URLSearchParams, "get">,
 ): CatalogFilters {
   const rawRegion = params.get("region") ?? "";
-  const region = rawRegion in regionIcons ? rawRegion : "";
+  const region = Object.hasOwn(regionIcons, rawRegion) ? rawRegion : "";
   const query = params.get("q") ?? "";
   const rawSort = params.get("sort") ?? "";
   const sort: CatalogSort = isCatalogSort(rawSort) ? rawSort : "name";
-  return { query, region, sort };
+  const rawBonus = params.get("bonus") ?? "";
+  const bonus = Object.hasOwn(bonusLabels, rawBonus)
+    ? (rawBonus as BonusFilter)
+    : "";
+  return { query, region, sort, bonus };
 }
 
 export function buildCatalogUrl(filters: CatalogFilters, currentSearch = "") {
   const params = new URLSearchParams(currentSearch);
-  if (filters.region && filters.region in regionIcons) {
+  if (filters.region && Object.hasOwn(regionIcons, filters.region)) {
     params.set("region", filters.region);
   } else {
     params.delete("region");
@@ -222,6 +268,8 @@ export function buildCatalogUrl(filters: CatalogFilters, currentSearch = "") {
   } else {
     params.delete("sort");
   }
+  if (filters.bonus) params.set("bonus", filters.bonus);
+  else params.delete("bonus");
   params.delete("budget");
   params.delete("stars");
   params.delete("difficulty");

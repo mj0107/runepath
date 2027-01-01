@@ -101,6 +101,24 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "공용 보너스로 챔피언을 찾을 수 있어요",
+          en: "Find champions by shared bonus",
+        },
+        changes: [
+          {
+            kind: "추가",
+            text: {
+              ko: "챔피언 목록에서 다시 받기나 경험치 같은 효과를 고르면 카드에 수치와 적용 지역이 표시돼요. 지역을 고르면 그 지역에 적용되는 보너스만 볼 수 있고 보너스를 누르면 해당 별자리 노드로 이동해요.",
+              en: "Choose a shared bonus such as Rerolls or XP to see its value and which regions benefit. Filter by region, then select a bonus to jump to its constellation node.",
+            },
+          },
+        ],
+        links: [
+          { href: "/?bonus=all", label: { ko: "공용 보너스 보기", en: "Browse shared bonuses" } },
+        ],
+      },
+      {
+        title: {
           ko: "패치노트를 한눈에 보기 쉽게 정리했어요",
           en: "Made patch notes easier to scan",
         },

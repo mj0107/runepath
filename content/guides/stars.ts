@@ -89,7 +89,7 @@ export function constellation<T extends Chart>(
     })),
     ...Object.entries(map.bonuses).map(([key, category]) => {
       const [name, effect] = labels[key];
-      return { ...node(key), name, effect, category };
+      return { ...node(key), key, name, effect, category };
     }),
   ];
   return {

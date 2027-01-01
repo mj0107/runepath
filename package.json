@@ -9,7 +9,7 @@
     "lint": "eslint",
     "sync:thumbnails": "node scripts/sync-champion-thumbnails.mjs",
     "sync:constellations": "python3 scripts/constellations.py && node scripts/sync-lor.mjs",
-    "check:i18n": "node scripts/check-i18n.mjs",
+    "check:i18n": "node scripts/check-i18n.mjs && node scripts/shared-bonuses.mjs",
     "sync:en": "node scripts/sync-en.mjs",
     "sync:lor": "node scripts/sync-lor.mjs"
   },
