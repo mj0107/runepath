@@ -101,6 +101,22 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "패치노트를 한눈에 보기 쉽게 정리했어요",
+          en: "Made patch notes easier to scan",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "날짜별 추가, 수정, 삭제 건수를 보여 주고, 각 변경 항목의 유형을 배지로 구분해요.",
+              en: "Each date now shows counts for additions, updates and removals, with a labeled badge on every change.",
+            },
+          },
+        ],
+        links: [],
+      },
+      {
+        title: {
           ko: "초보자 가이드 메뉴를 더 쉽게 찾을 수 있어요",
           en: "Find the New Player Guide more easily",
         },
