@@ -3,6 +3,7 @@
 import {
   useCallback,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -311,6 +312,27 @@ export default function WorldMap() {
     return found && found.mapRegion === focusedRegion.id ? found : null;
   }, [focusedRegion, selectedAdventureId]);
 
+  useLayoutEffect(() => {
+    if (!selectedAdventure) return;
+    const button = bossRefs.current.get(selectedAdventure.id);
+    const list = button?.parentElement;
+    if (!button || !list) return;
+
+    // 패널이 열리거나 창 크기가 바뀌어 줄이 바뀌어도 선택 표시를 유지한다.
+    const revealSelection = () => {
+      if (!window.matchMedia("(min-width: 768px)").matches) return;
+      const top = button.offsetTop - 8;
+      const bottom = button.offsetTop + button.offsetHeight + 8;
+      if (top < list.scrollTop) list.scrollTo({ top });
+      else if (bottom > list.scrollTop + list.clientHeight)
+        list.scrollTo({ top: bottom - list.clientHeight });
+    };
+    revealSelection();
+    const observer = new ResizeObserver(revealSelection);
+    observer.observe(list);
+    return () => observer.disconnect();
+  }, [selectedAdventure]);
+
   const closePanel = useCallback(() => {
     const triggerId = lastTriggerRef.current ?? selectedAdventureId;
     pendingRestoreFocusRef.current = triggerId ? { bossId: triggerId } : "back";
@@ -538,7 +560,7 @@ export default function WorldMap() {
       </a>
       <SiteHeader active="adventures" onReset={resetCamera} />
 
-      <div className="relative">
+      <div className={styles.mapStage}>
       <main
         id="main"
         className={styles.world}
@@ -787,6 +809,11 @@ export default function WorldMap() {
                         className={styles.boss}
                       >
                         <span className={styles.pin}>
+                          {isSelected && (
+                            <span aria-hidden="true" className={styles.selectedLabel}>
+                              {en ? "Selected" : "선택됨"}
+                            </span>
+                          )}
                           <Image
                             src={adventure.boss.portrait}
                             alt=""
@@ -1132,18 +1159,22 @@ export default function WorldMap() {
       )}
 
       {selectedAdventure && (
-        <RewardPanel
-          key={selectedAdventure.id}
-          en={en}
-          adventure={selectedAdventure}
-          filter={filter}
-          claimed={progress.claimed}
-          storageError={progress.storageError}
-          onToggleStep={progress.toggleStep}
-          onSetAllSteps={progress.setAllSteps}
-          onClearAdventure={progress.clearAdventure}
-          onClose={closePanel}
-        />
+        <div className={styles.panelViewport}>
+          <div className={styles.panelSlide}>
+            <RewardPanel
+              key={selectedAdventure.id}
+              en={en}
+              adventure={selectedAdventure}
+              filter={filter}
+              claimed={progress.claimed}
+              storageError={progress.storageError}
+              onToggleStep={progress.toggleStep}
+              onSetAllSteps={progress.setAllSteps}
+              onClearAdventure={progress.clearAdventure}
+              onClose={closePanel}
+            />
+          </div>
+        </div>
       )}
       </div>
       <SiteFooter />

@@ -322,7 +322,7 @@ export function RewardPanel({
         role="dialog"
         aria-modal={isMobile ? "true" : "false"}
         aria-labelledby={titleId}
-        className={`${styles.panelEnter} thin-scrollbar fixed inset-x-0 bottom-0 z-50 flex flex-col overflow-y-auto overscroll-contain border-t-2 bg-[#0d1623]/98 shadow-[0_-12px_40px_#000b] backdrop-blur-md md:absolute md:inset-x-auto md:inset-y-0 md:end-0 md:z-20 md:max-h-none md:w-[min(92vw,420px)] md:border-t-0 md:border-s-2 md:shadow-[-12px_0_40px_#000b] ${
+        className={`${styles.panelEnter} thin-scrollbar fixed inset-x-0 bottom-0 z-50 flex flex-col overflow-y-auto overscroll-contain border-t-2 bg-[#0d1623]/98 shadow-[0_-12px_40px_#000b] backdrop-blur-md md:absolute md:inset-x-auto md:inset-y-0 md:end-0 md:z-20 md:max-h-none md:w-full md:border-t-0 md:border-s-2 md:shadow-[-12px_0_40px_#000b] ${
           isShortMobile
             ? "max-h-[calc(100dvh-0.5rem)]"
             : "max-h-[min(86dvh,calc(100dvh-0.5rem))]"

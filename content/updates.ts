@@ -101,6 +101,22 @@ export const updates: { date: string; sections: UpdateSection[] }[] = [
     sections: [
       {
         title: {
+          ko: "지도에서 선택한 모험이 더 잘 보여요",
+          en: "Spot the selected adventure on the map",
+        },
+        changes: [
+          {
+            kind: "수정",
+            text: {
+              ko: "선택한 모험에 금색 테두리와 ‘선택됨’ 표시를 더했어요. 오른쪽에서 보상 패널이 열리면 지도와 모험 목록이 함께 움직여요.",
+              en: "A gold border and a Selected label mark your adventure. The map and adventure list move together as the rewards panel slides in from the right.",
+            },
+          },
+        ],
+        links: [],
+      },
+      {
+        title: {
           ko: "공용 보너스로 챔피언을 찾을 수 있어요",
           en: "Find champions by shared bonus",
         },

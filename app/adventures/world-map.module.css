@@ -1,3 +1,8 @@
+.mapStage {
+  position: relative;
+  --panel-width: 420px;
+  --panel-motion: 300ms cubic-bezier(0.2, 0, 0, 1);
+}
 .world {
   position: relative;
   isolation: isolate;
@@ -32,7 +37,9 @@
   top: 50%;
   width: max(116cqw, 145cqh);
   aspect-ratio: 1;
-  transition: translate 0.52s cubic-bezier(0.25, 0.05, 0.15, 1);
+  transition:
+    translate 0.52s cubic-bezier(0.25, 0.05, 0.15, 1),
+    transform var(--panel-motion);
 }
 .viewport[data-dragging] .terrain {
   transition: none;
@@ -408,12 +415,19 @@
 }
 /* RewardPanel과 MapFilters 드로어의 md(768px) 레이아웃 전환 기준과 일치시킨다. */
 @media (width >= 768px) {
+  /* 지도의 지역 좌표와 모험 목록의 중심을 같은 거리만큼 옮긴다. */
+  .summit {
+    transition: transform var(--panel-motion);
+  }
+  .world[data-panel-open="true"] :is(.terrain, .summit) {
+    transform: translateX(calc(var(--panel-width) / -2));
+  }
   .world[data-panel-open="true"] .summit {
-    padding-inline-end: min(92vw, 440px);
+    inset-inline: calc(var(--panel-width) / 2);
   }
   .world[data-panel-open="true"] .topLeftHud {
     max-width: calc(
-      100% - min(92vw, 440px) - clamp(0.75rem, 2.5vw, 2.25rem) - 1rem
+      100% - var(--panel-width) - clamp(0.75rem, 2.5vw, 2.25rem) - 1rem
     );
   }
   .world[data-drawer-open="true"] .summit {
@@ -426,10 +440,26 @@
     );
   }
 }
-@media (width < 768px) {
-  .world[data-panel-open="true"] .summit {
-    padding-inline-end: 0.75rem;
-    padding-bottom: 58%;
+.panelViewport,
+.panelSlide {
+  display: contents;
+}
+@media (width >= 768px) {
+  .panelViewport {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    overflow: clip;
+    pointer-events: none;
+  }
+  .panelSlide {
+    display: block;
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    width: var(--panel-width);
+    pointer-events: auto;
   }
 }
 .mountain {
@@ -482,10 +512,6 @@
   padding: 0.25rem;
   border-radius: 6px;
 }
-.boss[data-selected="true"] .bossCard {
-  border-color: #fff1be;
-  box-shadow: 0 0 0 2px #ffdd8b55, 0 8px 18px #000b;
-}
 .pin {
   --pin: clamp(68px, 11cqh, 96px);
   width: var(--pin);
@@ -525,6 +551,31 @@
   .boss:focus-visible .pin {
     filter: drop-shadow(0 0 12px #ffcb43) brightness(1.16);
   }
+}
+.boss[data-selected="true"] {
+  background: linear-gradient(#19273dc9, #0a172bf5);
+  box-shadow: inset 0 0 0 2px #ffdf87, inset 0 0 18px #ffc45540;
+}
+.boss[data-selected="true"] .bossCard {
+  border-color: #ffda79;
+  background: #302411;
+}
+.boss[data-selected="true"] .pin {
+  filter: drop-shadow(0 0 8px #ffca4ab3);
+}
+.selectedLabel {
+  position: absolute;
+  z-index: 3;
+  top: -0.5rem;
+  padding: 0.125rem 0.625rem;
+  border-radius: 3px;
+  background: #ffdf87;
+  color: #221605;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-shadow: none;
 }
 .rank {
   position: absolute;
@@ -737,11 +788,28 @@
   }
 }
 
+@keyframes revealPanel {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes revealSheet {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
 @media (prefers-reduced-motion: no-preference) {
+  @media (width >= 768px) {
+    .panelSlide {
+      animation: revealPanel var(--panel-motion);
+    }
+  }
+  @media (width < 768px) {
+    .panelEnter {
+      animation: revealSheet 280ms cubic-bezier(0.2, 0, 0, 1);
+    }
+  }
   .mountain {
     transition: scale 0.28s cubic-bezier(0.2, 0, 0, 1);
   }
-  .panelEnter,
   .drawerEnter {
     transition:
       opacity 0.2s ease-out,
@@ -754,7 +822,6 @@
     .mountain {
       scale: 0.94;
     }
-    .panelEnter,
     .drawerEnter {
       opacity: 0;
       translate: 0 12px;
